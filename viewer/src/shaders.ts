@@ -31,7 +31,9 @@ vec3 simulate(vec3 rgb) {
   return mix(rgb, clamp(full, 0.0, 1.0), uBlend);
 }
 void main() {
-  vec3 c = texture2D(uTex, vUv).rgb;
+  // clip BEFORE the vision simulation, as core.perception.distance.perceived does: render targets are HDR (a sunlit
+  // lit lamp exceeds 1) and no display, view A included, can show more than 1
+  vec3 c = clamp(texture2D(uTex, vUv).rgb, 0.0, 1.0);
   if (uSim > 0.0) c = mix(c, simulate(c), uSim);
   gl_FragColor = vec4(linearToSrgb(c), 1.0);
 }`;

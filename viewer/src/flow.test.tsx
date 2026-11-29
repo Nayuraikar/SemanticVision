@@ -2,11 +2,13 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
+/** what view C was given, in order: "observer:<id>" | "clear" | "apply:<id the server solved for>" */
+const viewC = vi.hoisted(() => [] as string[]);
 vi.mock("./panels", () => ({
   ThreePanels: class {
     renderer = {};
-    setObserver() {}
-    setOverrides() {}
+    setObserver(o: { id: string } | null) { if (o) viewC.push(`observer:${o.id}`); }
+    setOverrides(_s: unknown, o: { solved_for?: string }) { viewC.push(o.solved_for ? `apply:${o.solved_for}` : "clear"); }
     resize() {}
     render() {}
     dispose() {}
@@ -122,6 +124,31 @@ describe("app flow", () => {
     fireEvent.change(await screen.findByLabelText("observer"), { target: { value: "h0" } });
     await waitFor(() => expect(correctIds()).toContain("h0"));
     expect(localStorage.getItem(OBS_KEY)).toBe("h0");
+  });
+
+  it("switching observer clears view C and drops the old observer's in-flight correction", async () => {
+    const base = globalThis.fetch;
+    let release: (() => void) | null = null, hold = false;
+    vi.stubGlobal("fetch", vi.fn(async (url: string, init?: RequestInit) => {
+      if (!url.endsWith("/correct")) return base(url, init);
+      const id = JSON.parse(init!.body as string).observer_id as string;
+      if (id === "t0" && hold && !release) await new Promise<void>((r) => { release = r; });
+      await base(url, init);
+      return json({ solved_for: id, diagnostics: { solver_tier: "allocated", tier_counts: {}, stage_latency_ms: {} } });
+    }));
+    localStorage.setItem(OBS_KEY, "t0");
+    render(<Root />);
+    await toSim();
+    await waitFor(() => expect(viewC).toContain("apply:t0"));
+    hold = true;
+    await waitFor(() => expect(release).not.toBeNull(), { timeout: 3000 });
+    viewC.length = 0;
+    fireEvent.change(await screen.findByLabelText("observer"), { target: { value: "h0" } });
+    await waitFor(() => expect(viewC).toContain("observer:h0"));
+    expect(viewC).toContain("clear");
+    release!();
+    await waitFor(() => expect(viewC).toContain("apply:h0"), { timeout: 3000 });
+    expect(viewC).not.toContain("apply:t0");
   });
 
   it("dashboard sim has a normal/dim/glare lighting selector", async () => {

@@ -12,11 +12,13 @@ export function saveObserver(id: string | null) {
 
 export type Route =
   | { name: "welcome" | "observer" | "calibrate" | "scenes" }
-  | { name: "sim"; sceneId: string };
+  | { name: "sim"; sceneId: string }
+  | { name: "pagp"; tab: string };
 
 export function parseHash(h: string): Route | null {
   const p = h.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (p.length === 1 && ["welcome", "observer", "calibrate", "scenes"].includes(p[0])) return { name: p[0] as "welcome" };
+  if (p[0] === "pagp" && p.length <= 2) return { name: "pagp", tab: p[1] ?? "overview" };
   if (p.length === 2 && p[0] === "sim") return { name: "sim", sceneId: decodeURIComponent(p[1]) };
   return null;
 }

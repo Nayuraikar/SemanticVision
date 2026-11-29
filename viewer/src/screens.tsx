@@ -29,6 +29,7 @@ export function Welcome() {
         and tests automatic colour corrections. It is <b>not a diagnosis</b> and not a medical device.
       </p>
       <button className="sv-btn sv-btn-primary" onClick={() => go("#/observer")}>Continue</button>
+      <button className="sv-btn" onClick={() => go("#/pagp")}>PAGP performance study</button>
     </div>
   );
 }

@@ -48,6 +48,38 @@ def group_features(pb: Problem, deficit, deg):
                      pb.prot.astype(float)], 1)
 
 
+def priority_groups(pb: Problem, D0):
+    """Groups on an informative safety-lamp pair that some solver observer confuses on the original colours, ordered by
+    how far below threshold their worst such pair is (most confused first)."""
+    worst = np.zeros(pb.E)
+    if pb.priority.any():
+        gap = np.where(pb.priority, np.maximum(0.0, 1.0 - D0[0] / np.maximum(pb.tau, 1e-9)).max(0), 0.0)
+        for ends in (pb.ia, pb.ib):
+            np.maximum.at(worst, ends, gap)
+    g = np.flatnonzero(worst > 0)
+    return g[np.argsort(-worst[g], kind="stable")]
+
+
+def guard_priority(pb: Problem, D0, P):
+    """No NEW confusion between informative safety lamps: while a priority pair that every solver observer could
+    separate originally is below threshold for any of them, the moved groups of that pair return to their original
+    colour. -> (P, reverted group indices)."""
+    P = np.array(P, float)
+    reverted: set = set()
+    if not pb.priority.any():
+        return P, []
+    fine = pb.priority & (D0[0] >= pb.tau).all(0)
+    while True:
+        D1 = pb.distance_tensor(pb.project(P[None]))[0]
+        bad = np.flatnonzero(fine & (D1 < pb.tau).any(0))
+        moved = np.abs(P - pb.lab0).max(-1) > 1e-6
+        back = {int(g) for k in bad for g in pb.pairs[k] if moved[g]}
+        if not back:
+            return P, sorted(reverted)
+        P[list(back)] = pb.lab0[list(back)]
+        reverted |= back
+
+
 def realised_gain(pb: Problem, D0, crit, P):
     """Per group: min over incident critical pairs of the observer-mean dE00 gain of palette P vs the original."""
     g = np.zeros(pb.E)
@@ -59,6 +91,13 @@ def realised_gain(pb: Problem, D0, crit, P):
     for ends in (pb.ia, pb.ib):
         np.minimum.at(best, ends[crit], d[crit])
     return np.where(np.isfinite(best), best, 0.0)
+
+
+def cache_keys(pb: Problem):
+    """Per-group GroupCache keys. A cached correction is only valid for the observers it was solved for, so their
+    perception and threshold parameters are part of the key (ids are not: equal parameters may share)."""
+    who = tuple((o.model, o.kind, o.severity, o.k, o.s_L, o.s_C) for o in pb.obs)
+    return [(who, k) for k in group_keys(pb.scene)]
 
 
 class Allocator:
@@ -110,7 +149,7 @@ class Allocator:
         D0, deficit, deg, crit = group_stats(pb)
         F = group_features(pb, deficit, deg)
         im = pb.scene.palette()[3] if imp is None else np.asarray(imp, float)
-        keys = group_keys(pb.scene)
+        keys = cache_keys(pb)
         ben, cost, hits = self.estimates(pb, keys, deficit, deg, F, im)
         B = max(budget_ms - self.overhead_ms, 0.0)
         ch = self.choose(ben, cost, B, method)
@@ -120,14 +159,23 @@ class Allocator:
         pl = Plan(ch, ben, cost, F, B, float(cost[i, ch].sum()), float(ben[i, ch].sum()), el, method or self.method, hits)
         pl._stats = (D0, crit, keys)
         pl._active, pl._priority = (deficit > 0) & (deg > 0), (im, deficit)
+        pl._critical = priority_groups(pb, D0)
         return pl
 
     def apply_floor(self, pl: Plan) -> Plan:
-        """While planned budget remains, the highest-importance confusable groups (ties: larger deficit) get at least
-        tier 1 (cache hit) or tier 2. Not gated on the per-group cost estimate: tier 2 is one forward pass for the whole
+        """First, every group on a confused safety-lamp pair gets at least tier 1 (cache hit) or tier 2, whatever the
+        estimate says. Then, while planned budget remains, the highest-importance confusable groups (ties: larger deficit)
+        get the same. Neither is gated on the per-group cost estimate: tier 2 is one forward pass for the whole
         palette and the table extrapolates far beyond its calibrated scene sizes; the execution deadline still applies
         to the stages that can be interrupted."""
-        if pl.budget_ms <= 0 or pl.est_cost >= pl.budget_ms:
+        if pl.budget_ms <= 0:
+            return pl
+        for g in pl._critical:
+            if pl.tiers[g] == 0:
+                pl.tiers[g] = 1 if g in pl.hits else 2
+        i = np.arange(len(pl.tiers))
+        pl.est_cost, pl.est_benefit = float(pl.cost[i, pl.tiers].sum()), float(pl.benefit[i, pl.tiers].sum())
+        if pl.est_cost >= pl.budget_ms:
             return pl
         act = np.flatnonzero(pl._active)
         im, deficit = pl._priority
@@ -144,11 +192,13 @@ class Allocator:
         P = pb.lab0.copy()
         skipped = plan.tiers == 0
         keys = plan._stats[2]
-        for t in range(1, N_TIERS):                       # cheap tiers first; most valuable groups first within a tier
+        rank = np.full(pb.E, pb.E)                        # position among the confused safety-lamp groups
+        rank[plan._critical] = np.arange(len(plan._critical))
+        for t in range(1, N_TIERS):                       # cheap tiers first; within a tier safety lamps, then benefit
             gs = np.flatnonzero(plan.tiers == t)
             if not len(gs):
                 continue
-            gs = gs[np.argsort(-plan.benefit[gs, t])]
+            gs = gs[np.lexsort((-plan.benefit[gs, t], rank[gs]))]
             P = self.tiers[t].run(pb, P, gs, deadline, self.cache, keys)
         P = np.array(P, float)
         P[skipped] = pb.lab0[skipped]                     # tiers re-project the whole palette; skipped stays original
@@ -186,6 +236,7 @@ class Allocator:
             self.apply_floor(pl)
         tp = time.perf_counter()
         P = self.execute(pb, pl, hard)
+        P, reverted = guard_priority(pb, pl._stats[0], P)
         te = time.perf_counter()
         self.remember(pb, pl, P)
         self.feedback(pb, pl, P)
@@ -194,7 +245,7 @@ class Allocator:
         cnt = {TIER_NAMES[t]: int((pl.tiers == t).sum()) for t in range(N_TIERS)}
         t2 = self.tiers[2]
         learned = dict(t2.last, rate=t2.fallback_rate) if (pl.tiers == 2).any() and getattr(t2, "last", None) else None
-        return sol, dict(tier_counts=cnt, alloc_ms=pl.alloc_ms, method=pl.method, est_cost=pl.est_cost,
+        return sol, dict(priority_groups=pl._critical.tolist(), reverted_groups=reverted, tier_counts=cnt, alloc_ms=pl.alloc_ms, method=pl.method, est_cost=pl.est_cost,
                          est_benefit=pl.est_benefit, plan=pl, learned=learned,
                          stage_ms=dict(analysis=analysis_ms, planning=(tp - t0) * 1e3, solving=(te - tp) * 1e3,
                                        correction=(te - t0) * 1e3, verify=(tv - te) * 1e3))
@@ -205,7 +256,8 @@ class Allocator:
         z = np.zeros((E, N_TIERS))
         _, deficit, deg, crit = group_stats(pb)
         pl = Plan(ch, z, z, group_features(pb, deficit, deg), 0.0, 0.0, 0.0, 0.0, "uncalibrated")
-        pl._stats = (pb.distance_tensor(pb.lab0[None]), crit, group_keys(pb.scene))
+        pl._stats = (pb.distance_tensor(pb.lab0[None]), crit, cache_keys(pb))
+        pl._critical = priority_groups(pb, pl._stats[0])
         return pl
 
     # ---- prediction --------------------------------------------------------------------------------------
@@ -221,4 +273,5 @@ class Allocator:
             if o.id in boxes:
                 bb[k] = boxes[o.id]
         xyxy = np.c_[bb[:, 0], bb[:, 1], bb[:, 0] + bb[:, 2], bb[:, 1] + bb[:, 3]]
-        return replace(scene, adjacency=scene.adjacency | bbox_adjacency(xyxy, margin))
+        adj = scene.adjacency | bbox_adjacency(xyxy, margin)
+        return replace(scene, adjacency=adj if scene.neutral is None else adj & ~scene.neutral)

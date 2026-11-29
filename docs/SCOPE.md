@@ -9,6 +9,10 @@
 | K4 | Budgeted allocation + temporal stability | MCKP with learned benefit beats uniform, round-robin, greedy at equal compute; event-driven updates + slew limiting cut flicker | Quality at fixed budget, flicker metric, frame-time percentiles |
 | K5 | Engine-agnostic contract, white-box and black-box | Same unchanged core corrects two structurally different environments; white-box vs black-box gap is measurable | Held-out-scene transfer, perception-gap measurement |
 
+Status (2026-11-30): K5's white-box versus black-box comparison is **pending**: no black-box front end is implemented
+(`blackbox/` is empty). K5's engine-agnostic contract was exercised with a held-out second scene; its results and
+censoring are in `docs/PROGRESS.md`. This note does not change the scope, and does not certify K1-K4's claims.
+
 Scope rules: core never imports an engine; protocol (schema_version 1.x) is the only coupling; all benchmark numbers come from seeded scripted runs; scoring only on held-out observers and scenes.
 
 ## Deferred (out of scope for v1)

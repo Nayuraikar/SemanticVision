@@ -3,6 +3,17 @@
 Observer-conditioned, lighting-aware colour correction for dynamic 3D scenes.
 Accessibility research tool, not a diagnostic tool.
 
+## Prerequisites
+
+- Python 3.11 and Node.js (last tested with Python 3.11.16 and Node 22.21.1; the browser check scripts need Node 22+).
+- `core/allocator/learned.onnx` is **git-ignored**. Copy the exact file from an existing checkout. Without it the
+  allocator uses a stand-in tier, and the frozen-core hash tests (`tests/test_core_hash.py`, and one test in
+  `tests/test_pagp_live.py`) do not match. The hash is of the exact bytes, so do not expect a retrained model to pass.
+- PAGP only: an Apple Silicon Mac, Xcode Command Line Tools (`/usr/bin/clang++`; Metal needs the macOS 15 SDK or
+  later) and Homebrew `libomp` (`brew install libomp`). Tested on one M4 machine. The correction app does not need
+  these. Some PAGP tests build the native kernel, so the full `pytest -q` is expected to fail without the toolchain
+  (not tried on another system).
+
 ## Setup
 
     git clone https://github.com/Nayuraikar/SemanticVision.git
@@ -25,6 +36,19 @@ Terminal 2:
 Open the URL Vite prints (http://localhost:5173).
 Flow: Welcome -> calibrate or pick a preset observer -> pick a scene -> three-panel view (A original, B simulated CVD, C corrected).
 
+## PAGP performance study (optional)
+
+A parallel-computing study of the colour-difference kernel (sequential C++, ARM NEON, OpenMP, Metal, hybrid). The
+correction solver does not use this kernel. The viewer's **PAGP** panel runs it on copies of live frames through a
+separate local service. With the correction server from Terminal 1 running:
+
+    make -C native                                # build the kernel
+    .venv/bin/python -m bench.pagp_report demo    # export saved results, start the PAGP service (:8010) and the viewer
+
+If the viewer is already running, start only `.venv/bin/python -m bench.pagp_live`. Open a scene and press **PAGP**
+(or the P key). Benchmark results are git-ignored, so a fresh clone shows no recorded numbers until you run the
+benchmarks. Steps, isolation rules and limitations: `docs/PAGP_DEMO.md`; kernel and benchmarks: `native/README.md`.
+
 ## Tests
 
     source .venv/bin/activate && pytest -q
@@ -44,9 +68,20 @@ Configs live in bench/configs/.
 - docs/SPEC.md: project spec
 - docs/PROGRESS.md: what is done, APIs, known gaps (read this first)
 - CLAUDE.md: rules for Claude Code (never runs git, terse, tests required)
-- core/ (perception, lighting, solver, server), calibration/, adapters/, viewer/, bench/, tests/
+- docs/HANDOFF.md: current state of both components; docs/PAGP_DEMO.md and native/README.md: PAGP
+- core/ (perception, lighting, solver, server), calibration/, learning/, adapters/, native/, viewer/, bench/, tests/
 
 ## Status
 
-Done: protocol, perception, synthetic generator and replay, Three.js adapter and viewer, solver, lighting ablation, calibration, app flow.
-Next: Phase 6 robust correction, 7 temporal stability, 8 allocation, 9 learned solver, 10 C++ kernels, 11 physics, scenes and self-labelling, 12 evaluation.
+"Implemented" means built and tested, not that a research claim holds. Results, including negative ones (for example
+posterior-robust correction did not beat point-estimate correction), and known gaps are in `docs/PROGRESS.md`.
+
+- **Implemented:** protocol, perception, synthetic generator and replay, Three.js adapter and viewer, solver, lighting
+  model, calibration, app flow with Watch and Play modes, posterior-robust option, temporal stability, importance and
+  budgeted allocation, learned solver, traffic physics scene and a held-out second scene.
+- **PAGP:** kernel (five backends), benchmarks, report page and live panel. All timings are provisional.
+- **Colour-correction component:** frozen. On-screen improvement for green/red and vehicle-lamp separation is not
+  demonstrated (`docs/HANDOFF.md`).
+- **Not implemented:** black-box and self-labelling perception (`blackbox/` is empty), so there is no white-box versus
+  black-box comparison.
+- **No record of completion:** the full evaluation and write-up (SPEC build plan, phase 12).

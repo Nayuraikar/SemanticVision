@@ -4,13 +4,21 @@ import * as THREE from "three";
 import { svMeshes, originalColors, type Overrides, type SVMesh } from "../../adapters/threejs";
 import { FRAG, VERT } from "./shaders";
 import { Cinematic } from "./sim/cinematic";
+import { isSafetyLamp } from "./sim/scope";
 import { buildCvdUniforms, IDENTITY_CVD, type CvdUniforms, type ObserverLike } from "./cvd";
 import { isVisible, type Rect, type Tile } from "./sim/view/layout";
 
 type Mode = "orig" | "corr";
+type Rgb = [number, number, number];
+interface Corrected { albedo: Rgb; emissive: Rgb | null; base: number[]; lamp: boolean }
+const SAME_EMISSION = 1e-3; // linear RGB; snapshots round to 6 decimals
 
 /** Display-only extras: neither reaches the scene render targets. */
-export interface PanelFx { overlay: THREE.Scene | null; cinematic: boolean }
+export interface PanelFx {
+  overlay: THREE.Scene | null; cinematic: boolean;
+  /** comparison switch: view C temporarily shows the uncorrected colours (the same image as B) */
+  uncorrected?: boolean;
+}
 
 export class ThreePanels {
   readonly renderer: THREE.WebGLRenderer;
@@ -20,7 +28,9 @@ export class ThreePanels {
   private mat: THREE.ShaderMaterial;
   private qScene = new THREE.Scene();
   private qCam = new THREE.Camera();
-  private pal = new Map<string, [number, number, number]>();
+  private pal = new Map<string, Corrected>();
+  /** Non-colour cues are white outlines/wireframes/labels in the 3D scene: opt-in, they hide the colours being compared. */
+  showCues = false;
   private cvd: CvdUniforms = IDENTITY_CVD;
   private post: Cinematic | null = null;
   private w = 1;
@@ -70,10 +80,21 @@ export class ThreePanels {
     u.uSign1.value = c.sign1;
   }
 
-  /** New overrides from the server: build cue children once (applyOverrides), then only toggle per frame. */
-  setOverrides(scene: THREE.Scene, ov: Overrides, apply: (s: THREE.Object3D, o: Overrides) => void) {
+  /** New overrides from the server: build cue children once (applyOverrides), then only toggle per frame.
+   *  `sent`: objects of the snapshot that was solved, i.e. the emission each corrected emission belongs to. */
+  setOverrides(
+    scene: THREE.Scene, ov: Overrides, apply: (s: THREE.Object3D, o: Overrides) => void,
+    sent?: readonly { id: string; emissive_rgb?: number[]; class?: string; task_tags?: string[] }[],
+  ) {
     apply(scene, ov);
-    this.pal = new Map((ov.palette_overrides ?? []).map((p) => [p.id, p.albedo as [number, number, number]]));
+    const solved = new Map((sent ?? []).map((o) => [o.id, o.emissive_rgb ?? [0, 0, 0]]));
+    const lamps = new Set((sent ?? []).filter((o) => isSafetyLamp({ class: o.class ?? "", task_tags: o.task_tags }))
+      .map((o) => o.id));
+    const now = new Map((svMeshes(scene) as SVMesh[]).map((m) => [m.userData.sv.id as string, originalColors(m).emissive]));
+    this.pal = new Map((ov.palette_overrides ?? []).map((p) => [p.id, {
+      albedo: p.albedo as Rgb, emissive: (p.emissive ?? null) as Rgb | null,
+      base: solved.get(p.id) ?? now.get(p.id) ?? [0, 0, 0], lamp: lamps.has(p.id),
+    }]));
     this.show(scene, "orig");
   }
 
@@ -81,11 +102,16 @@ export class ThreePanels {
   show(scene: THREE.Object3D, mode: Mode) {
     for (const m of svMeshes(scene) as SVMesh[]) {
       const orig = originalColors(m);
-      const a = mode === "corr" ? this.pal.get(m.userData.sv.id as string) ?? orig.albedo : orig.albedo;
+      const c0 = mode === "corr" ? this.pal.get(m.userData.sv.id as string) : undefined;
+      // a corrected emission only holds while the lamp still emits what was solved for (signals change between solves);
+      // a safety lamp that changed state drops its albedo too, so no ungated combination is ever drawn for it
+      const same = !!c0 && c0.base.every((v, k) => Math.abs(v - orig.emissive[k]) <= SAME_EMISSION);
+      const a = c0 && (same || !c0.lamp) ? c0.albedo : orig.albedo;
+      const e = c0?.emissive && same ? c0.emissive : orig.emissive;
       m.material.color.setRGB(a[0], a[1], a[2]);
       m.material.emissiveIntensity = 1;
-      m.material.emissive.setRGB(orig.emissive[0], orig.emissive[1], orig.emissive[2]);
-      for (const c of m.children) if (c.userData.svCue) c.visible = mode === "corr";
+      m.material.emissive.setRGB(e[0], e[1], e[2]);
+      for (const c of m.children) if (c.userData.svCue) c.visible = mode === "corr" && !!this.showCues;
     }
   }
 
@@ -124,7 +150,7 @@ export class ThreePanels {
     r.autoClear = false;
     for (const t of shown) {
       place(t.view, t.clip);
-      this.mat.uniforms.uTex.value = (t.pane === "C" ? this.rtCorr : this.rtOrig).texture;
+      this.mat.uniforms.uTex.value = (t.pane === "C" && !fx?.uncorrected ? this.rtCorr : this.rtOrig).texture;
       this.mat.uniforms.uSim.value = t.sim;
       r.render(this.qScene, this.qCam);
       if (fx?.overlay) r.render(fx.overlay, camera);
@@ -138,6 +164,15 @@ export class ThreePanels {
       this.post.render();
     }
     r.toneMapping = prevTM;
+  }
+
+  /** The drawn sRGB pixel at view CSS position (x, y). Call in the same task as render(), before the frame is shown. */
+  readPixel(x: number, y: number): [number, number, number] {
+    const gl = this.renderer.getContext(), out = new Uint8Array(4);
+    const px = Math.floor(x * this.ratio), py = gl.drawingBufferHeight - 1 - Math.floor(y * this.ratio);
+    this.renderer.setRenderTarget(null);
+    gl.readPixels(px, py, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, out);
+    return [out[0], out[1], out[2]];
   }
 
   dispose() {

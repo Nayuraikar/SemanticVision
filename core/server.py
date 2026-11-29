@@ -18,6 +18,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field
 
 from calibration.session import CalibConfig, Session
+from core.gate import gate_lamps
 from core.observers import Observer, heldout_observers, train_observers
 from core.profiles import PROFILE_PREFIX, ProfileStore, profile_observer, samples_to_observers
 from core.allocator import Allocator, EntryPredictor
@@ -123,7 +124,7 @@ def solve(snap: Snapshot, obs: Observer, table: dict[str, Observer], cfg_extra: 
     D1 = g1.D
     pairs = [ConfusionPair(ids=(scene.ids[i], scene.ids[j]), de00_before=float(g0.D[i, j]), de00_after=float(D1[i, j]),
                            feasible=bool(D1[i, j] >= g1.tau[i, j])) for i, j in g0.edges
-             if scene.ids[i] != scene.ids[j]]
+             if scene.ids[i] != scene.ids[j] and scene.groups[i] != scene.groups[j]]  # same entry = same meaning
     cues = []
     for gidx, (typ, var) in sol.cues.items():
         for k in np.flatnonzero(scene.groups == gidx):
@@ -288,7 +289,8 @@ class Sessions:
 
 
 def create_app(gt_dir: Path | str | None = None, resolve_every: int = 0, profiles_db: Path | str | None = None,
-               robust: str | None = None, stab: StabConfig | None = None) -> FastAPI:
+               robust: str | None = None, stab: StabConfig | None = None, lamp_gate: bool = True) -> FastAPI:
+    """lamp_gate: the product gate (core.gate) on safety-lamp changes, under the selected observer. API only."""
     app = FastAPI(title="SemanticVision core")
     app.add_middleware(CORSMiddleware, allow_origins=DEV_ORIGINS, allow_methods=["*"], allow_headers=["*"])
     out_dir = Path(gt_dir or os.environ.get("SV_GT_DIR") or GT_DIR)
@@ -330,8 +332,14 @@ def create_app(gt_dir: Path | str | None = None, resolve_every: int = 0, profile
             sid, st, lock = stab_sessions.get(snap.session_id)
             with lock:
                 res = st.step(snap, lambda s: corrector.run(s, obs, post), lambda s: corrector.analyse(s, obs, post))
-            res.overrides.diagnostics.session_id = sid
-            return res.overrides
+            out = res.overrides
+            if lamp_gate:     # after the stabiliser: judge exactly what will be shown, for this observer, every request
+                t0 = time.perf_counter()
+                out, _ = gate_lamps(snap, out, corrector._obs(snap, obs))
+                out.diagnostics.stage_latency_ms = {**out.diagnostics.stage_latency_ms,
+                                                    "gate": (time.perf_counter() - t0) * 1e3}
+            out.diagnostics.session_id = sid
+            return out
         except KeyError:
             raise HTTPException(404, f"unknown observer_id {snap.observer_id}")
 

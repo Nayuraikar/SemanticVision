@@ -18,16 +18,20 @@ export function ModeBar({ mode, onMode }: { mode: ViewMode; onMode(m: ViewMode):
   );
 }
 
-function Chip({ pane, left, width }: { pane: Pane; left: number; width: number }) {
+function Chip({ pane, left, width, uncorrected }: { pane: Pane; left: number; width: number; uncorrected: boolean }) {
+  const off = uncorrected && pane === "C";       // never let the comparison switch pass for a corrected view
   return (
     <div className="sv-chip" style={{ left: `${left}%`, width: `${width}%` }}>
-      <div><b>{`${pane} · ${PANE_INFO[pane].name}`}</b><small>{PANE_INFO[pane].hint}</small></div>
+      <div>
+        <b>{off ? "C · UNCORRECTED (comparison)" : `${pane} · ${PANE_INFO[pane].name}`}</b>
+        <small>{off ? "same as B while the switch is on" : PANE_INFO[pane].hint}</small>
+      </div>
     </div>
   );
 }
 
 /** Labels follow the target layout, expressed in percentages so they need no measured size. */
-export function PaneLabels({ view }: { view: ViewState }) {
+export function PaneLabels({ view, uncorrected = false }: { view: ViewState; uncorrected?: boolean }) {
   if (view.mode === "single") {
     const pane: Pane = view.source === "original" ? "A" : "C";
     const name = view.feel > 0.5 ? (pane === "A" ? "How you see it" : "Corrected, as you see it") : pane === "A" ? "Original" : "Corrected colours";
@@ -41,8 +45,8 @@ export function PaneLabels({ view }: { view: ViewState }) {
   return (
     <div className="sv-chips">
       {view.mode === "wipe"
-        ? [view.left, view.right].map((p, i) => <Chip key={`${p}${i}`} pane={p} left={i * 50} width={50} />)
-        : tiles.map((t) => <Chip key={t.pane} pane={t.pane} left={t.clip.x / 10} width={t.clip.w / 10} />)}
+        ? [view.left, view.right].map((p, i) => <Chip key={`${p}${i}`} pane={p} left={i * 50} width={50} uncorrected={uncorrected} />)
+        : tiles.map((t) => <Chip key={t.pane} pane={t.pane} left={t.clip.x / 10} width={t.clip.w / 10} uncorrected={uncorrected} />)}
     </div>
   );
 }

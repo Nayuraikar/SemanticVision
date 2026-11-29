@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { App } from "./App";
+import { PagpDashboard } from "./pagp/Dashboard";
 import { Calibration } from "./Calibration";
 import { AppStateProvider, PROFILE_PREFIX, go, loadSavedObserver, parseHash, saveObserver, useAppState, useHash, type Route } from "./appState";
 import { ObserverStep, ScenePicker, Welcome, fetchObservers, fetchProfiles } from "./screens";
@@ -52,6 +53,7 @@ function Router() {
         return <Calibration onBack={() => go("#/observer")} onFinish={(pid) => { setObserver(`${PROFILE_PREFIX}${pid}`); go("#/scenes"); }} />;
       case "scenes": return <ScenePicker />;
       case "sim": return <App sceneId={r.sceneId} />;
+      case "pagp": return <PagpDashboard tab={r.tab} />; // standalone study page: no observer, no backend
     }
   };
   // the shell (and its live background) stays mounted across every route

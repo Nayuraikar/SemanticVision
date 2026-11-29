@@ -147,8 +147,20 @@ def test_tier_interface_swappable_and_ids():
 
 @needs_tables
 def test_allocator_budget_extremes_and_swap():
-    snap, scene = _scene()
     obs = train_observers(8, 0)[:2]
+
+    def wants_exact(sc):
+        """The cost table ranks an exact tier above tier 2 for some confusable group (depends on the group features)."""
+        pl = Allocator(TB).plan(Problem(sc, obs, SolverConfig()), 60000.0)
+        return bool((pl.tiers >= 3).any())
+
+    def scenes():
+        for sd in range(40):
+            try:
+                yield _scene(seed=sd)
+            except AssertionError:
+                pass
+    snap, scene = next(x for x in scenes() if wants_exact(x[1]))
     tiny = Allocator(TB)
     sol0, i0 = tiny.solve(scene, obs, SolverConfig(budget_ms=1500.0), t_start=time.perf_counter() - 1.499)
     assert sum(i0["tier_counts"].values()) == scene.n_groups

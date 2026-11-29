@@ -5,6 +5,7 @@ node_modules/
 *.onnx
 bench/logs/
 bench/results/
+viewer/public/pagp/
 .DS_Store
 build/
 viewer/dist/

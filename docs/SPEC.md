@@ -2,6 +2,17 @@
 
 *Revised project specification: architecture, contributions, build plan, evaluation*
 
+> **Implementation status (2026-11-30).** This document states the design and requirements, not what exists. Current
+> state: `docs/HANDOFF.md`; results and gaps: `docs/PROGRESS.md`. This note is not a section-by-section audit.
+> - §5.10 black-box perception and §5.11 self-labelling front end: **not implemented** (`blackbox/` is empty; a code
+>   search found neither). The white-box versus perception-front-end comparison (K5) therefore does not exist.
+> - §7: a per-object solver tier is not available in the viewer (the solve tier is shown).
+> - §9: sequential, NEON, OpenMP, Metal and hybrid kernels exist, with timings that are all provisional. Hybrid splits
+>   candidates by a fraction with a minimum-size cut-off. Not measured: CPU/GPU utilisation, memory, frame time
+>   percentiles for PAGP, quality at equal compute budget (GPU launch and synchronisation time is measured). The
+>   solver does not use the kernel. The viewer's live panel, which is not part of this specification, is described in
+>   `docs/PAGP_DEMO.md`.
+
 ## 1. One-paragraph summary
 
 SemanticVision is an engine-agnostic system that makes colour-coded information in live 3D scenes distinguishable for people with Colour Vision Deficiency (CVD). It consumes a per-frame **scene snapshot** (objects, states, colours, lighting, events) from any simulation, predicts which object pairs a specific observer will confuse under the current lighting and adaptation state, and returns **material-colour overrides** and **non-colour cues** that fix the confusion with minimal deviation from the original look. Correction is learned (one observer-conditioned network approximates an exact solver), robust to calibration uncertainty (optimised over a Bayesian posterior of the observer), compute-budgeted (MCKP allocation across objects), and temporally stable (event-driven updates with a perceptual slew limit). Generality is an architectural property: the core never imports a rendering engine, and is proven on two structurally different environments plus a pixel-only black-box mode.

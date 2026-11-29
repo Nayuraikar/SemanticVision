@@ -30,7 +30,7 @@ describe("controls", () => {
     fireEvent.click(screen.getByRole("button", { name: "Overlays" }));
     expect(open).toHaveBeenCalledWith(true);
     rerender(<OverlayDrawer open {...props} />);
-    expect(screen.getAllByRole("switch").map((s) => s.getAttribute("aria-checked"))).toEqual(["false", "false", "false", "false"]);
+    expect(screen.getAllByRole("switch").map((s) => s.getAttribute("aria-checked"))).toEqual(["false", "false", "false", "false", "false", "false"]);
     expect(screen.queryByLabelText("graph pairs")).toBeNull();
     rerender(<OverlayDrawer open {...props} flags={{ ...DEFAULT_FLAGS, graph: true }} />);
     expect(screen.getByLabelText("graph pairs")).toBeTruthy();

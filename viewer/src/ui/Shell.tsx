@@ -14,7 +14,8 @@ export function backdropMode(route: Route | null): BackdropMode {
     case "observer": return "menu";
     case "scenes": return "picker";
     case "sim": return "sim";
-    case "calibrate": return "off";
+    case "calibrate":
+    case "pagp": return "off";
     default: return "hero";
   }
 }

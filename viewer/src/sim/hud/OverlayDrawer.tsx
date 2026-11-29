@@ -4,6 +4,7 @@ import { Switch } from "../../ui/Switch";
 
 const OVERLAYS: [keyof OverlayFlags, string][] = [
   ["bboxes", "Bounding boxes"], ["labels", "ΔE00 labels"], ["graph", "Confusion graph"], ["heatmap", "Importance heatmap"],
+  ["cues", "Non-colour cues in view C"], ["wholeScene", "Recolour whole scene, not only safety lamps"],
 ];
 export const TOP_N_MAX = 30;
 

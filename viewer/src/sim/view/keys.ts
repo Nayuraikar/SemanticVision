@@ -2,7 +2,7 @@
 import type { ViewMode } from "./layout";
 
 export type ViewKey =
-  | { mode: ViewMode } | { toggle: "inspector" | "graph" | "diagnostics" | "help" } | { action: "close" | "reset" } | null;
+  | { mode: ViewMode } | { toggle: "inspector" | "graph" | "diagnostics" | "pagp" | "help" } | { action: "close" | "reset" } | null;
 
 export function viewKey(key: string, target: { tagName?: string; type?: string } | null): ViewKey {
   if (key === "Escape") return { action: "close" };
@@ -17,6 +17,7 @@ export function viewKey(key: string, target: { tagName?: string; type?: string }
     case "i": return { toggle: "inspector" };
     case "g": return { toggle: "graph" };
     case "d": return { toggle: "diagnostics" };
+    case "p": return { toggle: "pagp" };
     case "?": return { toggle: "help" };
     default: return null;
   }

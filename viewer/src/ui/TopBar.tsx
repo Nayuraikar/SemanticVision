@@ -8,7 +8,7 @@ import { Switch } from "./Switch";
 export function breadcrumb(route: Route | null): string[] {
   if (!route) return ["Menu"];
   if ("sceneId" in route) return ["Menu", "Scenes", getScene(route.sceneId)?.title ?? route.sceneId];
-  const trail = { welcome: [], observer: ["Observer"], calibrate: ["Observer", "Calibration"], scenes: ["Scenes"] };
+  const trail = { welcome: [], observer: ["Observer"], calibrate: ["Observer", "Calibration"], scenes: ["Scenes"], pagp: ["PAGP study"] };
   return ["Menu", ...trail[route.name]];
 }
 

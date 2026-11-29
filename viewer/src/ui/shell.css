@@ -83,6 +83,7 @@ a { color: var(--sv-link); }
 .sv-hero h1 { margin: 0; font-size: var(--sv-fs-hero); line-height: 1.05; letter-spacing: -0.03em; text-shadow: 0 6px 40px var(--sv-bg); animation: sv-rise 700ms var(--sv-ease) backwards; }
 .sv-hero p { max-width: 560px; margin: var(--sv-s5) 0; padding: var(--sv-s4) var(--sv-s5); animation: sv-rise 700ms 120ms var(--sv-ease) backwards; }
 .sv-hero .sv-btn { margin: 0; padding: 14px 44px; font-size: var(--sv-fs-l); animation: sv-rise 700ms 240ms var(--sv-ease) backwards; }
+.sv-hero .sv-btn + .sv-btn { margin-top: var(--sv-s3); }
 
 .sv-grid { display: grid; gap: var(--sv-s4); grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); align-items: stretch; }
 .sv-card {
@@ -178,6 +179,13 @@ a { color: var(--sv-link); }
 .sv-map-hazard { fill: var(--sv-danger); }
 .sv-map-player { fill: var(--sv-text); }
 .sv-pause { display: flex; flex-direction: column; gap: var(--sv-s2); }
+
+/* lamp close-up readout: over the lower part of the view; the lamps are framed above it */
+.sv-closeup { position: absolute; z-index: 6; left: 50%; bottom: 112px; transform: translateX(-50%); width: min(860px, calc(100% - 24px)); max-height: 38%; box-sizing: border-box; overflow: auto; padding: var(--sv-s2) var(--sv-s3); border-radius: var(--sv-r2); background: var(--sv-glass-strong); }
+.sv-closeup header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sv-s2); }
+.sv-closeup .sv-table { margin-top: var(--sv-s1); font-variant-numeric: tabular-nums; }
+.sv-pixel { display: inline-flex; align-items: center; gap: 6px; font-family: var(--sv-mono); }
+.sv-pixel i { width: 26px; height: 16px; border: 1px solid var(--sv-border); border-radius: 3px; }
 
 /* right-hand panels */
 .sv-side { position: absolute; z-index: 8; top: 52px; right: var(--sv-s3); bottom: var(--sv-s2); width: min(320px, calc(100% - 24px)); box-sizing: border-box; padding: var(--sv-s3) var(--sv-s4); overflow: auto; background: var(--sv-glass-strong); border-radius: var(--sv-r2); visibility: hidden; opacity: 0; transform: translateX(28px); transition: opacity var(--sv-t-med) var(--sv-ease), transform var(--sv-t-med) var(--sv-ease), visibility 0s var(--sv-t-med); }

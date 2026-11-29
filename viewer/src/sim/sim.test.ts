@@ -115,7 +115,7 @@ describe("effects", () => {
   });
   it("forces cinematic off while measurements are visible or in performance mode", () => {
     const hud = { tier: false, latency: false, stats: false, posterior: true };
-    const clean = { graph: false, heatmap: false, bboxes: true, labels: false };
+    const clean = { graph: false, heatmap: false, bboxes: true, labels: false, cues: false, wholeScene: false };
     const on = { ...DEFAULT_FX, cinematic: true };
     expect(DEFAULT_FX.cinematic).toBe(false);
     expect(effectiveFx(on, cinematicBlockers(clean, hud), false, false).cinematic).toBe(true);

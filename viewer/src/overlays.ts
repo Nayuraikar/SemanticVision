@@ -9,8 +9,14 @@ import {
 
 export interface OverlayFlags {
   graph: boolean; heatmap: boolean; bboxes: boolean; labels: boolean;
+  /** draw the non-colour fallback cues into view C */
+  cues: boolean;
+  /** apply the correction to every object, not only safety lamps (see sim/scope.ts) */
+  wholeScene: boolean;
 }
-export const DEFAULT_FLAGS: OverlayFlags = { graph: false, heatmap: false, bboxes: false, labels: false };
+export const DEFAULT_FLAGS: OverlayFlags = {
+  graph: false, heatmap: false, bboxes: false, labels: false, cues: false, wholeScene: false,
+};
 
 /** DeltaE00 -> colour: red (confusable) -> yellow -> green (clearly separable). Always paired with text or dashes. */
 export function deColor(de: number): string {

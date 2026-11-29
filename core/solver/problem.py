@@ -9,6 +9,20 @@ from core.perception.graph import build_graph, bbox_adjacency
 from core.lighting import LightField, object_lit, shadow_state
 
 MEMORY_CLASSES = ("sky", "skin", "grass", "brand")
+LAMP_CLASSES, SAFETY_TAGS = ("light", "indicator"), ("signal", "hazard")   # existing snapshot metadata
+LIT = 0.05           # linear emission above this = lamp is on; emissions closer than this mean the same signal
+
+
+def lamp_pairs(objects):
+    """-> (informative, neutral) bool (N,N) over safety-lamp pairs (SceneObjects). A pair carries a distinction to
+    protect only if at least one lamp is on and their emissions differ (on vs off, red vs amber). Two unlit lenses
+    show no state, and two lamps emitting the same light mean the same thing (red signal, brake light): neutral."""
+    lamp = np.array([o.cls in LAMP_CLASSES and bool(set(SAFETY_TAGS) & set(o.task_tags)) for o in objects], bool)
+    em = np.array([o.emissive_rgb for o in objects], float).reshape(len(objects), 3)
+    lit = em.max(1, initial=0.0) > LIT
+    both = lamp[:, None] & lamp[None, :] & ~np.eye(len(objects), dtype=bool)
+    differ = (np.abs(em[:, None] - em[None, :]).max(-1) > LIT) & (lit[:, None] | lit[None, :])
+    return both & differ, both & ~differ
 
 
 @dataclass
@@ -88,6 +102,8 @@ class Scene:
     exposure: float = 1.0
     alb0: np.ndarray | None = None        # (N,3) authored albedo / emission, returned verbatim for unchanged objects
     em0: np.ndarray | None = None
+    informative: np.ndarray | None = None  # (N,N) bool safety-lamp pairs that carry a distinction (priority)
+    neutral: np.ndarray | None = None      # (N,N) bool safety-lamp pairs with nothing to distinguish (not targets)
 
     @property
     def n_groups(self):
@@ -124,6 +140,11 @@ class Scene:
         sc = cls.build(col, [f"{x.cls}/{x.state}" for x in o], np.maximum(np.sqrt(area) * fov, 0.1), area,
                        bbox_adjacency(xyxy, adj_margin), imp, bg_lum, [x.id for x in o],
                        far_weight=far_weight, brand=brand, tags=[x.task_tags for x in o], **kw)
+        sc.informative, sc.neutral = lamp_pairs(o)
+        sc.adjacency = sc.adjacency & ~sc.neutral          # neutral pairs weigh nothing: not solved, checked or reported
+        # a lit safety lamp's colour IS its meaning: hold it like a memory colour; unlit lenses carry the separation
+        sc.protected = sc.protected | np.array([x.cls in LAMP_CLASSES and bool(set(SAFETY_TAGS) & set(x.task_tags))
+                                                and max(x.emissive_rgb) > LIT for x in o], bool)
         sc.alb0 = np.array([x.albedo_rgb for x in o], float)
         sc.em0 = np.array([x.emissive_rgb for x in o], float)
         if lighting != "albedo":
@@ -214,6 +235,12 @@ class Problem:
         self.tau = np.array([t[iu] for t in taus]) if len(self.pairs) else np.zeros((len(self.obs), 0))
         w = W[iu] / max(W[iu].max(), 1e-12) if len(self.pairs) else np.zeros(0)
         self.w = np.maximum(w, 0.2)
+        # informative safety-lamp pairs get full weight: lamps are tiny on screen, so size weighting would bury them
+        self.priority = np.zeros(len(self.pairs), bool)
+        if scene.informative is not None and len(self.pairs):
+            G = np.eye(self.E, dtype=int)[scene.groups]
+            self.priority = ((G.T @ scene.informative.astype(int) @ G) > 0)[self.ia, self.ib]
+            self.w = np.where(self.priority, 1.0, self.w)
         self.boost = np.ones(len(self.pairs))
         self.active = np.zeros(self.E, bool)
         self.active[self.ia] = True; self.active[self.ib] = True

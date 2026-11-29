@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type PointerEvent as ReactPointerEvent } from "react";
 import { createPortal } from "react-dom";
 import { cappedPixelRatio, easeInOutCubic, watchVisibility } from "./ui/budget";
 import { useShell } from "./ui/shellContext";
@@ -7,6 +7,10 @@ import {
   applyOverrides, exportSnapshot, getScene, postCorrect, SCENES, svMeshes, type Overrides, type Snapshot,
 } from "../../adapters/threejs";
 import { SimDriver, markerKey, precomputeMarkers } from "./sim/driver";
+import { scopeOverrides } from "./sim/scope";
+import { aimCloseUp, closeUpTargets, frameTarget, targetMeshes, type CloseTarget, type Framing } from "./sim/closeup";
+import { readCloseUp, type CloseReading } from "./sim/closeupRead";
+import { CloseUp } from "./sim/hud/CloseUp";
 import {
   advanceClock,crossedMarker, keyAction, nextMarker, scrub, clampStep, type Marker,
 } from "./sim/timeline";
@@ -36,6 +40,11 @@ import { Stats, type StatsSnapshot } from "./stats";
 import { buildCvdUniforms } from "./cvd";
 import { API, type Summary } from "./calibLib";
 import { PROFILE_PREFIX, go, simPath, useAppState } from "./appState";
+import { pagpGate, runner } from "./pagp/runner";
+import { RunStatus } from "./pagp/RunStatus";
+import { LivePanel } from "./pagp/LivePanel";
+import { newFrameId, type LiveFrame } from "./pagp/frames";
+import type { ObserverInfo as ObserverView } from "./pagp/liveClient";
 import { fetchObservers, fetchProfiles, type PresetObs, type SavedProfile } from "./screens";
 import * as trafficScene from "../../adapters/threejs/scenes/traffic";
 import { ENVS, type EnvName } from "../../adapters/threejs/environments";
@@ -53,6 +62,9 @@ import {
 import { ContextCard, Minimap, MissionHud, PauseMenu, PlayPill, SceneControls, downloadLog } from "./play/PlayHud";
 
 const SOLVE_EVERY = 15; // frames; server additionally caches by snapshot signature
+/** correction budget per live solve. At 40 ms only the allocator's 4-group floor ran on the traffic scene and tritan
+ *  observers got no colour change; benchmarks set their own budget. */
+const LIVE_BUDGET_MS = 500;
 /** used until the view element has a measurable size */
 const FALLBACK_SIZE = { w: 1200, h: 700 };
 const MODE_MS = 480, FEEL_MS = 1400, DRAG_PX = 4;
@@ -64,7 +76,9 @@ const GAUGE_PART = /^g_(eng|hyd|elec|fuel)_(needle|face|readout|arc_\w+)$/;
 interface PlayHudState { facts: Facts; step: number; seconds: number; player: { x: number; z: number; yaw: number } }
 
 interface Obs { id: string; split?: string; model: string; kind: string; severity: number }
-type Side = "inspector" | "diagnostics" | null;
+type Side = "inspector" | "diagnostics" | "pagp" | null;
+/** PAGP needs a calibrated observer's summary; presets are known to its service by id. Read-only. */
+const profileForPagp = (id: string): Promise<unknown> => (id.startsWith(PROFILE_PREFIX) ? fetchProfileSummary(id) : Promise.resolve(null));
 
 export function App({ sceneId }: { sceneId: string }) {
   const glRef = useRef<HTMLCanvasElement>(null);
@@ -120,15 +134,40 @@ export function App({ sceneId }: { sceneId: string }) {
     if (!v || physicsReady()) setPlayMode(v);
     else void initPhysics().then(() => setPlayMode(true));
   };
+  /** lamp close-up: selected target id (null = overview), comparison switch, targets in the scene, screen readout */
+  const [closeUp, setCloseUp] = useState<string | null>(null);
+  const [uncorrected, setUncorrected] = useState(false);
+  const [targets, setTargets] = useState<CloseTarget[]>([]);
+  const [reading, setReading] = useState<CloseReading | null>(null);
+  const closing = !playMode && closeUp !== null;
   const [fx, setFx] = useState(DEFAULT_FX);
   const diagOpen = side === "diagnostics";
   const blockers = cinematicBlockers(flags, { tier: diagOpen, latency: diagOpen, stats: diagOpen, posterior: diagOpen });
   const eff = effectiveFx(fx, blockers, prefs.performance, prefs.still);
   const live = useRef({
     obs: null as Obs | null, flags, topN, force: false, fx, eff, still: prefs.still, performance: prefs.performance,
-    view, hover, selected, feelGoal: null as number | null, paused,
+    view, hover, selected, feelGoal: null as number | null, paused, closeUp: null as string | null, uncorrected: false,
+    pagp: false, environment: "",
   });
-  Object.assign(live.current, { flags, topN, fx, eff, still: prefs.still, performance: prefs.performance, view, hover, selected, paused });
+  /** the PAGP panel: it gets copies of exported frames, and its jobs never overlap a correction request */
+  const [pagpFrame, setPagpFrame] = useState<LiveFrame | null>(null);
+  const pagpPausing = useSyncExternalStore(pagpGate.subscribe, () => pagpGate.frozen);
+  const pagpUnseen = useSyncExternalStore(runner.subscribe, () => runner.get().unseen);
+  // a frame is only kept while the panel is open: reopening starts from a new one
+  useEffect(() => { if (side !== "pagp") setPagpFrame(null); }, [side]);
+  const environment = sceneId === trafficScene.id ? env : sceneId === dashboardScene.id ? lighting : "default";
+  Object.assign(live.current, {
+    flags, topN, fx, eff, still: prefs.still, performance: prefs.performance, view, hover, selected, paused,
+    closeUp: closing ? closeUp : null, uncorrected: closing && uncorrected, pagp: side === "pagp", environment,
+  });
+  const leaveCloseUp = () => { setCloseUp(null); setUncorrected(false); setReading(null); };
+  const enterCloseUp = () => {
+    const first = targets[0];
+    if (!first) return;
+    setMode("split"); setSide(null); setTrayOpen(false); setHover(null); setSelected(null);
+    setCloseUp(first.id);
+  };
+  useEffect(leaveCloseUp, [sceneId, playMode]);
   const [play, setPlay] = useState<PlayState>({ step: 0, playing: true, speed: 1, live: true });
   const [marks, setMarks] = useState<{ key: string; list: Marker[] } | null>(null);
   const markKey = markerKey(sceneId);
@@ -162,6 +201,8 @@ export function App({ sceneId }: { sceneId: string }) {
   /** scene-side actions, installed by the frame-loop effect */
   const rigRef = useRef<{
     focus(id: string): void; reset(): void; pick(x: number, y: number): string | null; orbit: OrbitRig;
+    /** drop the current correction and any request in flight, then solve again */
+    invalidate(): void;
     /** play mode: pointer -> ground point, object lookup and screen positions */
     onPlane(x: number, y: number, normal: "y" | "z", at: number): THREE.Vector3 | null;
     mesh(id: string): THREE.Mesh | undefined;
@@ -184,7 +225,7 @@ export function App({ sceneId }: { sceneId: string }) {
   const select = (id: string | null) => {
     setSelected(id);
     if (!id) return;
-    setSide("inspector");
+    setSide((cur) => (cur === "pagp" ? cur : "inspector")); // the PAGP panel stays while the 3D view is explored
     rigRef.current?.focus(id);
   };
 
@@ -212,6 +253,11 @@ export function App({ sceneId }: { sceneId: string }) {
   keys.current = (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const el = e.target as HTMLInputElement | null;
+    // keys typed in the PAGP panel stay there: only Escape and P (close the panel) act on the screen
+    if (side === "pagp" && el?.closest?.("#sv-pagp")) {
+      if (e.key === "Escape" || (e.key.toLowerCase() === "p" && el.tagName !== "SELECT")) { e.preventDefault(); setSide(null); }
+      return;
+    }
     const target = el && { tagName: el.tagName, type: el.type, role: el.getAttribute?.("role") };
     if (playMode) {
       // Escape = pause menu; WASD / arrows / Q / E / Shift move; timeline keys do nothing
@@ -291,12 +337,15 @@ export function App({ sceneId }: { sceneId: string }) {
     const o: Obs | null = obsId.startsWith(PROFILE_PREFIX)
       ? (profiles.find((p) => p.observer_id === obsId) ? { ...profiles.find((p) => p.observer_id === obsId)!, id: obsId } : null)
       : presets.find((x) => x.id === obsId) ?? null;
+    const prevObs = live.current.obs;
     live.current.obs = o; live.current.force = true;
+    // another observer's corrected colours must never be shown through this observer's simulation
+    if (prevObs && prevObs.id !== o?.id) rigRef.current?.invalidate();
     panelsRef.current?.setObserver(o);
   }, [obsId, presets, profiles]);
 
   useEffect(() => {
-    setHover(null); setSelected(null); setSnapState(null); setSolve(null);
+    setHover(null); setSelected(null); setSnapState(null); setSolve(null); setPagpFrame(null);
     if (!getScene(sceneId)) { setStatus(`unknown scene ${sceneId}`); return; }
     const panels = new ThreePanels(glRef.current!);
     panelsRef.current = panels;
@@ -318,6 +367,24 @@ export function App({ sceneId }: { sceneId: string }) {
     const orbit = new OrbitRig();
     /** the one camera every view shares: the sim's authored camera plus orbit, with a per-tile aspect */
     const cam = new THREE.PerspectiveCamera();
+    /** the lamp close-up camera only changes what is DRAWN; snapshots (and so the correction) always use `cam` */
+    const closeCam = new THREE.PerspectiveCamera();
+    let shownCam: THREE.PerspectiveCamera = cam;
+    let framing: { id: string; aspect: number; f: Framing } | null = null;
+    let lastRead = 0, targetKey = "";
+    const closeUpView = (tiles: Tile[]) => {
+      const id = live.current.closeUp;
+      const target = id ? closeUpTargets(src.scene).find((t) => t.id === id) : undefined;
+      if (!target) return null;
+      const meshes = targetMeshes(src.scene, target), v = (tiles.find(isVisible) ?? tiles[0]).view;
+      closeCam.aspect = v.w / Math.max(1, v.h);
+      if (!framing || framing.id !== target.id || Math.abs(framing.aspect - closeCam.aspect) > 0.01) {
+        framing = { id: target.id, aspect: closeCam.aspect, f: frameTarget(src.scene, meshes, closeCam.aspect) };
+        lastRead = 0;
+      }
+      aimCloseUp(closeCam, meshes, framing.f, v.w, v.h);
+      return { target, meshes };
+    };
     const C = ctl.current;
     Object.assign(C, { playing: true, speed: 1, live: true, seek: null, relight: null, jumped: null, step: 0, total: driver?.total ?? 1 });
     live.current.force = true;
@@ -371,12 +438,13 @@ export function App({ sceneId }: { sceneId: string }) {
     const meshOf = (id: string) => svMeshes(src.scene).find((m) => m.userData.sv.id === id);
     rigRef.current = {
       orbit,
+      invalidate: () => invalidate(),
       mesh: meshOf,
       onPlane: (x, y, normal, at) => {
         const tile = tileAt(shown, x, y);
         if (!tile) return null;
         const ray = new THREE.Raycaster();
-        ray.setFromCamera(new THREE.Vector2(...ndcIn(tile.view, x, y)), cam);
+        ray.setFromCamera(new THREE.Vector2(...ndcIn(tile.view, x, y)), shownCam);
         const n = new THREE.Vector3(0, normal === "y" ? 1 : 0, normal === "z" ? 1 : 0);
         return ray.ray.intersectPlane(new THREE.Plane(n, -at), new THREE.Vector3());
       },
@@ -391,14 +459,14 @@ export function App({ sceneId }: { sceneId: string }) {
       reset: () => orbit.reset(),
       pick: (x, y) => {
         const tile = tileAt(shown, x, y);
-        return tile ? pickObject(src.scene, cam, ndcIn(tile.view, x, y)) : null;
+        return tile ? pickObject(src.scene, shownCam, ndcIn(tile.view, x, y)) : null;
       },
     };
     /** drop colour overrides: they belong to another time or environment */
     const invalidate = () => {
       epoch++; lastOv = null; lastSnap = null; waypoints = []; prev.clear(); prevT = undefined;
       panels.setOverrides(src.scene, {} as Overrides, applyOverrides);
-      setOv(null); setSnapState(null);
+      setOv(null); setSnapState(null); setPagpFrame(null); // a seek, loop restart or relight: older frames are not this time
       live.current.force = true;
     };
     const rebased = () => { base = { pos: src.camera.position.clone(), quat: src.camera.quaternion.clone() }; };
@@ -437,6 +505,7 @@ export function App({ sceneId }: { sceneId: string }) {
       alarms = now;
     };
     const advance = (dt: number) => {
+      if (pagpGate.frozen) return; // a PAGP run measures the frame on screen
       if (session) return playAdvance(session, dt);
       if (!driver) return;
       if (C.seek !== null && driver.ready) {
@@ -476,7 +545,7 @@ export function App({ sceneId }: { sceneId: string }) {
       if (!card || !m) return;
       const p = new THREE.Box3().setFromObject(m).getCenter(new THREE.Vector3());
       for (const t of tiles) {
-        const at = isVisible(t) ? projectPoint(p, cam, t.view) : null;
+        const at = isVisible(t) ? projectPoint(p, shownCam, t.view) : null;
         if (!at || tileAt(tiles, at[0], at[1]) !== t) continue;
         card.style.transform = `translate(${Math.min(size.w - 230, at[0] + 18)}px, ${Math.max(8, at[1] - 90)}px)`;
         return;
@@ -507,7 +576,11 @@ export function App({ sceneId }: { sceneId: string }) {
       const { scene } = src;
       const tiles = tilesAt(ms);
       aimCamera(tiles, dt);
-      if (L.eff.animate || L.eff.waypoints) {
+      const close = session ? null : closeUpView(tiles);
+      shownCam = close ? closeCam : cam;
+      // decorations are drawn after the CVD pass and would cover or tint the lamps being inspected
+      const overlay = !close && (L.eff.animate || L.eff.waypoints) ? layer.scene : null;
+      if (overlay) {
         layer.update(cam, {
           dust: L.eff.dust, weather: L.eff.weather ? (scene.userData.svEnv?.name ?? null) : null,
           waypoints: !L.eff.waypoints ? [] : session ? (L.performance ? [] : beacons) : waypoints,
@@ -516,31 +589,51 @@ export function App({ sceneId }: { sceneId: string }) {
       }
       const settled = (target.find(isVisible) ?? target[0]).view.w;
       stat.begin();
-      panels.render(scene, cam, tiles, settled, {
-        overlay: L.eff.animate || L.eff.waypoints ? layer.scene : null, cinematic: L.eff.cinematic,
+      panels.showCues = L.flags.cues;
+      panels.render(scene, shownCam, tiles, settled, {
+        overlay, cinematic: !close && L.eff.cinematic, uncorrected: L.uncorrected,
       });
-      if (!relight && !from && (frame % SOLVE_EVERY === 0 || L.force) && !busy && L.obs) {
+      // read the drawn pixels now, before this frame leaves the drawing buffer
+      if (close && !L.uncorrected && ms - lastRead > 250) {
+        lastRead = ms;
+        setReading(readCloseUp(scene, close.target, close.meshes, closeCam, tiles, (x, y) => panels.readPixel(x, y),
+          lastSnap?.objects ?? [], lastOv));
+      }
+      if (!session && frame % 30 === 0) {
+        const list = closeUpTargets(scene), key = list.map((t) => `${t.id}:${t.ids.length}`).join();
+        if (key !== targetKey) { targetKey = key; setTargets(list); }
+      }
+      if (!relight && !from && (frame % SOLVE_EVERY === 0 || L.force) && !busy && !pagpGate.holding && L.obs) {
         busy = true; L.force = false;
+        pagpGate.solveStarted();
         const at = epoch;
-        const snap = exportSnapshot(scene, cam, { frame, t, observerId: L.obs.id, budgetMs: 40, prev, prevT });
+        const snap = exportSnapshot(scene, cam, { frame, t, observerId: L.obs.id, budgetMs: LIVE_BUDGET_MS, prev, prevT });
         prevT = t;
         lastSnap = snap;
         waypoints = topGroups(snap.objects ?? []);
+        // a COPY of the frame the solver gets; exporting a second one would take events away from the solver
+        if (L.pagp || runner.wantsFrame) {
+          const copy: LiveFrame = { id: newFrameId(), snapshot: structuredClone(snap), sceneId, environment: L.environment,
+            playMode, step: src.step, sceneObjects: svMeshes(scene).length, at: Date.now() };
+          runner.offer(copy);                       // a run waiting for its frame gets it even with the panel closed
+          if (L.pagp) setPagpFrame(copy);
+        }
         postCorrect(API, snap)
           .then((o) => {
             if (at !== epoch) return; // solved for a state we have since left
-            lastOv = o; panels.setOverrides(src.scene, o, applyOverrides);
-            setOv(o); setSnapState(snap); setSolve((p) => solveInfo(o, p)); setStatus("ok");
+            const shownOv = scopeOverrides(o, snap.objects ?? [], live.current.flags.wholeScene);
+            lastOv = shownOv; panels.setOverrides(src.scene, shownOv, applyOverrides, snap.objects);
+            setOv(shownOv); setSnapState(snap); setSolve((p) => solveInfo(o, p)); setStatus("ok");
           })
           .catch((e) => setStatus(String(e)))
-          .finally(() => { busy = false; });
+          .finally(() => { busy = false; pagpGate.solveEnded(); });
       }
       const g = ovRef.current?.getContext("2d");
       if (g) {
         g.setTransform(size.ratio, 0, 0, size.ratio, 0, 0);
         g.clearRect(0, 0, size.w, size.h);
         drawOverlays(g, {
-          scene, camera: cam, tiles, objects: lastSnap?.objects ?? [], pairs: lastOv?.confusion_pairs ?? [],
+          scene, camera: shownCam, tiles, objects: lastSnap?.objects ?? [], pairs: lastOv?.confusion_pairs ?? [],
           flags: L.flags, topN: L.topN, hover: L.hover, selected: L.selected, t: L.still ? 0 : t,
         });
       }
@@ -573,6 +666,9 @@ export function App({ sceneId }: { sceneId: string }) {
       queueMicrotask(() => { if (!canvas.isConnected) panels.renderer.forceContextLoss?.(); });
     };
   }, [sceneId, playMode, restarts]);
+
+  // another correction scope: drop what is shown and apply the next reply under the new scope
+  useEffect(() => { rigRef.current?.invalidate(); }, [flags.wholeScene]);
 
   // ---- pointer: drag orbits, hover glows, click inspects and flies to the object ----
   const drag = useRef<{ x: number; y: number; moved: boolean; kind: "look" | "gauge" | "object"; id: string | null } | null>(null);
@@ -636,6 +732,7 @@ export function App({ sceneId }: { sceneId: string }) {
     const d = drag.current;
     if (d) {
       const dx = e.clientX - d.x, dy = e.clientY - d.y;
+      if (closing) return; // dragging would silently turn the overview camera the correction is solved from
       if (!d.moved && Math.hypot(dx, dy) < DRAG_PX) return;
       d.moved = true; d.x = e.clientX; d.y = e.clientY;
       if (playMode) { if (rigRef.current && !paused) playDrag(d, dx, dy, ...local(e)); }
@@ -716,7 +813,7 @@ export function App({ sceneId }: { sceneId: string }) {
           onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp}
           onPointerCancel={() => { drag.current = null; }} onPointerLeave={() => setHover(null)}
           onDoubleClick={() => rigRef.current?.reset()} />
-        <PaneLabels view={view} />
+        <PaneLabels view={view} uncorrected={closing && uncorrected} />
         {view.mode === "wipe" && <WipeDivider value={view.divider} onChange={(divider) => changeView({ divider })} />}
         {hover && hover !== selected && !mission && (
           <div ref={cardRef} className="sv-glass sv-hovercard" role="status">
@@ -744,14 +841,27 @@ export function App({ sceneId }: { sceneId: string }) {
           onMenu={() => go("#/scenes")} />
       )}
       <ModeBar mode={view.mode} onMode={setMode} />
+      {closing && (
+        <CloseUp targets={targets} selected={closeUp!} onSelect={(id) => { setReading(null); setCloseUp(id); }}
+          uncorrected={uncorrected} onUncorrected={setUncorrected} reading={reading} onClose={leaveCloseUp} />
+      )}
       <div className="sv-topright">
+        {!playMode && targets.length > 0 && (
+          <button className="sv-pill sv-solidpill" aria-pressed={closing} onClick={() => (closing ? leaveCloseUp() : enterCloseUp())}>
+            Lamp close-up
+          </button>
+        )}
         <button className="sv-pill sv-solidpill" aria-expanded={side === "inspector"} aria-controls="sv-inspector" aria-keyshortcuts="I"
           onClick={() => openSide("inspector")}>Inspector</button>
         <button className="sv-pill sv-solidpill" aria-expanded={diagOpen} aria-controls="sv-diagnostics" aria-keyshortcuts="D"
           onClick={() => openSide("diagnostics")}>Diagnostics</button>
+        <button className="sv-pill sv-solidpill" aria-expanded={side === "pagp"} aria-controls="sv-pagp" aria-keyshortcuts="P"
+          onClick={() => openSide("pagp")} aria-label="PAGP" title={pagpUnseen ? `PAGP run ${pagpUnseen}: open to read it` : undefined}>
+          PAGP{pagpUnseen && <span className="pg-badge" data-outcome={pagpUnseen}>{pagpUnseen}</span>}</button>
         <button className="sv-pill sv-solidpill" aria-expanded={help} aria-label="help" aria-keyshortcuts="?" onClick={() => setHelp(!help)}>?</button>
       </div>
       {status !== "ok" && status !== "idle" && <p className="sv-glass sv-alert" role="alert">{status}</p>}
+      <RunStatus />
 
       <div className="sv-dock">
         <ModeOptions view={view} onChange={(p) => {
@@ -790,6 +900,13 @@ export function App({ sceneId }: { sceneId: string }) {
       <Drawer id="sv-diagnostics" title="Diagnostics" open={diagOpen} onClose={() => setSide(null)}>
         <Diagnostics ov={ov} solve={solve} stats={stats} status={status} observerId={obsId}
           posterior={posteriorOf(obsId, presets, profiles, mySummary?.data ?? null)} posteriorError={mySummary?.error ?? ""} />
+      </Drawer>
+      <Drawer id="sv-pagp" title="PAGP performance" open={side === "pagp"} onClose={() => setSide(null)}>
+        <LivePanel gate={pagpGate} frame={pagpFrame} profileFor={profileForPagp} view={{
+          sceneId, sceneTitle: getScene(sceneId)?.title ?? sceneId, playMode, step: playMode ? hud?.step ?? 0 : play.step,
+          playing: play.playing, environment, observerId: obsId, observer: observer as ObserverView | null, pausedByPagp: pagpPausing,
+          environmentKind: sceneId === trafficScene.id ? "environment" : sceneId === dashboardScene.id ? "lighting" : "fixed",
+        }} />
       </Drawer>
       <Help open={help} onClose={() => setHelp(false)} />
     </div>
