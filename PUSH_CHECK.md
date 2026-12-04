@@ -40,3 +40,8 @@ Check `git status` for any file over 100 MB before pushing (`git ls-files -z | x
 - `.venv` files exist under `eval_v2/requirements.lock` only as a lock; good to push.
 - Decide whether to publish logs containing `/Users/nayana` paths.
 - `eval/data` and `eval_v2/data` JSON sidecars (168 MB) are large for a repo; ignore them too if you do not need them online.
+
+## Docs link check
+Checked every markdown link and every backticked `eval/`, `eval_v2/`, `docs/` file path in README.md, eval/README.md, eval_v2/README.md, docs/INDEX.md and docs/PROJECT_DESCRIPTION.md: all resolve to existing files. No broken links.
+Documentation entries marked unverified: contents of `adapters/unity/`, contents of `kaggle/semantic-vision.ipynb` and `kaggle/semanticvision_outputs.zip` (not opened), `eval/refs/supplied.bib` entries, citations in `REFERENCES_MAP.md` / `RELATED_WORK_CANDIDATES.md`, and whether a clean clone reproduces every number (not tested).
+Mismatch found: the old README named Python 3.11 / Node 22.21.1 only; the evaluation used Python 3.12.6 and this machine has Node v26.13.1 (README now lists all three). Also `eval/run_all.sh` uses `sha256sum -c ... || shasum` (works on macOS via fallback).

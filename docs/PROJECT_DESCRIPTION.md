@@ -465,6 +465,10 @@ Hospital's low frame rate is CPU in the correction (shadow-visibility raycasts a
 
 Reported in docs/RESULTS.md (generated 2026-11-30 from earlier CSVs; "Nothing was rerun"): K2 negative; K5 black-box missing; dashboard held-out scene had no critical pair in recorded runs so transfer of colour separation is untested; budgets are wall-clock so results are not bit-reproducible [RESULTS.md Limitations, reported]. Examples: learned solver raw success 0.988-0.994 vs exact 0.991-0.999, tier success 1.000 with fallback 2.75% [PROGRESS.md, reported]; importance MLP held-out Spearman 0.61 vs rules 0.39 [reported]; stability ablation: event-driven updates cut flicker excess 25 -> 0.8 with critical success 0.997 -> 0.974 [PROGRESS.md, reported]. These were not re-read file by file in this task.
 
+### 12.6 Evaluation of the Enhanced corrector (Track A frozen, Track B development)
+
+Added 2026-12-04; nothing above is changed. Simulation and model-observer proxies only: **no human study**, no demonstrated benefit to people with CVD. Protocol and the frozen hypotheses H1-H8 (Track A): `docs/EVALUATION.md` (frozen copy `eval/PREREG_FROZEN.md`). Extended evaluation with development methods B1-B7, baselines X1-X6, hypotheses T1-T10, and every number with its source CSV: `docs/RESULTS_FULL.md` (pre-registration `docs/EVALUATION_V2_PREREG.md`, frozen copy `eval_v2/PREREG_V2_FROZEN.md`). Folder guides: `eval/README.md`, `eval_v2/README.md`. The frozen correction formulas in this document are not affected by Track B; Track B methods are offline Python and are not part of the app.
+
 ## 13. Methodology and reproducibility
 
 All commands run from the repository root. Sources: README.md, docs/USER_GUIDE.md, docs/PAGP_DEMO.md, scripts docstrings [verified read].

@@ -5,7 +5,7 @@ Accessibility research tool, not a diagnostic tool.
 
 ## Prerequisites
 
-- Python 3.11 and Node.js (last tested with Python 3.11.16 and Node 22.21.1; the browser check scripts need Node 22+).
+- Python and Node.js. The app was last tested with Python 3.11.16 and Node 22.21.1 (the browser check scripts need Node 22+). The evaluation in `eval_v2/` was run in a `.venv` with Python 3.12.6 and the versions pinned in `eval_v2/requirements.lock`; this machine's Node is v26.13.1 (`viewer/package.json` has no `engines` field, `scripts/start.sh` pins nothing). Root `requirements.txt` is unpinned.
 - `core/allocator/learned.onnx` is **git-ignored**. Copy the exact file from an existing checkout. Without it the
   allocator uses a stand-in tier, and the frozen-core hash tests (`tests/test_core_hash.py`, and one test in
   `tests/test_pagp_live.py`) do not match. The hash is of the exact bytes, so do not expect a retrained model to pass.
@@ -92,3 +92,64 @@ posterior-robust correction did not beat point-estimate correction), and known g
 - **Not implemented:** black-box and self-labelling perception (`blackbox/` is empty), so there is no white-box versus
   black-box comparison.
 - **No record of completion:** the full evaluation and write-up (SPEC build plan, phase 12).
+
+## Evaluation
+
+The Enhanced two-tier colour corrector was evaluated in simulation only: image metrics, CVD simulation under three observer models, and model-observer tasks on real and synthetic scenes. **There was no human study**, and nothing here shows a benefit to people with colour-vision deficiency. Track A (frozen hypotheses H1-H8) and Track B (new development methods, hypotheses T1-T10) are reported separately. Start with [eval_v2/README.md](eval_v2/README.md); all numbers, with the CSV each comes from, are in [docs/RESULTS_FULL.md](docs/RESULTS_FULL.md). The original evaluation is described in [eval/README.md](eval/README.md); a docs index is in [docs/INDEX.md](docs/INDEX.md).
+
+## Repository map
+
+Described from the folder contents; nothing was run to write this table.
+
+| Folder | Holds |
+|---|---|
+| [core/](core/) | Python correction core: perception, lighting, solver, allocator, gate, stabiliser, server. No engine imports. |
+| [protocol/](protocol/) | Snapshot/override data models, JSON schemas, TypeScript generation. |
+| [calibration/](calibration/) | Observer calibration (Bayesian model, stimuli, session). |
+| [learning/](learning/) | Learned allocator/perception: data, training, export; Kaggle training script. |
+| [native/](native/) | PAGP native kernel (C++, NEON, OpenMP, Metal), harness and verification ([README](native/README.md)). |
+| [viewer/](viewer/) | Vite + React + Three.js app (source in `viewer/src`). |
+| [adapters/](adapters/) | Engine adapters: `synthetic/`, `threejs/`, `unity/` (unity contents unverified). |
+| [scripts/](scripts/) | `start.sh` (server + viewer) and many validation, diagnosis and report scripts. |
+| [examples/](examples/) | Scene packages (`scene.glb`, labels, manifest): `test`, `city_street`, generated `gen_g01..gen_g15`, `_template`. |
+| [eval/](eval/) | Original (Track A, frozen) evaluation: code, results, captures ([README](eval/README.md)). |
+| [eval_v2/](eval_v2/) | Extended evaluation: Track A on more scenes, Track B methods, baselines, statistics ([README](eval_v2/README.md)). |
+| [docs/](docs/) | Specs, frozen rules, evaluation and results documents ([INDEX](docs/INDEX.md)). |
+| [bench/](bench/) | Benchmarks, reports and plots for the solver, allocator and PAGP (`bench/results/` is git-ignored). |
+| [extras/](extras/) | `profile_app.py` (the server `scripts/start.sh` runs), exploration code, saved result files, CLIP check cache (git-ignored). |
+| [archive/](archive/) | Files moved out for the demo cut, nothing deleted ([MANIFEST](archive/MANIFEST.md)). |
+| [artifacts/](artifacts/) | Screenshots and logs from validation runs (`final-validation/`). |
+| [tests/](tests/) | pytest suite and fixtures for the Python side. |
+| [blackbox/](blackbox/) | Empty placeholder (no black-box perception implemented). |
+| [kaggle/](kaggle/) | Kaggle notebook and exported outputs zip (contents unverified). |
+
+## Setup and run
+
+- Python: 3.11 originally; the evaluation environment is Python 3.12.6 (`eval_v2/requirements.lock`). Node: 22.21.1 originally, v26.13.1 on the evaluation machine. Mismatch with the old README: it named only 3.11 and 22.21.1.
+- `scripts/start.sh` runs `extras.profile_app:app` on :8000 and the viewer (`npm run dev`) on :5173; it refuses to start if :8000 is in use and needs `.venv`.
+- Open a scene: open http://localhost:5173, add `?dev=1` once for dev tools (the Vite port is the default; use the URL Vite prints), then Welcome, choose an observer, pick a scene. The evaluation captured scenes with the simulation paused (`?dev=1`, `__svPause`).
+
+## Reproducing results
+
+    .venv/bin/pip install -r eval_v2/requirements.lock
+    bash eval_v2/run_all.sh        # Track B pipeline: hash check, scenes, scoring, tables, figures
+    bash eval/run_all.sh           # Track A pipeline (--capture needs the servers)
+
+Needs the `.venv`, the stored captures, and (for captures only) `scripts/start.sh` plus Playwright browsers. The raw capture images and arrays (`*.png`, `*.npy` under `eval/data` and `eval_v2/data`) are git-ignored; the capture `*.json` sidecars, the per-cell result rows (`eval_v2/results/rows`, `eval/results/cells`) and all CSVs, figures and tables are not ignored (checked against `.gitignore`). A clone therefore reproduces the tables, figures and `docs/RESULTS_FULL.md` from stored rows and CSVs (`eval_v2/report.py`, `eval_v2/figs.py`); re-scoring from images needs the raw captures, which are not in the repository. Re-running the TEST step is blocked by `eval_v2/results/TEST_RUN_DONE`. Whether a clean clone reproduces every number was not tested.
+
+## Frozen items
+
+- `eval/PREREG_FROZEN.md` (hash in `eval/PREREG_FROZEN.sha256`) and `eval_v2/PREREG_V2_FROZEN.md` (hash in `eval_v2/PREREG_V2_FROZEN.sha256`). Verify from the repo root:
+
+        shasum -a 256 -c eval/PREREG_FROZEN.sha256
+        shasum -a 256 -c eval_v2/PREREG_V2_FROZEN.sha256
+
+- Also frozen by project rule: `docs/FREEZE.md`, `docs/PRIORITY.md`, `docs/CORRECTION*.md`.
+
+## Known gaps
+
+Illuminant re-renders not run; leave-one-scene-out cross-validation not run; supplied01 not implemented (needs the paper); B5, B8 and cue augmentation not run; shipped-settings run not done; lamp-state task 2 and temporal stability not run; citations and the Vienot constants unverified; the performance run was not fully idle. Details: `docs/RESULTS_FULL.md` section 10.
+
+## Claims and non-claims
+
+Claims: simulated model-space, image-metric and model-observer results under the stated scenes and observers. Non-claims (from `docs/RESULTS_FULL.md`): no human study; simulation and model-observer proxies only; Enhanced and Track B methods are not shown to help real people; synthetic scenes are synthetic; M1 shares the corrector's simulator; Track B methods are offline Python, not shipped in the app.
