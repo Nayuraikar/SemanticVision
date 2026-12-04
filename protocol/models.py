@@ -41,6 +41,7 @@ class SceneObject(_Base):
     depth: float = Field(ge=0)
     velocity: tuple[float, float] = (0.0, 0.0)
     task_tags: list[str] = Field(default_factory=list)
+    hold: bool = Field(False, description="do not change: returned with its authored colours and no cue; still seen by the solver")
     lit_color: Optional[RGB] = None
     normal: Optional[tuple[float, float, float]] = Field(None, description="world surface normal facing the camera")
     position: Optional[tuple[float, float, float]] = Field(None, description="world position (same frame as lights)")

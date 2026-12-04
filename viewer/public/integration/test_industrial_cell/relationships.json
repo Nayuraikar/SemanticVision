@@ -1,0 +1,188 @@
+[
+ {
+  "source": "n16:warning_light",
+  "relation": "on",
+  "target": "n15:machine_press",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n27:box_01",
+  "relation": "on",
+  "target": "n25:pallet_01",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "inside",
+  "target": "n1:ControlPanel_A",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n4:lamp_fault",
+  "relation": "inside",
+  "target": "n1:ControlPanel_A",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n5:lamp_warn",
+  "relation": "inside",
+  "target": "n1:ControlPanel_A",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n6:EStop_button",
+  "relation": "inside",
+  "target": "n1:ControlPanel_A",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n7:Start_button",
+  "relation": "inside",
+  "target": "n1:ControlPanel_A",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n31:warning_sign_hv",
+  "relation": "inside",
+  "target": "n15:machine_press",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "above",
+  "target": "n6:EStop_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n5:lamp_warn",
+  "relation": "above",
+  "target": "n7:Start_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n21:pipe_return_green",
+  "relation": "above",
+  "target": "n20:pipe_supply_red",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "next_to",
+  "target": "n4:lamp_fault",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "next_to",
+  "target": "n5:lamp_warn",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "next_to",
+  "target": "n6:EStop_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "next_to",
+  "target": "n7:Start_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n4:lamp_fault",
+  "relation": "next_to",
+  "target": "n5:lamp_warn",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n4:lamp_fault",
+  "relation": "next_to",
+  "target": "n6:EStop_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n4:lamp_fault",
+  "relation": "next_to",
+  "target": "n7:Start_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n5:lamp_warn",
+  "relation": "next_to",
+  "target": "n6:EStop_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n5:lamp_warn",
+  "relation": "next_to",
+  "target": "n7:Start_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n6:EStop_button",
+  "relation": "next_to",
+  "target": "n7:Start_button",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n17:SafetyBarrier_0",
+  "relation": "next_to",
+  "target": "n18:SafetyBarrier_1",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n18:SafetyBarrier_1",
+  "relation": "next_to",
+  "target": "n19:SafetyBarrier_2",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n20:pipe_supply_red",
+  "relation": "next_to",
+  "target": "n21:pipe_return_green",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n25:pallet_01",
+  "relation": "next_to",
+  "target": "n26:pallet_02",
+  "provenance": "geometric"
+ },
+ {
+  "source": "n3:lamp_run",
+  "relation": "part_of",
+  "target": "n1:ControlPanel_A",
+  "provenance": "scene_hierarchy"
+ },
+ {
+  "source": "n4:lamp_fault",
+  "relation": "part_of",
+  "target": "n1:ControlPanel_A",
+  "provenance": "scene_hierarchy"
+ },
+ {
+  "source": "n5:lamp_warn",
+  "relation": "part_of",
+  "target": "n1:ControlPanel_A",
+  "provenance": "scene_hierarchy"
+ },
+ {
+  "source": "n6:EStop_button",
+  "relation": "part_of",
+  "target": "n1:ControlPanel_A",
+  "provenance": "scene_hierarchy"
+ },
+ {
+  "source": "n7:Start_button",
+  "relation": "part_of",
+  "target": "n1:ControlPanel_A",
+  "provenance": "scene_hierarchy"
+ },
+ {
+  "source": "n16:warning_light",
+  "relation": "part_of",
+  "target": "n15:machine_press",
+  "provenance": "scene_hierarchy"
+ }
+]

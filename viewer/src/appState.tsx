@@ -11,13 +11,22 @@ export function saveObserver(id: string | null) {
 }
 
 export type Route =
-  | { name: "welcome" | "observer" | "calibrate" | "scenes" }
+  | { name: "welcome" | "observer" | "calibrate" | "scenes" | "upload-scene" | "guided" | "explore" | "eval-labeller" }
   | { name: "sim"; sceneId: string }
-  | { name: "pagp"; tab: string };
+  | { name: "pagp"; tab: string }
+  | { name: "study"; results: boolean }
+  | { name: "integration" };
 
 export function parseHash(h: string): Route | null {
   const p = h.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (p.length === 1 && ["welcome", "observer", "calibrate", "scenes"].includes(p[0])) return { name: p[0] as "welcome" };
+  if (p.length === 1 && p[0] === "upload-scene") return { name: "upload-scene" };
+  if (p.length === 1 && p[0] === "explore") return { name: "explore" };
+  if (p.length === 1 && p[0] === "guided") return { name: "guided" };
+  if (p.length === 1 && p[0] === "eval-labeller") return { name: "eval-labeller" };
+  if (p.length === 1 && p[0] === "integration") return { name: "integration" };
+  if (p[0] === "study" && p.length === 1) return { name: "study", results: false };
+  if (p[0] === "study" && p.length === 2 && p[1] === "results") return { name: "study", results: true };
   if (p[0] === "pagp" && p.length <= 2) return { name: "pagp", tab: p[1] ?? "overview" };
   if (p.length === 2 && p[0] === "sim") return { name: "sim", sceneId: decodeURIComponent(p[1]) };
   return null;
@@ -52,6 +61,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   const v = useMemo(() => ({ observerId, sceneId, setObserver, setScene: setSceneId }), [observerId, sceneId, setObserver]);
   return <Ctx.Provider value={v}>{children}</Ctx.Provider>;
 }
+
+/** null outside the provider: for parts of the shell that also stand alone */
+export const useOptionalAppState = () => useContext(Ctx);
 
 export function useAppState(): AppState {
   const c = useContext(Ctx);

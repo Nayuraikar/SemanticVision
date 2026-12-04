@@ -10,7 +10,7 @@ Accessibility research tool, not a diagnostic tool.
   allocator uses a stand-in tier, and the frozen-core hash tests (`tests/test_core_hash.py`, and one test in
   `tests/test_pagp_live.py`) do not match. The hash is of the exact bytes, so do not expect a retrained model to pass.
 - PAGP only: an Apple Silicon Mac, Xcode Command Line Tools (`/usr/bin/clang++`; Metal needs the macOS 15 SDK or
-  later) and Homebrew `libomp` (`brew install libomp`). Tested on one M4 machine. The correction app does not need
+  later) and Homebrew `libomp` (`brew install libomp`). Tested on one M1 machine (MacBook Air, 8 GB). The correction app does not need
   these. Some PAGP tests build the native kernel, so the full `pytest -q` is expected to fail without the toolchain
   (not tried on another system).
 
@@ -24,17 +24,24 @@ Accessibility research tool, not a diagnostic tool.
 
 ## Run the app (two terminals, from the repo root)
 
-Terminal 1:
+One command (correction server on :8000 plus viewer on :5173):
+
+    scripts/start.sh
+
+Or two terminals. Terminal 1 (**not** `core.server:app`: it cannot save typed observers):
 
     source .venv/bin/activate
-    uvicorn core.server:app --port 8000
+    uvicorn extras.profile_app:app --port 8000
 
 Terminal 2:
 
     cd viewer && npm run dev
 
 Open the URL Vite prints (http://localhost:5173).
-Flow: Welcome -> calibrate or pick a preset observer -> pick a scene -> three-panel view (A original, B simulated CVD, C corrected).
+Dev tools (study, integration, eval-labeller, guided, Play mode, Explore diagnostics, extra scene cards, v1/old
+correction paths) are hidden by default. One switch turns them all on: open the app once with `?dev=1`
+(remembered; `?dev=0` turns it off) or start the viewer with `VITE_DEV_TOOLS=1`. See `viewer/src/devTools.ts`.
+Flow: Welcome -> calibrate or pick a preset observer -> pick a scene -> four-panel view (A original, B simulated CVD, C corrected as seen, D corrected without simulation).
 
 ## PAGP performance study (optional)
 

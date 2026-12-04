@@ -4,11 +4,13 @@ import { getScene } from "../../../adapters/threejs/scenes/registry";
 import { go, type Route } from "../appState";
 import { usePrefs } from "./prefs";
 import { Switch } from "./Switch";
+import { CORRECT_NAMES, type CorrectMode } from "../activities/tiers";
+import { ObserverBadge } from "./ObserverBadge";
 
 export function breadcrumb(route: Route | null): string[] {
   if (!route) return ["Menu"];
   if ("sceneId" in route) return ["Menu", "Scenes", getScene(route.sceneId)?.title ?? route.sceneId];
-  const trail = { welcome: [], observer: ["Observer"], calibrate: ["Observer", "Calibration"], scenes: ["Scenes"], pagp: ["PAGP study"] };
+  const trail = { welcome: [], observer: ["Observer"], calibrate: ["Observer", "Calibration"], scenes: ["Scene library"], "upload-scene": ["Upload scene"], guided: ["Scene"], explore: ["Scene"], "eval-labeller": ["Labeller evaluation"], pagp: ["PAGP study"], study: ["Human evaluation"], integration: ["Integration test asset"] };
   return ["Menu", ...trail[route.name]];
 }
 
@@ -39,6 +41,7 @@ export function TopBar({ route, barSlot }: Props) {
           </ol>
         </nav>
         <div className="sv-slot" ref={barSlot} />
+        <ObserverBadge />
         {route && route.name !== "welcome" && (
           <button className="sv-pill" onClick={() => go(menuPath(route))}>Back to menu</button>
         )}
@@ -49,7 +52,25 @@ export function TopBar({ route, barSlot }: Props) {
         <h4>Appearance</h4>
         <Switch label="Light theme" checked={prefs.theme === "light"} onChange={(v) => prefs.set({ theme: v ? "light" : "dark" })} />
         <Switch label="Reduce motion" checked={prefs.reduceMotion} onChange={(v) => prefs.set({ reduceMotion: v })} />
+        <Switch label="Realistic lighting" checked={prefs.realistic} onChange={(v) => prefs.set({ realistic: v })} />
+        <Switch label="Original geometry (no added props)" checked={prefs.originalGeometry} onChange={(v) => prefs.set({ originalGeometry: v })} />
+        <Switch label="Lamp assist (red/amber/green)" checked={prefs.lampAssist} onChange={(v) => prefs.set({ lampAssist: v })} />
+        <Switch label="Lamp assist: ring pattern" checked={prefs.lampRing} onChange={(v) => prefs.set({ lampRing: v })} />
         <Switch label="Performance mode" checked={prefs.performance} onChange={(v) => prefs.set({ performance: v })} />
+        <h4>Activity correction</h4>
+        <fieldset className="sv-modes">
+          <legend>Correct:</legend>
+          <label>
+            <input type="radio" name="sv-correct" checked={prefs.correct === null} onChange={() => prefs.set({ correct: null })} />
+            {" Automatic"}
+          </label>
+          {(Object.keys(CORRECT_NAMES) as CorrectMode[]).map((k) => (
+            <label key={k}>
+              <input type="radio" name="sv-correct" checked={prefs.correct === k} onChange={() => prefs.set({ correct: k })} />
+              {` ${CORRECT_NAMES[k]}`}
+            </label>
+          ))}
+        </fieldset>
         <p><button className="sv-pill" onClick={() => setOpen(false)}>Close</button></p>
       </aside>
     </>

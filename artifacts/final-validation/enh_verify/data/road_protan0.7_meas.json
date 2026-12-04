@@ -1,0 +1,1650 @@
+{
+ "scene": "road",
+ "observer": "protan",
+ "severity": 0.7,
+ "light": "meas",
+ "n_objects": 104,
+ "n_visible": 37,
+ "check1": {
+  "n_tier1": 34,
+  "n_repo_tier1": 34,
+  "n_differs": 8,
+  "n_hue_over_15": 0,
+  "rows": [
+   {
+    "id": "works_lamp",
+    "cls": "light",
+    "noun": "warning lamp",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ffa600",
+    "D_standard": "#ffa600",
+    "D_enhanced": "#ffa600",
+    "A_lin": [
+     1.0,
+     0.38,
+     0.0
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.38,
+     0.0
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.38,
+     0.0
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_E_red",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ff3027",
+    "D_standard": "#ff7082",
+    "D_enhanced": "#ff7082",
+    "A_lin": [
+     1.0,
+     0.03,
+     0.02
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.16186038790168145,
+     0.22475175945218767
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 14.16,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 0.0,
+    "pixels": 57
+   },
+   {
+    "id": "sig_E_amber",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#957627",
+    "D_standard": "#957627",
+    "D_enhanced": "#523d00",
+    "A_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.08521470802372128,
+     0.04710499642461141,
+     0.00014286543940669055
+    ],
+    "std_vs_enh_max_8bit": 66.481,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 35.858,
+    "pixels": 56
+   },
+   {
+    "id": "sig_E_green",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#277c50",
+    "D_standard": "#277c50",
+    "D_enhanced": "#002814",
+    "A_lin": [
+     0.02,
+     0.2,
+     0.08
+    ],
+    "D_standard_lin": [
+     0.02,
+     0.2,
+     0.08
+    ],
+    "D_enhanced_lin": [
+     0.00015106033864979024,
+     0.020918538597068104,
+     0.007111333828188876
+    ],
+    "std_vs_enh_max_8bit": 83.875,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.01,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 46.113,
+    "pixels": 56
+   },
+   {
+    "id": "sig_W_red",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ff3027",
+    "D_standard": "#ff7082",
+    "D_enhanced": "#ff7082",
+    "A_lin": [
+     1.0,
+     0.03,
+     0.02
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 14.16,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_W_amber",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#957627",
+    "D_standard": "#3f2e00",
+    "D_enhanced": "#523d00",
+    "A_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.05004717175540846,
+     0.027646209275905442,
+     6.0202018459729056e-05
+    ],
+    "D_enhanced_lin": [
+     0.08521471207551551,
+     0.04710499439845389,
+     0.00014285812011655824
+    ],
+    "std_vs_enh_max_8bit": 19.177,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_W_green",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#277c50",
+    "D_standard": "#002211",
+    "D_enhanced": "#002814",
+    "A_lin": [
+     0.02,
+     0.2,
+     0.08
+    ],
+    "D_standard_lin": [
+     0.00011163719463414337,
+     0.016037264800472517,
+     0.0054490790478115975
+    ],
+    "D_enhanced_lin": [
+     0.00015105891140602262,
+     0.020918539070441416,
+     0.007111336932023052
+    ],
+    "std_vs_enh_max_8bit": 5.629,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.01,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_S_red",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#892727",
+    "D_standard": "#892727",
+    "D_enhanced": "#6d050f",
+    "A_lin": [
+     0.25,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.25,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.15305852039391943,
+     0.0015279455373975147,
+     0.0048669375413118235
+    ],
+    "std_vs_enh_max_8bit": 33.65,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_S_amber",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#957627",
+    "D_standard": "#957627",
+    "D_enhanced": "#523d00",
+    "A_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.08521471207551551,
+     0.04710499439845389,
+     0.00014285812011655824
+    ],
+    "std_vs_enh_max_8bit": 66.481,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_S_green",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#27edaa",
+    "D_standard": "#27edaa",
+    "D_enhanced": "#27edaa",
+    "A_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "D_standard_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "D_enhanced_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "sig_N_red",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#892727",
+    "D_standard": "#892727",
+    "D_enhanced": "#6d050f",
+    "A_lin": [
+     0.25,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.25,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.15305852048277893,
+     0.001527944833789572,
+     0.004866931982357579
+    ],
+    "std_vs_enh_max_8bit": 33.65,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 23.088,
+    "pixels": 9
+   },
+   {
+    "id": "sig_N_amber",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#957627",
+    "D_standard": "#957627",
+    "D_enhanced": "#523d00",
+    "A_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.18,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.08521471207551551,
+     0.04710499439845389,
+     0.00014285812011655824
+    ],
+    "std_vs_enh_max_8bit": 66.481,
+    "differs": true,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 54.249,
+    "pixels": 8
+   },
+   {
+    "id": "sig_N_green",
+    "cls": "light",
+    "noun": "traffic signal",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#27edaa",
+    "D_standard": "#27edaa",
+    "D_enhanced": "#27edaa",
+    "A_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "D_standard_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "D_enhanced_lin": [
+     0.02,
+     0.85,
+     0.4
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 0.0,
+    "pixels": 8
+   },
+   {
+    "id": "veh0_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#952727",
+    "D_standard": "#952727",
+    "D_enhanced": "#952727",
+    "A_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh0_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh0_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh1_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#952727",
+    "D_standard": "#952727",
+    "D_enhanced": "#952727",
+    "A_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh1_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh1_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh2_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ff3027",
+    "D_standard": "#ff7082",
+    "D_enhanced": "#ff7082",
+    "A_lin": [
+     1.0,
+     0.03,
+     0.02
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 14.16,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh2_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518062653648,
+     0.042323054713576946,
+     0.00023269774860503606
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": 0.0,
+    "pixels": 10
+   },
+   {
+    "id": "veh2_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh3_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ff3027",
+    "D_standard": "#ff7082",
+    "D_enhanced": "#ff7082",
+    "A_lin": [
+     1.0,
+     0.03,
+     0.02
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 14.16,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh3_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh3_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh4_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#952727",
+    "D_standard": "#952727",
+    "D_enhanced": "#952727",
+    "A_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh4_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh4_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh5_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#ff3027",
+    "D_standard": "#ff7082",
+    "D_enhanced": "#ff7082",
+    "A_lin": [
+     1.0,
+     0.03,
+     0.02
+    ],
+    "D_standard_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "D_enhanced_lin": [
+     1.0,
+     0.1618603814413092,
+     0.22475168172068438
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 14.16,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh5_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh5_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh6_brake",
+    "cls": "indicator",
+    "noun": "brake light",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#952727",
+    "D_standard": "#952727",
+    "D_enhanced": "#952727",
+    "A_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "D_enhanced_lin": [
+     0.3,
+     0.02,
+     0.02
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh6_ind",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   },
+   {
+    "id": "veh6_ind_r",
+    "cls": "indicator",
+    "noun": "vehicle indicator",
+    "role": "status_indicator",
+    "repo_tier1": true,
+    "A": "#a07c27",
+    "D_standard": "#503a01",
+    "D_enhanced": "#503a01",
+    "A_lin": [
+     0.35,
+     0.2,
+     0.02
+    ],
+    "D_standard_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "D_enhanced_lin": [
+     0.07987518427817719,
+     0.04232305287442012,
+     0.00023269105533148954
+    ],
+    "std_vs_enh_max_8bit": 0.0,
+    "differs": false,
+    "hue_shift_enh_vs_A": 0.0,
+    "hue_over_15": false,
+    "rendered_after_diff_8bit": null,
+    "pixels": 0
+   }
+  ]
+ },
+ "check2": {
+  "n_tier2_changed": 17,
+  "n_flagged": 4,
+  "rows": [
+   {
+    "id": "cone_0",
+    "cls": "cone",
+    "noun": "cone",
+    "role": "hazard",
+    "A": "#e76119",
+    "D": "#c76fce",
+    "A_lin": [
+     0.8,
+     0.12,
+     0.01
+    ],
+    "D_lin": [
+     0.5694620996507228,
+     0.15954362966290397,
+     0.6147970617143602
+    ],
+    "hue_shift": 78.88,
+    "dL_oklab": 0.02,
+    "chroma_A": 0.1825,
+    "chroma_D": 0.1631,
+    "pixels": 72,
+    "flags": []
+   },
+   {
+    "id": "cone_1",
+    "cls": "cone",
+    "noun": "cone",
+    "role": "hazard",
+    "A": "#e76119",
+    "D": "#c76fce",
+    "A_lin": [
+     0.8,
+     0.12,
+     0.01
+    ],
+    "D_lin": [
+     0.5694620996507228,
+     0.15954362966290397,
+     0.6147970617143602
+    ],
+    "hue_shift": 78.88,
+    "dL_oklab": 0.02,
+    "chroma_A": 0.1825,
+    "chroma_D": 0.1631,
+    "pixels": 60,
+    "flags": []
+   },
+   {
+    "id": "cone_2",
+    "cls": "cone",
+    "noun": "cone",
+    "role": "hazard",
+    "A": "#e76119",
+    "D": "#c76fce",
+    "A_lin": [
+     0.8,
+     0.12,
+     0.01
+    ],
+    "D_lin": [
+     0.5694620996507228,
+     0.15954362966290397,
+     0.6147970617143602
+    ],
+    "hue_shift": 78.88,
+    "dL_oklab": 0.02,
+    "chroma_A": 0.1825,
+    "chroma_D": 0.1631,
+    "pixels": 0,
+    "flags": []
+   },
+   {
+    "id": "cone_3",
+    "cls": "cone",
+    "noun": "cone",
+    "role": "hazard",
+    "A": "#e76119",
+    "D": "#c76fce",
+    "A_lin": [
+     0.8,
+     0.12,
+     0.01
+    ],
+    "D_lin": [
+     0.5694620996507228,
+     0.15954362966290397,
+     0.6147970617143602
+    ],
+    "hue_shift": 78.88,
+    "dL_oklab": 0.02,
+    "chroma_A": 0.1825,
+    "chroma_D": 0.1631,
+    "pixels": 0,
+    "flags": []
+   },
+   {
+    "id": "cone_4",
+    "cls": "cone",
+    "noun": "cone",
+    "role": "hazard",
+    "A": "#e76119",
+    "D": "#c76fce",
+    "A_lin": [
+     0.8,
+     0.12,
+     0.01
+    ],
+    "D_lin": [
+     0.5694620996507228,
+     0.15954362966290397,
+     0.6147970617143602
+    ],
+    "hue_shift": 78.88,
+    "dL_oklab": 0.02,
+    "chroma_A": 0.1825,
+    "chroma_D": 0.1631,
+    "pixels": 0,
+    "flags": []
+   },
+   {
+    "id": "bystander1",
+    "cls": "pedestrian",
+    "noun": "pedestrian",
+    "role": "agent",
+    "A": "#815938",
+    "D": "#3a2637",
+    "A_lin": [
+     0.22,
+     0.1,
+     0.04
+    ],
+    "D_lin": [
+     0.04217650160219391,
+     0.01936578174683279,
+     0.037866016274113096
+    ],
+    "hue_shift": 87.18,
+    "dL_oklab": -0.2,
+    "chroma_A": 0.0708,
+    "chroma_D": 0.0408,
+    "pixels": 208,
+    "flags": [
+     "LANDS near Tier1 sig_E_green: simC 19.7 < target 25.0 (simB 10.8)"
+    ],
+    "crop": "crops/road_protan0.7_meas_bystander1.png"
+   },
+   {
+    "id": "bystander2",
+    "cls": "pedestrian",
+    "noun": "pedestrian",
+    "role": "agent",
+    "A": "#815938",
+    "D": "#3a2637",
+    "A_lin": [
+     0.22,
+     0.1,
+     0.04
+    ],
+    "D_lin": [
+     0.04217650160219391,
+     0.01936578174683279,
+     0.037866016274113096
+    ],
+    "hue_shift": 87.18,
+    "dL_oklab": -0.2,
+    "chroma_A": 0.0708,
+    "chroma_D": 0.0408,
+    "pixels": 69,
+    "flags": [
+     "LANDS near Tier1 sig_E_green: simC 19.7 < target 25.0 (simB 10.8)"
+    ],
+    "crop": "crops/road_protan0.7_meas_bystander2.png"
+   },
+   {
+    "id": "cw_n",
+    "cls": "crosswalk",
+    "noun": "crosswalk",
+    "role": "surface_path",
+    "A": "#e1e1dd",
+    "D": "#dae1ef",
+    "A_lin": [
+     0.75,
+     0.75,
+     0.72
+    ],
+    "D_lin": [
+     0.7005183133444088,
+     0.7492820141497338,
+     0.8598569698203434
+    ],
+    "hue_shift": null,
+    "dL_oklab": 0.0,
+    "chroma_A": 0.0053,
+    "chroma_D": 0.0206,
+    "pixels": 217,
+    "flags": []
+   },
+   {
+    "id": "cw_s",
+    "cls": "crosswalk",
+    "noun": "crosswalk",
+    "role": "surface_path",
+    "A": "#e1e1dd",
+    "D": "#dae1ef",
+    "A_lin": [
+     0.75,
+     0.75,
+     0.72
+    ],
+    "D_lin": [
+     0.7005183133444088,
+     0.7492820141497338,
+     0.8598569698203434
+    ],
+    "hue_shift": null,
+    "dL_oklab": 0.0,
+    "chroma_A": 0.0053,
+    "chroma_D": 0.0206,
+    "pixels": 6084,
+    "flags": []
+   },
+   {
+    "id": "cw_w",
+    "cls": "crosswalk",
+    "noun": "crosswalk",
+    "role": "surface_path",
+    "A": "#e1e1dd",
+    "D": "#dae1ef",
+    "A_lin": [
+     0.75,
+     0.75,
+     0.72
+    ],
+    "D_lin": [
+     0.7005183133444088,
+     0.7492820141497338,
+     0.8598569698203434
+    ],
+    "hue_shift": null,
+    "dL_oklab": 0.0,
+    "chroma_A": 0.0053,
+    "chroma_D": 0.0206,
+    "pixels": 1273,
+    "flags": []
+   },
+   {
+    "id": "cw_e",
+    "cls": "crosswalk",
+    "noun": "crosswalk",
+    "role": "surface_path",
+    "A": "#e1e1dd",
+    "D": "#dae1ef",
+    "A_lin": [
+     0.75,
+     0.75,
+     0.72
+    ],
+    "D_lin": [
+     0.7005183133444088,
+     0.7492820141497338,
+     0.8598569698203434
+    ],
+    "hue_shift": null,
+    "dL_oklab": 0.0,
+    "chroma_A": 0.0053,
+    "chroma_D": 0.0206,
+    "pixels": 425,
+    "flags": []
+   },
+   {
+    "id": "ped0",
+    "cls": "pedestrian",
+    "noun": "pedestrian",
+    "role": "agent",
+    "A": "#b3a03f",
+    "D": "#b29810",
+    "A_lin": [
+     0.45,
+     0.35,
+     0.05
+    ],
+    "D_lin": [
+     0.4428552064159638,
+     0.31510302718299754,
+     0.0050617220440347666
+    ],
+    "hue_shift": 1.16,
+    "dL_oklab": -0.02,
+    "chroma_A": 0.1177,
+    "chroma_D": 0.1376,
+    "pixels": 88,
+    "flags": [
+     "LANDS near Tier1 sig_N_green: simC 23.9 < target 25.0 (simB 20.3)"
+    ],
+    "crop": "crops/road_protan0.7_meas_ped0.png"
+   },
+   {
+    "id": "ped1",
+    "cls": "pedestrian",
+    "noun": "pedestrian",
+    "role": "agent",
+    "A": "#da7c30",
+    "D": "#ad76a3",
+    "A_lin": [
+     0.7,
+     0.2,
+     0.03
+    ],
+    "D_lin": [
+     0.4203492271247988,
+     0.179571327414404,
+     0.3647985420176546
+    ],
+    "hue_shift": 81.31,
+    "dL_oklab": -0.04,
+    "chroma_A": 0.1451,
+    "chroma_D": 0.0929,
+    "pixels": 164,
+    "flags": []
+   },
+   {
+    "id": "ped3",
+    "cls": "pedestrian",
+    "noun": "pedestrian",
+    "role": "agent",
+    "A": "#da7c30",
+    "D": "#cc6f20",
+    "A_lin": [
+     0.7,
+     0.2,
+     0.03
+    ],
+    "D_lin": [
+     0.605609376807908,
+     0.1595629214399392,
+     0.014505107915789822
+    ],
+    "hue_shift": 0.0,
+    "dL_oklab": -0.04,
+    "chroma_A": 0.1451,
+    "chroma_D": 0.1451,
+    "pixels": 130,
+    "flags": []
+   },
+   {
+    "id": "veh0",
+    "cls": "car",
+    "noun": "car",
+    "role": "agent",
+    "A": "#e17c27",
+    "D": "#ffbb86",
+    "A_lin": [
+     0.75,
+     0.2,
+     0.02
+    ],
+    "D_lin": [
+     0.9976918713052141,
+     0.4977040406974955,
+     0.23955689398643026
+    ],
+    "hue_shift": 3.77,
+    "dL_oklab": 0.1585,
+    "chroma_A": 0.1547,
+    "chroma_D": 0.1038,
+    "pixels": 166,
+    "flags": [
+     "LANDS near Tier1 sig_N_green: simC 12.1 < target 25.0 (simB 27.2, WORSE than B)"
+    ],
+    "crop": "crops/road_protan0.7_meas_veh0.png"
+   },
+   {
+    "id": "veh2",
+    "cls": "car",
+    "noun": "car",
+    "role": "agent",
+    "A": "#dadad7",
+    "D": "#d4dae8",
+    "A_lin": [
+     0.7,
+     0.7,
+     0.68
+    ],
+    "D_lin": [
+     0.6553789653758766,
+     0.6992756599693379,
+     0.8066501413798987
+    ],
+    "hue_shift": null,
+    "dL_oklab": 0.0,
+    "chroma_A": 0.0037,
+    "chroma_D": 0.0207,
+    "pixels": 1133,
+    "flags": []
+   },
+   {
+    "id": "veh6",
+    "cls": "car",
+    "noun": "car",
+    "role": "agent",
+    "A": "#956138",
+    "D": "#7b5e77",
+    "A_lin": [
+     0.3,
+     0.12,
+     0.04
+    ],
+    "D_lin": [
+     0.19945510009569037,
+     0.11184088901501937,
+     0.18567218723329657
+    ],
+    "hue_shift": 86.8,
+    "dL_oklab": -0.02,
+    "chroma_A": 0.0876,
+    "chroma_D": 0.0534,
+    "pixels": 61,
+    "flags": []
+   }
+  ]
+ },
+ "check3": {
+  "pairs": [
+   {
+    "a": "bystander1_head",
+    "b": "bystander5",
+    "a_cls": "skin",
+    "b_cls": "pedestrian",
+    "normal_dE": 12.22,
+    "target": 12.22,
+    "B": 5.51,
+    "standard": {
+     "C": 5.51,
+     "C_rendered": 10.13,
+     "outcome": "unresolved"
+    },
+    "enhanced": {
+     "C": 5.51,
+     "C_rendered": 10.13,
+     "outcome": "unresolved"
+    },
+    "enh_worse_dE": false,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   },
+   {
+    "a": "bystander4_head",
+    "b": "bystander5",
+    "a_cls": "skin",
+    "b_cls": "pedestrian",
+    "normal_dE": 12.22,
+    "target": 12.22,
+    "B": 5.51,
+    "standard": {
+     "C": 5.51,
+     "C_rendered": 6.29,
+     "outcome": "unresolved"
+    },
+    "enhanced": {
+     "C": 5.51,
+     "C_rendered": 6.29,
+     "outcome": "unresolved"
+    },
+    "enh_worse_dE": false,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   },
+   {
+    "a": "bystander5",
+    "b": "ped1_head",
+    "a_cls": "pedestrian",
+    "b_cls": "skin",
+    "normal_dE": 12.22,
+    "target": 12.22,
+    "B": 5.51,
+    "standard": {
+     "C": 5.51,
+     "C_rendered": 12.18,
+     "outcome": "unresolved"
+    },
+    "enhanced": {
+     "C": 5.51,
+     "C_rendered": 12.18,
+     "outcome": "unresolved"
+    },
+    "enh_worse_dE": false,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   },
+   {
+    "a": "bystander5",
+    "b": "ped3_head",
+    "a_cls": "pedestrian",
+    "b_cls": "skin",
+    "normal_dE": 12.22,
+    "target": 12.22,
+    "B": 5.51,
+    "standard": {
+     "C": 5.51,
+     "C_rendered": 9.13,
+     "outcome": "unresolved"
+    },
+    "enhanced": {
+     "C": 5.51,
+     "C_rendered": 9.13,
+     "outcome": "unresolved"
+    },
+    "enh_worse_dE": false,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   },
+   {
+    "a": "ped1",
+    "b": "veh2_ind",
+    "a_cls": "pedestrian",
+    "b_cls": "vehicle indicator",
+    "normal_dE": 17.0,
+    "target": 17.0,
+    "B": 6.27,
+    "standard": {
+     "C": 30.13,
+     "C_rendered": 16.58,
+     "outcome": "robust"
+    },
+    "enhanced": {
+     "C": 45.18,
+     "C_rendered": 26.89,
+     "outcome": "robust"
+    },
+    "enh_worse_dE": false,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   },
+   {
+    "a": "ped3",
+    "b": "veh2_ind",
+    "a_cls": "pedestrian",
+    "b_cls": "vehicle indicator",
+    "normal_dE": 17.0,
+    "target": 17.0,
+    "B": 6.27,
+    "standard": {
+     "C": 30.13,
+     "C_rendered": 23.71,
+     "outcome": "robust"
+    },
+    "enhanced": {
+     "C": 25.45,
+     "C_rendered": 21.5,
+     "outcome": "robust"
+    },
+    "enh_worse_dE": true,
+    "enh_worse_outcome": false,
+    "C_lt_B_standard": false,
+    "C_lt_B_enhanced": false
+   }
+  ],
+  "counts": {
+   "standard": {
+    "robust": 2,
+    "cue-assisted": 0,
+    "unresolved": 4
+   },
+   "enhanced": {
+    "robust": 2,
+    "cue-assisted": 0,
+    "unresolved": 4
+   }
+  }
+ }
+}

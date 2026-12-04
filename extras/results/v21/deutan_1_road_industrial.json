@@ -1,0 +1,7170 @@
+{
+ "road": {
+  "v2": {
+   "robust": 6,
+   "model-dependent": 0,
+   "cue": 9,
+   "unresolved": 10,
+   "already clear": 79,
+   "clear worsened PALETTE": 0,
+   "clear worsened RENDERED": 0,
+   "key pairs total": 104,
+   "stable": true,
+   "retry": {
+    "retried": 9,
+    "recovered": 2
+   },
+   "rollbacks": 10,
+   "status": "converged",
+   "cues": 7,
+   "rows": [
+    {
+     "a": "veh8",
+     "b": "veh2_ind",
+     "names": [
+      "GREEN",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 5.926744225783595,
+      "after": 5.926744225783595
+     },
+     "rendered": {
+      "before": 18.10359183699992,
+      "after": 18.10359183699992
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_E_amber",
+     "names": [
+      "GREEN",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 5.3888354475576055,
+      "after": 5.3888354475576055
+     },
+     "rendered": {
+      "before": 19.416622819942503,
+      "after": 19.416622819942503
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh5",
+     "names": [
+      "AMBER",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 13.645663241170114,
+     "palette": {
+      "before": 6.484890404273746,
+      "after": 6.484890404273746
+     },
+     "rendered": {
+      "before": 13.52176782533904,
+      "after": 13.52176782533904
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "veh5",
+     "names": [
+      "GREEN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 6.910639466985283,
+      "after": 6.910639466985283
+     },
+     "rendered": {
+      "before": 6.061748033088737,
+      "after": 6.061748033088737
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh5",
+     "names": [
+      "AMBER",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 14.763742270610326,
+     "palette": {
+      "before": 9.307984784760595,
+      "after": 9.307984784760595
+     },
+     "rendered": {
+      "before": 12.15913290614194,
+      "after": 12.15913290614194
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh4",
+     "names": [
+      "AMBER",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 20.194917337516255,
+     "palette": {
+      "before": 18.938428481465568,
+      "after": 21.194937151283323
+     },
+     "rendered": {
+      "before": 43.22788821886721,
+      "after": 46.402884619523384
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh4",
+     "names": [
+      "AMBER",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 22.644827570611664,
+     "palette": {
+      "before": 21.830189150599022,
+      "after": 24.059811469614424
+     },
+     "rendered": {
+      "before": 44.81197160988549,
+      "after": 48.34590984051894
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh10",
+     "names": [
+      "AMBER",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 18.86873377630407,
+     "palette": {
+      "before": 13.034951059418619,
+      "after": 33.361826872979826
+     },
+     "rendered": {
+      "before": 7.52033499782175,
+      "after": 19.990104900107802
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh10",
+     "names": [
+      "AMBER",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 20.733093432265076,
+     "palette": {
+      "before": 16.221737956499542,
+      "after": 36.44338007305994
+     },
+     "rendered": {
+      "before": 9.051006898840765,
+      "after": 21.486378873742527
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_N_green",
+     "names": [
+      "BROWN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 8.340650093550469,
+      "after": 24.335419782414732
+     },
+     "rendered": {
+      "before": 18.639737190617037,
+      "after": 28.5042484662524
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_N_green",
+     "names": [
+      "ORANGE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 9.679145359356893,
+      "after": 9.679145359356893
+     },
+     "rendered": {
+      "before": 9.168477785891442,
+      "after": 9.168477785891442
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_N_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 12.630675398167062,
+     "palette": {
+      "before": 13.296558683924722,
+      "after": 13.296558683924722
+     },
+     "rendered": {
+      "before": 10.719804617632292,
+      "after": 10.719804617632292
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_E_red",
+     "names": [
+      "BROWN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 15.459035165067734,
+     "palette": {
+      "before": 4.958391089221123,
+      "after": 16.459374616655257
+     },
+     "rendered": {
+      "before": 2.5171136957058104,
+      "after": 10.690364834706441
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_E_red",
+     "names": [
+      "ORANGE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 20.74989568845242,
+     "palette": {
+      "before": 11.733411117053091,
+      "after": 11.733411117053091
+     },
+     "rendered": {
+      "before": 22.105256380400494,
+      "after": 22.105256380400494
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_E_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 18.780516569966764,
+      "after": 18.780516569966764
+     },
+     "rendered": {
+      "before": 27.58232145721959,
+      "after": 27.58232145721959
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "sig_N_red",
+     "names": [
+      "AMBER",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 6.77290080424668,
+      "after": 6.77290080424668
+     },
+     "rendered": {
+      "before": 35.24967279044994,
+      "after": 35.24967279044994
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "sig_N_red",
+     "names": [
+      "AMBER",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 9.68043552138215,
+      "after": 9.68043552138215
+     },
+     "rendered": {
+      "before": 36.629286487157,
+      "after": 36.629286487157
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_N_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 11.376143382300091,
+      "after": 11.376143382300091
+     },
+     "rendered": {
+      "before": 15.867667408167033,
+      "after": 15.867667408167033
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_N_red",
+     "names": [
+      "YELLOW",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 12.740310142606951,
+      "after": 15.12085131384888
+     },
+     "rendered": {
+      "before": 5.691467089634814,
+      "after": 7.86436435854572
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_N_red",
+     "names": [
+      "ORANGE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 23.300632495033245,
+     "palette": {
+      "before": 16.04167302349239,
+      "after": 16.04167302349239
+     },
+     "rendered": {
+      "before": 21.89031580080568,
+      "after": 21.89031580080568
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_N_red",
+     "names": [
+      "BROWN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 23.550045448765736,
+      "after": 43.94814187995873
+     },
+     "rendered": {
+      "before": 42.51840578679848,
+      "after": 52.99947030050151
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "sig_N_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 24.05448615313534,
+      "after": 24.05448615313534
+     },
+     "rendered": {
+      "before": 26.240224561896905,
+      "after": 26.240224561896905
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sig_N_red",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.679594339903367,
+      "after": 28.679594339903367
+     },
+     "rendered": {
+      "before": 44.70127619008019,
+      "after": 44.70127619008019
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_E_green",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 18.27381862253663,
+      "after": 17.814951982341512
+     },
+     "rendered": {
+      "before": 18.979550851430872,
+      "after": 20.049770675428338
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "sig_E_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 22.719781220752385,
+      "after": 26.0845673457345
+     },
+     "rendered": {
+      "before": 20.244728068273762,
+      "after": 23.762427634636254
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "sig_E_green",
+     "names": [
+      "AMBER",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.809521424051578,
+      "after": 29.034609844988193
+     },
+     "rendered": {
+      "before": 52.48111693062487,
+      "after": 56.25934583449443
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "sig_E_green",
+     "names": [
+      "AMBER",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.6674936586794,
+      "after": 31.103184179287933
+     },
+     "rendered": {
+      "before": 54.781248917717015,
+      "after": 58.486402685278655
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "sig_E_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.05727133434381,
+      "after": 36.386591439979526
+     },
+     "rendered": {
+      "before": 34.653282028229306,
+      "after": 39.06228231769861
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sig_E_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.74344727368804,
+      "after": 47.45077437284907
+     },
+     "rendered": {
+      "before": 68.15848031121732,
+      "after": 73.94607745265948
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "veh4",
+     "names": [
+      "ORANGE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.604302554274863,
+      "after": 29.703426879325765
+     },
+     "rendered": {
+      "before": 27.35105786372543,
+      "after": 29.45029698697002
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_N_green",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.24771288091108,
+      "after": 36.10406662932
+     },
+     "rendered": {
+      "before": 31.492775626778567,
+      "after": 33.321441780286996
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_E_red",
+     "names": [
+      "YELLOW",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.84308289475193,
+      "after": 43.84301932063368
+     },
+     "rendered": {
+      "before": 52.72741289896917,
+      "after": 56.69352157358525
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_E_green",
+     "names": [
+      "ORANGE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.22641427746078,
+      "after": 34.10131032703917
+     },
+     "rendered": {
+      "before": 35.11474860264672,
+      "after": 39.40685932171335
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_E_green",
+     "names": [
+      "BROWN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.105744645801934,
+      "after": 76.63476716791128
+     },
+     "rendered": {
+      "before": 64.32428564159274,
+      "after": 85.89356965527254
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "cw_s",
+     "names": [
+      "YELLOW",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.63231186354524,
+      "after": 25.912533155282503
+     },
+     "rendered": {
+      "before": 28.209498532462813,
+      "after": 27.0621073862781
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "veh2",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.37804768290672,
+      "after": 30.37804768290672
+     },
+     "rendered": {
+      "before": 28.868114124260934,
+      "after": 28.868114124260934
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "cw_s",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.31228109357901,
+      "after": 31.31228109357901
+     },
+     "rendered": {
+      "before": 35.802153728011184,
+      "after": 35.802153728011184
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "cw_s",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.772748513475886,
+      "after": 31.772748513475886
+     },
+     "rendered": {
+      "before": 29.433814999439775,
+      "after": 29.433814999439775
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh2",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.888364810702804,
+      "after": 32.888364810702804
+     },
+     "rendered": {
+      "before": 51.351954532910526,
+      "after": 51.351954532910526
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "cw_s",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.701005424163505,
+      "after": 33.701005424163505
+     },
+     "rendered": {
+      "before": 57.73605000258835,
+      "after": 57.73605000258835
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh2",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.43136924847882,
+      "after": 34.43136924847882
+     },
+     "rendered": {
+      "before": 53.355052558049444,
+      "after": 53.355052558049444
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "cw_s",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.31136068698823,
+      "after": 35.31136068698823
+     },
+     "rendered": {
+      "before": 59.7856122730264,
+      "after": 59.7856122730264
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "veh2",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.654087739061985,
+      "after": 35.654087739061985
+     },
+     "rendered": {
+      "before": 31.975181907698765,
+      "after": 31.975181907698765
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "veh2",
+     "names": [
+      "ORANGE",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.11163556420852,
+      "after": 36.11163556420852
+     },
+     "rendered": {
+      "before": 34.7880927822586,
+      "after": 34.7880927822586
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "cw_s",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.86851932582371,
+      "after": 36.86851932582371
+     },
+     "rendered": {
+      "before": 39.20099062227879,
+      "after": 39.20099062227879
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "cw_s",
+     "names": [
+      "ORANGE",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.12499750063212,
+      "after": 37.12499750063212
+     },
+     "rendered": {
+      "before": 41.70482187639204,
+      "after": 41.70482187639204
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "veh2",
+     "names": [
+      "BROWN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.03943684907254,
+      "after": 74.88190332691408
+     },
+     "rendered": {
+      "before": 59.56626333229893,
+      "after": 66.40271102504931
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "cw_s",
+     "names": [
+      "BROWN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 43.1176946418501,
+      "after": 76.82232103706379
+     },
+     "rendered": {
+      "before": 68.76198559531552,
+      "after": 83.71573068562498
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "veh2",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 48.159095643445504,
+      "after": 48.159095643445504
+     },
+     "rendered": {
+      "before": 61.750324333623446,
+      "after": 61.750324333623446
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "cw_s",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.227934492959015,
+      "after": 49.227934492959015
+     },
+     "rendered": {
+      "before": 74.10929239885886,
+      "after": 74.10929239885886
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "bystander1",
+     "names": [
+      "YELLOW",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.37001058899728,
+      "after": 35.406050986535
+     },
+     "rendered": {
+      "before": 33.36807602394339,
+      "after": 35.401204231917305
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "bystander1",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.61901461447223,
+      "after": 38.60389890677425
+     },
+     "rendered": {
+      "before": 39.520415085130566,
+      "after": 43.764066032840596
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "bystander1",
+     "names": [
+      "WHITE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 39.60515224228424,
+      "after": 39.60515224228424
+     },
+     "rendered": {
+      "before": 38.20928108244249,
+      "after": 38.20928108244249
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "bystander1",
+     "names": [
+      "WHITE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.69335150816856,
+      "after": 40.69335150816856
+     },
+     "rendered": {
+      "before": 45.13982595669618,
+      "after": 45.13982595669618
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped1",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.08911240511887,
+      "after": 29.08911240511887
+     },
+     "rendered": {
+      "before": 45.37212285458081,
+      "after": 45.37212285458081
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped1",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.644932842219347,
+      "after": 29.644932842219347
+     },
+     "rendered": {
+      "before": 51.932718532744126,
+      "after": 51.932718532744126
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "cone_0",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.256396825887023,
+      "after": 31.256396825887023
+     },
+     "rendered": {
+      "before": 40.13842857091418,
+      "after": 40.13842857091418
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "cone_0",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.85496514717181,
+      "after": 31.85496514717181
+     },
+     "rendered": {
+      "before": 46.764668091875926,
+      "after": 46.764668091875926
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bystander4",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 14.971501565177265,
+     "palette": {
+      "before": 16.474841658961406,
+      "after": 16.474841658961406
+     },
+     "rendered": {
+      "before": 20.427899538047377,
+      "after": 20.427899538047377
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "bystander4",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.68327738954623,
+      "after": 30.387405193569798
+     },
+     "rendered": {
+      "before": 37.05290828587299,
+      "after": 41.31259614638756
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "bystander4",
+     "names": [
+      "WHITE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.24058714015055,
+      "after": 33.24058714015055
+     },
+     "rendered": {
+      "before": 36.51732169690414,
+      "after": 36.51732169690414
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "bystander4",
+     "names": [
+      "WHITE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.17122112260581,
+      "after": 34.17122112260581
+     },
+     "rendered": {
+      "before": 43.41856338690518,
+      "after": 43.41856338690518
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "ped3",
+     "names": [
+      "BROWN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 24.329641548227126,
+     "palette": {
+      "before": 25.02246407447096,
+      "after": 46.29097382374447
+     },
+     "rendered": {
+      "before": 24.65291040998468,
+      "after": 36.39448146814173
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped3",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.08911240511887,
+      "after": 29.08911240511887
+     },
+     "rendered": {
+      "before": 33.263702939097044,
+      "after": 33.263702939097044
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped3",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.644932842219347,
+      "after": 29.644932842219347
+     },
+     "rendered": {
+      "before": 39.89032448791081,
+      "after": 39.89032448791081
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "ped3",
+     "names": [
+      "RED",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.843140462423218,
+      "after": 30.843140462423218
+     },
+     "rendered": {
+      "before": 26.96680682750512,
+      "after": 26.96680682750512
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "mark_s",
+     "names": [
+      "ORANGE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.604302554274863,
+      "after": 27.604302554274863
+     },
+     "rendered": {
+      "before": 33.21066249383035,
+      "after": 33.21066249383035
+     }
+    },
+    {
+     "a": "bystander1",
+     "b": "mark_s",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.37001058899728,
+      "after": 33.37001058899728
+     },
+     "rendered": {
+      "before": 39.04602116040239,
+      "after": 39.04602116040239
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "mark_s",
+     "names": [
+      "GREEN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.24771288091108,
+      "after": 34.24771288091108
+     },
+     "rendered": {
+      "before": 36.87842699676724,
+      "after": 36.87842699676724
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "mark_s",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.32074293026798,
+      "after": 64.03140321746942
+     },
+     "rendered": {
+      "before": 61.71550040515414,
+      "after": 70.97069419755003
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "mark_s",
+     "names": [
+      "RED",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.84308289475193,
+      "after": 41.84308289475193
+     },
+     "rendered": {
+      "before": 64.04042145931878,
+      "after": 64.04042145931878
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bystander5",
+     "names": [
+      "RED",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.427184040218467,
+      "after": 30.427184040218467
+     },
+     "rendered": {
+      "before": 25.09597773269391,
+      "after": 25.09597773269391
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "ped0",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.36168152930263,
+      "after": 48.682112675015915
+     },
+     "rendered": {
+      "before": 27.28764728807635,
+      "after": 38.79414593158324
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped0",
+     "names": [
+      "WHITE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.92842420981944,
+      "after": 26.92842420981944
+     },
+     "rendered": {
+      "before": 29.905530010641716,
+      "after": 29.905530010641716
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped0",
+     "names": [
+      "WHITE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.42646742202547,
+      "after": 27.42646742202547
+     },
+     "rendered": {
+      "before": 36.51495816307917,
+      "after": 36.51495816307917
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "ped0",
+     "names": [
+      "RED",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.763093582179984,
+      "after": 32.763093582179984
+     },
+     "rendered": {
+      "before": 29.631818202601668,
+      "after": 29.631818202601668
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "ground",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.44845376266395,
+      "after": 34.51925363139981
+     },
+     "rendered": {
+      "before": 28.902966564323755,
+      "after": 33.362149540380955
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ground",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.751610008922526,
+      "after": 35.751610008922526
+     },
+     "rendered": {
+      "before": 28.466418744310655,
+      "after": 28.466418744310655
+     }
+    },
+    {
+     "a": "mark_s",
+     "b": "hedge_se_s",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.08763848723475,
+      "after": 32.08763848723475
+     },
+     "rendered": {
+      "before": 59.90340236763288,
+      "after": 59.90340236763288
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "hedge_se_s",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.08763848723475,
+      "after": 34.15498266195651
+     },
+     "rendered": {
+      "before": 49.37133311013963,
+      "after": 53.35150399997347
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "hedge_se_s",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.97974202137983,
+      "after": 37.9096932975246
+     },
+     "rendered": {
+      "before": 61.653881665682235,
+      "after": 65.3970327286007
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "hedge_se_s",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 39.25173710606016,
+      "after": 39.25173710606016
+     },
+     "rendered": {
+      "before": 58.00870726075048,
+      "after": 58.00870726075048
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "hedge_se_s",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.316078716596756,
+      "after": 40.316078716596756
+     },
+     "rendered": {
+      "before": 65.86314740057458,
+      "after": 65.86314740057458
+     }
+    },
+    {
+     "a": "bystander5",
+     "b": "sidewalk_2",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 13.525196837581984,
+     "palette": {
+      "before": 13.608125111798431,
+      "after": 13.608125111798431
+     },
+     "rendered": {
+      "before": 19.070129192308382,
+      "after": 19.070129192308382
+     }
+    },
+    {
+     "a": "cone_0",
+     "b": "sidewalk_2",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.14344241910448,
+      "after": 25.14344241910448
+     },
+     "rendered": {
+      "before": 32.06658844362665,
+      "after": 32.06658844362665
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sidewalk_2",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.235224346492714,
+      "after": 44.0032205963302
+     },
+     "rendered": {
+      "before": 41.53623569859602,
+      "after": 48.72066872758422
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sidewalk_2",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.29084779987239,
+      "after": 29.25848044998894
+     },
+     "rendered": {
+      "before": 25.374010274615422,
+      "after": 25.896896973088875
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sidewalk_2",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.094878976719514,
+      "after": 32.094878976719514
+     },
+     "rendered": {
+      "before": 43.58104162114675,
+      "after": 43.58104162114675
+     }
+    },
+    {
+     "a": "cone_0",
+     "b": "bld_ne",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.718998911485695,
+      "after": 25.718998911485695
+     },
+     "rendered": {
+      "before": 33.48034519822852,
+      "after": 33.48034519822852
+     }
+    },
+    {
+     "a": "bystander4",
+     "b": "bld_ne",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.790058175602272,
+      "after": 25.790058175602272
+     },
+     "rendered": {
+      "before": 29.58712705747892,
+      "after": 29.58712705747892
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "bld_ne",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.059978667176402,
+      "after": 26.059978667176402
+     },
+     "rendered": {
+      "before": 42.17971370339208,
+      "after": 42.17971370339208
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "bld_ne",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.275925313910943,
+      "after": 27.275925313910943
+     },
+     "rendered": {
+      "before": 43.18254642690292,
+      "after": 43.18254642690292
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "bld_ne",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.39057703510346,
+      "after": 28.39057703510346
+     },
+     "rendered": {
+      "before": 27.870802667780136,
+      "after": 27.870802667780136
+     }
+    },
+    {
+     "a": "bystander1",
+     "b": "bld_ne",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.780132819240073,
+      "after": 31.780132819240073
+     },
+     "rendered": {
+      "before": 31.192959812125824,
+      "after": 31.192959812125824
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "bld_ne",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.31048840875189,
+      "after": 58.644754044713146
+     },
+     "rendered": {
+      "before": 46.4160106688059,
+      "after": 53.957276183034864
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bld_ne",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.68698102732955,
+      "after": 40.68698102732955
+     },
+     "rendered": {
+      "before": 48.43740080630164,
+      "after": 48.43740080630164
+     }
+    },
+    {
+     "a": "sig_N_amber",
+     "b": "road_ns",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.70073492415566,
+      "after": 30.70073492415566
+     },
+     "rendered": {
+      "before": 25.18255271452304,
+      "after": 25.18255271452304
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "road_ns",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.01013020081255,
+      "after": 40.01013020081255
+     },
+     "rendered": {
+      "before": 38.49018940237068,
+      "after": 38.49018940237068
+     }
+    },
+    {
+     "a": "ped3",
+     "b": "road_ns",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.60514621780687,
+      "after": 41.60514621780687
+     },
+     "rendered": {
+      "before": 25.414627527501086,
+      "after": 25.414627527501086
+     }
+    },
+    {
+     "a": "bld_ne",
+     "b": "road_ns",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.186892021057524,
+      "after": 42.186892021057524
+     },
+     "rendered": {
+      "before": 33.72115837841966,
+      "after": 33.72115837841966
+     }
+    },
+    {
+     "a": "ped0",
+     "b": "road_ns",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 43.0786015500991,
+      "after": 43.0786015500991
+     },
+     "rendered": {
+      "before": 26.274387464709804,
+      "after": 26.274387464709804
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "road_ns",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.739318685941306,
+      "after": 52.66273861766196
+     },
+     "rendered": {
+      "before": 45.29590147228334,
+      "after": 49.34081304508284
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "road_ns",
+     "names": [
+      "WHITE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 48.932355127706906,
+      "after": 48.932355127706906
+     },
+     "rendered": {
+      "before": 40.27890218812513,
+      "after": 40.27890218812513
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "road_ns",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 52.218041485513936,
+      "after": 53.91433792993566
+     },
+     "rendered": {
+      "before": 44.06028377804926,
+      "after": 45.843245188407295
+     }
+    }
+   ],
+   "protection worsened (palette/rendered)": [
+    0,
+    0
+   ]
+  },
+  "v1": {
+   "robust": 9,
+   "model-dependent": 0,
+   "cue": 5,
+   "unresolved": 11,
+   "already clear": 79,
+   "clear worsened PALETTE": 1,
+   "clear worsened RENDERED": 0,
+   "key pairs total": 104,
+   "stable": true,
+   "retry": {
+    "retried": 0,
+    "recovered": 0
+   },
+   "rollbacks": 10,
+   "status": "iteration cap",
+   "cues": 7,
+   "rows": [
+    {
+     "a": "veh8",
+     "b": "veh2_ind",
+     "names": [
+      "GREEN",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 5.926744225783595,
+      "after": 24.674837853466162
+     },
+     "rendered": {
+      "before": 18.10359183699992,
+      "after": 27.125219468954587
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_E_amber",
+     "names": [
+      "GREEN",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 5.3888354475576055,
+      "after": 25.12713056135912
+     },
+     "rendered": {
+      "before": 19.416622819942503,
+      "after": 28.11427773538212
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh5",
+     "names": [
+      "AMBER",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 13.645663241170114,
+     "palette": {
+      "before": 6.484890404273746,
+      "after": 8.295221338881753
+     },
+     "rendered": {
+      "before": 13.52176782533904,
+      "after": 3.857900734765537
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "veh5",
+     "names": [
+      "GREEN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 6.910639466985283,
+      "after": 31.00638229059733
+     },
+     "rendered": {
+      "before": 6.061748033088737,
+      "after": 24.8007763063722
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh5",
+     "names": [
+      "AMBER",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 14.763742270610326,
+     "palette": {
+      "before": 9.307984784760595,
+      "after": 9.041466292120244
+     },
+     "rendered": {
+      "before": 12.15913290614194,
+      "after": 2.515647111394321
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh4",
+     "names": [
+      "AMBER",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 20.194917337516255,
+     "palette": {
+      "before": 18.938428481465568,
+      "after": 32.64922527545465
+     },
+     "rendered": {
+      "before": 43.22788821886721,
+      "after": 68.46474049408357
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh4",
+     "names": [
+      "AMBER",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 22.644827570611664,
+     "palette": {
+      "before": 21.830189150599022,
+      "after": 33.25653599930652
+     },
+     "rendered": {
+      "before": 44.81197160988549,
+      "after": 70.57347695885052
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh10",
+     "names": [
+      "AMBER",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 18.86873377630407,
+     "palette": {
+      "before": 13.034951059418619,
+      "after": 8.997487626449205
+     },
+     "rendered": {
+      "before": 7.52033499782175,
+      "after": 8.411916607304194
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh10",
+     "names": [
+      "AMBER",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 20.733093432265076,
+     "palette": {
+      "before": 16.221737956499542,
+      "after": 9.741964499047576
+     },
+     "rendered": {
+      "before": 9.051006898840765,
+      "after": 9.887732824587422
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_N_green",
+     "names": [
+      "BROWN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 8.340650093550469,
+      "after": 21.415483529924018
+     },
+     "rendered": {
+      "before": 18.639737190617037,
+      "after": 24.429704213153382
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_N_green",
+     "names": [
+      "ORANGE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 9.679145359356893,
+      "after": 21.075834190598776
+     },
+     "rendered": {
+      "before": 9.168477785891442,
+      "after": 18.43185408545351
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_N_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 12.630675398167062,
+     "palette": {
+      "before": 13.296558683924722,
+      "after": 12.65216196165584
+     },
+     "rendered": {
+      "before": 10.719804617632292,
+      "after": 13.06828284358574
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_E_red",
+     "names": [
+      "BROWN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 15.459035165067734,
+     "palette": {
+      "before": 4.958391089221123,
+      "after": 5.29231230177386
+     },
+     "rendered": {
+      "before": 2.5171136957058104,
+      "after": 5.852379055132468
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_E_red",
+     "names": [
+      "ORANGE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 20.74989568845242,
+     "palette": {
+      "before": 11.733411117053091,
+      "after": 5.993974783834928
+     },
+     "rendered": {
+      "before": 22.105256380400494,
+      "after": 17.085208304383013
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_E_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 18.780516569966764,
+      "after": 34.41461933176799
+     },
+     "rendered": {
+      "before": 27.58232145721959,
+      "after": 37.18726963264393
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "sig_N_red",
+     "names": [
+      "AMBER",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 6.77290080424668,
+      "after": 56.572288173882306
+     },
+     "rendered": {
+      "before": 35.24967279044994,
+      "after": 57.23161978185044
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "sig_N_red",
+     "names": [
+      "AMBER",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 9.68043552138215,
+      "after": 56.99739698367814
+     },
+     "rendered": {
+      "before": 36.629286487157,
+      "after": 58.18608627370682
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "sig_N_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 11.376143382300091,
+      "after": 24.25751612855972
+     },
+     "rendered": {
+      "before": 15.867667408167033,
+      "after": 21.430323157697305
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_N_red",
+     "names": [
+      "YELLOW",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 12.740310142606951,
+      "after": 19.131869219842603
+     },
+     "rendered": {
+      "before": 5.691467089634814,
+      "after": 14.424450108559597
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_N_red",
+     "names": [
+      "ORANGE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 23.300632495033245,
+     "palette": {
+      "before": 16.04167302349239,
+      "after": 61.92071576445941
+     },
+     "rendered": {
+      "before": 21.89031580080568,
+      "after": 54.71018292140266
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_N_red",
+     "names": [
+      "BROWN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 23.550045448765736,
+      "after": 62.31110453856163
+     },
+     "rendered": {
+      "before": 42.51840578679848,
+      "after": 63.111100977764394
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "sig_N_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.05448615313534,
+      "after": 37.71386693251907
+     },
+     "rendered": {
+      "before": 26.240224561896905,
+      "after": 33.79822837166573
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sig_N_red",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.679594339903367,
+      "after": 64.54239452662762
+     },
+     "rendered": {
+      "before": 44.70127619008019,
+      "after": 65.5329001935728
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_E_green",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 18.27381862253663,
+      "after": 32.121443132011734
+     },
+     "rendered": {
+      "before": 18.979550851430872,
+      "after": 22.404500968358263
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "sig_E_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "cue",
+     "target": 25,
+     "palette": {
+      "before": 22.719781220752385,
+      "after": 14.774173087301447
+     },
+     "rendered": {
+      "before": 20.244728068273762,
+      "after": 13.71037334711867
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "sig_E_green",
+     "names": [
+      "AMBER",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.809521424051578,
+      "after": 71.00067955360753
+     },
+     "rendered": {
+      "before": 52.48111693062487,
+      "after": 69.051216940366
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "sig_E_green",
+     "names": [
+      "AMBER",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.6674936586794,
+      "after": 71.95360777130347
+     },
+     "rendered": {
+      "before": 54.781248917717015,
+      "after": 71.1927448295181
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "sig_E_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.05727133434381,
+      "after": 43.72765894021082
+     },
+     "rendered": {
+      "before": 34.653282028229306,
+      "after": 39.18870664314879
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sig_E_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": true,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.74344727368804,
+      "after": 82.52772375946337
+     },
+     "rendered": {
+      "before": 68.15848031121732,
+      "after": 82.33690001716225
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "veh4",
+     "names": [
+      "ORANGE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.604302554274863,
+      "after": 40.1132541547997
+     },
+     "rendered": {
+      "before": 27.35105786372543,
+      "after": 63.585865463489675
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_N_green",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.24771288091108,
+      "after": 24.619547124757233
+     },
+     "rendered": {
+      "before": 31.492775626778567,
+      "after": 43.861504437062315
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sig_E_red",
+     "names": [
+      "YELLOW",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.84308289475193,
+      "after": 43.88357104890057
+     },
+     "rendered": {
+      "before": 52.72741289896917,
+      "after": 80.55208087449866
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "sig_E_green",
+     "names": [
+      "ORANGE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.22641427746078,
+      "after": 80.72858282690213
+     },
+     "rendered": {
+      "before": 35.11474860264672,
+      "after": 63.997897028780145
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sig_E_green",
+     "names": [
+      "BROWN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.105744645801934,
+      "after": 81.08644841006654
+     },
+     "rendered": {
+      "before": 64.32428564159274,
+      "after": 80.56260137621638
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "cw_s",
+     "names": [
+      "YELLOW",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.63231186354524,
+      "after": 35.3496174107263
+     },
+     "rendered": {
+      "before": 28.209498532462813,
+      "after": 39.5261471282233
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "veh2",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.37804768290672,
+      "after": 25.629630985970106
+     },
+     "rendered": {
+      "before": 28.868114124260934,
+      "after": 32.70024420018936
+     }
+    },
+    {
+     "a": "veh8",
+     "b": "cw_s",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.31228109357901,
+      "after": 25.038069264612435
+     },
+     "rendered": {
+      "before": 35.802153728011184,
+      "after": 39.31255225228812
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "cw_s",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.772748513475886,
+      "after": 38.181309189865644
+     },
+     "rendered": {
+      "before": 29.433814999439775,
+      "after": 30.952883106594097
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "veh2",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.888364810702804,
+      "after": 33.587514313356046
+     },
+     "rendered": {
+      "before": 51.351954532910526,
+      "after": 63.60005587192658
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "cw_s",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.701005424163505,
+      "after": 34.87110689403939
+     },
+     "rendered": {
+      "before": 57.73605000258835,
+      "after": 73.65928658248289
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "veh2",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.43136924847882,
+      "after": 33.46119697592592
+     },
+     "rendered": {
+      "before": 53.355052558049444,
+      "after": 64.082639351925
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "cw_s",
+     "names": [
+      "AMBER",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.31136068698823,
+      "after": 34.78553732135437
+     },
+     "rendered": {
+      "before": 59.7856122730264,
+      "after": 75.42717495463106
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "veh2",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.654087739061985,
+      "after": 18.302897258373275
+     },
+     "rendered": {
+      "before": 31.975181907698765,
+      "after": 35.496227734728066
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "veh2",
+     "names": [
+      "ORANGE",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.11163556420852,
+      "after": 33.229984109504386
+     },
+     "rendered": {
+      "before": 34.7880927822586,
+      "after": 61.295446711803585
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "cw_s",
+     "names": [
+      "GREEN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.86851932582371,
+      "after": 18.98662034479044
+     },
+     "rendered": {
+      "before": 39.20099062227879,
+      "after": 42.72318801630556
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "cw_s",
+     "names": [
+      "ORANGE",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.12499750063212,
+      "after": 34.96513855076953
+     },
+     "rendered": {
+      "before": 41.70482187639204,
+      "after": 69.07968678544214
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "veh2",
+     "names": [
+      "BROWN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.03943684907254,
+      "after": 33.17376580082713
+     },
+     "rendered": {
+      "before": 59.56626333229893,
+      "after": 66.08051970824883
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "cw_s",
+     "names": [
+      "BROWN",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 43.1176946418501,
+      "after": 34.942418686023814
+     },
+     "rendered": {
+      "before": 68.76198559531552,
+      "after": 83.0284651001068
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "veh2",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 48.159095643445504,
+      "after": 32.02736511008807
+     },
+     "rendered": {
+      "before": 61.750324333623446,
+      "after": 66.1424965329656
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "cw_s",
+     "names": [
+      "RED",
+      "WHITE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.227934492959015,
+      "after": 34.02645236060296
+     },
+     "rendered": {
+      "before": 74.10929239885886,
+      "after": 83.4523529007595
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "bystander1",
+     "names": [
+      "YELLOW",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.37001058899728,
+      "after": 23.177009437816455
+     },
+     "rendered": {
+      "before": 33.36807602394339,
+      "after": 46.94297275918398
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "bystander1",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.61901461447223,
+      "after": 45.573141775588134
+     },
+     "rendered": {
+      "before": 39.520415085130566,
+      "after": 44.14848221198215
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "bystander1",
+     "names": [
+      "WHITE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 39.60515224228424,
+      "after": 22.52716485106165
+     },
+     "rendered": {
+      "before": 38.20928108244249,
+      "after": 41.81428568854886
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "bystander1",
+     "names": [
+      "WHITE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.69335150816856,
+      "after": 23.14253959142631
+     },
+     "rendered": {
+      "before": 45.13982595669618,
+      "after": 48.81186105611149
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped1",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.08911240511887,
+      "after": 33.34407538162804
+     },
+     "rendered": {
+      "before": 45.37212285458081,
+      "after": 52.43279550527514
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped1",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.644932842219347,
+      "after": 33.64774095423932
+     },
+     "rendered": {
+      "before": 51.932718532744126,
+      "after": 58.9849246876971
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "cone_0",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.256396825887023,
+      "after": 33.40150479216072
+     },
+     "rendered": {
+      "before": 40.13842857091418,
+      "after": 51.43123364717069
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "cone_0",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.85496514717181,
+      "after": 33.91919440833238
+     },
+     "rendered": {
+      "before": 46.764668091875926,
+      "after": 58.0089989590752
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bystander4",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 14.971501565177265,
+     "palette": {
+      "before": 16.474841658961406,
+      "after": 32.85716567238526
+     },
+     "rendered": {
+      "before": 20.427899538047377,
+      "after": 28.53903498129664
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "bystander4",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.68327738954623,
+      "after": 42.5680051660412
+     },
+     "rendered": {
+      "before": 37.05290828587299,
+      "after": 45.80818844965057
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "bystander4",
+     "names": [
+      "WHITE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.24058714015055,
+      "after": 33.39487532150697
+     },
+     "rendered": {
+      "before": 36.51732169690414,
+      "after": 47.469054804360596
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "bystander4",
+     "names": [
+      "WHITE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.17122112260581,
+      "after": 33.31375064594558
+     },
+     "rendered": {
+      "before": 43.41856338690518,
+      "after": 54.12826323337125
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "ped3",
+     "names": [
+      "BROWN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 24.329641548227126,
+     "palette": {
+      "before": 25.02246407447096,
+      "after": 29.340493613221685
+     },
+     "rendered": {
+      "before": 24.65291040998468,
+      "after": 28.975664029467204
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped3",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.08911240511887,
+      "after": 33.66212923675178
+     },
+     "rendered": {
+      "before": 33.263702939097044,
+      "after": 44.4587572676618
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped3",
+     "names": [
+      "WHITE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.644932842219347,
+      "after": 33.57476633322342
+     },
+     "rendered": {
+      "before": 39.89032448791081,
+      "after": 51.0112535051511
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "ped3",
+     "names": [
+      "RED",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.843140462423218,
+      "after": 33.06020965236365
+     },
+     "rendered": {
+      "before": 26.96680682750512,
+      "after": 33.110052888638876
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "mark_s",
+     "names": [
+      "ORANGE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.604302554274863,
+      "after": 38.62226076013866
+     },
+     "rendered": {
+      "before": 33.21066249383035,
+      "after": 67.39102926210779
+     }
+    },
+    {
+     "a": "bystander1",
+     "b": "mark_s",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.37001058899728,
+      "after": 21.7808827136517
+     },
+     "rendered": {
+      "before": 39.04602116040239,
+      "after": 51.233933818606864
+     }
+    },
+    {
+     "a": "sig_N_green",
+     "b": "mark_s",
+     "names": [
+      "GREEN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.24771288091108,
+      "after": 23.37276377155382
+     },
+     "rendered": {
+      "before": 36.87842699676724,
+      "after": 48.09991497728502
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "mark_s",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.32074293026798,
+      "after": 39.17242583262671
+     },
+     "rendered": {
+      "before": 61.71550040515414,
+      "after": 88.24933280400275
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "mark_s",
+     "names": [
+      "RED",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.84308289475193,
+      "after": 42.455060443425324
+     },
+     "rendered": {
+      "before": 64.04042145931878,
+      "after": 92.16816153466672
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bystander5",
+     "names": [
+      "RED",
+      "AMBER"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.427184040218467,
+      "after": 36.24716626955758
+     },
+     "rendered": {
+      "before": 25.09597773269391,
+      "after": 37.14901914017897
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "ped0",
+     "names": [
+      "BROWN",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.36168152930263,
+      "after": 44.63115722436072
+     },
+     "rendered": {
+      "before": 27.28764728807635,
+      "after": 44.23937184735564
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ped0",
+     "names": [
+      "WHITE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.92842420981944,
+      "after": 38.087484542282496
+     },
+     "rendered": {
+      "before": 29.905530010641716,
+      "after": 37.266031620195754
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "ped0",
+     "names": [
+      "WHITE",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.42646742202547,
+      "after": 36.8245875938416
+     },
+     "rendered": {
+      "before": 36.51495816307917,
+      "after": 42.61950991079516
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "ped0",
+     "names": [
+      "RED",
+      "YELLOW"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.763093582179984,
+      "after": 47.71547638962344
+     },
+     "rendered": {
+      "before": 29.631818202601668,
+      "after": 47.70768324803226
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "ground",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.44845376266395,
+      "after": 40.82586959929526
+     },
+     "rendered": {
+      "before": 28.902966564323755,
+      "after": 32.80321906797217
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "ground",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 35.751610008922526,
+      "after": 25.898787761151073
+     },
+     "rendered": {
+      "before": 28.466418744310655,
+      "after": 34.700305256228866
+     }
+    },
+    {
+     "a": "mark_s",
+     "b": "hedge_se_s",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.08763848723475,
+      "after": 30.586040607086158
+     },
+     "rendered": {
+      "before": 59.90340236763288,
+      "after": 69.43274272861477
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "hedge_se_s",
+     "names": [
+      "YELLOW",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.08763848723475,
+      "after": 32.12181131720962
+     },
+     "rendered": {
+      "before": 49.37133311013963,
+      "after": 65.67708698385732
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "hedge_se_s",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.97974202137983,
+      "after": 66.16577336599222
+     },
+     "rendered": {
+      "before": 61.653881665682235,
+      "after": 64.69020660185127
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "hedge_se_s",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 39.25173710606016,
+      "after": 29.63440912990872
+     },
+     "rendered": {
+      "before": 58.00870726075048,
+      "after": 60.280172274528894
+     }
+    },
+    {
+     "a": "cw_s",
+     "b": "hedge_se_s",
+     "names": [
+      "WHITE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.316078716596756,
+      "after": 30.986193791203817
+     },
+     "rendered": {
+      "before": 65.86314740057458,
+      "after": 68.52356890688148
+     }
+    },
+    {
+     "a": "bystander5",
+     "b": "sidewalk_2",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 13.525196837581984,
+     "palette": {
+      "before": 13.608125111798431,
+      "after": 10.4178441550577
+     },
+     "rendered": {
+      "before": 19.070129192308382,
+      "after": 13.094370504277432
+     }
+    },
+    {
+     "a": "cone_0",
+     "b": "sidewalk_2",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.14344241910448,
+      "after": 23.64983565811475
+     },
+     "rendered": {
+      "before": 32.06658844362665,
+      "after": 36.3572332109659
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "sidewalk_2",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.235224346492714,
+      "after": 29.5760338589644
+     },
+     "rendered": {
+      "before": 41.53623569859602,
+      "after": 46.97629494654211
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "sidewalk_2",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.29084779987239,
+      "after": 25.333153747568872
+     },
+     "rendered": {
+      "before": 25.374010274615422,
+      "after": 32.07050594576073
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "sidewalk_2",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.094878976719514,
+      "after": 30.305825913021344
+     },
+     "rendered": {
+      "before": 43.58104162114675,
+      "after": 47.99602590388488
+     }
+    },
+    {
+     "a": "cone_0",
+     "b": "bld_ne",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.718998911485695,
+      "after": 38.40350149957998
+     },
+     "rendered": {
+      "before": 33.48034519822852,
+      "after": 39.150052841669165
+     }
+    },
+    {
+     "a": "bystander4",
+     "b": "bld_ne",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.790058175602272,
+      "after": 31.07893270617804
+     },
+     "rendered": {
+      "before": 29.58712705747892,
+      "after": 35.10526592023933
+     }
+    },
+    {
+     "a": "veh2_ind",
+     "b": "bld_ne",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.059978667176402,
+      "after": 45.307110964590095
+     },
+     "rendered": {
+      "before": 42.17971370339208,
+      "after": 47.721333766455565
+     }
+    },
+    {
+     "a": "sig_E_amber",
+     "b": "bld_ne",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.275925313910943,
+      "after": 45.55863162331187
+     },
+     "rendered": {
+      "before": 43.18254642690292,
+      "after": 48.32969834169567
+     }
+    },
+    {
+     "a": "veh5",
+     "b": "bld_ne",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.39057703510346,
+      "after": 49.065275419109746
+     },
+     "rendered": {
+      "before": 27.870802667780136,
+      "after": 45.841509264130075
+     }
+    },
+    {
+     "a": "bystander1",
+     "b": "bld_ne",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 31.780132819240073,
+      "after": 30.88821207864686
+     },
+     "rendered": {
+      "before": 31.192959812125824,
+      "after": 31.472584040420458
+     }
+    },
+    {
+     "a": "veh10",
+     "b": "bld_ne",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.31048840875189,
+      "after": 49.33208660847342
+     },
+     "rendered": {
+      "before": 46.4160106688059,
+      "after": 51.908548947711246
+     }
+    },
+    {
+     "a": "sig_E_red",
+     "b": "bld_ne",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.68698102732955,
+      "after": 50.563466699648075
+     },
+     "rendered": {
+      "before": 48.43740080630164,
+      "after": 53.276226552948195
+     }
+    },
+    {
+     "a": "sig_N_amber",
+     "b": "road_ns",
+     "names": [
+      "AMBER",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.70073492415566,
+      "after": 35.81547082427633
+     },
+     "rendered": {
+      "before": 25.18255271452304,
+      "after": 33.137324919910704
+     }
+    },
+    {
+     "a": "sig_N_red",
+     "b": "road_ns",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.01013020081255,
+      "after": 53.75176254417695
+     },
+     "rendered": {
+      "before": 38.49018940237068,
+      "after": 44.23500821159944
+     }
+    },
+    {
+     "a": "ped3",
+     "b": "road_ns",
+     "names": [
+      "ORANGE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.60514621780687,
+      "after": 27.067860944577312
+     },
+     "rendered": {
+      "before": 25.414627527501086,
+      "after": 25.040959191500523
+     }
+    },
+    {
+     "a": "bld_ne",
+     "b": "road_ns",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.186892021057524,
+      "after": 38.6309704296623
+     },
+     "rendered": {
+      "before": 33.72115837841966,
+      "after": 33.72115837841966
+     }
+    },
+    {
+     "a": "ped0",
+     "b": "road_ns",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 43.0786015500991,
+      "after": 39.14722843715805
+     },
+     "rendered": {
+      "before": 26.274387464709804,
+      "after": 35.104962790450486
+     }
+    },
+    {
+     "a": "sig_E_green",
+     "b": "road_ns",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.739318685941306,
+      "after": 58.76435097447896
+     },
+     "rendered": {
+      "before": 45.29590147228334,
+      "after": 47.70932655954144
+     }
+    },
+    {
+     "a": "veh2",
+     "b": "road_ns",
+     "names": [
+      "WHITE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 48.932355127706906,
+      "after": 17.498111227748254
+     },
+     "rendered": {
+      "before": 40.27890218812513,
+      "after": 40.2156280689143
+     }
+    },
+    {
+     "a": "veh4",
+     "b": "road_ns",
+     "names": [
+      "YELLOW",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 52.218041485513936,
+      "after": 35.6526566817904
+     },
+     "rendered": {
+      "before": 44.06028377804926,
+      "after": 53.61920188163057
+     }
+    }
+   ],
+   "protection worsened (palette/rendered)": [
+    54,
+    15
+   ]
+  }
+ },
+ "industrial": {
+  "v2": {
+   "robust": 6,
+   "model-dependent": 0,
+   "cue": 4,
+   "unresolved": 10,
+   "already clear": 62,
+   "clear worsened PALETTE": 0,
+   "clear worsened RENDERED": 0,
+   "key pairs total": 82,
+   "stable": true,
+   "retry": {
+    "retried": 3,
+    "recovered": 2
+   },
+   "rollbacks": 3,
+   "status": "converged",
+   "cues": 7,
+   "rows": [
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "valve_22_handle_green",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 27.94654857425648,
+      "after": 27.94654857425648
+     },
+     "rendered": {
+      "before": 24.914690337152965,
+      "after": 24.914690337152965
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 20.72702793079499,
+     "palette": {
+      "before": 12.997303058147363,
+      "after": 23.078604317102783
+     },
+     "rendered": {
+      "before": 8.87241150485297,
+      "after": 14.427311197644022
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 24.80383424222916,
+     "palette": {
+      "before": 16.788008407402046,
+      "after": 25.803955901268168
+     },
+     "rendered": {
+      "before": 10.862809042652753,
+      "after": 15.237364227821269
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 18.782884690552507,
+     "palette": {
+      "before": 17.96328235275452,
+      "after": 21.2748629176314
+     },
+     "rendered": {
+      "before": 14.940228057017011,
+      "after": 15.79545564297831
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 38.271213308248534
+     },
+     "rendered": {
+      "before": 22.47944313046176,
+      "after": 26.977252052540315
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "control_station_3_console",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 20.72702793079499,
+     "palette": {
+      "before": 12.997303058147363,
+      "after": 23.078604317102783
+     },
+     "rendered": {
+      "before": 9.152378202369638,
+      "after": 15.21647787273763
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "control_station_3_console",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 24.80383424222916,
+     "palette": {
+      "before": 16.788008407402046,
+      "after": 25.803955901268168
+     },
+     "rendered": {
+      "before": 11.000207852723479,
+      "after": 15.913996858796079
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "control_station_3_console",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 18.782884690552507,
+     "palette": {
+      "before": 17.96328235275452,
+      "after": 21.2748629176314
+     },
+     "rendered": {
+      "before": 15.038115975496304,
+      "after": 16.11879936502569
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "control_station_3_console",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 38.271213308248534
+     },
+     "rendered": {
+      "before": 22.867217523700045,
+      "after": 27.654196879601873
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "valve_12_body_green",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 20.52959263272768,
+     "palette": {
+      "before": 21.316892550775954,
+      "after": 25.218109215413346
+     },
+     "rendered": {
+      "before": 16.841157055382922,
+      "after": 19.487273269507885
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "valve_12_body_green",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 42.34159369015312
+     },
+     "rendered": {
+      "before": 22.544753295334083,
+      "after": 30.104734904769707
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_12_body_green",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 31.444211896857222,
+      "after": 35.38091407240892
+     },
+     "rendered": {
+      "before": 24.425078001524565,
+      "after": 27.273401606021054
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 18.52002624818465,
+      "after": 19.281746377965522
+     },
+     "rendered": {
+      "before": 17.34730081902572,
+      "after": 18.284792919008634
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "RED",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 19.154482795218648,
+      "after": 19.95558686000958
+     },
+     "rendered": {
+      "before": 14.083359602049333,
+      "after": 13.80439106461784
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "RED",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 24.57341866438186,
+     "palette": {
+      "before": 20.795986295835498,
+      "after": 19.979761808921207
+     },
+     "rendered": {
+      "before": 19.94406621348801,
+      "after": 20.058091887778623
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 24.14157789888547,
+      "after": 30.0804626215716
+     },
+     "rendered": {
+      "before": 19.532960463450845,
+      "after": 24.57568681178749
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.14157789888547,
+      "after": 32.359812933330474
+     },
+     "rendered": {
+      "before": 19.54190658803573,
+      "after": 25.939076143258337
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 26.24979423192057,
+      "after": 29.88051394977814
+     },
+     "rendered": {
+      "before": 21.617547162069666,
+      "after": 24.051815077682786
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 27.93186381257305,
+      "after": 41.40110002320587
+     },
+     "rendered": {
+      "before": 23.404848721363866,
+      "after": 32.68897965677185
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_olive_5",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 8.868305915892432,
+      "after": 8.868305915892432
+     },
+     "rendered": {
+      "before": 11.902302054029652,
+      "after": 11.902302054029652
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_22_handle_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.52768093503094,
+      "after": 49.52768093503094
+     },
+     "rendered": {
+      "before": 37.674493666142645,
+      "after": 37.674493666142645
+     }
+    },
+    {
+     "a": "control_station_4_screen",
+     "b": "valve_22_handle_green",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 50.752107648821806,
+      "after": 50.752107648821806
+     },
+     "rendered": {
+      "before": 42.413598061446294,
+      "after": 42.413598061446294
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_22_handle_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.872885889515,
+      "after": 51.872885889515
+     },
+     "rendered": {
+      "before": 40.39958985559058,
+      "after": 40.39958985559058
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "valve_21_handle_red",
+     "names": [
+      "GREY",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.98877823312288,
+      "after": 29.98877823312288
+     },
+     "rendered": {
+      "before": 26.317683812851577,
+      "after": 26.317683812851577
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_21_handle_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.39692098734106,
+      "after": 37.39692098734106
+     },
+     "rendered": {
+      "before": 30.687487391076527,
+      "after": 30.687487391076527
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_21_handle_red",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.99677635670349,
+      "after": 38.99677635670349
+     },
+     "rendered": {
+      "before": 32.93046503857271,
+      "after": 32.93046503857271
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "valve_21_handle_red",
+     "names": [
+      "BLUE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.033805095844336,
+      "after": 49.033805095844336
+     },
+     "rendered": {
+      "before": 41.892337809260255,
+      "after": 41.892337809260255
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 45.603755840155074,
+      "after": 56.50606721921655
+     },
+     "rendered": {
+      "before": 35.76662860974259,
+      "after": 42.536564576288
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 55.51437613422107,
+      "after": 64.78387290705825
+     },
+     "rendered": {
+      "before": 41.180725976822416,
+      "after": 47.276975524236406
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_12_body_green",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.372598021157906,
+      "after": 40.127764127314066
+     },
+     "rendered": {
+      "before": 28.18588192104497,
+      "after": 30.998715700549127
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "BLUE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.498147154637806,
+      "after": 39.56576759787076
+     },
+     "rendered": {
+      "before": 30.712267230104473,
+      "after": 34.975466297256595
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_olive_5",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.02876568809907,
+      "after": 48.0137330868697
+     },
+     "rendered": {
+      "before": 25.60894920058209,
+      "after": 32.836620932763694
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_olive_5",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.02862094197607,
+      "after": 41.02862094197607
+     },
+     "rendered": {
+      "before": 33.06473610450309,
+      "after": 33.06473610450309
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_red_7",
+     "names": [
+      "GREY",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.6305669688014,
+      "after": 47.833501965318646
+     },
+     "rendered": {
+      "before": 25.432777392940256,
+      "after": 32.70958884952836
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_red_7",
+     "names": [
+      "BLUE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.355409510158424,
+      "after": 42.355409510158424
+     },
+     "rendered": {
+      "before": 34.44682787451387,
+      "after": 34.44682787451387
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_elbow_green_2",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.21182268651271,
+      "after": 39.18533807967725
+     },
+     "rendered": {
+      "before": 25.370486111653452,
+      "after": 32.3444443952079
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_elbow_green_2",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.95480449575322,
+      "after": 32.95480449575322
+     },
+     "rendered": {
+      "before": 30.375497983378285,
+      "after": 30.375497983378285
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.66900260294828,
+      "after": 33.66900260294828
+     },
+     "rendered": {
+      "before": 27.060775627797554,
+      "after": 27.060775627797554
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.66900260294828,
+      "after": 32.60545732327182
+     },
+     "rendered": {
+      "before": 27.036371999461696,
+      "after": 26.830355045995574
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_orange_7",
+     "names": [
+      "GREEN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.62647231330556,
+      "after": 47.62647231330556
+     },
+     "rendered": {
+      "before": 30.451074710574467,
+      "after": 30.451074710574467
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_orange_7",
+     "names": [
+      "RED",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.242351120601256,
+      "after": 49.242351120601256
+     },
+     "rendered": {
+      "before": 32.59055816241598,
+      "after": 32.59055816241598
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.88390232328909,
+      "after": 65.23454512658186
+     },
+     "rendered": {
+      "before": 36.16288651820054,
+      "after": 43.39243536257889
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_orange_7",
+     "names": [
+      "BLUE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 55.48300717395984,
+      "after": 55.48300717395984
+     },
+     "rendered": {
+      "before": 42.380486020145,
+      "after": 42.380486020145
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_forest_6",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.602754517283728,
+      "after": 30.602754517283728
+     },
+     "rendered": {
+      "before": 26.34034849341605,
+      "after": 26.34034849341605
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_forest_6",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.601946243249536,
+      "after": 38.601946243249536
+     },
+     "rendered": {
+      "before": 32.52110367303852,
+      "after": 32.52110367303852
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_purple_5",
+     "names": [
+      "GREEN",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.702201832444615,
+      "after": 34.702201832444615
+     },
+     "rendered": {
+      "before": 29.032737331594323,
+      "after": 29.032737331594323
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_purple_5",
+     "names": [
+      "RED",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.28928617226341,
+      "after": 40.28928617226341
+     },
+     "rendered": {
+      "before": 32.09328121454618,
+      "after": 32.09328121454618
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_purple_5",
+     "names": [
+      "GREEN",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.96269495897748,
+      "after": 51.96269495897748
+     },
+     "rendered": {
+      "before": 46.26955832981141,
+      "after": 46.26955832981141
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_purple_5",
+     "names": [
+      "RED",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 53.18351842411965,
+      "after": 53.18351842411965
+     },
+     "rendered": {
+      "before": 46.86331691724502,
+      "after": 46.86331691724502
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREY",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.996881957267046,
+     "palette": {
+      "before": 23.048707123566896,
+      "after": 23.048707123566896
+     },
+     "rendered": {
+      "before": 27.795112141981672,
+      "after": 27.795112141981672
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREY",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.996881957267046,
+     "palette": {
+      "before": 23.048707123566896,
+      "after": 25.13445619381823
+     },
+     "rendered": {
+      "before": 27.858629214187875,
+      "after": 30.604962242595114
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREEN",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.09768538906428,
+      "after": 40.09768538906428
+     },
+     "rendered": {
+      "before": 25.438709329163245,
+      "after": 25.438709329163245
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "manifold_blue_long",
+     "names": [
+      "RED",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 45.939684376396556,
+      "after": 45.939684376396556
+     },
+     "rendered": {
+      "before": 27.148179847413576,
+      "after": 27.148179847413576
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREEN",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.263107778936785,
+      "after": 54.263107778936785
+     },
+     "rendered": {
+      "before": 52.82120197415963,
+      "after": 52.82120197415963
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "manifold_blue_long",
+     "names": [
+      "RED",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 57.28255269184601,
+      "after": 57.28255269184601
+     },
+     "rendered": {
+      "before": 50.860780569170075,
+      "after": 50.860780569170075
+     }
+    },
+    {
+     "a": "branch_elbow_green_2",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.08953400424336,
+      "after": 30.08953400424336
+     },
+     "rendered": {
+      "before": 25.721929405292986,
+      "after": 25.721929405292986
+     }
+    },
+    {
+     "a": "branch_red_7",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "RED",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.09581283727069,
+      "after": 38.09581283727069
+     },
+     "rendered": {
+      "before": 25.002702978949362,
+      "after": 25.002702978949362
+     }
+    },
+    {
+     "a": "branch_olive_5",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.752738730756576,
+      "after": 38.752738730756576
+     },
+     "rendered": {
+      "before": 25.49444237101181,
+      "after": 25.49444237101181
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "RED",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.2614731150992,
+      "after": 47.2614731150992
+     },
+     "rendered": {
+      "before": 36.25384278559595,
+      "after": 36.25384278559595
+     }
+    },
+    {
+     "a": "branch_orange_7",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "ORANGE",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 56.577401565283715,
+      "after": 56.577401565283715
+     },
+     "rendered": {
+      "before": 36.0752815923267,
+      "after": 36.0752815923267
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 57.53430163631316,
+      "after": 57.53430163631316
+     },
+     "rendered": {
+      "before": 42.236221961629745,
+      "after": 42.236221961629745
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.173903724926298,
+     "palette": {
+      "before": 18.738182801620137,
+      "after": 18.738182801620137
+     },
+     "rendered": {
+      "before": 24.77504067290423,
+      "after": 24.77504067290423
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.173903724926298,
+     "palette": {
+      "before": 18.738182801620137,
+      "after": 15.772956092922984
+     },
+     "rendered": {
+      "before": 24.696456328938865,
+      "after": 21.355073677532275
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "plant_floor",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 20.407300785096268,
+     "palette": {
+      "before": 21.400031765654926,
+      "after": 21.400031765654926
+     },
+     "rendered": {
+      "before": 21.847758039809754,
+      "after": 21.847758039809754
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "plant_floor",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.741665626946904,
+      "after": 25.741665626946904
+     },
+     "rendered": {
+      "before": 27.74353470636992,
+      "after": 27.74353470636992
+     }
+    },
+    {
+     "a": "manifold_blue_long",
+     "b": "plant_floor",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.08996287797756,
+      "after": 26.08996287797756
+     },
+     "rendered": {
+      "before": 32.786449760587615,
+      "after": 32.786449760587615
+     }
+    },
+    {
+     "a": "branch_elbow_green_2",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.46086332763207,
+      "after": 26.46086332763207
+     },
+     "rendered": {
+      "before": 28.76812883771924,
+      "after": 28.76812883771924
+     }
+    },
+    {
+     "a": "branch_red_7",
+     "b": "operator_walkway",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.63843227321966,
+      "after": 26.63843227321966
+     },
+     "rendered": {
+      "before": 37.45094552523433,
+      "after": 37.45094552523433
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "plant_floor",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.142665101424893,
+      "after": 35.85226665005715
+     },
+     "rendered": {
+      "before": 27.009698983583096,
+      "after": 31.738597544914896
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "plant_floor",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.142665101424893,
+      "after": 35.85226665005715
+     },
+     "rendered": {
+      "before": 27.413494265584287,
+      "after": 32.429362627051354
+     }
+    },
+    {
+     "a": "branch_elbow_brown_4",
+     "b": "operator_walkway",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.646178367127636,
+      "after": 35.241232017404165
+     },
+     "rendered": {
+      "before": 34.131617217293815,
+      "after": 38.98110862917279
+     }
+    },
+    {
+     "a": "chemical_conveyor_belt",
+     "b": "plant_floor",
+     "names": [
+      "BLACK",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.27993418311235,
+      "after": 30.27993418311235
+     },
+     "rendered": {
+      "before": 29.03412028833264,
+      "after": 29.03412028833264
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "plant_floor",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.390772824562266,
+      "after": 30.390772824562266
+     },
+     "rendered": {
+      "before": 31.404586503192533,
+      "after": 31.404586503192533
+     }
+    },
+    {
+     "a": "branch_forest_6",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.30472081193674,
+      "after": 38.30472081193674
+     },
+     "rendered": {
+      "before": 45.515221566022056,
+      "after": 45.515221566022056
+     }
+    },
+    {
+     "a": "branch_purple_5",
+     "b": "operator_walkway",
+     "names": [
+      "PURPLE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.014739290627816,
+      "after": 41.014739290627816
+     },
+     "rendered": {
+      "before": 45.4280325798861,
+      "after": 45.4280325798861
+     }
+    },
+    {
+     "a": "manifold_blue_long",
+     "b": "operator_walkway",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.15674204769207,
+      "after": 41.15674204769207
+     },
+     "rendered": {
+      "before": 56.98559055631421,
+      "after": 56.98559055631421
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "operator_walkway",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.37149292129096,
+      "after": 42.37149292129096
+     },
+     "rendered": {
+      "before": 45.60524367783262,
+      "after": 45.60524367783262
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.23523760244491,
+      "after": 51.23523760244491
+     },
+     "rendered": {
+      "before": 51.26821239222477,
+      "after": 51.26821239222477
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.144460484114454,
+      "after": 61.644485190177775
+     },
+     "rendered": {
+      "before": 51.782623754381994,
+      "after": 56.01841878956569
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.144460484114454,
+      "after": 61.644485190177775
+     },
+     "rendered": {
+      "before": 52.14157728576631,
+      "after": 56.62404869523432
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "operator_walkway",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.77522198342426,
+      "after": 54.77522198342426
+     },
+     "rendered": {
+      "before": 54.2241986751463,
+      "after": 54.2241986751463
+     }
+    },
+    {
+     "a": "chemical_conveyor_belt",
+     "b": "operator_walkway",
+     "names": [
+      "BLACK",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 56.68246571610643,
+      "after": 56.68246571610643
+     },
+     "rendered": {
+      "before": 53.37774661684982,
+      "after": 53.37774661684982
+     }
+    }
+   ],
+   "protection worsened (palette/rendered)": [
+    0,
+    0
+   ]
+  },
+  "v1": {
+   "robust": 6,
+   "model-dependent": 0,
+   "cue": 4,
+   "unresolved": 10,
+   "already clear": 62,
+   "clear worsened PALETTE": 0,
+   "clear worsened RENDERED": 0,
+   "key pairs total": 82,
+   "stable": true,
+   "retry": {
+    "retried": 0,
+    "recovered": 0
+   },
+   "rollbacks": 3,
+   "status": "iteration cap",
+   "cues": 7,
+   "rows": [
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "valve_22_handle_green",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 27.94654857425648,
+      "after": 24.94577941045329
+     },
+     "rendered": {
+      "before": 24.914690337152965,
+      "after": 30.824429440432755
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 20.72702793079499,
+     "palette": {
+      "before": 12.997303058147363,
+      "after": 11.46359462140403
+     },
+     "rendered": {
+      "before": 8.87241150485297,
+      "after": 8.87241150485297
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 24.80383424222916,
+     "palette": {
+      "before": 16.788008407402046,
+      "after": 12.065789170858567
+     },
+     "rendered": {
+      "before": 10.862809042652753,
+      "after": 11.13468497739667
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 18.782884690552507,
+     "palette": {
+      "before": 17.96328235275452,
+      "after": 16.141261842157032
+     },
+     "rendered": {
+      "before": 14.940228057017011,
+      "after": 14.940228057017011
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 29.49527806421959
+     },
+     "rendered": {
+      "before": 22.47944313046176,
+      "after": 27.496358370780094
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "control_station_3_console",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 20.72702793079499,
+     "palette": {
+      "before": 12.997303058147363,
+      "after": 11.007077725359226
+     },
+     "rendered": {
+      "before": 9.152378202369638,
+      "after": 9.152378202369638
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "control_station_3_console",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 24.80383424222916,
+     "palette": {
+      "before": 16.788008407402046,
+      "after": 12.775885902917132
+     },
+     "rendered": {
+      "before": 11.000207852723479,
+      "after": 11.235850287153188
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "control_station_3_console",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 18.782884690552507,
+     "palette": {
+      "before": 17.96328235275452,
+      "after": 14.252095178833144
+     },
+     "rendered": {
+      "before": 15.038115975496304,
+      "after": 15.038115975496304
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "control_station_3_console",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 26.78717470307543
+     },
+     "rendered": {
+      "before": 22.867217523700045,
+      "after": 27.8226765237958
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "valve_12_body_green",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "cue",
+     "target": 20.52959263272768,
+     "palette": {
+      "before": 21.316892550775954,
+      "after": 17.317236980118842
+     },
+     "rendered": {
+      "before": 16.841157055382922,
+      "after": 18.16983608058584
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "valve_12_body_green",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 30.69473944619172,
+      "after": 28.795599239701726
+     },
+     "rendered": {
+      "before": 22.544753295334083,
+      "after": 27.598655172499008
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_12_body_green",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 31.444211896857222,
+      "after": 31.309592727283803
+     },
+     "rendered": {
+      "before": 24.425078001524565,
+      "after": 31.090080420665295
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 18.52002624818465,
+      "after": 17.31531592111365
+     },
+     "rendered": {
+      "before": 17.34730081902572,
+      "after": 17.34730081902572
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "RED",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 19.154482795218648,
+      "after": 8.800648615926356
+     },
+     "rendered": {
+      "before": 14.083359602049333,
+      "after": 14.083359602049333
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "RED",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 24.57341866438186,
+     "palette": {
+      "before": 20.795986295835498,
+      "after": 21.476913839153358
+     },
+     "rendered": {
+      "before": 19.94406621348801,
+      "after": 20.780283725382724
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.14157789888547,
+      "after": 27.54831015153335
+     },
+     "rendered": {
+      "before": 19.532960463450845,
+      "after": 27.275966052049725
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "robust",
+     "target": 25,
+     "palette": {
+      "before": 24.14157789888547,
+      "after": 27.42738846168862
+     },
+     "rendered": {
+      "before": 19.54190658803573,
+      "after": 27.332351879808968
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREEN",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 26.24979423192057,
+      "after": 14.461127408546272
+     },
+     "rendered": {
+      "before": 21.617547162069666,
+      "after": 26.96693505365385
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "GREY",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 27.93186381257305,
+      "after": 23.71971663834547
+     },
+     "rendered": {
+      "before": 23.404848721363866,
+      "after": 23.404848721363866
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_olive_5",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "unresolved",
+     "target": 25,
+     "palette": {
+      "before": 8.868305915892432,
+      "after": 6.062080852213899
+     },
+     "rendered": {
+      "before": 11.902302054029652,
+      "after": 11.902302054029652
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_22_handle_green",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.52768093503094,
+      "after": 30.45686197687166
+     },
+     "rendered": {
+      "before": 37.674493666142645,
+      "after": 43.73696739922538
+     }
+    },
+    {
+     "a": "control_station_4_screen",
+     "b": "valve_22_handle_green",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 50.752107648821806,
+      "after": 39.221671220968936
+     },
+     "rendered": {
+      "before": 42.413598061446294,
+      "after": 46.95960977191976
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_22_handle_green",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.872885889515,
+      "after": 34.737894409356564
+     },
+     "rendered": {
+      "before": 40.39958985559058,
+      "after": 47.15771066180488
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "valve_21_handle_red",
+     "names": [
+      "GREY",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.98877823312288,
+      "after": 32.435174117120084
+     },
+     "rendered": {
+      "before": 26.317683812851577,
+      "after": 32.85860890857044
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "valve_21_handle_red",
+     "names": [
+      "GREEN",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.39692098734106,
+      "after": 24.848690105568878
+     },
+     "rendered": {
+      "before": 30.687487391076527,
+      "after": 30.687487391076527
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_21_handle_red",
+     "names": [
+      "RED",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.99677635670349,
+      "after": 28.516143164946385
+     },
+     "rendered": {
+      "before": 32.93046503857271,
+      "after": 33.697101936250355
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "valve_21_handle_red",
+     "names": [
+      "BLUE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.033805095844336,
+      "after": 39.15836380160388
+     },
+     "rendered": {
+      "before": 41.892337809260255,
+      "after": 41.892337809260255
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 45.603755840155074,
+      "after": 33.6290055383801
+     },
+     "rendered": {
+      "before": 35.76662860974259,
+      "after": 35.76662860974259
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "chemical_conveyor_frame",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 55.51437613422107,
+      "after": 36.7046822590974
+     },
+     "rendered": {
+      "before": 41.180725976822416,
+      "after": 46.8497952529757
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "valve_12_body_green",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.372598021157906,
+      "after": 35.51877644690314
+     },
+     "rendered": {
+      "before": 28.18588192104497,
+      "after": 35.54892064753941
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_elbow_brown_4",
+     "names": [
+      "BLUE",
+      "BROWN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.498147154637806,
+      "after": 31.416684301510962
+     },
+     "rendered": {
+      "before": 30.712267230104473,
+      "after": 30.712267230104473
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_olive_5",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 37.02876568809907,
+      "after": 26.355937184709525
+     },
+     "rendered": {
+      "before": 25.60894920058209,
+      "after": 25.60894920058209
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_olive_5",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.02862094197607,
+      "after": 33.83364872003309
+     },
+     "rendered": {
+      "before": 33.06473610450309,
+      "after": 33.06473610450309
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_red_7",
+     "names": [
+      "GREY",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 36.6305669688014,
+      "after": 24.684379912412926
+     },
+     "rendered": {
+      "before": 25.432777392940256,
+      "after": 25.432777392940256
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_red_7",
+     "names": [
+      "BLUE",
+      "RED"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.355409510158424,
+      "after": 34.26546904282266
+     },
+     "rendered": {
+      "before": 34.44682787451387,
+      "after": 34.44682787451387
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_elbow_green_2",
+     "names": [
+      "GREY",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 28.21182268651271,
+      "after": 23.897930383756503
+     },
+     "rendered": {
+      "before": 25.370486111653452,
+      "after": 25.370486111653452
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_elbow_green_2",
+     "names": [
+      "BLUE",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 32.95480449575322,
+      "after": 30.083537416228076
+     },
+     "rendered": {
+      "before": 30.375497983378285,
+      "after": 30.375497983378285
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.66900260294828,
+      "after": 33.69126435358107
+     },
+     "rendered": {
+      "before": 27.060775627797554,
+      "after": 33.79889798487107
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 33.66900260294828,
+      "after": 33.900979907239424
+     },
+     "rendered": {
+      "before": 27.036371999461696,
+      "after": 33.817322006044314
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_orange_7",
+     "names": [
+      "GREEN",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.62647231330556,
+      "after": 30.720853183164525
+     },
+     "rendered": {
+      "before": 30.451074710574467,
+      "after": 30.451074710574467
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_orange_7",
+     "names": [
+      "RED",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 49.242351120601256,
+      "after": 34.426724379644945
+     },
+     "rendered": {
+      "before": 32.59055816241598,
+      "after": 33.344531894255915
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "branch_orange_7",
+     "names": [
+      "GREY",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.88390232328909,
+      "after": 36.69357518097729
+     },
+     "rendered": {
+      "before": 36.16288651820054,
+      "after": 36.16288651820054
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "branch_orange_7",
+     "names": [
+      "BLUE",
+      "ORANGE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 55.48300717395984,
+      "after": 43.01317677504994
+     },
+     "rendered": {
+      "before": 42.380486020145,
+      "after": 42.380486020145
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_forest_6",
+     "names": [
+      "RED",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.602754517283728,
+      "after": 22.310515318731706
+     },
+     "rendered": {
+      "before": 26.34034849341605,
+      "after": 26.34034849341605
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_forest_6",
+     "names": [
+      "GREEN",
+      "GREEN"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.601946243249536,
+      "after": 26.262317427354922
+     },
+     "rendered": {
+      "before": 32.52110367303852,
+      "after": 38.67595444381366
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "branch_purple_5",
+     "names": [
+      "GREEN",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 34.702201832444615,
+      "after": 29.828636503813765
+     },
+     "rendered": {
+      "before": 29.032737331594323,
+      "after": 29.032737331594323
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "branch_purple_5",
+     "names": [
+      "RED",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.28928617226341,
+      "after": 32.39205381263832
+     },
+     "rendered": {
+      "before": 32.09328121454618,
+      "after": 32.50229149748339
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "branch_purple_5",
+     "names": [
+      "GREEN",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.96269495897748,
+      "after": 41.20681754883936
+     },
+     "rendered": {
+      "before": 46.26955832981141,
+      "after": 50.24461516236667
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "branch_purple_5",
+     "names": [
+      "RED",
+      "PURPLE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 53.18351842411965,
+      "after": 44.80987028527937
+     },
+     "rendered": {
+      "before": 46.86331691724502,
+      "after": 46.86331691724502
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREY",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.996881957267046,
+     "palette": {
+      "before": 23.048707123566896,
+      "after": 20.2207398626021
+     },
+     "rendered": {
+      "before": 27.795112141981672,
+      "after": 29.376938556141873
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREY",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.996881957267046,
+     "palette": {
+      "before": 23.048707123566896,
+      "after": 19.537973556334464
+     },
+     "rendered": {
+      "before": 27.858629214187875,
+      "after": 29.47131283333635
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREEN",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 40.09768538906428,
+      "after": 34.42621813541338
+     },
+     "rendered": {
+      "before": 25.438709329163245,
+      "after": 25.438709329163245
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "manifold_blue_long",
+     "names": [
+      "RED",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 45.939684376396556,
+      "after": 37.09301233077985
+     },
+     "rendered": {
+      "before": 27.148179847413576,
+      "after": 27.21297585604611
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "manifold_blue_long",
+     "names": [
+      "GREEN",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.263107778936785,
+      "after": 43.95752896368508
+     },
+     "rendered": {
+      "before": 52.82120197415963,
+      "after": 57.51569417814575
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "manifold_blue_long",
+     "names": [
+      "RED",
+      "BLUE"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 57.28255269184601,
+      "after": 48.98901644054964
+     },
+     "rendered": {
+      "before": 50.860780569170075,
+      "after": 50.860780569170075
+     }
+    },
+    {
+     "a": "branch_elbow_green_2",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.08953400424336,
+      "after": 27.474067378228995
+     },
+     "rendered": {
+      "before": 25.721929405292986,
+      "after": 25.721929405292986
+     }
+    },
+    {
+     "a": "branch_red_7",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "RED",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.09581283727069,
+      "after": 26.964835428737317
+     },
+     "rendered": {
+      "before": 25.002702978949362,
+      "after": 25.002702978949362
+     }
+    },
+    {
+     "a": "branch_olive_5",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.752738730756576,
+      "after": 29.39095466820644
+     },
+     "rendered": {
+      "before": 25.49444237101181,
+      "after": 25.49444237101181
+     }
+    },
+    {
+     "a": "valve_21_handle_red",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "RED",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 47.2614731150992,
+      "after": 34.408983885290965
+     },
+     "rendered": {
+      "before": 36.25384278559595,
+      "after": 36.25384278559595
+     }
+    },
+    {
+     "a": "branch_orange_7",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "ORANGE",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 56.577401565283715,
+      "after": 39.79271267682195
+     },
+     "rendered": {
+      "before": 36.0752815923267,
+      "after": 36.0752815923267
+     }
+    },
+    {
+     "a": "valve_22_handle_green",
+     "b": "chemical_conveyor_belt",
+     "names": [
+      "GREEN",
+      "BLACK"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 57.53430163631316,
+      "after": 38.255042958273016
+     },
+     "rendered": {
+      "before": 42.236221961629745,
+      "after": 47.95034774948654
+     }
+    },
+    {
+     "a": "pressure_gauge_2_housing",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.173903724926298,
+     "palette": {
+      "before": 18.738182801620137,
+      "after": 22.493509860726657
+     },
+     "rendered": {
+      "before": 24.77504067290423,
+      "after": 23.154615855999516
+     }
+    },
+    {
+     "a": "valve_12_body_green",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 18.173903724926298,
+     "palette": {
+      "before": 18.738182801620137,
+      "after": 23.26750120486274
+     },
+     "rendered": {
+      "before": 24.696456328938865,
+      "after": 23.0728988336198
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "plant_floor",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 20.407300785096268,
+     "palette": {
+      "before": 21.400031765654926,
+      "after": 19.40048438175719
+     },
+     "rendered": {
+      "before": 21.847758039809754,
+      "after": 21.847758039809754
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "plant_floor",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 25.741665626946904,
+      "after": 23.20895506742747
+     },
+     "rendered": {
+      "before": 27.74353470636992,
+      "after": 27.74353470636992
+     }
+    },
+    {
+     "a": "manifold_blue_long",
+     "b": "plant_floor",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.08996287797756,
+      "after": 25.24434385025154
+     },
+     "rendered": {
+      "before": 32.786449760587615,
+      "after": 32.786449760587615
+     }
+    },
+    {
+     "a": "branch_elbow_green_2",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.46086332763207,
+      "after": 29.84931454850728
+     },
+     "rendered": {
+      "before": 28.76812883771924,
+      "after": 28.76812883771924
+     }
+    },
+    {
+     "a": "branch_red_7",
+     "b": "operator_walkway",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 26.63843227321966,
+      "after": 38.20610184486135
+     },
+     "rendered": {
+      "before": 37.45094552523433,
+      "after": 37.45094552523433
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "plant_floor",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.142665101424893,
+      "after": 24.73616265752767
+     },
+     "rendered": {
+      "before": 27.009698983583096,
+      "after": 27.009698983583096
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "plant_floor",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 27.142665101424893,
+      "after": 21.88825120580322
+     },
+     "rendered": {
+      "before": 27.413494265584287,
+      "after": 27.413494265584287
+     }
+    },
+    {
+     "a": "branch_elbow_brown_4",
+     "b": "operator_walkway",
+     "names": [
+      "BROWN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 29.646178367127636,
+      "after": 33.364609045453264
+     },
+     "rendered": {
+      "before": 34.131617217293815,
+      "after": 34.131617217293815
+     }
+    },
+    {
+     "a": "chemical_conveyor_belt",
+     "b": "plant_floor",
+     "names": [
+      "BLACK",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.27993418311235,
+      "after": 27.110701704654314
+     },
+     "rendered": {
+      "before": 29.03412028833264,
+      "after": 29.03412028833264
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "plant_floor",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 30.390772824562266,
+      "after": 27.7988093232464
+     },
+     "rendered": {
+      "before": 31.404586503192533,
+      "after": 32.20526600513498
+     }
+    },
+    {
+     "a": "branch_forest_6",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 38.30472081193674,
+      "after": 43.49819317362101
+     },
+     "rendered": {
+      "before": 45.515221566022056,
+      "after": 45.515221566022056
+     }
+    },
+    {
+     "a": "branch_purple_5",
+     "b": "operator_walkway",
+     "names": [
+      "PURPLE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.014739290627816,
+      "after": 46.151297309381015
+     },
+     "rendered": {
+      "before": 45.4280325798861,
+      "after": 45.4280325798861
+     }
+    },
+    {
+     "a": "manifold_blue_long",
+     "b": "operator_walkway",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 41.15674204769207,
+      "after": 45.80354074423405
+     },
+     "rendered": {
+      "before": 56.98559055631421,
+      "after": 56.98559055631421
+     }
+    },
+    {
+     "a": "control_station_3_screen",
+     "b": "operator_walkway",
+     "names": [
+      "BLUE",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 42.37149292129096,
+      "after": 43.8936084835556
+     },
+     "rendered": {
+      "before": 45.60524367783262,
+      "after": 45.60524367783262
+     }
+    },
+    {
+     "a": "valve_20_indicator_green",
+     "b": "operator_walkway",
+     "names": [
+      "GREEN",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 51.23523760244491,
+      "after": 48.14121511955986
+     },
+     "rendered": {
+      "before": 51.26821239222477,
+      "after": 51.26821239222477
+     }
+    },
+    {
+     "a": "chemical_conveyor_frame",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.144460484114454,
+      "after": 50.648632893039924
+     },
+     "rendered": {
+      "before": 51.782623754381994,
+      "after": 51.782623754381994
+     }
+    },
+    {
+     "a": "control_station_3_console",
+     "b": "operator_walkway",
+     "names": [
+      "GREY",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.144460484114454,
+      "after": 48.182443982007754
+     },
+     "rendered": {
+      "before": 52.14157728576631,
+      "after": 52.14157728576631
+     }
+    },
+    {
+     "a": "valve_21_indicator_red",
+     "b": "operator_walkway",
+     "names": [
+      "RED",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 54.77522198342426,
+      "after": 52.15758500443074
+     },
+     "rendered": {
+      "before": 54.2241986751463,
+      "after": 54.93110076664656
+     }
+    },
+    {
+     "a": "chemical_conveyor_belt",
+     "b": "operator_walkway",
+     "names": [
+      "BLACK",
+      "GREY"
+     ],
+     "lamp": false,
+     "category": "clear",
+     "target": 25,
+     "palette": {
+      "before": 56.68246571610643,
+      "after": 52.64885481835888
+     },
+     "rendered": {
+      "before": 53.37774661684982,
+      "after": 53.37774661684982
+     }
+    }
+   ],
+   "protection worsened (palette/rendered)": [
+    70,
+    0
+   ]
+  }
+ }
+}

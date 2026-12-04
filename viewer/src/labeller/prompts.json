@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "model": "Xenova/clip-vit-base-patch32",
+  "min_confidence": 0.35,
+  "classes": {
+    "traffic signal": ["a 3D render of a traffic light", "a traffic signal with coloured lamps", "a pedestrian crossing signal", "a road traffic light housing"],
+    "lamp": ["a 3D render of a lamp", "a light bulb", "a lantern or light fixture", "a street lamp"],
+    "sign": ["a 3D render of a sign", "a signboard with text or symbols", "a warning sign or direction sign", "a shop sign"],
+    "door": ["a 3D render of a door", "a closed door with a door frame", "a doorway entrance", "a cabinet door or hatch"],
+    "button": ["a 3D render of a push button", "a round button on a control panel", "a toggle switch", "a control knob"],
+    "wire": ["a 3D render of a wire", "an electrical cable", "a thin hanging cord", "a coiled cable"],
+    "pipe": ["a 3D render of a pipe", "a metal tube", "industrial pipework", "a pipe joint or valve fitting"],
+    "gauge": ["a 3D render of a gauge", "a dial gauge with a needle", "a pressure meter", "an analog instrument dial"],
+    "screen": ["a 3D render of a screen", "a computer monitor", "a flat display panel", "a television screen"],
+    "vehicle": ["a 3D render of a vehicle", "a car", "a truck or van", "a motorcycle or bicycle"],
+    "person": ["a 3D render of a person", "a human figure", "a person standing", "a mannequin of a human"],
+    "food": ["a 3D render of food", "a piece of fruit or vegetable", "a prepared dish of food", "baked goods or snacks"],
+    "furniture": ["a 3D render of furniture", "a table", "a chair or bench", "a shelf or cabinet"],
+    "wall": ["a 3D render of a wall", "a flat wall panel", "a brick wall", "a fence or partition"],
+    "floor": ["a 3D render of a floor", "a flat ground surface", "paved ground or a road surface", "a floor tile"],
+    "plant": ["a 3D render of a plant", "a potted plant", "a tree", "a leafy bush"],
+    "unknown": ["a plain geometric shape", "an unrecognisable object", "an abstract 3D shape", "a featureless block"]
+  },
+  "roles": {
+    "traffic signal": "status_indicator",
+    "lamp": "status_indicator",
+    "sign": "wayfinding",
+    "door": "interactive",
+    "button": "interactive",
+    "wire": "structure_decor",
+    "pipe": "structure_decor",
+    "gauge": "status_indicator",
+    "screen": "status_indicator",
+    "vehicle": "agent",
+    "person": "agent",
+    "food": "neutral",
+    "furniture": "structure_decor",
+    "wall": "structure_decor",
+    "floor": "surface_path",
+    "plant": "structure_decor",
+    "unknown": "neutral"
+  }
+}

@@ -40,11 +40,17 @@ import { Stats, type StatsSnapshot } from "./stats";
 import { buildCvdUniforms } from "./cvd";
 import { API, type Summary } from "./calibLib";
 import { PROFILE_PREFIX, go, simPath, useAppState } from "./appState";
+import { devTools } from "./devTools";
 import { pagpGate, runner } from "./pagp/runner";
 import { RunStatus } from "./pagp/RunStatus";
 import { LivePanel } from "./pagp/LivePanel";
 import { newFrameId, type LiveFrame } from "./pagp/frames";
 import type { ObserverInfo as ObserverView } from "./pagp/liveClient";
+import { LoadProgress } from "./uploadScene/LoadProgress";
+import type { LoadStage } from "./uploadScene/GLBLoader";
+import { Explore } from "./explore/Explore";
+import { getExploreScene, setExploreScene, setUploadNotice } from "./explore/store";
+import { restoreUpload } from "./uploadScene/restore";
 import { fetchObservers, fetchProfiles, type PresetObs, type SavedProfile } from "./screens";
 import * as trafficScene from "../../adapters/threejs/scenes/traffic";
 import { ENVS, type EnvName } from "../../adapters/threejs/environments";
@@ -826,7 +832,7 @@ export function App({ sceneId }: { sceneId: string }) {
 
       <div className="sv-topleft">
         <OverlayDrawer open={trayOpen} onOpen={setTrayOpen} flags={flags} onChange={setFlags} topN={topN} onTopN={setTopN} />
-        <PlayPill play={playMode} onChange={switchMode} />
+        {devTools() && <PlayPill play={playMode} onChange={switchMode} />}
       </div>
       {playMode && card && !mission?.choices && (
         <ContextCard id={card} actions={actionsFor(sceneId, card)} answering={!!mission && !mission.done && !mission.choices}
@@ -909,6 +915,34 @@ export function App({ sceneId }: { sceneId: string }) {
         }} />
       </Drawer>
       <Help open={help} onClose={() => setHelp(false)} />
+    </div>
+  );
+}
+
+/** #/explore: walk the uploaded scene with the corrected view on. After a reload the saved upload is restored. */
+export function ExploreApp() {
+  const { observerId, setObserver } = useAppState();
+  const [upload, setUpload] = useState(getExploreScene);
+  const [stage, setStage] = useState<LoadStage | null>(null);
+  useEffect(() => {
+    if (upload) return;
+    let live = true;
+    const back = (why: string) => { if (live) { setUploadNotice(why); go("#/upload-scene"); } };
+    restoreUpload((s) => { if (live) setStage(s); }).then((saved) => {
+      if (!live) return;
+      if (!saved) return back("There is no saved scene to explore. Choose a .glb file.");
+      setExploreScene(saved); setUpload(saved);
+    }).catch((e) => back(`The saved scene could not be restored (${e instanceof Error ? e.message : String(e)}). Choose the file again.`));
+    return () => { live = false; };
+  }, [upload]);
+  if (upload && observerId) {
+    return <Explore scene={upload.scene} labels={upload.labels} observerId={observerId} onObserver={setObserver} />;
+  }
+  return (
+    <div className="sv-page">
+      <h2 className="sv-title">Explore</h2>
+      <p className="sv-lead" role="status">Restoring the saved scene…</p>
+      {stage && <LoadProgress stage={stage} />}
     </div>
   );
 }

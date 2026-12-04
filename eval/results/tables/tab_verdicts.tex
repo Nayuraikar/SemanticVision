@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Hypothesis verdicts (decision rules fixed in the pre-registration)}\label{tab:verd}
+\begin{tabular}{lrr}
+\toprule
+hypothesis & verdict & evidence \\
+\midrule
+H1 & failed & robust rate (both models) C3 vs C2: diff=0.049 CI[0.000,0.055] holm\_p=1 n=40; C3 vs C1: diff=0.160 CI[0.000,0.178] holm\_p=0.0212 \\
+H2 & failed & Tier-1 objects changed (dE00>1): cells with count 0 = 61.5\% of 78; mean count 1.51, max 8 \\
+H3 & held & SSIM mean 0.995 (>=0.90 True), p5 0.976 (>=0.85 True), naturalness violation rate 0.011 (<=0.05 True), C3-C2 SSIM -0.002 (>=-0.05 True) \\
+H4 & partly & M2 separated-rate C3-C0 diff=0.160 CI[0.000,0.178] holm\_p=0.0303; C3-C2 sign M2 1.0 vs M1 1.0; population: see results/population.csv \\
+H5 & partly & robust-rate gain C3-C0 dev 0.232 (n=56) vs test 0.160 CI[0.000,0.178] (n=40); gap 0.072 \\
+H6 & failed & critical-state accuracy C3-C0 0.000 CI[0.000,0.000] holm\_p=1 (n=12); C3-C2 0.000 CI[0.000,0.000] holm\_p=1 \\
+H7 & partly & A1\_no\_priority: J(full)-J(abl)=-0.0371 CI\_lo=-0.0805 holm\_p=3.59e-08; A2\_no\_tier1\_lock: J(full)-J(abl)=+0.0009 CI\_lo=-0.0336 holm\_p=0.0441; A3\_hue\_x0.5: J(full)-J(abl)=+0.0010 CI\_lo=-0.0015 holm\_p=0.765; A3\_hue\_x2: J(ful \\
+H8 & failed & Spearman(A,C) C3-C2 diff=0.0000 (C3 0.987 vs C2 0.987) CI[0.0000,0.0000] holm\_p=1 n=42 \\
+\bottomrule
+\end{tabular}
+\end{table}

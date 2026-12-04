@@ -1,0 +1,52 @@
+road|protan|0 None changed None cues 0 4.5 s
+industrial|protan|0 None changed None cues 0 91.1 s
+railway|protan|0 None changed None cues 0 102.8 s
+hospital|protan|0 None changed None cues 0 62.0 s
+road|protan|0.25 {'clear': 145, 'robust': 0, 'model-dependent': 0, 'unchecked': 7, 'cue': 11, 'unresolved': 4} changed 26 cues 13 13.3 s
+industrial|protan|0.25 {'clear': 79, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 8, 'unresolved': 12} changed 20 cues 11 10.2 s
+railway|protan|0.25 {'clear': 105, 'robust': 0, 'model-dependent': 0, 'unchecked': 6, 'cue': 4, 'unresolved': 10} changed 50 cues 8 18.2 s
+hospital|protan|0.25 {'clear': 10, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 5} changed 0 cues 4 17.3 s
+road|protan|0.5 {'clear': 151, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 15, 'unresolved': 1} changed 28 cues 12 10.1 s
+industrial|protan|0.5 {'clear': 63, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 9, 'unresolved': 11} changed 0 cues 11 9.5 s
+railway|protan|0.5 {'clear': 63, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 4, 'unresolved': 14} changed 16 cues 7 25.2 s
+hospital|protan|0.5 {'clear': 12, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 12} changed 0 cues 4 13.0 s
+road|protan|0.75 {'clear': 89, 'robust': 0, 'model-dependent': 0, 'unchecked': 5, 'cue': 14, 'unresolved': 8} changed 15 cues 11 16.2 s
+industrial|protan|0.75 {'clear': 60, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 4, 'unresolved': 8} changed 72 cues 9 9.6 s
+railway|protan|0.75 {'clear': 57, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 5, 'unresolved': 14} changed 36 cues 6 27.8 s
+hospital|protan|0.75 {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 0, 'unresolved': 1} changed 19 cues 1 18.1 s
+road|protan|1.0 {'clear': 65, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 14, 'unresolved': 9} changed 14 cues 10 17.5 s
+industrial|protan|1.0 {'clear': 58, 'robust': 5, 'model-dependent': 0, 'unchecked': 0, 'cue': 5, 'unresolved': 10} changed 87 cues 10 10.8 s
+railway|protan|1.0 {'clear': 72, 'robust': 10, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 9} changed 52 cues 5 67.9 s
+hospital|protan|1.0 {'clear': 10, 'robust': 1, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 11} changed 27 cues 4 13.0 s
+road|deutan|0.25 {'clear': 145, 'robust': 0, 'model-dependent': 0, 'unchecked': 4, 'cue': 15, 'unresolved': 2} changed 8 cues 12 9.1 s
+industrial|deutan|0.25 {'clear': 82, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 8, 'unresolved': 12} changed 20 cues 8 9.3 s
+railway|deutan|0.25 {'clear': 71, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 19} changed 2 cues 5 12.7 s
+hospital|deutan|0.25 {'clear': 16, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 9} changed 0 cues 4 12.4 s
+road|deutan|0.5 {'clear': 109, 'robust': 0, 'model-dependent': 0, 'unchecked': 3, 'cue': 10, 'unresolved': 9} changed 10 cues 11 9.0 s
+industrial|deutan|0.5 {'clear': 68, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 8, 'unresolved': 11} changed 20 cues 10 9.0 s
+railway|deutan|0.5 {'clear': 56, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 20} changed 2 cues 5 10.3 s
+hospital|deutan|0.5 {'clear': 14, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 10} changed 0 cues 4 12.4 s
+road|deutan|0.75 {'clear': 98, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 19, 'unresolved': 4} changed 10 cues 11 9.0 s
+industrial|deutan|0.75 {'clear': 80, 'robust': 0, 'model-dependent': 0, 'unchecked': 6, 'cue': 4, 'unresolved': 13} changed 77 cues 10 9.1 s
+railway|deutan|0.75 {'clear': 48, 'robust': 0, 'model-dependent': 0, 'unchecked': 6, 'cue': 2, 'unresolved': 12} changed 27 cues 7 29.9 s
+hospital|deutan|0.75 {'clear': 11, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 9} changed 11 cues 4 10.3 s
+road|deutan|1.0 {'clear': 99, 'robust': 3, 'model-dependent': 0, 'unchecked': 0, 'cue': 17, 'unresolved': 5} changed 20 cues 11 9.0 s
+industrial|deutan|1.0 {'clear': 82, 'robust': 4, 'model-dependent': 0, 'unchecked': 0, 'cue': 10, 'unresolved': 9} changed 60 cues 10 12.0 s
+railway|deutan|1.0 {'clear': 64, 'robust': 8, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 13} changed 24 cues 4 26.4 s
+hospital|deutan|1.0 {'clear': 9, 'robust': 1, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 2} changed 32 cues 2 13.6 s
+road|tritan|0.25 {'clear': 170, 'robust': 0, 'model-dependent': 0, 'unchecked': 9, 'cue': 10, 'unresolved': 2} changed 12 cues 12 9.2 s
+industrial|tritan|0.25 {'clear': 92, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 5, 'unresolved': 15} changed 0 cues 7 9.7 s
+railway|tritan|0.25 {'clear': 96, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 19} changed 2 cues 5 12.0 s
+hospital|tritan|0.25 {'clear': 11, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 18} changed 13 cues 4 10.5 s
+road|tritan|0.5 {'clear': 171, 'robust': 0, 'model-dependent': 0, 'unchecked': 10, 'cue': 9, 'unresolved': 2} changed 22 cues 11 8.2 s
+industrial|tritan|0.5 {'clear': 111, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 5, 'unresolved': 16} changed 0 cues 9 9.5 s
+railway|tritan|0.5 {'clear': 83, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 2, 'unresolved': 18} changed 2 cues 4 10.2 s
+hospital|tritan|0.5 {'clear': 10, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 5} changed 0 cues 4 17.8 s
+road|tritan|0.75 {'clear': 147, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 10, 'unresolved': 12} changed 16 cues 12 14.6 s
+industrial|tritan|0.75 {'clear': 89, 'robust': 0, 'model-dependent': 0, 'unchecked': 6, 'cue': 3, 'unresolved': 11} changed 128 cues 7 9.1 s
+railway|tritan|0.75 {'clear': 92, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 18} changed 19 cues 5 12.0 s
+hospital|tritan|0.75 {'clear': 13, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 0, 'unresolved': 10} changed 27 cues 4 12.4 s
+road|tritan|1.0 {'clear': 167, 'robust': 4, 'model-dependent': 1, 'unchecked': 0, 'cue': 8, 'unresolved': 10} changed 31 cues 12 9.1 s
+industrial|tritan|1.0 {'clear': 83, 'robust': 8, 'model-dependent': 4, 'unchecked': 0, 'cue': 2, 'unresolved': 6} changed 111 cues 7 11.7 s
+railway|tritan|1.0 {'clear': 90, 'robust': 2, 'model-dependent': 2, 'unchecked': 0, 'cue': 5, 'unresolved': 11} changed 45 cues 9 16.3 s
+hospital|tritan|1.0 {'clear': 12, 'robust': 1, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 11} changed 36 cues 4 10.6 s

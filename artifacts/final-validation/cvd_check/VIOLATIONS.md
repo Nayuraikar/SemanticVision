@@ -1,0 +1,1001 @@
+# Violations (Part 1c), every case, none hidden
+check key: sev0 = severity 0 => A=B=C=D; hue = D differs from A by <=15 deg (Oklab, the repo's space, +0.5 tolerance; CIELCh also listed); C>=B = corrected-simulated pair dE >= simulated pair dE.
+Classification: hue on non-lamp objects is NOT locked by design (hue lock only for lamp + RED/ORANGE/AMBER/YELLOW/GREEN: paletteCorrectorV2.ts:142,175-177); C<B on a pair already clear is allowed down to min(B,12)-1 (paletteCorrectorV2.ts:9 PROTECT_DE/PROTECT_CAP/RENDER_SLACK; CORRECTION_V2.md I 'worsened'). Rows below mark `beyond protection` where C < min(B,12)-1.
+
+## Totals
+- C>=B BEYOND-PROTECTION: 15
+- C>=B within-protection: 786
+- hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window): 3
+- hue<=15 (lamp obj, Oklab window broken): 1
+- hue<=15 (lamp, reads non-safety colour: NOT locked by design): 4
+- hue<=15 (non-lamp, unlocked): 110
+- all strict violations: 919 over 66 cases
+
+## Per-case counts (strict)
+- measurement_city_street_deutan_0.0_whole: {}
+- measurement_city_street_deutan_0.3_whole: {'hue<=15 (non-lamp, unlocked)': 8, 'C>=B within-protection': 11}
+- measurement_city_street_deutan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 2, 'C>=B within-protection': 13}
+- measurement_city_street_deutan_0.7_whole: {'C>=B within-protection': 20}
+- measurement_city_street_deutan_1.0_whole: {'C>=B within-protection': 14}
+- measurement_city_street_protan_0.0_whole: {}
+- measurement_city_street_protan_0.3_whole: {'hue<=15 (non-lamp, unlocked)': 2, 'C>=B within-protection': 23}
+- measurement_city_street_protan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 3, 'C>=B within-protection': 12}
+- measurement_city_street_protan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 1, 'C>=B within-protection': 22}
+- measurement_city_street_protan_1.0_whole: {'hue<=15 (non-lamp, unlocked)': 2, 'C>=B within-protection': 13}
+- measurement_city_street_tritan_0.0_whole: {}
+- measurement_city_street_tritan_0.3_whole: {'hue<=15 (non-lamp, unlocked)': 4, 'hue<=15 (lamp, reads non-safety colour: NOT locked by design)': 1, 'C>=B within-protection': 38}
+- measurement_city_street_tritan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 9, 'C>=B within-protection': 39}
+- measurement_city_street_tritan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 11, 'C>=B within-protection': 33, 'C>=B BEYOND-PROTECTION': 1}
+- measurement_city_street_tritan_1.0_whole: {'hue<=15 (non-lamp, unlocked)': 2, 'C>=B BEYOND-PROTECTION': 2, 'C>=B within-protection': 37}
+- measurement_road_deutan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 5, 'hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window)': 1, 'C>=B within-protection': 18}
+- measurement_road_deutan_0.7_medium: {'hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window)': 1, 'C>=B within-protection': 11, 'C>=B BEYOND-PROTECTION': 2}
+- measurement_road_deutan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 5, 'C>=B within-protection': 16, 'C>=B BEYOND-PROTECTION': 3}
+- measurement_test_deutan_0.0_whole: {}
+- measurement_test_deutan_0.3_whole: {'C>=B within-protection': 5}
+- measurement_test_deutan_0.5_whole: {'C>=B within-protection': 1}
+- measurement_test_deutan_0.7_whole: {'C>=B within-protection': 1}
+- measurement_test_deutan_1.0_whole: {'C>=B within-protection': 4}
+- measurement_test_protan_0.0_whole: {}
+- measurement_test_protan_0.3_whole: {'C>=B within-protection': 2}
+- measurement_test_protan_0.5_whole: {'C>=B within-protection': 3}
+- measurement_test_protan_0.7_whole: {'hue<=15 (lamp obj, Oklab window broken)': 1, 'C>=B within-protection': 5}
+- measurement_test_protan_1.0_whole: {'C>=B within-protection': 7}
+- measurement_test_tritan_0.0_whole: {}
+- measurement_test_tritan_0.3_whole: {'C>=B within-protection': 3}
+- measurement_test_tritan_0.5_whole: {'C>=B within-protection': 3}
+- measurement_test_tritan_0.7_whole: {'C>=B within-protection': 7}
+- measurement_test_tritan_1.0_whole: {'C>=B within-protection': 6}
+- shipped_city_street_deutan_0.0_whole: {}
+- shipped_city_street_deutan_0.3_whole: {'hue<=15 (non-lamp, unlocked)': 3, 'C>=B within-protection': 21}
+- shipped_city_street_deutan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 4, 'C>=B within-protection': 10}
+- shipped_city_street_deutan_0.7_whole: {'C>=B within-protection': 22, 'C>=B BEYOND-PROTECTION': 1}
+- shipped_city_street_deutan_1.0_whole: {'C>=B within-protection': 11}
+- shipped_city_street_protan_0.0_whole: {}
+- shipped_city_street_protan_0.3_whole: {'C>=B within-protection': 25}
+- shipped_city_street_protan_0.5_whole: {'hue<=15 (non-lamp, unlocked)': 6, 'C>=B within-protection': 28}
+- shipped_city_street_protan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 4, 'C>=B within-protection': 24}
+- shipped_city_street_protan_1.0_whole: {'hue<=15 (non-lamp, unlocked)': 4, 'C>=B within-protection': 14}
+- shipped_city_street_tritan_0.0_whole: {}
+- shipped_city_street_tritan_0.3_whole: {'hue<=15 (lamp, reads non-safety colour: NOT locked by design)': 1, 'hue<=15 (non-lamp, unlocked)': 4, 'C>=B within-protection': 53, 'C>=B BEYOND-PROTECTION': 3}
+- shipped_city_street_tritan_0.5_whole: {'hue<=15 (lamp, reads non-safety colour: NOT locked by design)': 1, 'hue<=15 (non-lamp, unlocked)': 2, 'C>=B within-protection': 27, 'C>=B BEYOND-PROTECTION': 2}
+- shipped_city_street_tritan_0.7_whole: {'hue<=15 (lamp, reads non-safety colour: NOT locked by design)': 1, 'hue<=15 (non-lamp, unlocked)': 9, 'C>=B within-protection': 52}
+- shipped_city_street_tritan_1.0_whole: {'hue<=15 (non-lamp, unlocked)': 13, 'C>=B within-protection': 49, 'C>=B BEYOND-PROTECTION': 1}
+- shipped_road_deutan_0.5_whole: {'hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window)': 1, 'hue<=15 (non-lamp, unlocked)': 1, 'C>=B within-protection': 23}
+- shipped_road_deutan_0.7_medium: {'hue<=15 (non-lamp, unlocked)': 1, 'C>=B within-protection': 2}
+- shipped_road_deutan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 3, 'C>=B within-protection': 10}
+- shipped_test_deutan_0.0_whole: {}
+- shipped_test_deutan_0.3_whole: {'C>=B within-protection': 4}
+- shipped_test_deutan_0.5_whole: {'C>=B within-protection': 4}
+- shipped_test_deutan_0.7_whole: {'C>=B within-protection': 1}
+- shipped_test_deutan_1.0_whole: {'C>=B within-protection': 7}
+- shipped_test_protan_0.0_whole: {}
+- shipped_test_protan_0.3_whole: {}
+- shipped_test_protan_0.5_whole: {'C>=B within-protection': 3}
+- shipped_test_protan_0.7_whole: {'hue<=15 (non-lamp, unlocked)': 1, 'C>=B within-protection': 4}
+- shipped_test_protan_1.0_whole: {'hue<=15 (non-lamp, unlocked)': 1, 'C>=B within-protection': 4}
+- shipped_test_tritan_0.0_whole: {}
+- shipped_test_tritan_0.3_whole: {'C>=B within-protection': 3}
+- shipped_test_tritan_0.5_whole: {'C>=B within-protection': 3}
+- shipped_test_tritan_0.7_whole: {'C>=B within-protection': 9}
+- shipped_test_tritan_1.0_whole: {'C>=B within-protection': 6}
+
+## Every violation
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 151.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[32, 32, 34]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_1 | Oklab 19.3 deg, CIELCh 42.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_2 | Oklab 19.2 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_3 | Oklab 19.3 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_7 | Oklab 19.3 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_10 | Oklab 19.3 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_11 | Oklab 19.2 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_window_12 | Oklab 19.2 deg, CIELCh 42.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[5, 16, 89]
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | car_2_front_bumper|car_6_body | dE_B 22.11 > dE_C 21.94 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_button | dE_B 17.33 > dE_C 16.96 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | car_6_body|traffic_light_2_housing | dE_B 16.44 > dE_C 16.44 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 54.11 > dE_C 44.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 60.25 > dE_C 49.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 60.24 > dE_C 49.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 44.53 > dE_C 37.05 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | building_3_door|tree_2_foliage_1 | dE_B 26.65 > dE_C 22.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 36.19 > dE_C 30.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 65.89 > dE_C 55.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.3_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 31.30 > dE_C 25.67 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_1 | Oklab 159.0 deg, CIELCh 153.4 deg, locked=False, lamp-ish=False, name=BLACK, A=[30, 29, 27] D=[26, 27, 45]
+- measurement_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_2 | Oklab 158.7 deg, CIELCh 153.5 deg, locked=False, lamp-ish=False, name=BLACK, A=[31, 30, 28] D=[27, 28, 46]
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 28.54 > dE_C 22.64 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 29.73 > dE_C 15.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 42.05 > dE_C 25.23 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 53.81 > dE_C 36.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 59.92 > dE_C 41.60 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 59.90 > dE_C 41.59 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 44.31 > dE_C 28.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 42.05 > dE_C 25.23 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 42.04 > dE_C 25.22 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | ground_plane|pedestrian_signal_1_lamp_red | dE_B 28.54 > dE_C 22.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 36.34 > dE_C 25.77 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 64.99 > dE_C 47.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 30.86 > dE_C 19.87 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 25.02 > dE_C 22.77 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|car_2_body | dE_B 53.43 > dE_C 53.24 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|building_3_body | dE_B 23.87 > dE_C 22.72 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|crossing_stripe_1 | dE_B 81.29 > dE_C 81.16 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 29.38 > dE_C 26.42 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 41.87 > dE_C 38.94 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|car_6_body | dE_B 46.75 > dE_C 41.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|car_6_body | dE_B 46.74 > dE_C 41.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|car_6_body | dE_B 34.47 > dE_C 29.34 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_2|traffic_light_1_lamp_green | dE_B 81.30 > dE_C 81.16 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_lamp_green | dE_B 53.43 > dE_C 53.24 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_lamp_green | dE_B 71.36 > dE_C 71.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_1 | dE_B 53.39 > dE_C 45.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_1 | dE_B 53.38 > dE_C 45.47 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_1 | dE_B 40.78 > dE_C 33.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 41.87 > dE_C 38.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 41.86 > dE_C 38.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 39.11 > dE_C 38.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | car_6_body|building_3_window_5 | dE_B 59.06 > dE_C 56.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_0.7_whole | C>=B within-protection | tree_4_foliage_1|car_2_headlight_left | dE_B 28.85 > dE_C 25.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | crossing_stripe_1|car_6_body | dE_B 46.80 > dE_C 29.49 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | stop_line_west|car_6_body | dE_B 46.78 > dE_C 29.47 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | car_2_body|car_6_body | dE_B 34.56 > dE_C 18.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_1 | dE_B 53.38 > dE_C 34.09 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_1 | dE_B 53.37 > dE_C 34.08 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_1 | dE_B 40.65 > dE_C 21.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_2 | dE_B 60.45 > dE_C 60.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_2 | dE_B 60.44 > dE_C 60.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_2 | dE_B 45.07 > dE_C 44.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 35.32 > dE_C 35.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 40.97 > dE_C 38.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | car_6_body|building_3_window_5 | dE_B 59.00 > dE_C 50.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | tree_4_foliage_2|car_2_headlight_left | dE_B 31.89 > dE_C 31.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_deutan_1.0_whole | C>=B within-protection | tree_4_foliage_1|car_2_headlight_left | dE_B 28.55 > dE_C 15.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_1 | Oklab 159.1 deg, CIELCh 153.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[30, 29, 27] D=[26, 28, 44]
+- measurement_city_street_protan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_2 | Oklab 158.8 deg, CIELCh 153.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[31, 30, 28] D=[27, 29, 45]
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | car_6_body|car_2_front_bumper | dE_B 22.18 > dE_C 22.13 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | traffic_light_1_base|pedestrian_signal_1_lamp_red | dE_B 41.02 > dE_C 40.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_4|traffic_light_1_base | dE_B 64.88 > dE_C 63.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|traffic_light_1_base | dE_B 64.84 > dE_C 63.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|traffic_light_1_base | dE_B 46.12 > dE_C 45.73 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | bollard_2|traffic_light_1_base | dE_B 60.99 > dE_C 60.65 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | traffic_light_1_base|ground_plane | dE_B 27.43 > dE_C 27.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | traffic_light_1_base|tree_4_foliage_1 | dE_B 25.12 > dE_C 25.02 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | tree_2_foliage_1|building_3_door | dE_B 28.31 > dE_C 24.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 32.89 > dE_C 28.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | building_3_roof_edge|pedestrian_signal_1_lamp_red | dE_B 37.60 > dE_C 36.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | traffic_light_1_base|building_3_window_5 | dE_B 74.80 > dE_C 74.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 54.04 > dE_C 46.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 66.99 > dE_C 57.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_4|building_3_door | dE_B 61.21 > dE_C 51.37 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 61.18 > dE_C 51.34 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_4|building_3_roof_edge | dE_B 59.47 > dE_C 56.73 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|building_3_roof_edge | dE_B 59.44 > dE_C 56.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|building_3_roof_edge | dE_B 43.52 > dE_C 42.08 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 44.91 > dE_C 38.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 31.76 > dE_C 26.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | building_3_roof_edge|car_2_headlight_left | dE_B 29.59 > dE_C 28.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.3_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 58.95 > dE_C 57.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 139.7 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[34, 34, 35]
+- measurement_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_1 | Oklab 159.0 deg, CIELCh 153.4 deg, locked=False, lamp-ish=False, name=BLACK, A=[30, 29, 27] D=[26, 27, 45]
+- measurement_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_2 | Oklab 158.7 deg, CIELCh 153.4 deg, locked=False, lamp-ish=False, name=BLACK, A=[31, 30, 28] D=[27, 28, 46]
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | car_2_front_bumper|car_6_body | dE_B 22.21 > dE_C 22.20 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_button | dE_B 17.45 > dE_C 17.10 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | car_6_body|traffic_light_2_housing | dE_B 16.56 > dE_C 16.08 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_3|pedestrian_signal_1_housing | dE_B 76.62 > dE_C 76.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 76.58 > dE_C 76.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 53.50 > dE_C 36.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_3|building_3_door | dE_B 61.43 > dE_C 41.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 61.41 > dE_C 41.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 44.89 > dE_C 28.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 30.09 > dE_C 20.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 66.67 > dE_C 47.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 31.50 > dE_C 19.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 154.2 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[31, 33, 44]
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|car_2_body | dE_B 28.05 > dE_C 24.16 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|crossing_stripe_1 | dE_B 38.62 > dE_C 33.26 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|car_2_headlight_left | dE_B 23.61 > dE_C 22.19 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 53.05 > dE_C 50.79 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_3|building_3_door | dE_B 61.76 > dE_C 57.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 61.74 > dE_C 57.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 44.95 > dE_C 42.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_3|tree_4_foliage_3 | dE_B 67.42 > dE_C 45.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 67.40 > dE_C 45.37 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 48.13 > dE_C 32.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_3|tree_4_foliage_1 | dE_B 52.44 > dE_C 46.67 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_1 | dE_B 52.42 > dE_C 46.65 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_1 | dE_B 40.09 > dE_C 34.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 66.63 > dE_C 62.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_red | dE_B 26.78 > dE_C 18.28 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_lamp_red | dE_B 40.22 > dE_C 31.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | tree_4_foliage_1|car_2_headlight_left | dE_B 28.98 > dE_C 25.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_3|pedestrian_signal_1_lamp_red | dE_B 38.63 > dE_C 33.27 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_lamp_red | dE_B 38.62 > dE_C 33.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|pedestrian_signal_1_lamp_red | dE_B 28.05 > dE_C 24.16 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 35.10 > dE_C 23.08 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_0.7_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 31.46 > dE_C 29.42 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 154.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[31, 33, 45]
+- measurement_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_6_body | Oklab 6.0 deg, CIELCh 15.8 deg, locked=False, lamp-ish=False, name=GREY, A=[79, 82, 89] D=[61, 79, 135]
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 52.57 > dE_C 30.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_3|building_3_door | dE_B 62.34 > dE_C 34.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 62.32 > dE_C 34.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 45.14 > dE_C 21.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_3|tree_4_foliage_3 | dE_B 67.03 > dE_C 65.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 67.01 > dE_C 65.44 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 47.93 > dE_C 47.26 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_3|pedestrian_signal_1_housing | dE_B 76.67 > dE_C 76.65 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 76.64 > dE_C 76.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_3|traffic_light_1_visor_green | dE_B 83.88 > dE_C 83.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 66.90 > dE_C 40.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 34.97 > dE_C 34.26 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_protan_1.0_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 31.64 > dE_C 13.43 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | traffic_light_1_housing | Oklab 31.9 deg, CIELCh 25.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.3_whole | hue<=15 (lamp, reads non-safety colour: NOT locked by design) | traffic_light_1_lamp_amber | Oklab 24.9 deg, CIELCh 23.5 deg, locked=False, lamp-ish=True, name=BROWN, A=[49, 29, 2] D=[44, 37, 5]
+- measurement_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 41.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[36, 33, 32]
+- measurement_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 31.9 deg, CIELCh 25.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 31.9 deg, CIELCh 25.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 48.63 > dE_C 47.17 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_green|traffic_light_1_lamp_amber | dE_B 22.54 > dE_C 15.15 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_body | dE_B 23.93 > dE_C 23.01 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_amber|crossing_stripe_1 | dE_B 77.33 > dE_C 74.62 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 31.06 > dE_C 19.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|crossing_stripe_1 | dE_B 14.07 > dE_C 12.53 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 42.31 > dE_C 26.78 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|car_2_body | dE_B 23.97 > dE_C 23.82 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_base|pedestrian_signal_1_lamp_red | dE_B 44.43 > dE_C 43.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|traffic_light_1_base | dE_B 64.96 > dE_C 62.01 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|traffic_light_1_base | dE_B 64.92 > dE_C 61.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|traffic_light_1_base | dE_B 59.91 > dE_C 58.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_4_foliage_3 | dE_B 25.12 > dE_C 23.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | tree_2_foliage_1|traffic_light_1_lamp_amber | dE_B 36.98 > dE_C 30.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_base|building_3_window_5 | dE_B 73.48 > dE_C 70.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | tree_2_foliage_2|traffic_light_1_lamp_amber | dE_B 33.30 > dE_C 26.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | building_3_roof_edge|pedestrian_signal_1_lamp_red | dE_B 41.07 > dE_C 40.17 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|ground_plane | dE_B 42.35 > dE_C 26.81 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 42.29 > dE_C 26.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|pedestrian_signal_1_lamp_red | dE_B 50.88 > dE_C 50.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_housing|pedestrian_signal_1_lamp_red | dE_B 50.88 > dE_C 50.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | building_3_window_10|pedestrian_signal_1_lamp_red | dE_B 49.32 > dE_C 48.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|tree_4_foliage_3 | dE_B 69.02 > dE_C 47.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 68.98 > dE_C 47.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 36.67 > dE_C 25.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 50.15 > dE_C 37.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | ground_plane|pedestrian_signal_1_lamp_red | dE_B 48.63 > dE_C 47.17 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_window_5 | dE_B 82.03 > dE_C 78.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|building_3_roof_edge | dE_B 59.51 > dE_C 56.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|building_3_roof_edge | dE_B 59.47 > dE_C 56.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 58.52 > dE_C 52.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|traffic_light_1_lamp_amber | dE_B 77.38 > dE_C 74.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 57.43 > dE_C 55.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | building_3_roof_edge|car_2_headlight_left | dE_B 29.57 > dE_C 28.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_6|building_3_window_10 | dE_B 75.12 > dE_C 73.26 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|building_3_window_10 | dE_B 75.06 > dE_C 73.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 64.18 > dE_C 63.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.3_whole | C>=B within-protection | building_3_window_10|car_2_headlight_left | dE_B 36.84 > dE_C 36.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | ground_plane | Oklab 19.9 deg, CIELCh 21.1 deg, locked=False, lamp-ish=False, name=GREEN, A=[80, 107, 63] D=[91, 181, 125]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_1_base | Oklab 41.3 deg, CIELCh 35.2 deg, locked=False, lamp-ish=False, name=GREY, A=[46, 50, 57] D=[57, 54, 63]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_1_housing | Oklab 31.2 deg, CIELCh 25.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_base | Oklab 70.5 deg, CIELCh 61.6 deg, locked=False, lamp-ish=False, name=GREY, A=[62, 65, 69] D=[76, 70, 76]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 0.0 deg, CIELCh 40.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[35, 34, 33] D=[36, 33, 32]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_1 | Oklab 53.6 deg, CIELCh 55.7 deg, locked=False, lamp-ish=False, name=BLACK, A=[30, 29, 27] D=[34, 28, 27]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_2 | Oklab 52.1 deg, CIELCh 54.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[31, 30, 28] D=[35, 29, 28]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 31.2 deg, CIELCh 25.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 31.2 deg, CIELCh 25.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[10, 9, 13]
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|traffic_light_1_lamp_amber | dE_B 42.88 > dE_C 40.02 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|car_2_body | dE_B 51.86 > dE_C 48.58 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_body | dE_B 24.25 > dE_C 21.61 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|crossing_stripe_1 | dE_B 77.46 > dE_C 68.98 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 31.10 > dE_C 24.73 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 42.08 > dE_C 27.95 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|car_2_body | dE_B 22.25 > dE_C 21.44 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_wheel_2|traffic_light_1_lamp_amber | dE_B 12.30 > dE_C 11.40 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|pedestrian_signal_1_lamp_red | dE_B 42.88 > dE_C 40.02 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_base|pedestrian_signal_1_lamp_red | dE_B 45.15 > dE_C 41.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|car_2_front_bumper | dE_B 65.52 > dE_C 52.45 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | crossing_stripe_6|traffic_light_1_base | dE_B 64.95 > dE_C 61.28 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | stop_line_west|traffic_light_1_base | dE_B 64.90 > dE_C 61.23 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_body|traffic_light_1_base | dE_B 46.16 > dE_C 44.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|traffic_light_1_base | dE_B 58.60 > dE_C 43.77 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_green | dE_B 59.64 > dE_C 46.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|car_2_wheel_2 | dE_B 61.08 > dE_C 47.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_pole | dE_B 46.57 > dE_C 36.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | crossing_stripe_6|ground_plane | dE_B 42.11 > dE_C 27.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 42.05 > dE_C 27.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | crossing_stripe_6|traffic_light_1_lamp_amber | dE_B 77.51 > dE_C 69.01 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_body|traffic_light_1_lamp_amber | dE_B 51.86 > dE_C 48.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_body | dE_B 45.81 > dE_C 37.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_base|building_3_window_5 | dE_B 72.46 > dE_C 69.84 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_4_foliage_3 | dE_B 28.95 > dE_C 28.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 40.90 > dE_C 33.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_2_foliage_1 | dE_B 39.95 > dE_C 37.21 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_red | dE_B 36.85 > dE_C 33.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | tree_2_foliage_2|traffic_light_1_lamp_amber | dE_B 36.56 > dE_C 34.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_front_bumper|pedestrian_signal_1_lamp_red | dE_B 51.16 > dE_C 50.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_housing|pedestrian_signal_1_lamp_red | dE_B 51.16 > dE_C 50.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | car_2_wheel_2|pedestrian_signal_1_lamp_red | dE_B 46.77 > dE_C 45.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 52.85 > dE_C 39.15 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_window_5 | dE_B 82.24 > dE_C 73.37 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 56.42 > dE_C 42.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 62.83 > dE_C 49.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_button | dE_B 61.22 > dE_C 47.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_housing | dE_B 60.70 > dE_C 47.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|car_2_side_window_right | dE_B 64.92 > dE_C 51.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_2_side_window_right | Oklab 85.6 deg, CIELCh 71.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[17, 27, 36] D=[37, 19, 35]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_1 | Oklab 29.4 deg, CIELCh 25.7 deg, locked=False, lamp-ish=False, name=BLACK, A=[30, 29, 27] D=[27, 28, 25]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_2 | Oklab 27.4 deg, CIELCh 24.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[31, 30, 28] D=[29, 29, 26]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_6_windscreen | Oklab 72.4 deg, CIELCh 58.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[14, 24, 34] D=[31, 16, 33]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_1 | Oklab 45.4 deg, CIELCh 40.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 23, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_2 | Oklab 45.3 deg, CIELCh 39.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 23, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_3 | Oklab 45.3 deg, CIELCh 40.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 23, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_7 | Oklab 45.3 deg, CIELCh 40.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 23, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_10 | Oklab 45.3 deg, CIELCh 40.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 23, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_11 | Oklab 45.3 deg, CIELCh 40.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 22, 32]
+- measurement_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_12 | Oklab 45.3 deg, CIELCh 40.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[27, 36, 45] D=[24, 22, 32]
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|car_2_body | dE_B 20.12 > dE_C 19.44 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_base|pedestrian_signal_1_lamp_red | dE_B 44.06 > dE_C 43.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B BEYOND-PROTECTION | building_3_window_10|car_2_wheel_2 | dE_B 8.49 > dE_C 5.27 (app_rows) floor min(B,12)-1=7.49 app=unresolved/unresolved
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|car_2_wheel_2 | dE_B 15.35 > dE_C 13.65 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|car_2_front_bumper | dE_B 64.74 > dE_C 51.81 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_5|traffic_light_1_base | dE_B 64.93 > dE_C 64.63 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|traffic_light_1_base | dE_B 64.89 > dE_C 64.60 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_base | dE_B 46.24 > dE_C 46.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|traffic_light_1_base | dE_B 57.38 > dE_C 44.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_green | dE_B 61.59 > dE_C 49.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_red | dE_B 32.28 > dE_C 28.41 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | building_3_window_10|pedestrian_signal_1_lamp_red | dE_B 49.91 > dE_C 47.33 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 61.87 > dE_C 50.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|car_2_side_window_right | dE_B 52.39 > dE_C 44.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|car_2_side_window_right | dE_B 64.04 > dE_C 49.84 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|car_2_wheel_2 | dE_B 60.30 > dE_C 47.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_5|traffic_light_1_pole | dE_B 67.94 > dE_C 67.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|traffic_light_1_pole | dE_B 67.90 > dE_C 67.49 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_pole | dE_B 47.45 > dE_C 47.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|traffic_light_1_pole | dE_B 58.56 > dE_C 45.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|traffic_light_1_pole | dE_B 45.06 > dE_C 44.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | car_2_wheel_2|ground_plane | dE_B 28.30 > dE_C 27.81 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | building_3_window_10|building_3_door | dE_B 26.24 > dE_C 18.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | car_2_side_window_right|building_3_door | dE_B 28.18 > dE_C 13.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 51.48 > dE_C 37.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|building_3_body | dE_B 43.93 > dE_C 35.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_pole|car_2_headlight_left | dE_B 33.54 > dE_C 33.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_base|building_3_window_5 | dE_B 70.83 > dE_C 70.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_pole|building_3_window_5 | dE_B 73.67 > dE_C 73.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | car_2_wheel_2|tree_2_foliage_1 | dE_B 35.67 > dE_C 34.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 45.27 > dE_C 39.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 55.48 > dE_C 42.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_button | dE_B 60.43 > dE_C 46.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_housing | dE_B 59.91 > dE_C 46.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 42.1 deg, CIELCh 34.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[11, 9, 13]
+- measurement_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 42.1 deg, CIELCh 34.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[9, 10, 13] D=[11, 9, 13]
+- measurement_city_street_tritan_1.0_whole | C>=B BEYOND-PROTECTION | car_6_body|ground_plane | dE_B 10.44 > dE_C 9.13 (app_rows) floor min(B,12)-1=9.44 app=unresolved/unresolved
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|building_3_window_5 | dE_B 19.39 > dE_C 18.88 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_tritan_1.0_whole | C>=B BEYOND-PROTECTION | ground_plane|pedestrian_signal_1_pole | dE_B 12.38 > dE_C 9.98 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|car_2_front_bumper | dE_B 64.50 > dE_C 47.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_5|car_6_body | dE_B 46.58 > dE_C 35.23 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|car_6_body | dE_B 46.54 > dE_C 35.18 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|car_2_body | dE_B 34.39 > dE_C 22.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_2_front_bumper|car_2_body | dE_B 55.48 > dE_C 55.45 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_green | dE_B 65.17 > dE_C 50.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 63.41 > dE_C 47.38 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|building_3_window_5 | dE_B 51.15 > dE_C 39.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | traffic_light_1_lamp_green|building_3_window_5 | dE_B 88.33 > dE_C 85.24 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_2_front_bumper|building_3_window_5 | dE_B 93.81 > dE_C 83.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_5|pedestrian_signal_1_pole | dE_B 49.12 > dE_C 38.34 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_pole | dE_B 49.08 > dE_C 38.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|pedestrian_signal_1_pole | dE_B 36.66 > dE_C 25.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_pole | dE_B 46.25 > dE_C 27.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_pole | dE_B 53.38 > dE_C 41.71 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|traffic_light_1_base | dE_B 57.98 > dE_C 41.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|traffic_light_1_base | dE_B 68.63 > dE_C 67.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_lamp_red | dE_B 43.36 > dE_C 35.08 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 33.71 > dE_C 30.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | pedestrian_signal_1_pole|pedestrian_signal_1_lamp_red | dE_B 37.86 > dE_C 34.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 55.63 > dE_C 38.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_housing | dE_B 59.46 > dE_C 42.01 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_housing | dE_B 80.31 > dE_C 77.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_button | dE_B 59.99 > dE_C 42.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|car_2_side_window_right | dE_B 65.78 > dE_C 50.02 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_button | dE_B 81.91 > dE_C 78.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|car_2_wheel_4 | dE_B 64.29 > dE_C 47.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|traffic_light_1_visor_green | dE_B 94.91 > dE_C 84.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|car_2_wheel_4 | dE_B 94.40 > dE_C 84.15 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|building_3_body | dE_B 50.40 > dE_C 49.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_body | dE_B 44.86 > dE_C 33.63 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 51.19 > dE_C 43.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | car_2_front_bumper|building_3_door | dE_B 22.32 > dE_C 21.09 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 49.40 > dE_C 30.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_5|building_3_door | dE_B 64.62 > dE_C 59.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_city_street_tritan_1.0_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_window_5 | dE_B 80.86 > dE_C 76.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | cw_n | Oklab 138.9 deg, CIELCh 147.1 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[217, 226, 244]
+- measurement_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | cw_s | Oklab 138.9 deg, CIELCh 147.1 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[217, 226, 244]
+- measurement_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | cw_w | Oklab 139.0 deg, CIELCh 147.2 deg, locked=False, lamp-ish=False, name=WHITE, A=[224, 226, 222] D=[216, 226, 244]
+- measurement_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | cw_e | Oklab 139.1 deg, CIELCh 147.3 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[217, 226, 244]
+- measurement_road_deutan_0.5_whole | hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window) | sig_N_red | Oklab 13.3 deg, CIELCh 15.6 deg, locked=True, lamp-ish=True, name=RED, A=[128, 54, 52] D=[155, 41, 70]
+- measurement_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | veh2 | Oklab 173.2 deg, CIELCh 176.0 deg, locked=False, lamp-ish=False, name=GREY, A=[194, 193, 188] D=[187, 193, 206]
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|sig_E_green | dE_B 42.49 > dE_C 42.39 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|cone_0 | dE_B 22.36 > dE_C 22.31 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|bystander4 | dE_B 25.76 > dE_C 25.69 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|ped3 | dE_B 24.75 > dE_C 24.67 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|sig_E_amber | dE_B 13.65 > dE_C 13.64 (selected) floor min(B,12)-1=11.00 app=None
+- measurement_road_deutan_0.5_whole | C>=B within-protection | veh6|sig_E_green | dE_B 22.63 > dE_C 22.53 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|sig_E_red | dE_B 42.49 > dE_C 42.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|sig_N_green | dE_B 63.50 > dE_C 63.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|bystander1 | dE_B 18.18 > dE_C 18.09 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.5_whole | C>=B within-protection | veh0|sig_N_green | dE_B 33.84 > dE_C 21.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | veh0|veh2 | dE_B 28.15 > dE_C 26.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | veh0|cw_s | dE_B 33.79 > dE_C 29.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_N_red|veh2 | dE_B 43.39 > dE_C 41.49 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_N_red|cw_s | dE_B 50.02 > dE_C 48.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|mark_s | dE_B 60.30 > dE_C 60.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_N_red|sidewalk_2 | dE_B 32.81 > dE_C 30.47 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|bld_ne | dE_B 44.44 > dE_C 44.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.5_whole | C>=B within-protection | sig_N_red|bld_ne | dE_B 36.43 > dE_C 33.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window) | sig_N_red | Oklab 12.8 deg, CIELCh 15.2 deg, locked=True, lamp-ish=True, name=RED, A=[128, 54, 52] D=[146, 50, 71]
+- measurement_road_deutan_0.7_medium | C>=B within-protection | veh6|veh2_ind | dE_B 12.23 > dE_C 11.17 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_medium | C>=B BEYOND-PROTECTION | veh6|sig_E_amber | dE_B 13.55 > dE_C 9.67 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_medium | C>=B BEYOND-PROTECTION | veh6|sig_E_green | dE_B 20.88 > dE_C 8.52 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|sig_E_red | dE_B 28.98 > dE_C 28.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | cw_s|sig_N_green | dE_B 14.50 > dE_C 11.96 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- measurement_road_deutan_0.7_medium | C>=B within-protection | veh2|sig_N_green | dE_B 15.30 > dE_C 13.42 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|sig_N_green | dE_B 48.79 > dE_C 46.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|veh2 | dE_B 42.21 > dE_C 37.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|cw_s | dE_B 48.95 > dE_C 44.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|mark_s | dE_B 44.03 > dE_C 42.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|sidewalk_2 | dE_B 31.78 > dE_C 27.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_red|bld_ne | dE_B 35.11 > dE_C 30.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_medium | C>=B within-protection | sig_N_green|road_ns | dE_B 49.02 > dE_C 48.44 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | cw_n | Oklab 140.3 deg, CIELCh 148.8 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[215, 226, 250]
+- measurement_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | cw_s | Oklab 140.3 deg, CIELCh 148.8 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[215, 226, 250]
+- measurement_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | cw_w | Oklab 140.3 deg, CIELCh 148.8 deg, locked=False, lamp-ish=False, name=WHITE, A=[224, 226, 222] D=[214, 226, 249]
+- measurement_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | cw_e | Oklab 140.4 deg, CIELCh 148.9 deg, locked=False, lamp-ish=False, name=WHITE, A=[225, 226, 223] D=[215, 226, 250]
+- measurement_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | veh2 | Oklab 174.1 deg, CIELCh 177.2 deg, locked=False, lamp-ish=False, name=GREY, A=[194, 193, 188] D=[185, 193, 211]
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_E_green|veh2 | dE_B 56.46 > dE_C 55.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_E_green|cw_s | dE_B 63.82 > dE_C 62.74 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B BEYOND-PROTECTION | veh6|veh2_ind | dE_B 12.23 > dE_C 8.53 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_whole | C>=B BEYOND-PROTECTION | veh6|sig_E_amber | dE_B 13.55 > dE_C 7.05 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_whole | C>=B within-protection | veh6|sig_E_green | dE_B 20.88 > dE_C 12.58 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|sig_E_red | dE_B 28.98 > dE_C 27.47 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | veh0|sig_N_green | dE_B 29.07 > dE_C 15.06 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_E_green|sig_N_green | dE_B 63.26 > dE_C 60.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|sig_N_green | dE_B 48.79 > dE_C 42.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B BEYOND-PROTECTION | sig_E_green|bystander1 | dE_B 15.97 > dE_C 10.07 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_road_deutan_0.7_whole | C>=B within-protection | veh0|veh2 | dE_B 27.73 > dE_C 27.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | veh0|cw_s | dE_B 33.32 > dE_C 31.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|veh2 | dE_B 42.21 > dE_C 36.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|cw_s | dE_B 48.95 > dE_C 43.45 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_E_green|mark_s | dE_B 60.40 > dE_C 59.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|mark_s | dE_B 44.03 > dE_C 39.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|sidewalk_2 | dE_B 31.78 > dE_C 23.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_E_green|bld_ne | dE_B 44.13 > dE_C 42.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_road_deutan_0.7_whole | C>=B within-protection | sig_N_red|bld_ne | dE_B 35.11 > dE_C 26.63 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.3_whole | C>=B within-protection | lamp_green|car_blue | dE_B 70.71 > dE_C 64.34 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.3_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 33.52 > dE_C 33.38 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.3_whole | C>=B within-protection | car_blue|wall_grey | dE_B 30.69 > dE_C 28.60 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.3_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 33.52 > dE_C 33.38 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.3_whole | C>=B within-protection | car_blue|lamp_green | dE_B 70.71 > dE_C 64.34 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.5_whole | C>=B within-protection | sign_orange|car_blue | dE_B 57.57 > dE_C 53.07 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_0.7_whole | C>=B within-protection | sign_orange|car_blue | dE_B 58.34 > dE_C 51.17 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_1.0_whole | C>=B within-protection | lamp_green|car_blue | dE_B 67.23 > dE_C 58.30 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_1.0_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 30.56 > dE_C 25.93 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_1.0_whole | C>=B within-protection | sign_orange|car_blue | dE_B 59.29 > dE_C 51.40 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_deutan_1.0_whole | C>=B within-protection | car_blue|lamp_green | dE_B 67.23 > dE_C 58.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.3_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 34.76 > dE_C 32.98 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.3_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 34.76 > dE_C 32.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.5_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 23.52 > dE_C 20.23 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_protan_0.5_whole | C>=B within-protection | sign_orange|car_blue | dE_B 55.51 > dE_C 53.46 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.5_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 23.52 > dE_C 20.23 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_protan_0.7_whole | hue<=15 (lamp obj, Oklab window broken) | lamp_red | Oklab 16.7 deg, CIELCh 21.7 deg, locked=True, lamp-ish=True, name=RED, A=[255, 53, 52] D=[255, 17, 104]
+- measurement_test_protan_0.7_whole | C>=B within-protection | lamp_red|car_blue | dE_B 44.80 > dE_C 30.25 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.7_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 25.61 > dE_C 24.07 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.7_whole | C>=B within-protection | sign_orange|car_blue | dE_B 55.58 > dE_C 52.91 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.7_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 25.61 > dE_C 24.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_0.7_whole | C>=B within-protection | car_blue|lamp_red | dE_B 44.80 > dE_C 30.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_1.0_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 17.14 > dE_C 11.31 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_protan_1.0_whole | C>=B within-protection | lamp_green|car_blue | dE_B 68.91 > dE_C 53.39 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_1.0_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 35.15 > dE_C 26.22 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_1.0_whole | C>=B within-protection | sign_orange|car_blue | dE_B 55.54 > dE_C 54.44 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_1.0_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 17.14 > dE_C 11.31 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_protan_1.0_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 35.15 > dE_C 26.22 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_protan_1.0_whole | C>=B within-protection | car_blue|lamp_green | dE_B 68.91 > dE_C 53.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.3_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 28.68 > dE_C 28.29 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.3_whole | C>=B within-protection | car_blue|wall_grey | dE_B 28.68 > dE_C 23.94 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.3_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 28.68 > dE_C 28.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.5_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 29.76 > dE_C 29.46 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.5_whole | C>=B within-protection | car_blue|wall_grey | dE_B 27.56 > dE_C 22.19 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.5_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 29.76 > dE_C 29.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.7_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 20.30 > dE_C 20.27 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_tritan_0.7_whole | C>=B within-protection | lamp_red|car_blue | dE_B 50.15 > dE_C 50.00 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.7_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 30.82 > dE_C 29.46 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.7_whole | C>=B within-protection | car_blue|wall_grey | dE_B 26.47 > dE_C 20.68 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.7_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 20.30 > dE_C 20.27 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- measurement_test_tritan_0.7_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 30.82 > dE_C 29.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_0.7_whole | C>=B within-protection | car_blue|lamp_red | dE_B 50.15 > dE_C 50.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | lamp_red|lamp_green | dE_B 78.80 > dE_C 76.00 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | lamp_red|car_blue | dE_B 66.91 > dE_C 52.84 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 33.28 > dE_C 29.06 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | lamp_green|lamp_red | dE_B 78.80 > dE_C 76.00 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 33.28 > dE_C 29.06 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- measurement_test_tritan_1.0_whole | C>=B within-protection | car_blue|lamp_red | dE_B 66.91 > dE_C 52.84 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_housing | Oklab 10.4 deg, CIELCh 15.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[21, 23, 27] D=[18, 23, 37]
+- shipped_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_roof_edge | Oklab 13.3 deg, CIELCh 26.1 deg, locked=False, lamp-ish=False, name=GREY, A=[54, 58, 63] D=[54, 73, 146]
+- shipped_city_street_deutan_0.3_whole | hue<=15 (non-lamp, unlocked) | building_3_door_frame | Oklab 14.0 deg, CIELCh 26.6 deg, locked=False, lamp-ish=False, name=GREY, A=[55, 59, 64] D=[55, 74, 147]
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_2_front_bumper|car_6_body | dE_B 22.84 > dE_C 21.95 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_6_body|traffic_light_1_housing | dE_B 21.53 > dE_C 19.52 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_button | dE_B 22.80 > dE_C 21.90 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_1|car_2_front_bumper | dE_B 64.02 > dE_C 63.67 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|car_2_front_bumper | dE_B 63.98 > dE_C 63.63 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_1|building_3_roof_edge | dE_B 53.54 > dE_C 43.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|building_3_roof_edge | dE_B 53.52 > dE_C 43.49 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_2_body|building_3_roof_edge | dE_B 50.97 > dE_C 45.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_2|traffic_light_1_housing | dE_B 62.42 > dE_C 61.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_button | dE_B 63.99 > dE_C 63.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_button | dE_B 63.95 > dE_C 63.60 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 63.86 > dE_C 63.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_6_body|tree_4_foliage_3 | dE_B 27.41 > dE_C 27.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 58.12 > dE_C 56.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 58.11 > dE_C 56.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 52.98 > dE_C 51.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | tree_4_foliage_3|building_3_body | dE_B 26.41 > dE_C 26.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_2_front_bumper|building_3_body | dE_B 25.03 > dE_C 24.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 45.88 > dE_C 45.45 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | car_2_headlight_left|tree_4_foliage_3 | dE_B 44.55 > dE_C 43.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.3_whole | C>=B within-protection | building_3_roof_edge|car_2_headlight_left | dE_B 42.81 > dE_C 42.28 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 10.3 deg, CIELCh 15.5 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 37]
+- shipped_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 10.3 deg, CIELCh 15.5 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 37]
+- shipped_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | building_3_roof_edge | Oklab 14.6 deg, CIELCh 29.3 deg, locked=False, lamp-ish=False, name=GREY, A=[54, 58, 63] D=[37, 50, 116]
+- shipped_city_street_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | building_3_door_frame | Oklab 15.6 deg, CIELCh 29.7 deg, locked=False, lamp-ish=False, name=GREY, A=[55, 59, 64] D=[39, 51, 117]
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | car_6_body|building_3_roof_edge | dE_B 12.37 > dE_C 12.05 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | crossing_stripe_1|car_2_front_bumper | dE_B 63.91 > dE_C 63.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | stop_line_west|car_2_front_bumper | dE_B 63.87 > dE_C 63.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.09 > dE_C 26.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 52.75 > dE_C 35.59 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 52.73 > dE_C 35.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 48.57 > dE_C 30.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 35.20 > dE_C 23.59 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 62.06 > dE_C 44.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.5_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 41.35 > dE_C 24.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 32.28 > dE_C 16.95 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 41.22 > dE_C 21.42 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 46.58 > dE_C 30.55 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B BEYOND-PROTECTION | building_3_door|tree_2_foliage_1 | dE_B 11.28 > dE_C 8.35 (app_rows) floor min(B,12)-1=10.28 app=unresolved/unresolved
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 38.83 > dE_C 20.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 52.71 > dE_C 29.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 52.70 > dE_C 29.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 48.38 > dE_C 22.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 57.78 > dE_C 35.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 57.76 > dE_C 35.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 52.33 > dE_C 29.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 46.58 > dE_C 30.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 46.56 > dE_C 30.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_1 | dE_B 46.85 > dE_C 32.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | stop_line_west|tree_2_foliage_1 | dE_B 46.83 > dE_C 32.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | car_2_body|tree_2_foliage_1 | dE_B 40.14 > dE_C 24.16 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 37.80 > dE_C 23.87 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 35.75 > dE_C 18.38 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 61.44 > dE_C 36.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | tree_2_foliage_1|car_2_headlight_left | dE_B 34.77 > dE_C 19.02 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | ground_plane|car_2_headlight_left | dE_B 35.75 > dE_C 16.40 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 43.88 > dE_C 23.73 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_0.7_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 41.12 > dE_C 17.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | car_2_front_bumper|traffic_light_1_lamp_green | dE_B 7.82 > dE_C 7.03 (app_rows) floor min(B,12)-1=6.82 app=cue/cue
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | car_6_body|tree_4_foliage_3 | dE_B 24.98 > dE_C 24.71 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_1 | dE_B 46.11 > dE_C 29.71 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | stop_line_west|tree_2_foliage_1 | dE_B 46.10 > dE_C 29.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | car_2_body|tree_2_foliage_1 | dE_B 39.94 > dE_C 20.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 57.35 > dE_C 36.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 57.33 > dE_C 36.67 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 52.23 > dE_C 30.41 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 38.50 > dE_C 24.33 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | tree_2_foliage_1|car_2_headlight_left | dE_B 34.66 > dE_C 16.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_deutan_1.0_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 43.75 > dE_C 25.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_6_body|car_2_front_bumper | dE_B 23.01 > dE_C 22.07 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_6_body|traffic_light_1_housing | dE_B 21.68 > dE_C 19.98 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_6_body|car_2_wheel_2 | dE_B 20.59 > dE_C 20.00 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_1|car_2_front_bumper | dE_B 64.47 > dE_C 64.08 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|car_2_front_bumper | dE_B 64.43 > dE_C 64.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_2|traffic_light_1_housing | dE_B 62.91 > dE_C 62.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_1|car_2_wheel_2 | dE_B 61.98 > dE_C 61.77 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|car_2_wheel_2 | dE_B 61.95 > dE_C 61.73 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|car_2_wheel_2 | dE_B 57.44 > dE_C 57.41 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 64.31 > dE_C 63.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_6_body|tree_4_foliage_3 | dE_B 27.99 > dE_C 26.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 58.08 > dE_C 38.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 58.07 > dE_C 38.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 52.69 > dE_C 31.81 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 31.82 > dE_C 27.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | tree_4_foliage_3|building_3_body | dE_B 26.89 > dE_C 23.15 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_2_front_bumper|building_3_body | dE_B 25.16 > dE_C 24.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 45.13 > dE_C 39.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 44.46 > dE_C 26.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 40.01 > dE_C 34.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 64.01 > dE_C 54.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 53.77 > dE_C 44.34 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 53.75 > dE_C 44.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 49.60 > dE_C 39.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.3_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 42.38 > dE_C 35.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 12.0 deg, CIELCh 17.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[33, 34, 36] D=[28, 33, 52]
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_housing | Oklab 11.9 deg, CIELCh 18.8 deg, locked=False, lamp-ish=False, name=BLACK, A=[21, 23, 27] D=[17, 22, 41]
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_button | Oklab 10.6 deg, CIELCh 15.7 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 37]
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_4 | Oklab 18.2 deg, CIELCh 23.4 deg, locked=False, lamp-ish=False, name=BLACK, A=[18, 19, 21] D=[13, 18, 34]
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 10.2 deg, CIELCh 15.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 37]
+- shipped_city_street_protan_0.5_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 10.2 deg, CIELCh 15.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 37]
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 30.77 > dE_C 27.85 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 41.07 > dE_C 18.60 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 46.83 > dE_C 26.54 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_2_front_bumper|car_6_body | dE_B 23.09 > dE_C 22.09 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_button | dE_B 23.05 > dE_C 22.04 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_6_body|traffic_light_1_housing | dE_B 21.78 > dE_C 19.52 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_6_body|car_2_wheel_2 | dE_B 20.68 > dE_C 18.22 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|car_2_front_bumper | dE_B 64.66 > dE_C 64.21 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|car_2_front_bumper | dE_B 64.62 > dE_C 64.18 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_housing | dE_B 64.54 > dE_C 64.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 64.50 > dE_C 64.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_button | dE_B 64.63 > dE_C 64.18 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_button | dE_B 64.59 > dE_C 64.14 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|car_2_wheel_2 | dE_B 62.18 > dE_C 61.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|car_2_wheel_2 | dE_B 62.15 > dE_C 61.27 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 46.83 > dE_C 26.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 46.82 > dE_C 26.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.42 > dE_C 34.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 54.05 > dE_C 44.43 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 54.03 > dE_C 44.42 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 49.73 > dE_C 39.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 29.04 > dE_C 24.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | ground_plane|pedestrian_signal_1_lamp_red | dE_B 30.77 > dE_C 27.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | car_2_front_bumper|building_3_body | dE_B 25.22 > dE_C 24.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | pedestrian_signal_1_button|building_3_body | dE_B 25.18 > dE_C 24.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | ground_plane|car_2_headlight_left | dE_B 35.58 > dE_C 13.42 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 63.63 > dE_C 54.14 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.5_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 42.18 > dE_C 34.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 11.2 deg, CIELCh 15.6 deg, locked=False, lamp-ish=False, name=BLACK, A=[33, 34, 36] D=[29, 34, 49]
+- shipped_city_street_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_housing | Oklab 11.0 deg, CIELCh 16.5 deg, locked=False, lamp-ish=False, name=BLACK, A=[21, 23, 27] D=[17, 22, 38]
+- shipped_city_street_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 10.4 deg, CIELCh 15.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 38]
+- shipped_city_street_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 10.4 deg, CIELCh 15.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 38]
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|car_2_body | dE_B 31.50 > dE_C 27.78 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|crossing_stripe_1 | dE_B 38.63 > dE_C 35.99 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | building_3_door|tree_4_foliage_3 | dE_B 8.97 > dE_C 8.39 (app_rows) floor min(B,12)-1=7.97 app=unresolved/unresolved
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|car_2_headlight_left | dE_B 27.37 > dE_C 23.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_1|car_2_front_bumper | dE_B 64.84 > dE_C 64.35 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|car_2_front_bumper | dE_B 64.81 > dE_C 64.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.17 > dE_C 25.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 54.46 > dE_C 33.41 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 54.45 > dE_C 33.40 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 49.96 > dE_C 27.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 57.76 > dE_C 37.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 57.74 > dE_C 37.60 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 51.71 > dE_C 30.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_2|traffic_light_1_housing | dE_B 63.33 > dE_C 62.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 64.69 > dE_C 64.21 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 63.55 > dE_C 42.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | tree_4_foliage_3|building_3_body | dE_B 26.28 > dE_C 22.28 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | building_3_window_5|pedestrian_signal_1_lamp_red | dE_B 39.89 > dE_C 32.33 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_lamp_red | dE_B 38.63 > dE_C 35.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_lamp_red | dE_B 38.63 > dE_C 35.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | car_2_front_bumper|building_3_body | dE_B 25.28 > dE_C 24.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | car_2_body|pedestrian_signal_1_lamp_red | dE_B 31.50 > dE_C 27.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 43.73 > dE_C 24.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_0.7_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 42.19 > dE_C 22.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_button | Oklab 10.9 deg, CIELCh 16.7 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 38]
+- shipped_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_wheel_4 | Oklab 18.7 deg, CIELCh 24.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[18, 19, 21] D=[13, 18, 35]
+- shipped_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 10.6 deg, CIELCh 16.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 38]
+- shipped_city_street_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 10.6 deg, CIELCh 16.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[17, 22, 38]
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_1|car_6_front_bumper | dE_B 65.15 > dE_C 64.60 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|car_6_front_bumper | dE_B 65.11 > dE_C 64.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.16 > dE_C 24.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 55.20 > dE_C 32.79 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 55.18 > dE_C 32.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 50.39 > dE_C 26.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_1|car_2_wheel_2 | dE_B 62.69 > dE_C 61.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|car_2_wheel_2 | dE_B 62.65 > dE_C 61.65 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_button | dE_B 65.09 > dE_C 64.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_button | dE_B 65.05 > dE_C 64.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 63.76 > dE_C 41.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | car_6_front_bumper|building_3_body | dE_B 25.40 > dE_C 25.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | pedestrian_signal_1_button|building_3_body | dE_B 25.32 > dE_C 24.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_protan_1.0_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 42.43 > dE_C 21.09 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | hue<=15 (lamp, reads non-safety colour: NOT locked by design) | traffic_light_1_lamp_amber | Oklab 22.8 deg, CIELCh 22.2 deg, locked=False, lamp-ish=True, name=BROWN, A=[62, 44, 30] D=[40, 31, 29]
+- shipped_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 70.6 deg, CIELCh 77.5 deg, locked=False, lamp-ish=False, name=BLACK, A=[33, 34, 36] D=[55, 80, 78]
+- shipped_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_housing | Oklab 54.2 deg, CIELCh 60.0 deg, locked=False, lamp-ish=False, name=BLACK, A=[21, 23, 27] D=[38, 61, 63]
+- shipped_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 57.8 deg, CIELCh 62.3 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[11, 26, 27]
+- shipped_city_street_tritan_0.3_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 57.9 deg, CIELCh 62.4 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[10, 25, 27]
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 51.21 > dE_C 46.83 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_green|traffic_light_1_lamp_amber | dE_B 21.91 > dE_C 18.95 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 42.07 > dE_C 21.41 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 45.59 > dE_C 25.52 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|traffic_light_1_lamp_amber | dE_B 14.86 > dE_C 12.81 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_tritan_0.3_whole | C>=B BEYOND-PROTECTION | car_2_front_bumper|traffic_light_1_lamp_green | dE_B 13.90 > dE_C 10.36 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_tritan_0.3_whole | C>=B BEYOND-PROTECTION | pedestrian_signal_1_housing|traffic_light_1_lamp_green | dE_B 13.84 > dE_C 10.44 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_tritan_0.3_whole | C>=B BEYOND-PROTECTION | pedestrian_signal_1_housing|building_3_roof_edge | dE_B 10.91 > dE_C 7.82 (app_rows) floor min(B,12)-1=9.91 app=unresolved/unresolved
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_green|tree_4_foliage_3 | dE_B 10.26 > dE_C 10.00 (app_rows) floor min(B,12)-1=9.26 app=unresolved/unresolved
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|car_6_body | dE_B 35.58 > dE_C 30.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|car_6_body | dE_B 35.57 > dE_C 30.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|car_6_body | dE_B 34.62 > dE_C 30.17 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|car_2_front_bumper | dE_B 52.35 > dE_C 51.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_housing | dE_B 52.30 > dE_C 44.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|pedestrian_signal_1_housing | dE_B 64.03 > dE_C 54.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|pedestrian_signal_1_housing | dE_B 63.99 > dE_C 54.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|pedestrian_signal_1_housing | dE_B 60.40 > dE_C 51.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 34.72 > dE_C 31.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_2 | dE_B 48.16 > dE_C 44.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|tree_2_foliage_2 | dE_B 48.15 > dE_C 44.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|tree_2_foliage_2 | dE_B 44.36 > dE_C 40.14 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|tree_2_foliage_2 | dE_B 28.77 > dE_C 28.26 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_housing|tree_2_foliage_2 | dE_B 28.71 > dE_C 20.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.73 > dE_C 37.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|building_3_door | dE_B 53.41 > dE_C 49.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|building_3_door | dE_B 53.39 > dE_C 49.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|building_3_door | dE_B 49.46 > dE_C 45.58 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | tree_2_foliage_2|building_3_body | dE_B 25.02 > dE_C 24.38 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | building_3_body|tree_4_foliage_3 | dE_B 25.31 > dE_C 24.87 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 39.44 > dE_C 38.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_6_body|car_2_headlight_left | dE_B 30.37 > dE_C 25.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 34.92 > dE_C 32.96 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|tree_2_foliage_1 | dE_B 30.67 > dE_C 27.81 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_housing|tree_2_foliage_1 | dE_B 30.60 > dE_C 20.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | building_3_door|tree_2_foliage_1 | dE_B 32.09 > dE_C 31.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_6_body|building_3_window_5 | dE_B 57.27 > dE_C 54.06 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | tree_2_foliage_2|car_2_headlight_left | dE_B 38.75 > dE_C 34.71 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 45.59 > dE_C 25.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 45.58 > dE_C 25.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | ground_plane|car_2_headlight_left | dE_B 36.42 > dE_C 16.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_housing|pedestrian_signal_1_lamp_red | dE_B 49.74 > dE_C 47.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 56.95 > dE_C 55.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 56.94 > dE_C 55.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | tree_4_foliage_3|car_2_headlight_left | dE_B 44.95 > dE_C 44.15 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 53.31 > dE_C 52.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | ground_plane|pedestrian_signal_1_lamp_red | dE_B 51.21 > dE_C 46.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | building_3_door|building_3_window_5 | dE_B 64.43 > dE_C 60.61 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | tree_4_foliage_3|pedestrian_signal_1_lamp_red | dE_B 58.04 > dE_C 57.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 43.03 > dE_C 40.55 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | tree_2_foliage_2|pedestrian_signal_1_lamp_red | dE_B 58.27 > dE_C 57.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_green | dE_B 46.47 > dE_C 45.90 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | traffic_light_1_lamp_green|building_3_window_5 | dE_B 78.35 > dE_C 78.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|building_3_window_5 | dE_B 91.91 > dE_C 91.05 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_housing|building_3_window_5 | dE_B 91.58 > dE_C 68.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | car_2_front_bumper|car_2_headlight_left | dE_B 52.04 > dE_C 51.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.3_whole | C>=B within-protection | pedestrian_signal_1_housing|car_2_headlight_left | dE_B 51.93 > dE_C 43.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | hue<=15 (lamp, reads non-safety colour: NOT locked by design) | traffic_light_1_lamp_amber | Oklab 50.0 deg, CIELCh 53.4 deg, locked=False, lamp-ish=True, name=BROWN, A=[62, 44, 30] D=[34, 28, 29]
+- shipped_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | traffic_light_2_housing | Oklab 47.2 deg, CIELCh 49.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[33, 34, 36] D=[34, 39, 40]
+- shipped_city_street_tritan_0.5_whole | hue<=15 (non-lamp, unlocked) | pedestrian_signal_1_housing | Oklab 25.7 deg, CIELCh 26.2 deg, locked=False, lamp-ish=False, name=BLACK, A=[21, 23, 27] D=[22, 27, 31]
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|traffic_light_1_lamp_green | dE_B 57.57 > dE_C 56.79 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_green|traffic_light_1_lamp_amber | dE_B 25.21 > dE_C 17.14 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|ground_plane | dE_B 28.59 > dE_C 27.22 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B BEYOND-PROTECTION | car_2_front_bumper|traffic_light_1_lamp_amber | dE_B 15.57 > dE_C 6.07 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_tritan_0.5_whole | C>=B BEYOND-PROTECTION | pedestrian_signal_1_housing|traffic_light_1_lamp_amber | dE_B 15.64 > dE_C 8.17 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | car_6_body|traffic_light_1_lamp_amber | dE_B 23.21 > dE_C 22.45 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_green|pedestrian_signal_1_lamp_red | dE_B 57.57 > dE_C 56.79 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_housing | dE_B 51.04 > dE_C 50.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 36.13 > dE_C 31.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_2 | dE_B 46.95 > dE_C 43.70 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | stop_line_west|tree_2_foliage_2 | dE_B 46.94 > dE_C 43.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | car_2_body|tree_2_foliage_2 | dE_B 44.32 > dE_C 39.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_door | dE_B 39.18 > dE_C 39.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | building_3_door|pedestrian_signal_1_lamp_red | dE_B 34.93 > dE_C 34.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_4_foliage_3 | dE_B 29.55 > dE_C 26.57 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | pedestrian_signal_1_housing|tree_2_foliage_1 | dE_B 30.24 > dE_C 28.48 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | tree_2_foliage_2|car_2_headlight_left | dE_B 38.75 > dE_C 31.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_2_foliage_1 | dE_B 33.72 > dE_C 33.40 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | building_3_roof_edge|pedestrian_signal_1_lamp_red | dE_B 43.56 > dE_C 40.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | building_3_window_5|building_3_door | dE_B 64.65 > dE_C 64.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 42.58 > dE_C 38.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | crossing_stripe_1|building_3_roof_edge | dE_B 53.52 > dE_C 47.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | stop_line_west|building_3_roof_edge | dE_B 53.50 > dE_C 47.98 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | car_2_body|building_3_roof_edge | dE_B 50.93 > dE_C 44.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | building_3_door|car_2_headlight_left | dE_B 43.67 > dE_C 43.52 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | building_3_roof_edge|car_2_headlight_left | dE_B 42.70 > dE_C 37.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | tree_2_foliage_2|pedestrian_signal_1_lamp_red | dE_B 61.77 > dE_C 60.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | pedestrian_signal_1_housing|building_3_window_5 | dE_B 90.88 > dE_C 88.05 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.5_whole | C>=B within-protection | pedestrian_signal_1_housing|car_2_headlight_left | dE_B 51.90 > dE_C 50.97 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | hue<=15 (lamp, reads non-safety colour: NOT locked by design) | traffic_light_1_lamp_amber | Oklab 33.1 deg, CIELCh 29.6 deg, locked=False, lamp-ish=True, name=BROWN, A=[62, 44, 30] D=[80, 73, 49]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_2_body | Oklab 57.7 deg, CIELCh 59.3 deg, locked=False, lamp-ish=False, name=GREY, A=[184, 185, 188] D=[180, 186, 188]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | car_6_body | Oklab 21.5 deg, CIELCh 18.3 deg, locked=False, lamp-ish=False, name=BLUE, A=[81, 90, 108] D=[87, 88, 108]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_1 | Oklab 46.3 deg, CIELCh 54.4 deg, locked=False, lamp-ish=False, name=BLUE, A=[40, 50, 61] D=[49, 109, 115]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_2 | Oklab 46.2 deg, CIELCh 54.2 deg, locked=False, lamp-ish=False, name=BLUE, A=[41, 52, 62] D=[50, 110, 115]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_3 | Oklab 46.2 deg, CIELCh 54.0 deg, locked=False, lamp-ish=False, name=BLUE, A=[43, 53, 63] D=[51, 110, 116]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_7 | Oklab 45.9 deg, CIELCh 54.2 deg, locked=False, lamp-ish=False, name=BLUE, A=[39, 50, 62] D=[48, 109, 115]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_10 | Oklab 47.4 deg, CIELCh 55.1 deg, locked=False, lamp-ish=False, name=BLUE, A=[43, 52, 60] D=[51, 110, 114]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_11 | Oklab 47.6 deg, CIELCh 55.1 deg, locked=False, lamp-ish=False, name=BLUE, A=[44, 53, 61] D=[52, 110, 115]
+- shipped_city_street_tritan_0.7_whole | hue<=15 (non-lamp, unlocked) | building_3_window_12 | Oklab 47.6 deg, CIELCh 55.0 deg, locked=False, lamp-ish=False, name=BLUE, A=[46, 54, 63] D=[54, 111, 115]
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|traffic_light_1_lamp_amber | dE_B 37.04 > dE_C 35.20 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|traffic_light_1_lamp_amber | dE_B 30.06 > dE_C 23.55 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|car_2_body | dE_B 58.43 > dE_C 57.88 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|ground_plane | dE_B 14.23 > dE_C 14.06 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|crossing_stripe_1 | dE_B 61.26 > dE_C 61.24 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|car_2_body | dE_B 55.88 > dE_C 44.54 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|ground_plane | dE_B 32.80 > dE_C 21.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_body | dE_B 26.51 > dE_C 16.60 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|crossing_stripe_1 | dE_B 62.25 > dE_C 48.52 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 41.92 > dE_C 40.97 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|building_3_body | dE_B 30.57 > dE_C 30.38 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|crossing_stripe_1 | dE_B 8.08 > dE_C 7.72 (selected) floor min(B,12)-1=7.08 app=None
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | ground_plane|crossing_stripe_1 | dE_B 43.05 > dE_C 42.53 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_6_body|car_2_front_bumper | dE_B 22.66 > dE_C 22.34 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|car_2_side_window_right | dE_B 23.74 > dE_C 18.21 (app_rows) floor min(B,12)-1=11.00 app=unresolved/unresolved
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|pedestrian_signal_1_lamp_red | dE_B 37.04 > dE_C 35.20 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_2|traffic_light_1_lamp_green | dE_B 61.26 > dE_C 61.24 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_lamp_green | dE_B 58.43 > dE_C 57.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_6_body|building_3_door | dE_B 26.45 > dE_C 19.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|building_3_door | dE_B 34.30 > dE_C 34.25 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 44.23 > dE_C 36.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_1|building_3_window_10 | dE_B 56.45 > dE_C 32.73 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|building_3_window_10 | dE_B 56.42 > dE_C 32.71 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|building_3_window_10 | dE_B 53.65 > dE_C 33.30 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|car_2_side_window_right | dE_B 55.03 > dE_C 54.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_2 | dE_B 45.16 > dE_C 39.06 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|tree_2_foliage_2 | dE_B 45.15 > dE_C 39.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|tree_2_foliage_2 | dE_B 44.33 > dE_C 37.92 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|tree_2_foliage_2 | dE_B 39.37 > dE_C 36.11 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_6_body|traffic_light_1_lamp_amber | dE_B 26.32 > dE_C 14.47 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_2_foliage_2 | dE_B 36.85 > dE_C 26.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_6|traffic_light_1_lamp_amber | dE_B 62.25 > dE_C 48.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_lamp_amber | dE_B 55.88 > dE_C 44.54 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_base | dE_B 46.90 > dE_C 46.83 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|traffic_light_1_pole | dE_B 45.84 > dE_C 45.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 42.19 > dE_C 36.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | tree_2_foliage_2|car_2_headlight_left | dE_B 38.81 > dE_C 33.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_4_foliage_3 | dE_B 34.30 > dE_C 25.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_1 | dE_B 42.28 > dE_C 41.43 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|tree_2_foliage_1 | dE_B 42.27 > dE_C 41.41 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_1|ground_plane | dE_B 43.05 > dE_C 42.53 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|ground_plane | dE_B 43.04 > dE_C 42.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|tree_2_foliage_1 | dE_B 41.62 > dE_C 40.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|tree_2_foliage_1 | dE_B 38.08 > dE_C 27.12 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 54.91 > dE_C 54.40 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 54.90 > dE_C 54.37 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 53.40 > dE_C 52.56 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_amber|building_3_window_5 | dE_B 72.79 > dE_C 56.82 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | bollard_2|pedestrian_signal_1_lamp_green | dE_B 48.03 > dE_C 47.79 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | tree_2_foliage_2|pedestrian_signal_1_lamp_red | dE_B 64.17 > dE_C 63.28 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | building_3_window_10|car_2_headlight_left | dE_B 44.71 > dE_C 29.64 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_0.7_whole | C>=B within-protection | traffic_light_1_lamp_green|building_3_window_5 | dE_B 77.85 > dE_C 77.72 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | ground_plane | Oklab 47.2 deg, CIELCh 43.4 deg, locked=False, lamp-ish=False, name=GREEN, A=[58, 88, 56] D=[93, 88, 65]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_body | Oklab 38.3 deg, CIELCh 37.5 deg, locked=False, lamp-ish=False, name=GREY, A=[184, 185, 188] D=[182, 185, 188]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_side_window_right | Oklab 42.5 deg, CIELCh 36.2 deg, locked=False, lamp-ish=False, name=BLUE, A=[36, 48, 60] D=[47, 44, 59]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_2_front_bumper | Oklab 29.2 deg, CIELCh 23.9 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[20, 20, 24]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_6_windscreen | Oklab 42.8 deg, CIELCh 33.5 deg, locked=False, lamp-ish=False, name=BLUE, A=[18, 31, 48] D=[33, 25, 47]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | car_6_front_bumper | Oklab 29.4 deg, CIELCh 24.1 deg, locked=False, lamp-ish=False, name=BLACK, A=[20, 23, 26] D=[20, 19, 23]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_1 | Oklab 69.1 deg, CIELCh 57.9 deg, locked=False, lamp-ish=False, name=BLUE, A=[40, 50, 61] D=[36, 28, 38]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_2 | Oklab 67.6 deg, CIELCh 56.8 deg, locked=False, lamp-ish=False, name=BLUE, A=[41, 52, 62] D=[37, 30, 40]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_3 | Oklab 65.9 deg, CIELCh 55.4 deg, locked=False, lamp-ish=False, name=BLUE, A=[43, 53, 63] D=[39, 33, 42]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_7 | Oklab 60.1 deg, CIELCh 50.3 deg, locked=False, lamp-ish=False, name=BLUE, A=[39, 50, 62] D=[35, 28, 40]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_10 | Oklab 86.2 deg, CIELCh 74.0 deg, locked=False, lamp-ish=False, name=BLUE, A=[43, 52, 60] D=[39, 30, 37]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_11 | Oklab 85.2 deg, CIELCh 73.1 deg, locked=False, lamp-ish=False, name=BLUE, A=[44, 53, 61] D=[41, 32, 39]
+- shipped_city_street_tritan_1.0_whole | hue<=15 (non-lamp, unlocked) | building_3_window_12 | Oklab 82.5 deg, CIELCh 70.8 deg, locked=False, lamp-ish=False, name=BLUE, A=[46, 54, 63] D=[42, 35, 41]
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | pedestrian_signal_1_lamp_red|ground_plane | dE_B 51.32 > dE_C 31.04 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | traffic_light_1_lamp_green|car_2_body | dE_B 58.13 > dE_C 57.84 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | traffic_light_1_lamp_amber|ground_plane | dE_B 33.07 > dE_C 15.03 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|ground_plane | dE_B 40.85 > dE_C 36.76 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|building_3_body | dE_B 30.71 > dE_C 30.45 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|crossing_stripe_1 | dE_B 9.50 > dE_C 9.23 (selected) floor min(B,12)-1=8.50 app=None
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|car_2_front_bumper | dE_B 49.31 > dE_C 48.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_1|car_6_body | dE_B 35.53 > dE_C 25.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|car_6_body | dE_B 35.51 > dE_C 25.51 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|car_2_body | dE_B 34.78 > dE_C 24.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|traffic_light_1_lamp_green | dE_B 58.13 > dE_C 57.84 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_3 | dE_B 52.91 > dE_C 52.78 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_3 | dE_B 52.89 > dE_C 52.77 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_3 | dE_B 52.53 > dE_C 52.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_2_foliage_1 | dE_B 39.01 > dE_C 36.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|tree_2_foliage_1 | dE_B 39.00 > dE_C 36.88 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|tree_2_foliage_1 | dE_B 40.37 > dE_C 38.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_door_frame | dE_B 40.82 > dE_C 39.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_1|building_3_door_frame | dE_B 53.05 > dE_C 52.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|building_3_door_frame | dE_B 53.03 > dE_C 52.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|building_3_door_frame | dE_B 50.40 > dE_C 49.91 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|building_3_window_10 | dE_B 45.36 > dE_C 43.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | bollard_2|car_2_side_window_right | dE_B 47.60 > dE_C 42.49 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|car_2_side_window_right | dE_B 55.24 > dE_C 54.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | crossing_stripe_1|tree_4_foliage_2 | dE_B 32.25 > dE_C 31.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | stop_line_west|tree_4_foliage_2 | dE_B 32.23 > dE_C 31.86 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|tree_4_foliage_2 | dE_B 34.09 > dE_C 33.31 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_front_bumper|building_3_door | dE_B 23.68 > dE_C 21.65 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | pedestrian_signal_1_housing|building_3_door | dE_B 23.87 > dE_C 23.79 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | building_3_door_frame|building_3_door | dE_B 21.44 > dE_C 20.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_10|building_3_door | dE_B 27.54 > dE_C 14.13 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_side_window_right|building_3_door | dE_B 30.82 > dE_C 18.01 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | ground_plane|building_3_door | dE_B 34.60 > dE_C 12.62 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|traffic_light_1_pole | dE_B 45.91 > dE_C 45.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_body|traffic_light_2_base | dE_B 43.19 > dE_C 43.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B BEYOND-PROTECTION | traffic_light_1_lamp_amber|building_3_window_10 | dE_B 25.06 > dE_C 8.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | traffic_light_1_lamp_amber|car_2_side_window_right | dE_B 28.10 > dE_C 14.74 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | ground_plane|traffic_light_1_lamp_amber | dE_B 33.07 > dE_C 15.03 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|car_2_headlight_left | dE_B 29.72 > dE_C 19.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|building_3_window_5 | dE_B 48.65 > dE_C 39.94 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_6_body|pedestrian_signal_1_lamp_red | dE_B 40.54 > dE_C 39.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | building_3_door_frame|pedestrian_signal_1_lamp_red | dE_B 42.51 > dE_C 37.36 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | ground_plane|car_2_headlight_left | dE_B 35.53 > dE_C 32.17 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | tree_2_foliage_1|car_2_headlight_left | dE_B 35.35 > dE_C 33.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | ground_plane|pedestrian_signal_1_lamp_red | dE_B 51.32 > dE_C 31.04 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | building_3_window_10|pedestrian_signal_1_lamp_red | dE_B 47.75 > dE_C 42.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_side_window_right|pedestrian_signal_1_lamp_red | dE_B 50.39 > dE_C 42.75 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | building_3_door_frame|car_2_headlight_left | dE_B 42.20 > dE_C 41.89 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | tree_2_foliage_1|pedestrian_signal_1_lamp_red | dE_B 60.25 > dE_C 60.02 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_city_street_tritan_1.0_whole | C>=B within-protection | car_2_side_window_right|car_2_headlight_left | dE_B 46.09 > dE_C 45.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | hue<=15 (lamp obj, CIELCh-only exceedance; within repo Oklab window) | sig_E_red | Oklab 15.5 deg, CIELCh 20.5 deg, locked=True, lamp-ish=True, name=RED, A=[255, 58, 52] D=[255, 89, 122]
+- shipped_road_deutan_0.5_whole | hue<=15 (non-lamp, unlocked) | veh6 | Oklab 41.5 deg, CIELCh 46.3 deg, locked=False, lamp-ish=False, name=BROWN, A=[103, 81, 69] D=[61, 52, 53]
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|ped3 | dE_B 20.63 > dE_C 16.70 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|veh2 | dE_B 30.90 > dE_C 23.68 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|cw_s | dE_B 34.49 > dE_C 25.59 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|cone_0 | dE_B 23.76 > dE_C 23.58 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|bystander4 | dE_B 22.66 > dE_C 22.61 (selected) floor min(B,12)-1=11.00 app=None
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|veh2 | dE_B 37.51 > dE_C 37.08 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|cw_s | dE_B 41.10 > dE_C 40.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | cone_0|sig_E_amber | dE_B 11.06 > dE_C 10.69 (selected) floor min(B,12)-1=10.06 app=None
+- shipped_road_deutan_0.5_whole | C>=B within-protection | ped3|veh2 | dE_B 34.35 > dE_C 21.29 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | ped3|cw_s | dE_B 38.36 > dE_C 25.39 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh0|sig_E_red | dE_B 19.51 > dE_C 16.51 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|ped1 | dE_B 21.38 > dE_C 17.09 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh0|veh2 | dE_B 33.09 > dE_C 19.77 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh0|cw_s | dE_B 37.16 > dE_C 23.80 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh2|sig_E_red | dE_B 30.90 > dE_C 23.68 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | cw_s|sig_E_red | dE_B 34.49 > dE_C 25.59 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh2|ped1 | dE_B 34.69 > dE_C 21.37 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | veh2|ped3 | dE_B 34.35 > dE_C 21.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | cw_s|ped1 | dE_B 38.66 > dE_C 25.46 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | cw_s|ped3 | dE_B 38.36 > dE_C 25.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_green|mark_s | dE_B 30.75 > dE_C 30.39 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|sidewalk_3 | dE_B 33.21 > dE_C 30.59 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.5_whole | C>=B within-protection | sig_E_red|bld_ne | dE_B 28.21 > dE_C 24.19 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_medium | hue<=15 (non-lamp, unlocked) | veh6 | Oklab 14.6 deg, CIELCh 15.4 deg, locked=False, lamp-ish=False, name=BROWN, A=[103, 81, 69] D=[101, 81, 77]
+- shipped_road_deutan_0.7_medium | C>=B within-protection | veh6|veh2 | dE_B 31.32 > dE_C 29.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_medium | C>=B within-protection | veh6|cw_s | dE_B 34.66 > dE_C 32.95 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | bystander1 | Oklab 56.0 deg, CIELCh 60.3 deg, locked=False, lamp-ish=False, name=BROWN, A=[84, 60, 42] D=[84, 68, 72]
+- shipped_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | bystander2 | Oklab 51.1 deg, CIELCh 54.5 deg, locked=False, lamp-ish=False, name=BROWN, A=[90, 65, 44] D=[91, 73, 75]
+- shipped_road_deutan_0.7_whole | hue<=15 (non-lamp, unlocked) | veh6 | Oklab 30.3 deg, CIELCh 33.3 deg, locked=False, lamp-ish=False, name=BROWN, A=[103, 81, 69] D=[100, 82, 82]
+- shipped_road_deutan_0.7_whole | C>=B within-protection | bystander4|veh2 | dE_B 36.38 > dE_C 33.99 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | bystander4|cw_s | dE_B 39.94 > dE_C 37.10 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh2|cw_s | dE_B 4.03 > dE_C 3.88 (selected) floor min(B,12)-1=3.03 app=None
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh6|bystander4 | dE_B 8.01 > dE_C 7.74 (app_rows) floor min(B,12)-1=7.01 app=cue/cue
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh6|veh2 | dE_B 31.32 > dE_C 29.82 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh6|cw_s | dE_B 34.66 > dE_C 32.69 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh2|bystander1 | dE_B 39.51 > dE_C 34.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | cw_s|bystander1 | dE_B 43.39 > dE_C 37.33 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | veh2|bystander4 | dE_B 36.38 > dE_C 33.99 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_road_deutan_0.7_whole | C>=B within-protection | cw_s|bystander4 | dE_B 39.94 > dE_C 37.10 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.3_whole | C>=B within-protection | lamp_green|car_blue | dE_B 68.77 > dE_C 61.85 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.3_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 31.79 > dE_C 29.07 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.3_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 31.79 > dE_C 29.07 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.3_whole | C>=B within-protection | car_blue|lamp_green | dE_B 68.77 > dE_C 61.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.5_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 17.35 > dE_C 15.77 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_deutan_0.5_whole | C>=B within-protection | sign_orange|car_blue | dE_B 59.45 > dE_C 47.20 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.5_whole | C>=B within-protection | sign_orange|wall_grey | dE_B 26.23 > dE_C 22.05 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_0.5_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 17.35 > dE_C 15.77 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_deutan_0.7_whole | C>=B within-protection | sign_orange|car_blue | dE_B 60.20 > dE_C 53.16 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_1.0_whole | C>=B within-protection | lamp_red|lamp_green | dE_B 17.37 > dE_C 12.47 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_deutan_1.0_whole | C>=B within-protection | lamp_red|car_blue | dE_B 57.35 > dE_C 52.76 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_1.0_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 25.53 > dE_C 18.85 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_1.0_whole | C>=B within-protection | sign_orange|car_blue | dE_B 61.13 > dE_C 53.94 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_1.0_whole | C>=B within-protection | lamp_green|lamp_red | dE_B 17.37 > dE_C 12.47 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_deutan_1.0_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 25.53 > dE_C 18.85 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_deutan_1.0_whole | C>=B within-protection | car_blue|lamp_red | dE_B 57.35 > dE_C 52.76 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.5_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 26.49 > dE_C 22.45 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.5_whole | C>=B within-protection | sign_orange|car_blue | dE_B 57.48 > dE_C 55.68 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.5_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 26.49 > dE_C 22.45 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.7_whole | hue<=15 (non-lamp, unlocked) | sign_orange | Oklab 24.0 deg, CIELCh 19.0 deg, locked=False, lamp-ish=False, name=AMBER, A=[219, 162, 62] D=[187, 155, 135]
+- shipped_test_protan_0.7_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 22.69 > dE_C 19.81 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_protan_0.7_whole | C>=B within-protection | sign_orange|car_blue | dE_B 57.57 > dE_C 38.84 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.7_whole | C>=B within-protection | sign_orange|wall_grey | dE_B 26.37 > dE_C 11.88 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_0.7_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 22.69 > dE_C 19.81 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_protan_1.0_whole | hue<=15 (non-lamp, unlocked) | sign_orange | Oklab 24.3 deg, CIELCh 19.3 deg, locked=False, lamp-ish=False, name=AMBER, A=[219, 162, 62] D=[187, 155, 135]
+- shipped_test_protan_1.0_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 21.25 > dE_C 18.90 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_protan_1.0_whole | C>=B within-protection | sign_orange|car_blue | dE_B 57.55 > dE_C 38.68 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_1.0_whole | C>=B within-protection | sign_orange|wall_grey | dE_B 26.50 > dE_C 11.76 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_protan_1.0_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 21.25 > dE_C 18.90 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_tritan_0.3_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 30.13 > dE_C 28.29 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.3_whole | C>=B within-protection | car_blue|wall_grey | dE_B 28.33 > dE_C 24.06 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.3_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 30.13 > dE_C 28.29 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.5_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 31.25 > dE_C 29.32 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.5_whole | C>=B within-protection | car_blue|wall_grey | dE_B 27.31 > dE_C 22.50 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.5_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 31.25 > dE_C 29.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | lamp_red|lamp_green | dE_B 86.51 > dE_C 84.93 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | lamp_red|sign_orange | dE_B 23.90 > dE_C 22.42 (selected) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_tritan_0.7_whole | C>=B within-protection | lamp_red|car_blue | dE_B 50.74 > dE_C 50.32 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | lamp_red|wall_grey | dE_B 33.16 > dE_C 29.66 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | car_blue|wall_grey | dE_B 25.75 > dE_C 20.49 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | sign_orange|lamp_red | dE_B 23.90 > dE_C 22.42 (app_rows) floor min(B,12)-1=11.00 app=cue/cue
+- shipped_test_tritan_0.7_whole | C>=B within-protection | lamp_green|lamp_red | dE_B 86.51 > dE_C 84.93 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | wall_grey|lamp_red | dE_B 33.16 > dE_C 29.66 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_0.7_whole | C>=B within-protection | car_blue|lamp_red | dE_B 50.74 > dE_C 50.32 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | lamp_red|lamp_green | dE_B 79.71 > dE_C 76.50 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | lamp_red|car_blue | dE_B 69.17 > dE_C 68.42 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | lamp_green|wall_grey | dE_B 28.57 > dE_C 25.43 (selected) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | lamp_green|lamp_red | dE_B 79.71 > dE_C 76.50 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | wall_grey|lamp_green | dE_B 28.57 > dE_C 25.43 (app_rows) floor min(B,12)-1=11.00 app=clear/clear
+- shipped_test_tritan_1.0_whole | C>=B within-protection | car_blue|lamp_red | dE_B 69.17 > dE_C 68.42 (app_rows) floor min(B,12)-1=11.00 app=clear/clear

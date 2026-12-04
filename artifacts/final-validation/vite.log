@@ -1,0 +1,19 @@
+
+> semanticvision-viewer@0.1.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 247 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+5:56:33 AM [vite] hmr update /src/live/Live.tsx, /src/study/Stage.tsx
+5:56:33 AM [vite] hmr update /src/App.tsx, /src/explore/Explore.tsx, /src/live/Live.tsx, /src/study/Stage.tsx, /src/labeller/EvalLabeller.tsx, /src/uploadScene/UploadScene.tsx, /src/study/Study.tsx, /src/uploadScene/LabelTable.tsx, /src/library/Library.tsx, /src/integration/Integration.tsx, /src/live/Overlay.tsx, /src/play/PlayHud.tsx, /src/screens.tsx, /src/ui/TopBar.tsx, /src/ui/Shell.tsx
+5:56:33 AM [vite] hmr update /src/labeller/EvalLabeller.tsx, /src/uploadScene/UploadScene.tsx, /src/live/Live.tsx, /src/study/Study.tsx, /src/study/Stage.tsx, /src/uploadScene/LabelTable.tsx, /src/library/Library.tsx, /src/App.tsx, /src/explore/Explore.tsx, /src/integration/Integration.tsx, /src/live/Overlay.tsx, /src/play/PlayHud.tsx, /src/screens.tsx, /src/ui/TopBar.tsx, /src/ui/Shell.tsx
+6:05:57 AM [vite] hmr update /src/live/Live.tsx, /src/study/Stage.tsx
+6:13:30 AM [vite] hmr update /src/ui/prefs.tsx
+6:13:30 AM [vite] hmr update /src/ui/TopBar.tsx
+6:13:30 AM [vite] hmr update /src/live/Live.tsx
+6:13:42 AM [vite] hmr update /src/live/Live.tsx
+6:14:24 AM [vite] ✨ new dependencies optimized: three/examples/jsm/utils/BufferGeometryUtils.js, three/examples/jsm/geometries/RoundedBoxGeometry.js
+6:14:24 AM [vite] ✨ optimized dependencies changed. reloading

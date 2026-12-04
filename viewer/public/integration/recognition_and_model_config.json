@@ -1,0 +1,37 @@
+{
+ "model": "SceneActV2",
+ "checkpoint": "sceneact_checkpoint.pt",
+ "hparams": {
+  "d": 192,
+  "L": 4,
+  "H": 6,
+  "p": 0.1,
+  "lr": 0.0006,
+  "wd": 0.02,
+  "epochs": 14,
+  "acts_per_scene": 12,
+  "batch": 256
+ },
+ "temperature": 1.0500000000000005,
+ "text_embedder": {
+  "kind": "minilm",
+  "source": "sentence-transformers/all-MiniLM-L6-v2",
+  "dim": 384
+ },
+ "recognition": {
+  "name_threshold": 0.45,
+  "fuse_unknown_below": 0.35,
+  "visual": {
+   "enabled": true,
+   "model": "openai/clip-vit-base-patch32",
+   "licence": "MIT (OpenAI CLIP weights)"
+  },
+  "weights": {
+   "name": 1.0,
+   "geometry": 0.5,
+   "visual": 0.7,
+   "context": 0.3
+  },
+  "rule": "a label needs name or visual evidence; geometry/context only re-rank"
+ }
+}

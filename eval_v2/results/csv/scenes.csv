@@ -1,0 +1,22 @@
+scene,split,kind
+road,dev,original (app GLB/example)
+industrial,dev,original (app GLB/example)
+city_street,val,original (app GLB/example)
+test,val,original (app GLB/example)
+hospital,test,original (app GLB/example)
+railway,test,original (app GLB/example)
+g01,dev,"SYNTHETIC traffic seed 20261204, 20 objects, 5 confusable pairs by construction"
+g02,dev,"SYNTHETIC rail_yard seed 20261205, 22 objects, 5 confusable pairs by construction"
+g03,dev,"SYNTHETIC ward seed 20261206, 25 objects, 5 confusable pairs by construction"
+g04,dev,"SYNTHETIC warehouse seed 20261207, 21 objects, 5 confusable pairs by construction"
+g05,dev,"SYNTHETIC kitchen seed 20261208, 23 objects, 5 confusable pairs by construction"
+g06,dev,"SYNTHETIC control_room seed 20261209, 27 objects, 5 confusable pairs by construction"
+g07,dev,"SYNTHETIC parking seed 20261210, 20 objects, 5 confusable pairs by construction"
+g08,val,"SYNTHETIC construction seed 20261211, 21 objects, 5 confusable pairs by construction"
+g09,val,"SYNTHETIC park seed 20261212, 20 objects, 5 confusable pairs by construction"
+g10,val,"SYNTHETIC apron seed 20261213, 22 objects, 5 confusable pairs by construction"
+g11,val,"SYNTHETIC traffic seed 20261214, 20 objects, 5 confusable pairs by construction"
+g12,test,"SYNTHETIC ward seed 20261215, 25 objects, 5 confusable pairs by construction"
+g13,test,"SYNTHETIC warehouse seed 20261216, 21 objects, 5 confusable pairs by construction"
+g14,test,"SYNTHETIC rail_yard seed 20261217, 22 objects, 5 confusable pairs by construction"
+g15,test,"SYNTHETIC control_room seed 20261218, 27 objects, 5 confusable pairs by construction"

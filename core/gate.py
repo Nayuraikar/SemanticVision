@@ -46,8 +46,9 @@ def _with_colours(snap: Snapshot, chosen: dict) -> Snapshot:
         for o in snap.objects]})
 
 
-def gate_lamps(snap: Snapshot, ov: Overrides, obs: Observer) -> tuple[Overrides, GateReport]:
-    """-> (new Overrides, report). Only safety-lamp palette entries are judged; `ov` is not modified."""
+def gate_lamps(snap: Snapshot, ov: Overrides, obs: Observer, base=None) -> tuple[Overrides, GateReport]:
+    """-> (new Overrides, report). Only safety-lamp palette entries are judged; `ov` is not modified.
+    base: optional () -> Scene.from_snapshot(snap) with default arguments, shared within a request; only read."""
     objs = snap.objects
     proposed = {p.id: (p.albedo, p.emissive) for p in ov.palette_overrides}
     lamp = np.array([o.cls in LAMP_CLASSES and bool(set(SAFETY_TAGS) & set(o.task_tags)) for o in objs], bool)
@@ -60,7 +61,7 @@ def gate_lamps(snap: Snapshot, ov: Overrides, obs: Observer) -> tuple[Overrides,
         np.abs(np.subtract(full[o.id][0], o.albedo_rgb)).max() > EPS
         or np.abs(np.subtract(full[o.id][1], o.emissive_rgb)).max() > EPS) for k, o in enumerate(objs)])
 
-    scene = Scene.from_snapshot(snap)
+    scene = base() if base else Scene.from_snapshot(snap)
     graph = scene.graph(obs)
     informative = lamp_pairs(objs)[0]
     ia, ib = np.nonzero(np.triu(informative))

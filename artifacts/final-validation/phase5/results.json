@@ -1,0 +1,147 @@
+{
+ "examples": {
+  "cards": [
+   "Your scene\nexamples/test/scene.glb, labelled from your labels.json. CLIP is not run on it."
+  ],
+  "report": "examples/test\n\n3 meshes labelled from labels.json.\n\nNo entry, labelled from the mesh name (2): car_blue, wall_grey\n\nNo entry and no usable name, shown as uncertain (1): crate_purple\n\nOpen the scene",
+  "ok_text": true,
+  "open_seconds": 2.6,
+  "label_sources": {
+   "lamp_red": "authored",
+   "lamp_green": "authored",
+   "car_blue": "name",
+   "sign_orange": "authored",
+   "wall_grey": "name",
+   "crate_purple": "cue"
+  },
+  "panes": 4,
+  "observer": {
+   "kind": "deutan",
+   "severity": 0.7
+  },
+  "changed": 1,
+  "counts": {
+   "clear": 6,
+   "robust": 0,
+   "model-dependent": 0,
+   "unchecked": 2,
+   "cue": 1,
+   "unresolved": 1
+  },
+  "cues": 3
+ },
+ "upload": {
+  "glb_loaded_s": 0.0,
+  "analysis_s": 0.1,
+  "analysis": "Scene analysis finished: unknown 17% before analysis, 0% now.",
+  "glb_zone": "Scene (.glb)\nRequired. One .glb file; every named mesh becomes an object.\nscene.glb \u00b7 3.2 KB\n6 meshes loaded, 0 skipped",
+  "labels_zone": "labels.json (optional)\nOptional. Names what each mesh is; without it the labels come from the mesh names and the scene analysis.\nlabels.json \u00b7 281 B\nApplied: 3 of 6 meshes labelled from the file.",
+  "table_classes": [
+   [
+    "class of lamp_red",
+    "traffic light"
+   ],
+   [
+    "class of lamp_green",
+    "traffic light"
+   ],
+   [
+    "class of car_blue",
+    "car"
+   ],
+   [
+    "class of sign_orange",
+    "sign"
+   ],
+   [
+    "class of wall_grey",
+    "wall"
+   ],
+   [
+    "class of crate_purple",
+    "crate"
+   ]
+  ],
+  "panes": 4,
+  "observer": {
+   "kind": "deutan",
+   "severity": 0.7
+  },
+  "changed": 1,
+  "counts": {
+   "clear": 6,
+   "robust": 0,
+   "model-dependent": 0,
+   "unchecked": 2,
+   "cue": 1,
+   "unresolved": 1
+  },
+  "cues": 3,
+  "sources": {
+   "lamp_red": "file",
+   "lamp_green": "file",
+   "car_blue": "name",
+   "sign_orange": "file",
+   "wall_grey": "name",
+   "crate_purple": "name"
+  }
+ },
+ "others": {
+  "airport.glb": {
+   "mb": 0.1,
+   "load_s": 59.6,
+   "state": "ok",
+   "status": "260 meshes loaded, 0 skipped",
+   "analysis_s": 59.7,
+   "analysis": "Scene analysis finished: unknown 71% before analysis, 0% now."
+  },
+  "hospital.glb": {
+   "mb": 0.3,
+   "load_s": 48.8,
+   "state": "ok",
+   "status": "451 meshes loaded, 0 skipped",
+   "analysis_s": 48.9,
+   "analysis": "Scene analysis finished: unknown 78% before analysis, 3% now."
+  },
+  "industrial.glb": {
+   "mb": 0.2,
+   "load_s": 102.8,
+   "state": "ok",
+   "status": "436 meshes loaded, 0 skipped",
+   "analysis_s": 102.8,
+   "analysis": "Scene analysis finished: unknown 83% before analysis, 0% now."
+  },
+  "railway.glb": {
+   "mb": 0.3,
+   "load_s": 93.0,
+   "state": "ok",
+   "status": "496 meshes loaded, 0 skipped",
+   "analysis_s": 93.1,
+   "analysis": "Scene analysis finished: unknown 68% before analysis, 0% now."
+  },
+  "supermarket.glb": {
+   "mb": 0.2,
+   "error": "Page.wait_for_function: Timeout 180000ms exceeded."
+  }
+ },
+ "bad": {
+  "examples/labels.json not json": [
+   "examples/bad_labels_check/labels.json is not valid JSON (Expected property name or '}' in JSON at position 1 (line 1 column 2))"
+  ],
+  "examples/labels.json array": [
+   "examples/bad_labels_check/labels.json must be a JSON object: {\"<mesh name>\": {\"class\": \"...\", \"role\": \"...\"}}"
+  ],
+  "examples/labels.json missing role": [
+   "examples/bad_labels_check/labels.json, entry \"lamp_red\": missing \"role\" (one of hazard, status_indicator, wayfinding, interactive, surface_path, agent, structure_decor, neutral)"
+  ],
+  "examples/labels.json bad role": [
+   "examples/bad_labels_check/labels.json, entry \"lamp_red\": unknown role \"wizard\" (one of hazard, status_indicator, wayfinding, interactive, surface_path, agent, structure_decor, neutral)"
+  ],
+  "upload labels.json bad.json": "labels.json (optional)\nOptional. Names what each mesh is; without it the labels come from the mesh names and the scene analysis.\nbad.json \u00b7 5 B\nNot applied: labels.json: not valid JSON (Expected property name or '}' in JSON at position 1 (line 1 column 2))",
+  "upload labels.json badshape.json": "labels.json (optional)\nOptional. Names what each mesh is; without it the labels come from the mesh names and the scene analysis.\nbadshape.json \u00b7 5 B\nNot applied: labels.json: expected a JSON object",
+  "upload glb fake.glb": "Scene (.glb)\nRequired. One .glb file; every named mesh becomes an object.\nfake.glb \u00b7 17 B\nCannot load fake.glb: not a binary glTF (.glb) file",
+  "upload glb empty.glb": "Scene (.glb)\nRequired. One .glb file; every named mesh becomes an object.\nempty.glb \u00b7 0 B\nCannot load empty.glb: not a binary glTF (.glb) file",
+  "upload glb notes.txt": "Scene (.glb)\nRequired. One .glb file; every named mesh becomes an object.\nNo file chosen. Drop it here or click to browse.\n\"notes.txt\" is not a .glb file (2 B). Export the scene as binary glTF (.glb)."
+ },
+ "page_errors": []
+}

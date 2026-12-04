@@ -73,10 +73,21 @@ def _cluster(lab, keys, tol):
         while par[x] != x:
             par[x] = par[par[x]]; x = par[x]
         return x
-    for i in range(n):
-        for j in range(i + 1, n):
-            if keys[i] == keys[j] and float(C.ciede2000(lab[i], lab[j])) < tol:
-                par[f(i)] = f(j)
+    same: dict = {}                              # key -> its rows, ascending
+    for i, k in enumerate(keys):
+        same.setdefault(k, []).append(i)
+    done = dict.fromkeys(same, 0)
+    for i in range(n):                           # unions in (i, j) order
+        done[keys[i]] += 1
+        later = np.array(same[keys[i]][done[keys[i]]:], int)
+        if not len(later):
+            continue
+        de = C.ciede2000(lab[i], lab[later])
+        close = de < tol
+        for m in np.flatnonzero(np.abs(de - tol) < 1e-9):   # array and scalar maths may differ in the last bits
+            close[m] = float(C.ciede2000(lab[i], lab[later[m]])) < tol
+        for j in later[close]:
+            par[f(i)] = f(int(j))
     roots = {}
     return np.array([roots.setdefault(f(i), len(roots)) for i in range(n)])
 
@@ -104,6 +115,7 @@ class Scene:
     em0: np.ndarray | None = None
     informative: np.ndarray | None = None  # (N,N) bool safety-lamp pairs that carry a distinction (priority)
     neutral: np.ndarray | None = None      # (N,N) bool safety-lamp pairs with nothing to distinguish (not targets)
+    hold: np.ndarray | None = None         # (N,) bool "do not change": shown as authored; clustering ignores it
 
     @property
     def n_groups(self):
@@ -145,6 +157,7 @@ class Scene:
         # a lit safety lamp's colour IS its meaning: hold it like a memory colour; unlit lenses carry the separation
         sc.protected = sc.protected | np.array([x.cls in LAMP_CLASSES and bool(set(SAFETY_TAGS) & set(x.task_tags))
                                                 and max(x.emissive_rgb) > LIT for x in o], bool)
+        sc.hold = np.array([x.hold for x in o], bool)
         sc.alb0 = np.array([x.albedo_rgb for x in o], float)
         sc.em0 = np.array([x.emissive_rgb for x in o], float)
         if lighting != "albedo":
@@ -244,6 +257,11 @@ class Problem:
         self.boost = np.ones(len(self.pairs))
         self.active = np.zeros(self.E, bool)
         self.active[self.ia] = True; self.active[self.ib] = True
+        # an entry is free to move if any member is not held; a fully held entry stays at its original colour
+        self.free = np.ones(self.E, bool)
+        if scene.hold is not None:
+            self.free = np.bincount(scene.groups[~scene.hold], minlength=self.E) > 0
+        self.active &= self.free
         self.beta = cfg.beta
 
     # --- constraints -------------------------------------------------------------------------

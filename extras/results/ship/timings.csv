@@ -1,0 +1,4 @@
+file,status,setup_s,upload_analysis_s,found_s,activities_s,correct_wait_s,reply_s,total_s
+scene02_metro_station_junk.glb,ok,15.7,23.2,6.5,1.9,3.6,1.8,59.5
+scene08_supermarket_junk.glb,ok,11.9,17.4,5.6,2.8,4.7,2.5,51.3
+scene11_restaurant_kitchen_junk.glb,ok,12.4,36.3,5.1,2.2,3.9,1.9,68.4

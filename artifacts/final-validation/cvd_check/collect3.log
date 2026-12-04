@@ -1,0 +1,41 @@
+40 cases
+ok shipped_test_protan_0.0_whole None
+ok measurement_test_protan_0.0_whole None
+ok shipped_city_street_protan_0.0_whole None
+ok measurement_city_street_protan_0.0_whole None
+ok shipped_test_protan_0.3_whole {'clear': 10, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 0}
+ok measurement_test_protan_0.3_whole {'clear': 9, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 1}
+ok shipped_city_street_protan_0.3_whole {'clear': 144, 'robust': 0, 'model-dependent': 0, 'unchecked': 7, 'cue': 7, 'unresolved': 6}
+ok measurement_city_street_protan_0.3_whole {'clear': 148, 'robust': 0, 'model-dependent': 0, 'unchecked': 4, 'cue': 7, 'unresolved': 9}
+ok shipped_test_protan_0.5_whole {'clear': 9, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 0, 'unresolved': 0}
+ok measurement_test_protan_0.5_whole {'clear': 7, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 1, 'unresolved': 0}
+ok shipped_city_street_protan_0.5_whole {'clear': 146, 'robust': 0, 'model-dependent': 0, 'unchecked': 5, 'cue': 9, 'unresolved': 6}
+ok measurement_city_street_protan_0.5_whole {'clear': 144, 'robust': 0, 'model-dependent': 0, 'unchecked': 6, 'cue': 8, 'unresolved': 6}
+ok shipped_test_protan_0.7_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 0}
+ok measurement_test_protan_0.7_whole {'clear': 7, 'robust': 0, 'model-dependent': 0, 'unchecked': 3, 'cue': 0, 'unresolved': 0}
+ok shipped_city_street_protan_0.7_whole {'clear': 133, 'robust': 0, 'model-dependent': 0, 'unchecked': 12, 'cue': 3, 'unresolved': 6}
+ok measurement_city_street_protan_0.7_whole {'clear': 133, 'robust': 0, 'model-dependent': 0, 'unchecked': 10, 'cue': 5, 'unresolved': 7}
+ok shipped_test_protan_1.0_whole {'clear': 8, 'robust': 1, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 0}
+ok measurement_test_protan_1.0_whole {'clear': 7, 'robust': 2, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 0}
+ok shipped_city_street_protan_1.0_whole {'clear': 139, 'robust': 10, 'model-dependent': 0, 'unchecked': 0, 'cue': 7, 'unresolved': 5}
+ok measurement_city_street_protan_1.0_whole {'clear': 124, 'robust': 11, 'model-dependent': 0, 'unchecked': 0, 'cue': 5, 'unresolved': 7}
+ok shipped_test_tritan_0.0_whole None
+ok measurement_test_tritan_0.0_whole None
+ok shipped_city_street_tritan_0.0_whole None
+ok measurement_city_street_tritan_0.0_whole None
+ok shipped_test_tritan_0.3_whole {'clear': 9, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 0, 'unresolved': 0}
+ok measurement_test_tritan_0.3_whole {'clear': 9, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 1}
+ok shipped_city_street_tritan_0.3_whole {'clear': 148, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 4, 'unresolved': 8}
+ok measurement_city_street_tritan_0.3_whole {'clear': 143, 'robust': 0, 'model-dependent': 0, 'unchecked': 7, 'cue': 6, 'unresolved': 7}
+ok shipped_test_tritan_0.5_whole {'clear': 9, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 0, 'unresolved': 0}
+ok measurement_test_tritan_0.5_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_tritan_0.5_whole {'clear': 137, 'robust': 0, 'model-dependent': 0, 'unchecked': 10, 'cue': 5, 'unresolved': 5}
+ok measurement_city_street_tritan_0.5_whole {'clear': 138, 'robust': 0, 'model-dependent': 0, 'unchecked': 5, 'cue': 6, 'unresolved': 9}
+ok shipped_test_tritan_0.7_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 0}
+ok measurement_test_tritan_0.7_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_tritan_0.7_whole {'clear': 147, 'robust': 0, 'model-dependent': 0, 'unchecked': 5, 'cue': 6, 'unresolved': 9}
+ok measurement_city_street_tritan_0.7_whole {'clear': 139, 'robust': 0, 'model-dependent': 0, 'unchecked': 3, 'cue': 5, 'unresolved': 12}
+ok shipped_test_tritan_1.0_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 1}
+ok measurement_test_tritan_1.0_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_tritan_1.0_whole {'clear': 150, 'robust': 5, 'model-dependent': 2, 'unchecked': 0, 'cue': 2, 'unresolved': 11}
+ok measurement_city_street_tritan_1.0_whole {'clear': 142, 'robust': 6, 'model-dependent': 0, 'unchecked': 0, 'cue': 2, 'unresolved': 12}

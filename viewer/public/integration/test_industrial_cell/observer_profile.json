@@ -1,0 +1,16 @@
+{
+ "type": "deutan",
+ "subtype": "deuteranomaly",
+ "category": "anomalous trichromacy",
+ "severity": 0.6,
+ "severity_scale": "Machado 2009 (0-1)",
+ "screening_method": "manual research configuration",
+ "source": "notebook default (no person)",
+ "confidence": null,
+ "date": "2026-12-01",
+ "provenance": "set in cell 8",
+ "clinical_assessment_status": "not clinically assessed",
+ "notes": "",
+ "disclaimer": "Screening results (including app-based tests) are not a diagnosis of colour vision deficiency.",
+ "simulation_ready": true
+}

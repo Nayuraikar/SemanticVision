@@ -1,0 +1,4977 @@
+{
+ "seconds": 18.58790000000596,
+ "failure": null,
+ "rows": [
+  {
+   "id": "Mesh_001",
+   "cluster": 0,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_002",
+   "cluster": 1,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_003",
+   "cluster": 2,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_004",
+   "cluster": 2,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_005",
+   "cluster": 3,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_006",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_007",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_008",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_009",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_010",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_011",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_012",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_013",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_014",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_015",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_016",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_017",
+   "cluster": 4,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_018",
+   "cluster": 5,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_019",
+   "cluster": 5,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_020",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_021",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_022",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_023",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_024",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_025",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_026",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_027",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_028",
+   "cluster": 6,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_029",
+   "cluster": 7,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_030",
+   "cluster": 7,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_031",
+   "cluster": 7,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_032",
+   "cluster": 7,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_033",
+   "cluster": 8,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_034",
+   "cluster": 8,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_035",
+   "cluster": 8,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_036",
+   "cluster": 8,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_037",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_038",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_039",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_040",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_041",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_042",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_043",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_044",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_045",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_046",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_047",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_048",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_049",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_050",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_051",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_052",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_053",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_054",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_055",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_056",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_057",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_058",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_059",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_060",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_061",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_062",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_063",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_064",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_065",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_066",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_067",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_068",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_069",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_070",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_071",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_072",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_073",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_074",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_075",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_076",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_077",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_078",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_079",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_080",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_081",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_082",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_083",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_084",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_085",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_086",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_087",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_088",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_089",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_090",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_091",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_092",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_093",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_094",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_095",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_096",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_097",
+   "cluster": 17,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_098",
+   "cluster": 18,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_099",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_100",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_101",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_102",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_103",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_104",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_105",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_106",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_107",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_108",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_109",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_110",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_111",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_112",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_113",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_114",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_115",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_116",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_117",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_118",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_119",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_120",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_121",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_122",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_123",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_124",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_125",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_126",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_127",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_128",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_129",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_130",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_131",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_132",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_133",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_134",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_135",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_136",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_137",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_138",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_139",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_140",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_141",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_142",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_143",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_144",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_145",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_146",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_147",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_148",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_149",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_150",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_151",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_152",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_153",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_154",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_155",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_156",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_157",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_158",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_159",
+   "cluster": 17,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_160",
+   "cluster": 18,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_161",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_162",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_163",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_164",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_165",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_166",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_167",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_168",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_169",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_170",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_171",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_172",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_173",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_174",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_175",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_176",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_177",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_178",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_179",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_180",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_181",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_182",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_183",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_184",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_185",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_186",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_187",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_188",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_189",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_190",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_191",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_192",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_193",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_194",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_195",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_196",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_197",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_198",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_199",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_200",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_201",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_202",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_203",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_204",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_205",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_206",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_207",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_208",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_209",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_210",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_211",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_212",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_213",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_214",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_215",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_216",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_217",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_218",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_219",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_220",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_221",
+   "cluster": 17,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_222",
+   "cluster": 18,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_223",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_224",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_225",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_226",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_227",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_228",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_229",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_230",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_231",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_232",
+   "cluster": 9,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_233",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_234",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_235",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_236",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_237",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_238",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_239",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_240",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_241",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_242",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_243",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_244",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_245",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_246",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_247",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_248",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_249",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_250",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_251",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_252",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_253",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_254",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_255",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_256",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_257",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_258",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_259",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_260",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_261",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_262",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_263",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_264",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_265",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_266",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23685570159453334
+  },
+  {
+   "id": "Mesh_267",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_268",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_269",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_270",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_271",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_272",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_273",
+   "cluster": 10,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_274",
+   "cluster": 11,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_275",
+   "cluster": 12,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.22503439931102787
+  },
+  {
+   "id": "Mesh_276",
+   "cluster": 13,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_277",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_278",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_279",
+   "cluster": 15,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3298251217475537
+  },
+  {
+   "id": "Mesh_280",
+   "cluster": 14,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3646626025854856
+  },
+  {
+   "id": "Mesh_281",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_282",
+   "cluster": 16,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.34235375225082515
+  },
+  {
+   "id": "Mesh_283",
+   "cluster": 17,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_284",
+   "cluster": 18,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_286",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_287",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_288",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_289",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_290",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_291",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_292",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_293",
+   "cluster": 22,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.33662149334250524
+  },
+  {
+   "id": "Mesh_294",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_295",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_296",
+   "cluster": 24,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_298",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_299",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_300",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_301",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_302",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_303",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_304",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_305",
+   "cluster": 22,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.33662149334250524
+  },
+  {
+   "id": "Mesh_306",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_307",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_308",
+   "cluster": 24,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_310",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_311",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_312",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_313",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_314",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_315",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_316",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_317",
+   "cluster": 22,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.33662149334250524
+  },
+  {
+   "id": "Mesh_318",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_319",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_320",
+   "cluster": 24,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_322",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_323",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_324",
+   "cluster": 19,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_325",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_326",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_327",
+   "cluster": 20,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_328",
+   "cluster": 21,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.5383162641995651
+  },
+  {
+   "id": "Mesh_329",
+   "cluster": 22,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.33662149334250524
+  },
+  {
+   "id": "Mesh_330",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_331",
+   "cluster": 23,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_332",
+   "cluster": 24,
+   "coded": true,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_333",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_334",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_335",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_336",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_337",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_338",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_339",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_340",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_341",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_342",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_343",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_344",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_345",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_346",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_347",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_348",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_349",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_350",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_351",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_352",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_353",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_354",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_355",
+   "cluster": 25,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_356",
+   "cluster": 26,
+   "coded": true,
+   "class": "object",
+   "role": "neutral",
+   "source": "cue",
+   "rule": 11,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_357",
+   "cluster": 27,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_358",
+   "cluster": 28,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_359",
+   "cluster": 28,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_360",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_361",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_362",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_363",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_364",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_365",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_366",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_367",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_368",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_369",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_370",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_371",
+   "cluster": 29,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_372",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_373",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_374",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_375",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_376",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_377",
+   "cluster": 30,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_378",
+   "cluster": 31,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.6641084795621706
+  },
+  {
+   "id": "Mesh_379",
+   "cluster": 31,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.6641084795621706
+  },
+  {
+   "id": "Mesh_380",
+   "cluster": 31,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.6641084795621706
+  },
+  {
+   "id": "Mesh_381",
+   "cluster": 32,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_382",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_383",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_384",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_385",
+   "cluster": 32,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_386",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_387",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_388",
+   "cluster": 33,
+   "coded": true,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_389",
+   "cluster": 34,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_390",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_391",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_392",
+   "cluster": 36,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.7067723212473821
+  },
+  {
+   "id": "Mesh_393",
+   "cluster": 37,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_394",
+   "cluster": 38,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.8560699732022439
+  },
+  {
+   "id": "Mesh_395",
+   "cluster": 39,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.8818971141614086
+  },
+  {
+   "id": "Mesh_396",
+   "cluster": 40,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_397",
+   "cluster": 34,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_398",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_399",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_400",
+   "cluster": 36,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.7067723212473821
+  },
+  {
+   "id": "Mesh_401",
+   "cluster": 37,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_402",
+   "cluster": 38,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.8560699732022439
+  },
+  {
+   "id": "Mesh_403",
+   "cluster": 39,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.8818971141614086
+  },
+  {
+   "id": "Mesh_404",
+   "cluster": 40,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_405",
+   "cluster": 34,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 13,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_406",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_407",
+   "cluster": 35,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_408",
+   "cluster": 36,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.7067723212473821
+  },
+  {
+   "id": "Mesh_409",
+   "cluster": 37,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 6,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_410",
+   "cluster": 38,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.8560699732022439
+  },
+  {
+   "id": "Mesh_411",
+   "cluster": 39,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.8818971141614086
+  },
+  {
+   "id": "Mesh_412",
+   "cluster": 40,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_413",
+   "cluster": 41,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_414",
+   "cluster": 42,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_415",
+   "cluster": 43,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3267200251670282
+  },
+  {
+   "id": "Mesh_416",
+   "cluster": 41,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_417",
+   "cluster": 42,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_418",
+   "cluster": 43,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3267200251670282
+  },
+  {
+   "id": "Mesh_419",
+   "cluster": 41,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_420",
+   "cluster": 42,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_421",
+   "cluster": 43,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3267200251670282
+  },
+  {
+   "id": "Mesh_422",
+   "cluster": 41,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_423",
+   "cluster": 42,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_424",
+   "cluster": 43,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3267200251670282
+  },
+  {
+   "id": "Mesh_425",
+   "cluster": 41,
+   "coded": false,
+   "class": "object",
+   "role": "surface_path",
+   "source": "cue",
+   "rule": 1,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_426",
+   "cluster": 42,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_427",
+   "cluster": 43,
+   "coded": true,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3267200251670282
+  },
+  {
+   "id": "Mesh_428",
+   "cluster": 44,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_429",
+   "cluster": 44,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_430",
+   "cluster": 45,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3174757305773088
+  },
+  {
+   "id": "Mesh_431",
+   "cluster": 46,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3226754026766182
+  },
+  {
+   "id": "Mesh_432",
+   "cluster": 47,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_433",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_434",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_435",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_436",
+   "cluster": 47,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_437",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_438",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_439",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_440",
+   "cluster": 47,
+   "coded": true,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_441",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_442",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_443",
+   "cluster": 48,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3840506704633834
+  },
+  {
+   "id": "Mesh_444",
+   "cluster": 49,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_445",
+   "cluster": 49,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_446",
+   "cluster": 50,
+   "coded": false,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_447",
+   "cluster": 50,
+   "coded": false,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_448",
+   "cluster": 51,
+   "coded": false,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_449",
+   "cluster": 52,
+   "coded": false,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_450",
+   "cluster": 53,
+   "coded": false,
+   "class": "object",
+   "role": "wayfinding",
+   "source": "cue",
+   "rule": 10,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_451",
+   "cluster": 54,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_452",
+   "cluster": 55,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_453",
+   "cluster": 56,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 7,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_454",
+   "cluster": 57,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3607043167989186
+  },
+  {
+   "id": "Mesh_455",
+   "cluster": 57,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3607043167989186
+  },
+  {
+   "id": "Mesh_456",
+   "cluster": 57,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3607043167989186
+  },
+  {
+   "id": "Mesh_457",
+   "cluster": 57,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3607043167989186
+  },
+  {
+   "id": "Mesh_459",
+   "cluster": 58,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_460",
+   "cluster": 59,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_461",
+   "cluster": 60,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_462",
+   "cluster": 60,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_463",
+   "cluster": 60,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_464",
+   "cluster": 60,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 8,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_465",
+   "cluster": 61,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.2017544025188738
+  },
+  {
+   "id": "Mesh_466",
+   "cluster": 62,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_467",
+   "cluster": 62,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_468",
+   "cluster": 62,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_469",
+   "cluster": 62,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_470",
+   "cluster": 63,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_471",
+   "cluster": 63,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_473",
+   "cluster": 64,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_474",
+   "cluster": 64,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_475",
+   "cluster": 65,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_477",
+   "cluster": 66,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_478",
+   "cluster": 67,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.32224405114126176
+  },
+  {
+   "id": "Mesh_479",
+   "cluster": 68,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.4867012252681558
+  },
+  {
+   "id": "Mesh_480",
+   "cluster": 68,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.4867012252681558
+  },
+  {
+   "id": "Mesh_481",
+   "cluster": 68,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.4867012252681558
+  },
+  {
+   "id": "Mesh_482",
+   "cluster": 68,
+   "coded": false,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.4867012252681558
+  },
+  {
+   "id": "Mesh_483",
+   "cluster": 69,
+   "coded": false,
+   "class": "object",
+   "role": "status_indicator",
+   "source": "cue",
+   "rule": 4,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_485",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_486",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_487",
+   "cluster": 71,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.3970731383709386
+  },
+  {
+   "id": "Mesh_488",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_489",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_490",
+   "cluster": 73,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.1603501286477235
+  },
+  {
+   "id": "Mesh_491",
+   "cluster": 74,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "clip",
+   "rule": null,
+   "confidence": 0.23680111880742608
+  },
+  {
+   "id": "Mesh_493",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_494",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "structure_decor",
+   "source": "cue",
+   "rule": 12,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_495",
+   "cluster": 71,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3970731383709386
+  },
+  {
+   "id": "Mesh_496",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_497",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_498",
+   "cluster": 73,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.1603501286477235
+  },
+  {
+   "id": "Mesh_499",
+   "cluster": 74,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23680111880742608
+  },
+  {
+   "id": "Mesh_501",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_502",
+   "cluster": 70,
+   "coded": false,
+   "class": "object",
+   "role": "agent",
+   "source": "cue",
+   "rule": 3,
+   "confidence": null
+  },
+  {
+   "id": "Mesh_503",
+   "cluster": 71,
+   "coded": true,
+   "class": "light",
+   "role": "status_indicator",
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.3970731383709386
+  },
+  {
+   "id": "Mesh_504",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_505",
+   "cluster": 72,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23829530724639852
+  },
+  {
+   "id": "Mesh_506",
+   "cluster": 73,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.1603501286477235
+  },
+  {
+   "id": "Mesh_507",
+   "cluster": 74,
+   "coded": false,
+   "class": "object",
+   "role": null,
+   "source": "cluster-copy",
+   "rule": null,
+   "confidence": 0.23680111880742608
+  }
+ ],
+ "glb_sha256": "893a48ea8865cb974bdd17d77198aa27b4e8010d28e2ad95b12b9402fcf06318"
+}

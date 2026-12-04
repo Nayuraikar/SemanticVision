@@ -1,0 +1,5 @@
+{
+  "file": "scene.glb",
+  "units": "metres",
+  "spawn": { "position": [0, 1.7, 5], "yaw_deg": 0 }
+}

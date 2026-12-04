@@ -1,0 +1,443 @@
+{
+ "road": {
+  "t0": {
+   "health": {
+    "warning": 1,
+    "off": 31,
+    "normal": 8
+   },
+   "faults": {
+    "warning": [
+     "works_lamp"
+    ]
+   },
+   "floorBound": [
+    [
+     "veh9_ind_r",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "veh9_ind",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "veh9",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "veh9_brake",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "works_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "veh8_ind",
+     0.6,
+     "approaching, under 4 s to contact"
+    ]
+   ],
+   "nFloor": 6
+  },
+  "t8s": {
+   "health": {
+    "off": 44,
+    "normal": 8
+   },
+   "faults": {},
+   "floorBound": [
+    [
+     "veh13",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "veh13_brake",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "veh13_ind_r",
+     0.6,
+     "approaching, under 4 s to contact"
+    ]
+   ],
+   "nFloor": 3
+  }
+ },
+ "industrial": {
+  "t0": {
+   "health": {
+    "normal": 40,
+    "off": 66,
+    "critical": 16,
+    "warning": 16
+   },
+   "faults": {
+    "critical": [
+     "annunciator_panel_1_lamp_1_red",
+     "annunciator_panel_1_lamp_4_red",
+     "annunciator_panel_1_lamp_7_red",
+     "annunciator_panel_1_lamp_10_red",
+     "annunciator_panel_2_lamp_13_red",
+     "annunciator_panel_2_lamp_16_red",
+     "annunciator_panel_2_lamp_19_red",
+     "annunciator_panel_2_lamp_22_red",
+     "annunciator_panel_3_lamp_25_red",
+     "annunciator_panel_3_lamp_28_red",
+     "annunciator_panel_3_lamp_31_red",
+     "annunciator_panel_3_lamp_34_red",
+     "annunciator_panel_4_lamp_37_red",
+     "annunciator_panel_4_lamp_40_red",
+     "annunciator_panel_4_lamp_43_red",
+     "annunciator_panel_4_lamp_46_red"
+    ],
+    "warning": [
+     "annunciator_panel_1_lamp_2_amber",
+     "annunciator_panel_1_lamp_5_amber",
+     "annunciator_panel_1_lamp_8_amber",
+     "annunciator_panel_1_lamp_11_amber",
+     "annunciator_panel_2_lamp_14_amber",
+     "annunciator_panel_2_lamp_17_amber",
+     "annunciator_panel_2_lamp_20_amber",
+     "annunciator_panel_2_lamp_23_amber",
+     "annunciator_panel_3_lamp_26_amber",
+     "annunciator_panel_3_lamp_29_amber",
+     "annunciator_panel_3_lamp_32_amber",
+     "annunciator_panel_3_lamp_35_amber",
+     "annunciator_panel_4_lamp_38_amber",
+     "annunciator_panel_4_lamp_41_amber",
+     "annunciator_panel_4_lamp_44_amber",
+     "annunciator_panel_4_lamp_47_amber"
+    ]
+   },
+   "floorBound": [
+    [
+     "annunciator_panel_1_lamp_7_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_2_lamp_19_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_3_lamp_31_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_4_lamp_43_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_1_lamp_4_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_2_lamp_16_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_3_lamp_28_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_4_lamp_40_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_1_lamp_10_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_2_lamp_22_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_3_lamp_34_red",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_panel_4_lamp_46_red",
+     0.8,
+     "critical state"
+    ]
+   ],
+   "nFloor": 32
+  },
+  "t8s": {
+   "health": {
+    "off": 138
+   },
+   "faults": {},
+   "floorBound": [],
+   "nFloor": 0
+  }
+ },
+ "railway": {
+  "t0": {
+   "health": {
+    "normal": 63,
+    "off": 49
+   },
+   "faults": {},
+   "floorBound": [
+    [
+     "train_line1_west_car1_door_leaf_b",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_window_strip",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_door_lamp",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_door_leaf_a",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_stripe_line_01_red",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_body",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_roof",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_car1_underframe",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_tail_lamp_r",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "train_line1_west_tail_lamp_l",
+     0.6,
+     "approaching, under 4 s to contact"
+    ]
+   ],
+   "nFloor": 10
+  },
+  "t8s": {
+   "health": {
+    "normal": 63,
+    "off": 49
+   },
+   "faults": {},
+   "floorBound": [],
+   "nFloor": 0
+  }
+ },
+ "hospital": {
+  "t0": {
+   "health": {
+    "off": 38,
+    "normal": 54,
+    "warning": 6,
+    "critical": 3
+   },
+   "faults": {
+    "warning": [
+     "icu_bay_2_monitor_alarm_lamp",
+     "icu_bay_6_monitor_alarm_lamp",
+     "central_monitor_bay2_alarm_lamp",
+     "central_monitor_bay6_alarm_lamp",
+     "annunciator_bay2_amber_lamp",
+     "annunciator_bay6_amber_lamp"
+    ],
+    "critical": [
+     "icu_bay_3_monitor_alarm_lamp",
+     "central_monitor_bay3_alarm_lamp",
+     "annunciator_bay3_red_lamp"
+    ]
+   },
+   "floorBound": [
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "central_monitor_bay3_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_bay3_red_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "icu_bay_1_door_leaf",
+     0.6,
+     "approaching, under 4 s to contact"
+    ],
+    [
+     "icu_bay_2_monitor_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "central_monitor_bay2_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "central_monitor_bay6_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "annunciator_bay2_amber_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "icu_bay_6_monitor_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "annunciator_bay6_amber_lamp",
+     0.6,
+     "warning state"
+    ]
+   ],
+   "nFloor": 10
+  },
+  "t8s": {
+   "health": {
+    "off": 38,
+    "normal": 51,
+    "warning": 6,
+    "critical": 6
+   },
+   "faults": {
+    "warning": [
+     "icu_bay_1_monitor_alarm_lamp",
+     "icu_bay_5_monitor_alarm_lamp",
+     "central_monitor_bay1_alarm_lamp",
+     "central_monitor_bay5_alarm_lamp",
+     "annunciator_bay1_amber_lamp",
+     "annunciator_bay5_amber_lamp"
+    ],
+    "critical": [
+     "icu_bay_2_monitor_alarm_lamp",
+     "icu_bay_6_monitor_alarm_lamp",
+     "central_monitor_bay2_alarm_lamp",
+     "central_monitor_bay6_alarm_lamp",
+     "annunciator_bay2_red_lamp",
+     "annunciator_bay6_red_lamp"
+    ]
+   },
+   "floorBound": [
+    [
+     "icu_bay_2_monitor_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "central_monitor_bay2_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "central_monitor_bay6_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_bay2_red_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "icu_bay_6_monitor_alarm_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "annunciator_bay6_red_lamp",
+     0.8,
+     "critical state"
+    ],
+    [
+     "icu_bay_1_monitor_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "central_monitor_bay1_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "icu_bay_5_monitor_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "central_monitor_bay5_alarm_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "annunciator_bay1_amber_lamp",
+     0.6,
+     "warning state"
+    ],
+    [
+     "annunciator_bay5_amber_lamp",
+     0.6,
+     "warning state"
+    ]
+   ],
+   "nFloor": 12
+  }
+ },
+ "_errors": {
+  "console": [],
+  "net": [
+   "http://localhost:5173/library-glb/status net::ERR_ABORTED",
+   "http://localhost:5173/library-glb/status net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED"
+  ],
+  "http": [],
+  "page": []
+ }
+}

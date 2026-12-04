@@ -1,0 +1,99 @@
+{
+ "cards": [
+  "Your scene: city_street\nexamples/city_street/scene.glb, labelled from your labels.json and manifest.json. CLIP is not run on it.",
+  "Your scene: test\nexamples/test/scene.glb, labelled from your labels.json. CLIP is not run on it."
+ ],
+ "report_s": 0.2,
+ "report": "examples/city_street\n\n168 meshes labelled from labels.json.\n\nNo entry, labelled from the mesh name (65): traffic_light_1_base, traffic_light_1_visor_red, traffic_light_1_visor_amber, traffic_light_1_visor_green, traffic_light_2_base, traffic_light_2_visor_red, traffic_light_2_visor_amber, traffic_light_2_visor_green, \u2026 (65 in all)\n\nNo entry and no usable name, shown as uncertain (115): ground_plane, pavement_south_joints, pavement_north_joints, building_1_roof_edge, building_1_door_frame, building_1_window_1, building_1_window_2, building_1_window_3, \u2026 (115 in all)\n\nOpen the scene",
+ "examples_open_s": 1.5,
+ "spawn_camera": {
+  "x": -5,
+  "y": 2.167999999821186,
+  "z": 5.4
+ },
+ "meshes": 348,
+ "label_sources": {
+  "cue": 115,
+  "name": 65,
+  "authored": 168
+ },
+ "standIn": null,
+ "examples_four": {
+  "panes": 4,
+  "counts": {
+   "clear": 122,
+   "robust": 0,
+   "model-dependent": 0,
+   "unchecked": 10,
+   "cue": 6,
+   "unresolved": 5
+  },
+  "changed": 9,
+  "cues": 9
+ },
+ "fps_realistic_off_paused": 50.2,
+ "examples_deutan0.7": {
+  "B_vs_A": 4.96,
+  "C_vs_A": 2.35,
+  "D_vs_A": 4.21
+ },
+ "walk": {
+  "control": "walk",
+  "hasFloor": true,
+  "mode": "walk",
+  "moved": 8.89,
+  "start": {
+   "x": -5,
+   "z": 5.4,
+   "yaw": -0.7504915783575623
+  }
+ },
+ "examples_protan0.7": {
+  "panes": 4,
+  "chip": 0,
+  "B_vs_A": 5.49,
+  "C_vs_A": 2.42,
+  "D_vs_A": 3.68,
+  "counts": {
+   "clear": 133,
+   "robust": 0,
+   "model-dependent": 0,
+   "unchecked": 10,
+   "cue": 5,
+   "unresolved": 7
+  },
+  "changed": 14
+ },
+ "examples_deutan0.0": {
+  "panes": 4,
+  "chip": 1,
+  "B_vs_A": 3.45,
+  "C_vs_A": 0.0,
+  "D_vs_A": 3.45,
+  "counts": null,
+  "changed": null
+ },
+ "upload_glb_s": 0.0,
+ "upload_analysis_s": 35.5,
+ "upload_labels_zone": "labels.json (optional)\nOptional. Names what each mesh is; without it the labels come from the mesh names and the scene analysis.\nlabels.json \u00b7 15.8 KB\nApplied: 168 of 348 meshes labelled from the file.",
+ "upload_four": {
+  "panes": 4,
+  "counts": {
+   "clear": 123,
+   "robust": 0,
+   "model-dependent": 0,
+   "unchecked": 12,
+   "cue": 3,
+   "unresolved": 6
+  },
+  "changed": 13,
+  "sources": {
+   "file": 168,
+   "name": 180
+  },
+  "B_vs_A": 4.96,
+  "C_vs_A": 2.67,
+  "D_vs_A": 4.53
+ },
+ "page_errors": []
+}

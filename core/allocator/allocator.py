@@ -4,13 +4,16 @@ from __future__ import annotations
 import time
 from dataclasses import dataclass, field, replace
 import numpy as np
+from core.perception import color as C, distance as Dst
+from core.perception.threshold import tau as tau_fn
 from core.solver.problem import Problem, Scene, SolverConfig
-from core.solver.solver import Solution, _package, screen_check
+from core.solver.solver import Solution, _package, changed_groups, display_colors, screen_check
 from . import mckp
 from .tables import Tables, load_tables, N_TIERS
 from .tiers import GroupCache, default_tiers, group_keys
 
 TIER_NAMES = ("skip", "reuse", "learned", "coarse", "fine")
+GUARD_CONFUSION = False       # guard_confusion is DISABLED in the live path (docs/SCOPE.md)
 
 
 @dataclass
@@ -56,7 +59,7 @@ def priority_groups(pb: Problem, D0):
         gap = np.where(pb.priority, np.maximum(0.0, 1.0 - D0[0] / np.maximum(pb.tau, 1e-9)).max(0), 0.0)
         for ends in (pb.ia, pb.ib):
             np.maximum.at(worst, ends, gap)
-    g = np.flatnonzero(worst > 0)
+    g = np.flatnonzero((worst > 0) & pb.free)
     return g[np.argsort(-worst[g], kind="stable")]
 
 
@@ -78,6 +81,56 @@ def guard_priority(pb: Problem, D0, P):
             return P, sorted(reverted)
         P[list(back)] = pb.lab0[list(back)]
         reverted |= back
+
+
+def guard_confusion(pb: Problem, P):
+    """No NEW confusion on the displayed colours: every adjacent cross-group object pair that all solver observers
+    separate on the original colours stays separated for all of them. While one does not, the moved group on the most
+    such pairs returns to its original colour (one per pass, so this terminates). -> (P, reverted group indices)."""
+    sc = pb.scene
+    P = np.array(P, float)
+    g = sc.groups
+    moved = changed_groups(pb, P)
+    if not moved.any():
+        return P, []
+    ia, ib = np.nonzero(np.triu(sc.adjacency | sc.adjacency.T, 1) & (g[:, None] != g[None, :]))
+    near = moved[g[ia]] | moved[g[ib]]                       # a pair with no moved end cannot change
+    ia, ib = ia[near], ib[near]
+    size = np.minimum(sc.size_deg[ia], sc.size_deg[ib])
+    taus = [tau_fn(size, sc.bg_lum, o.s_L, o.s_C, o.k) for o in pb.obs]
+
+    def see(colors):                                         # per observer: perceived Lab per object
+        return [C.linear_to_lab(Dst.perceived(colors, **sc.perceive_kw(o))) for o in pb.obs]
+
+    def below(labs, sel):                                    # pair under threshold for any observer
+        out = np.zeros(len(sel), bool)
+        for lab, t in zip(labs, taus):
+            out |= C.ciede2000(lab[ia[sel]], lab[ib[sel]]) < t[sel]
+        return out
+
+    every = np.arange(len(ia))
+    lab0 = see(sc.colors)
+    fine = ~below(lab0, every)
+    ia, ib, taus = ia[fine], ib[fine], [t[fine] for t in taus]
+    every = np.arange(len(ia))
+    lab = see(display_colors(pb, P))
+    bad = below(lab, every)
+    reverted = []
+    while True:
+        count = np.zeros(pb.E)
+        for ends in (ia, ib):
+            np.add.at(count, g[ends[bad]], 1.0)
+        count[~moved] = 0.0
+        if not count.any():
+            return P, sorted(reverted)
+        e = int(np.argmax(count))
+        P[e], moved[e] = pb.lab0[e], False
+        reverted.append(e)
+        mine = g == e
+        for now, orig in zip(lab, lab0):                     # a reverted entry shows each object's own colour
+            now[mine] = orig[mine]
+        sel = np.flatnonzero(mine[ia] | mine[ib])
+        bad[sel] = below(lab, sel)
 
 
 def realised_gain(pb: Problem, D0, crit, P):
@@ -114,7 +167,7 @@ class Allocator:
     # ---- estimates ---------------------------------------------------------------------------------------
     def estimates(self, pb, scene_keys, deficit, deg, F, imp):
         n, T = pb.E, N_TIERS
-        n_act = max(int(((deficit > 0) & (deg > 0)).sum()), 1)
+        n_act = max(int(((deficit > 0) & (deg > 0) & pb.free).sum()), 1)
         cost = self.tables.cost_matrix(pb.E, len(pb.pairs), deg, 2.0 / n_act)   # ~half the active groups share a tier call
         gain = self.tables.gain_matrix(F)
         if self.bandit is not None:
@@ -127,7 +180,7 @@ class Allocator:
                 de, _, _, ct = h
                 hits[g] = (de, ct)
                 gain[g, 1] = gain[g, max(ct, 2)] * np.exp(-de / lam)
-        act = (deficit > 0) & (deg > 0)
+        act = (deficit > 0) & (deg > 0) & pb.free
         ben = gain * imp[:, None] * act[:, None]
         cost = cost * act[:, None]
         ben[:, 0] = cost[:, 0] = 0.0
@@ -153,12 +206,13 @@ class Allocator:
         ben, cost, hits = self.estimates(pb, keys, deficit, deg, F, im)
         B = max(budget_ms - self.overhead_ms, 0.0)
         ch = self.choose(ben, cost, B, method)
+        ch[~pb.free] = 0                                      # fully held entries get no budget
         i = np.arange(pb.E)
         el = (time.perf_counter() - t0) * 1e3
         self.overhead_ms = 0.8 * self.overhead_ms + 0.2 * el
         pl = Plan(ch, ben, cost, F, B, float(cost[i, ch].sum()), float(ben[i, ch].sum()), el, method or self.method, hits)
         pl._stats = (D0, crit, keys)
-        pl._active, pl._priority = (deficit > 0) & (deg > 0), (im, deficit)
+        pl._active, pl._priority = (deficit > 0) & (deg > 0) & pb.free, (im, deficit)
         pl._critical = priority_groups(pb, D0)
         return pl
 
@@ -237,6 +291,9 @@ class Allocator:
         tp = time.perf_counter()
         P = self.execute(pb, pl, hard)
         P, reverted = guard_priority(pb, pl._stats[0], P)
+        if GUARD_CONFUSION:
+            P, back = guard_confusion(pb, P)
+            reverted = sorted({*reverted, *back})
         te = time.perf_counter()
         self.remember(pb, pl, P)
         self.feedback(pb, pl, P)

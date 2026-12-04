@@ -1,0 +1,5 @@
+{
+  "tail_lamp_left": { "class": "traffic light", "role": "status_indicator", "state": "red" },
+  "exit_sign_01": { "class": "sign", "role": "wayfinding" },
+  "forklift_3": { "class": "forklift", "role": "agent", "task_tags": ["hazard"] }
+}

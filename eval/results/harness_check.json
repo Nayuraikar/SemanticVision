@@ -1,0 +1,24 @@
+{
+ "deutan0.7": {
+  "pane_A_vs_A": 0.549,
+  "pane_B_vs_offlineB": 1.133,
+  "pane_C_vs_offlineC": 0.664,
+  "pane_D_vs_D": 1.343,
+  "control_B_vs_A": 2.635,
+  "size": [
+   615,
+   739
+  ]
+ },
+ "tritan0.7": {
+  "pane_A_vs_A": 0.549,
+  "pane_B_vs_offlineB": 1.137,
+  "pane_C_vs_offlineC": 1.58,
+  "pane_D_vs_D": 2.213,
+  "control_B_vs_A": 3.917,
+  "size": [
+   615,
+   739
+  ]
+ }
+}

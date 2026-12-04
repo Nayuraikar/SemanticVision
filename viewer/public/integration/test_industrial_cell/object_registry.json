@@ -1,0 +1,1850 @@
+[
+ {
+  "object_id": "n0:Floor",
+  "predicted_class": "structure",
+  "confidence": 0.0,
+  "unknown": false,
+  "is_structure": true,
+  "evidence": [],
+  "candidates": [],
+  "is_lamp": false,
+  "glb_node": 0,
+  "glb_node_name": "Floor",
+  "geometry_node_ids": [
+   0
+  ],
+  "mesh_ids": [
+   0
+  ],
+  "material_ids": [
+   0
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -7.0,
+    -0.05,
+    -5.0
+   ],
+   "max": [
+    7.0,
+    0.0,
+    5.0
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n1:ControlPanel_A",
+  "predicted_class": "control panel",
+  "confidence": 0.987,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "control panel",
+    "best_class": "control panel",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "ticket machine",
+    "prob": 0.053
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "curb",
+    "prob": 0.247
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 24
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "control panel",
+    "score": 0.987
+   },
+   {
+    "cls": "substation control panel",
+    "score": 0.005
+   },
+   {
+    "cls": "cabinet",
+    "score": 0.002
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 1,
+  "glb_node_name": "ControlPanel_A",
+  "geometry_node_ids": [
+   2
+  ],
+  "mesh_ids": [
+   1
+  ],
+  "material_ids": [
+   1
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -4.5,
+    -0.0,
+    -4.4
+   ],
+   "max": [
+    -3.5,
+    1.6,
+    -4.0
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n3:lamp_run",
+  "predicted_class": "indicator lamp",
+  "confidence": 0.948,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "lamp run",
+    "best_class": "lamp",
+    "similarity": 0.749
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "call button",
+    "prob": 0.334
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.39
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 25
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "indicator lamp",
+    "score": 0.948
+   },
+   {
+    "cls": "start button",
+    "score": 0.036
+   },
+   {
+    "cls": "lamp",
+    "score": 0.007
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 3,
+  "glb_node_name": "lamp_run",
+  "geometry_node_ids": [
+   3
+  ],
+  "mesh_ids": [
+   2
+  ],
+  "material_ids": [
+   2
+  ],
+  "parent_object": "n1:ControlPanel_A",
+  "bbox_world_m": {
+   "min": [
+    -4.24,
+    1.36,
+    -4.0
+   ],
+   "max": [
+    -4.16,
+    1.44,
+    -3.96
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n4:lamp_fault",
+  "predicted_class": "indicator lamp",
+  "confidence": 0.991,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "lamp fault",
+    "best_class": "lamp",
+    "similarity": 0.704
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "call button",
+    "prob": 0.334
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "stop sign",
+    "prob": 0.392
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 26
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "indicator lamp",
+    "score": 0.991
+   },
+   {
+    "cls": "emergency stop button",
+    "score": 0.006
+   },
+   {
+    "cls": "start button",
+    "score": 0.002
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 4,
+  "glb_node_name": "lamp_fault",
+  "geometry_node_ids": [
+   4
+  ],
+  "mesh_ids": [
+   3
+  ],
+  "material_ids": [
+   3
+  ],
+  "parent_object": "n1:ControlPanel_A",
+  "bbox_world_m": {
+   "min": [
+    -4.04,
+    1.36,
+    -4.0
+   ],
+   "max": [
+    -3.96,
+    1.44,
+    -3.96
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n5:lamp_warn",
+  "predicted_class": "indicator lamp",
+  "confidence": 0.784,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "lamp warn",
+    "best_class": "lamp",
+    "similarity": 0.748
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "call button",
+    "prob": 0.334
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.381
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 27
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "indicator lamp",
+    "score": 0.784
+   },
+   {
+    "cls": "warning light",
+    "score": 0.214
+   },
+   {
+    "cls": "emergency stop button",
+    "score": 0.001
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 5,
+  "glb_node_name": "lamp_warn",
+  "geometry_node_ids": [
+   5
+  ],
+  "mesh_ids": [
+   4
+  ],
+  "material_ids": [
+   4
+  ],
+  "parent_object": "n1:ControlPanel_A",
+  "bbox_world_m": {
+   "min": [
+    -3.84,
+    1.36,
+    -4.0
+   ],
+   "max": [
+    -3.76,
+    1.44,
+    -3.96
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n6:EStop_button",
+  "predicted_class": "control panel",
+  "confidence": 0.86,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:parent_name",
+    "text": "control panel",
+    "best_class": "control panel",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "gauge",
+    "prob": 0.298
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.577
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 28
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "control panel",
+    "score": 0.86
+   },
+   {
+    "cls": "emergency stop button",
+    "score": 0.079
+   },
+   {
+    "cls": "start button",
+    "score": 0.035
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 6,
+  "glb_node_name": "EStop_button",
+  "geometry_node_ids": [
+   6
+  ],
+  "mesh_ids": [
+   5
+  ],
+  "material_ids": [
+   5
+  ],
+  "parent_object": "n1:ControlPanel_A",
+  "bbox_world_m": {
+   "min": [
+    -4.21,
+    1.04,
+    -4.0
+   ],
+   "max": [
+    -4.09,
+    1.16,
+    -3.94
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {
+   "semanticvision_safety": "critical"
+  }
+ },
+ {
+  "object_id": "n7:Start_button",
+  "predicted_class": "start button",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "start button",
+    "best_class": "start button",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "call button",
+    "prob": 0.334
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.372
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 29
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "start button",
+    "score": 1.0
+   },
+   {
+    "cls": "emergency stop button",
+    "score": 0.0
+   },
+   {
+    "cls": "call button",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 7,
+  "glb_node_name": "Start_button",
+  "geometry_node_ids": [
+   7
+  ],
+  "mesh_ids": [
+   6
+  ],
+  "material_ids": [
+   6
+  ],
+  "parent_object": "n1:ControlPanel_A",
+  "bbox_world_m": {
+   "min": [
+    -3.89,
+    1.06,
+    -4.0
+   ],
+   "max": [
+    -3.81,
+    1.14,
+    -3.96
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n8:Conveyor_01",
+  "predicted_class": "conveyor",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "conveyor",
+    "best_class": "conveyor",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "seating row",
+    "prob": 0.141
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "curb",
+    "prob": 0.498
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 30
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "conveyor",
+    "score": 1.0
+   },
+   {
+    "cls": "counter",
+    "score": 0.0
+   },
+   {
+    "cls": "bar counter",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 8,
+  "glb_node_name": "Conveyor_01",
+  "geometry_node_ids": [
+   9,
+   10
+  ],
+  "mesh_ids": [
+   7,
+   8
+  ],
+  "material_ids": [
+   7,
+   8
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -2.5,
+    0.0,
+    -1.85
+   ],
+   "max": [
+    2.5,
+    0.79,
+    -1.15
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n11:RoboticArm",
+  "predicted_class": "robotic arm",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "robotic arm",
+    "best_class": "robotic arm",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "ticket machine",
+    "prob": 0.045
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "counter",
+    "prob": 0.353
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 31
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "robotic arm",
+    "score": 1.0
+   },
+   {
+    "cls": "chair",
+    "score": 0.0
+   },
+   {
+    "cls": "controller chair",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 11,
+  "glb_node_name": "RoboticArm",
+  "geometry_node_ids": [
+   12,
+   13,
+   14
+  ],
+  "mesh_ids": [
+   9,
+   10,
+   11
+  ],
+  "material_ids": [
+   9
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    2.55,
+    -0.0,
+    -0.65
+   ],
+   "max": [
+    3.35,
+    1.42,
+    -0.15
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n15:machine_press",
+  "predicted_class": "machine press",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "machine press",
+    "best_class": "machine press",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "machine press",
+    "prob": 0.137
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.389
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 32
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "machine press",
+    "score": 1.0
+   },
+   {
+    "cls": "drill press",
+    "score": 0.0
+   },
+   {
+    "cls": "counter",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 15,
+  "glb_node_name": "machine_press",
+  "geometry_node_ids": [
+   15
+  ],
+  "mesh_ids": [
+   12
+  ],
+  "material_ids": [
+   10
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -2.25,
+    -0.0,
+    1.75
+   ],
+   "max": [
+    -0.75,
+    2.4,
+    3.25
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n16:warning_light",
+  "predicted_class": "warning light",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "warning light",
+    "best_class": "warning light",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "warning light",
+    "prob": 0.213
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "barrier",
+    "prob": 0.225
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 33
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "warning light",
+    "score": 1.0
+   },
+   {
+    "cls": "warning sign",
+    "score": 0.0
+   },
+   {
+    "cls": "lamp",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 16,
+  "glb_node_name": "warning_light",
+  "geometry_node_ids": [
+   16
+  ],
+  "mesh_ids": [
+   13
+  ],
+  "material_ids": [
+   4
+  ],
+  "parent_object": "n15:machine_press",
+  "bbox_world_m": {
+   "min": [
+    -1.175,
+    2.4,
+    2.825
+   ],
+   "max": [
+    -1.025,
+    2.7,
+    2.975
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {
+   "semanticvision_safety": "warning"
+  }
+ },
+ {
+  "object_id": "n17:SafetyBarrier_0",
+  "predicted_class": "safety barrier",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "safety barrier",
+    "best_class": "safety barrier",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "safety barrier",
+    "prob": 0.253
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "barrier",
+    "prob": 0.111
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 34
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "safety barrier",
+    "score": 1.0
+   },
+   {
+    "cls": "barrier",
+    "score": 0.0
+   },
+   {
+    "cls": "level crossing barrier",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 17,
+  "glb_node_name": "SafetyBarrier_0",
+  "geometry_node_ids": [
+   17
+  ],
+  "mesh_ids": [
+   14
+  ],
+  "material_ids": [
+   11
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -3.9,
+    -0.0,
+    0.56
+   ],
+   "max": [
+    -2.1,
+    1.1,
+    0.64
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n18:SafetyBarrier_1",
+  "predicted_class": "safety barrier",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "safety barrier",
+    "best_class": "safety barrier",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "safety barrier",
+    "prob": 0.253
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "barrier",
+    "prob": 0.111
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 35
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "safety barrier",
+    "score": 1.0
+   },
+   {
+    "cls": "barrier",
+    "score": 0.0
+   },
+   {
+    "cls": "level crossing barrier",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 18,
+  "glb_node_name": "SafetyBarrier_1",
+  "geometry_node_ids": [
+   18
+  ],
+  "mesh_ids": [
+   15
+  ],
+  "material_ids": [
+   11
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -1.9,
+    -0.0,
+    0.56
+   ],
+   "max": [
+    -0.1,
+    1.1,
+    0.64
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n19:SafetyBarrier_2",
+  "predicted_class": "safety barrier",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "safety barrier",
+    "best_class": "safety barrier",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "safety barrier",
+    "prob": 0.253
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "barrier",
+    "prob": 0.111
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 36
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "safety barrier",
+    "score": 1.0
+   },
+   {
+    "cls": "barrier",
+    "score": 0.0
+   },
+   {
+    "cls": "level crossing barrier",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 19,
+  "glb_node_name": "SafetyBarrier_2",
+  "geometry_node_ids": [
+   19
+  ],
+  "mesh_ids": [
+   16
+  ],
+  "material_ids": [
+   11
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    0.1,
+    -0.0,
+    0.56
+   ],
+   "max": [
+    1.9,
+    1.1,
+    0.64
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n20:pipe_supply_red",
+  "predicted_class": "pipe",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "pipe supply red",
+    "best_class": "pipe",
+    "similarity": 0.596
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "pipe",
+    "prob": 0.639
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "pipe",
+    "prob": 0.157
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 37
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "pipe",
+    "score": 1.0
+   },
+   {
+    "cls": "busbar",
+    "score": 0.0
+   },
+   {
+    "cls": "cable tray",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 20,
+  "glb_node_name": "pipe_supply_red",
+  "geometry_node_ids": [
+   20
+  ],
+  "mesh_ids": [
+   17
+  ],
+  "material_ids": [
+   12
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -1.5,
+    2.525,
+    -4.675
+   ],
+   "max": [
+    3.5,
+    2.675,
+    -4.525
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n21:pipe_return_green",
+  "predicted_class": "pipe",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "pipe return green",
+    "best_class": "pipe",
+    "similarity": 0.584
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "pipe",
+    "prob": 0.639
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "pipe",
+    "prob": 0.17
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 38
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "pipe",
+    "score": 1.0
+   },
+   {
+    "cls": "curb",
+    "score": 0.0
+   },
+   {
+    "cls": "cable tray",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 21,
+  "glb_node_name": "pipe_return_green",
+  "geometry_node_ids": [
+   21
+  ],
+  "mesh_ids": [
+   18
+  ],
+  "material_ids": [
+   13
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -1.5,
+    2.825,
+    -4.675
+   ],
+   "max": [
+    3.5,
+    2.975,
+    -4.525
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n22:Forklift",
+  "predicted_class": "forklift",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "forklift",
+    "best_class": "forklift",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "security scanner",
+    "prob": 0.098
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.317
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 39
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "forklift",
+    "score": 1.0
+   },
+   {
+    "cls": "conveyor",
+    "score": 0.0
+   },
+   {
+    "cls": "stairs",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 22,
+  "glb_node_name": "Forklift",
+  "geometry_node_ids": [
+   23,
+   24
+  ],
+  "mesh_ids": [
+   19,
+   20
+  ],
+  "material_ids": [
+   8,
+   14
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    3.9,
+    0.0,
+    -1.6
+   ],
+   "max": [
+    5.1,
+    1.8,
+    1.7
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n25:pallet_01",
+  "predicted_class": "pallet",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "pallet",
+    "best_class": "pallet",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "pallet",
+    "prob": 0.842
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "curb",
+    "prob": 0.26
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 40
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "pallet",
+    "score": 1.0
+   },
+   {
+    "cls": "box",
+    "score": 0.0
+   },
+   {
+    "cls": "bench",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 25,
+  "glb_node_name": "pallet_01",
+  "geometry_node_ids": [
+   25
+  ],
+  "mesh_ids": [
+   21
+  ],
+  "material_ids": [
+   15
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -5.6,
+    -0.0,
+    1.5
+   ],
+   "max": [
+    -4.4,
+    0.15,
+    2.5
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n26:pallet_02",
+  "predicted_class": "pallet",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "pallet",
+    "best_class": "pallet",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "pallet",
+    "prob": 0.842
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "curb",
+    "prob": 0.26
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 41
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "pallet",
+    "score": 1.0
+   },
+   {
+    "cls": "box",
+    "score": 0.0
+   },
+   {
+    "cls": "bench",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 26,
+  "glb_node_name": "pallet_02",
+  "geometry_node_ids": [
+   26
+  ],
+  "mesh_ids": [
+   21
+  ],
+  "material_ids": [
+   15
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -5.6,
+    -0.0,
+    2.9
+   ],
+   "max": [
+    -4.4,
+    0.15,
+    3.9
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n27:box_01",
+  "predicted_class": "box",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "box",
+    "best_class": "box",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "nightstand",
+    "prob": 0.061
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.915
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 42
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "box",
+    "score": 1.0
+   },
+   {
+    "cls": "computer",
+    "score": 0.0
+   },
+   {
+    "cls": "suitcase",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 27,
+  "glb_node_name": "box_01",
+  "geometry_node_ids": [
+   27
+  ],
+  "mesh_ids": [
+   22
+  ],
+  "material_ids": [
+   16
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -5.3,
+    0.15,
+    1.75
+   ],
+   "max": [
+    -4.7,
+    0.65,
+    2.25
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n28:unnamed",
+  "predicted_class": "box",
+  "confidence": 0.916,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "geometry:size_prior",
+    "best_class": "box",
+    "prob": 0.073
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "box",
+    "prob": 0.633
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 43
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "box",
+    "score": 0.916
+   },
+   {
+    "cls": "nightstand",
+    "score": 0.011
+   },
+   {
+    "cls": "computer",
+    "score": 0.006
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 28,
+  "glb_node_name": "",
+  "geometry_node_ids": [
+   28
+  ],
+  "mesh_ids": [
+   23
+  ],
+  "material_ids": [
+   17
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    5.3,
+    -0.0,
+    -3.7
+   ],
+   "max": [
+    5.7,
+    0.4,
+    -3.3
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n29:exit_sign",
+  "predicted_class": "exit sign",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "exit sign",
+    "best_class": "exit sign",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "exit sign",
+    "prob": 0.726
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "exit sign",
+    "prob": 0.208
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 44
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "exit sign",
+    "score": 1.0
+   },
+   {
+    "cls": "warning sign",
+    "score": 0.0
+   },
+   {
+    "cls": "stop sign",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": true,
+  "glb_node": 29,
+  "glb_node_name": "exit_sign",
+  "geometry_node_ids": [
+   29
+  ],
+  "mesh_ids": [
+   24
+  ],
+  "material_ids": [
+   18
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    6.7,
+    2.2,
+    -0.02
+   ],
+   "max": [
+    7.1,
+    2.4,
+    0.02
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n30:door_main",
+  "predicted_class": "door",
+  "confidence": 0.997,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "door main",
+    "best_class": "door",
+    "similarity": 0.737
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "door",
+    "prob": 0.305
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "barrier",
+    "prob": 0.149
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 45
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "door",
+    "score": 0.997
+   },
+   {
+    "cls": "platform screen door",
+    "score": 0.002
+   },
+   {
+    "cls": "window",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 30,
+  "glb_node_name": "door_main",
+  "geometry_node_ids": [
+   30
+  ],
+  "mesh_ids": [
+   25
+  ],
+  "material_ids": [
+   19
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    6.91,
+    0.0,
+    0.55
+   ],
+   "max": [
+    6.99,
+    2.0,
+    1.45
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n31:warning_sign_hv",
+  "predicted_class": "warning sign",
+  "confidence": 0.999,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "warning sign hv",
+    "best_class": "warning sign",
+    "similarity": 0.677
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "warning sign",
+    "prob": 0.837
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "grounding point",
+    "prob": 0.073
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 46
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "warning sign",
+    "score": 0.999
+   },
+   {
+    "cls": "exit sign",
+    "score": 0.0
+   },
+   {
+    "cls": "warning light",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 31,
+  "glb_node_name": "warning_sign_hv",
+  "geometry_node_ids": [
+   31
+  ],
+  "mesh_ids": [
+   26
+  ],
+  "material_ids": [
+   20
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -1.7,
+    1.4,
+    3.26
+   ],
+   "max": [
+    -1.3,
+    1.8,
+    3.28
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n32:poster_board",
+  "predicted_class": "whiteboard",
+  "confidence": 0.974,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "poster board",
+    "best_class": "whiteboard",
+    "similarity": 0.577
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "mirror",
+    "prob": 0.634
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "grounding point",
+    "prob": 0.116
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 47
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "whiteboard",
+    "score": 0.974
+   },
+   {
+    "cls": "mirror",
+    "score": 0.017
+   },
+   {
+    "cls": "flight strip board",
+    "score": 0.006
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 32,
+  "glb_node_name": "poster_board",
+  "geometry_node_ids": [
+   32
+  ],
+  "mesh_ids": [
+   27
+  ],
+  "material_ids": [
+   22
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -7.4,
+    1.15,
+    -1.01
+   ],
+   "max": [
+    -6.4,
+    1.85,
+    -0.99
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [],
+  "extras": {}
+ },
+ {
+  "object_id": "n33:cable_tray",
+  "predicted_class": "cable tray",
+  "confidence": 1.0,
+  "unknown": false,
+  "is_structure": false,
+  "evidence": [
+   {
+    "source": "name:node_name",
+    "text": "cable tray",
+    "best_class": "cable tray",
+    "similarity": 1.0
+   },
+   {
+    "source": "geometry:size_prior",
+    "best_class": "cable tray",
+    "prob": 0.809
+   },
+   {
+    "source": "visual:clip_vit_b32",
+    "best_class": "shelf rack",
+    "prob": 0.221
+   },
+   {
+    "source": "context:cooccurrence",
+    "n_context": 48
+   }
+  ],
+  "candidates": [
+   {
+    "cls": "cable tray",
+    "score": 1.0
+   },
+   {
+    "cls": "instrument tray",
+    "score": 0.0
+   },
+   {
+    "cls": "busbar",
+    "score": 0.0
+   }
+  ],
+  "is_lamp": false,
+  "glb_node": 33,
+  "glb_node_name": "cable_tray",
+  "geometry_node_ids": [
+   33
+  ],
+  "mesh_ids": [
+   28
+  ],
+  "material_ids": [
+   21
+  ],
+  "parent_object": null,
+  "bbox_world_m": {
+   "min": [
+    -3.5,
+    2.36,
+    -3.15
+   ],
+   "max": [
+    -0.5,
+    2.44,
+    -2.85
+   ]
+  },
+  "unit_scale": 1.0,
+  "bbox_method": "exact: all vertices transformed by world matrices",
+  "flags": [
+   "vertex_colours"
+  ],
+  "extras": {}
+ }
+]

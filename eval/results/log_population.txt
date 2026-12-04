@@ -1,0 +1,7 @@
+                sep_mean  sep_p5  ...  spearman_worst  n_obs
+cond                              ...                       
+C0_none            0.000   0.000  ...           0.952    109
+C2_standard_v2     0.140   0.064  ...           0.920    109
+C3_enhanced        0.239   0.068  ...           0.920    109
+
+[3 rows x 7 columns]

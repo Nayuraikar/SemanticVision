@@ -1,0 +1,911 @@
+{
+ "road_asphalt": {
+  "class": "road",
+  "role": "surface_path"
+ },
+ "kerb_south": {
+  "class": "kerb",
+  "role": "structure_decor"
+ },
+ "pavement_south": {
+  "class": "pavement",
+  "role": "surface_path"
+ },
+ "kerb_north": {
+  "class": "kerb",
+  "role": "structure_decor"
+ },
+ "pavement_north": {
+  "class": "pavement",
+  "role": "surface_path"
+ },
+ "road_centre_dash_1": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_2": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_3": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_4": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_5": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_6": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_7": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_8": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_9": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_10": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_11": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_12": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_13": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_centre_dash_14": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_edge_line_south": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "road_edge_line_north": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "crossing_stripe_1": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_2": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_3": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_4": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_5": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_6": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_7": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_8": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "crossing_stripe_9": {
+  "class": "zebra crossing",
+  "role": "surface_path",
+  "task_tags": [
+   "crossing"
+  ]
+ },
+ "stop_line_west": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "stop_line_east": {
+  "class": "road marking",
+  "role": "wayfinding"
+ },
+ "traffic_light_1_pole": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "traffic_light_1_housing": {
+  "class": "traffic light housing",
+  "role": "structure_decor"
+ },
+ "traffic_light_1_lamp_red": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_1_lamp_amber": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_1_lamp_green": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_2_pole": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "traffic_light_2_housing": {
+  "class": "traffic light housing",
+  "role": "structure_decor"
+ },
+ "traffic_light_2_lamp_red": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_2_lamp_amber": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_2_lamp_green": {
+  "class": "traffic light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "pedestrian_signal_1_pole": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "pedestrian_signal_1_housing": {
+  "class": "pedestrian signal housing",
+  "role": "structure_decor"
+ },
+ "pedestrian_signal_1_lamp_red": {
+  "class": "pedestrian signal",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "pedestrian_signal_1_lamp_green": {
+  "class": "pedestrian signal",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "pedestrian_signal_1_button": {
+  "class": "push button",
+  "role": "interactive"
+ },
+ "car_1_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "moving",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_1_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "moving",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_1_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_1_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_1_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_1_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_1_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_1_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_1_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_1_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_1_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_1_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_1_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_1_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_1_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "car_2_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "moving",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_2_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "moving",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_2_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_2_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_2_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_2_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_2_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_2_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_2_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_2_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_2_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_2_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_2_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_2_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_2_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "car_3_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_3_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_3_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_3_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_3_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_3_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_3_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_3_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_3_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_3_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_3_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_3_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_3_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_3_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_3_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "car_4_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_4_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_4_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_4_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_4_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_4_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_4_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_4_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_4_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_4_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_4_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_4_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_4_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_4_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_4_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "car_5_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_5_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_5_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_5_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_5_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_5_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_5_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_5_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_5_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_5_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_5_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_5_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_5_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_5_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_5_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "car_6_body": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_6_cabin": {
+  "class": "car",
+  "role": "agent",
+  "state": "parked",
+  "task_tags": [
+   "vehicle"
+  ]
+ },
+ "car_6_windscreen": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_6_rear_window": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_6_side_window_left": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_6_side_window_right": {
+  "class": "car window",
+  "role": "neutral"
+ },
+ "car_6_wheel_1": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_6_wheel_2": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_6_wheel_3": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_6_wheel_4": {
+  "class": "wheel",
+  "role": "structure_decor"
+ },
+ "car_6_headlight_left": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_6_brake_light_left": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_6_headlight_right": {
+  "class": "headlight",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_6_brake_light_right": {
+  "class": "brake light",
+  "role": "status_indicator",
+  "state": "off",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "car_6_indicator_side": {
+  "class": "indicator light",
+  "role": "status_indicator",
+  "state": "off"
+ },
+ "building_1_body": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_1_door": {
+  "class": "door",
+  "role": "interactive"
+ },
+ "building_2_body": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_2_door": {
+  "class": "door",
+  "role": "interactive"
+ },
+ "building_3_body": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_3_door": {
+  "class": "door",
+  "role": "interactive"
+ },
+ "building_4_body": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_4_door": {
+  "class": "door",
+  "role": "interactive"
+ },
+ "building_5_body": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_5_door": {
+  "class": "door",
+  "role": "interactive"
+ },
+ "street_lamp_1_pole": {
+  "class": "street lamp pole",
+  "role": "structure_decor"
+ },
+ "street_lamp_1_bulb": {
+  "class": "street lamp",
+  "role": "status_indicator",
+  "state": "on",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "street_lamp_2_pole": {
+  "class": "street lamp pole",
+  "role": "structure_decor"
+ },
+ "street_lamp_2_bulb": {
+  "class": "street lamp",
+  "role": "status_indicator",
+  "state": "on",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "street_lamp_3_pole": {
+  "class": "street lamp pole",
+  "role": "structure_decor"
+ },
+ "street_lamp_3_bulb": {
+  "class": "street lamp",
+  "role": "status_indicator",
+  "state": "on",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "street_lamp_4_pole": {
+  "class": "street lamp pole",
+  "role": "structure_decor"
+ },
+ "street_lamp_4_bulb": {
+  "class": "street lamp",
+  "role": "status_indicator",
+  "state": "on",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "sign_1_plate_stop": {
+  "class": "stop sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_2_plate_give_way": {
+  "class": "road sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_3_plate_direction": {
+  "class": "road sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "bollard_1": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bollard_2": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bollard_3": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bollard_4": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bollard_5": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bollard_6": {
+  "class": "bollard",
+  "role": "hazard"
+ },
+ "bench_seat": {
+  "class": "bench",
+  "role": "structure_decor"
+ },
+ "bin_body": {
+  "class": "bin",
+  "role": "structure_decor"
+ },
+ "bus_stop_roof": {
+  "class": "bus stop",
+  "role": "structure_decor"
+ },
+ "bus_stop_sign_plate": {
+  "class": "bus stop sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ }
+}

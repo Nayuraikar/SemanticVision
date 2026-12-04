@@ -1,0 +1,40 @@
+## 5. rule: 04-10 | 11-13 | delta points
+ 1 3/3 | 1/7 | -85.7  DROP>20
+ 2 0/0 | 5/5 | None
+ 3 4/4 | 20/26 | -23.1  DROP>20
+ 4 115/115 | 44/46 | -4.3
+ 5 0/0 | 0/2 | None
+ 6 10/10 | 9/42 | -78.6  DROP>20
+ 7 10/10 | 104/104 | 0.0
+ 8 49/50 | 156/202 | -20.8  DROP>20
+ 9 0/0 | 12/72 | None
+10 0/0 | 17/24 | None
+11 0/0 | 52/147 | None
+12 22/37 | 14/130 | -48.7  DROP>20
+13 12/26 | 79/92 | 39.7
+
+## 2. status_indicator predictions by source
+scene11_restaurant_kitchen {'cue:6': 13, 'cue:4': 17} wrong cue: {'cue:4': 0, 'cue:6': 9} false positives: {'structure_decor': 9}
+scene12_warehouse {'cue:6': 15, 'clip': 10, 'cluster-copy': 70, 'cue:4': 16} wrong cue: {'cue:4': 1, 'cue:6': 12} false positives: {'structure_decor': 20, 'neutral': 6, 'interactive': 16, 'hazard': 1, 'agent': 7}
+scene13_greenhouse_farm {'clip': 27, 'cluster-copy': 157, 'cue:4': 13, 'cue:6': 14} wrong cue: {'cue:4': 1, 'cue:6': 12} false positives: {'neutral': 136, 'structure_decor': 16, 'interactive': 16, 'hazard': 2, 'agent': 23}
+
+## 6. pooled role accuracy (covered) and over all meshes; removed answers = abstain
+baseline 571/1178=0.485 all=0.387
+no cluster copy 519/940=0.552 all=0.351
+no CLIP tier 513/899=0.571 all=0.347
+retire [1] 570/1171=0.487 all=0.386 | plus no CLIP 512/892=0.574 all=0.347
+retire [3] 551/1152=0.478 all=0.373 | plus no CLIP 493/873=0.565 all=0.334
+retire [6] 562/1136=0.495 all=0.381 | plus no CLIP 504/857=0.588 all=0.341
+retire [8] 415/976=0.425 all=0.281 | plus no CLIP 357/697=0.512 all=0.242
+retire [12] 557/1048=0.531 all=0.377 | plus no CLIP 499/769=0.649 all=0.338
+retire [1, 6, 12] 547/999=0.548 all=0.370 | plus no CLIP 489/720=0.679 all=0.331
+retire [1, 6, 9, 12] 535/927=0.577 all=0.362 | plus no CLIP 477/648=0.736 all=0.323
+copy gate 0.4: kept 179, correct 8..29; 527/1119=0.471 all=0.357 .. 548/1119=0.490 all=0.371
+copy gate 0.5: kept 134, correct 1..22; 520/1074=0.484 all=0.352 .. 541/1074=0.504 all=0.366
+copy gate 0.6: kept 34, correct 0..11; 519/974=0.533 all=0.351 .. 530/974=0.544 all=0.359
+copy gate 0.7: kept 7, correct 0..7; 519/947=0.548 all=0.351 .. 526/947=0.555 all=0.356
+CLIP floor 0.4: kept 211, correct 11..35; 524/1110=0.472 all=0.355 .. 548/1110=0.494 all=0.371
+CLIP floor 0.5: kept 156, correct 1..26; 514/1055=0.487 all=0.348 .. 539/1055=0.511 all=0.365
+CLIP floor 0.6: kept 43, correct 0..14; 513/942=0.545 all=0.347 .. 527/942=0.559 all=0.357
+CLIP floor 0.7: kept 12, correct 0..10; 513/911=0.563 all=0.347 .. 523/911=0.574 all=0.354
+agent CEILING (all missed recovered, no new false positives) 656/1217=0.539 all=0.444

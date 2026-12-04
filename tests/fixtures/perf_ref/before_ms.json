@@ -1,0 +1,7 @@
+{
+ "from_snapshot_ms_median3": 2027.4271669986774,
+ "first_request_ms": 11675.20549999972,
+ "second_request_ms": 8499.526250001509,
+ "first_gate_ms": 6186.525999997684,
+ "second_gate_ms": 6169.574708001164
+}

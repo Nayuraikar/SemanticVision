@@ -53,3 +53,30 @@ export function cellText(c: MapCell): string {
 
 /** Plain-language uncertainty from the stop-rule width (normalised 90% interval width). */
 export const certainty = (w: number) => (w <= 0.25 ? "high" : w <= 0.4 ? "moderate" : "low");
+
+/** Plain-language limits of one calibration result (from the synthetic-observer test, artifacts/final-validation/phase1). */
+export function caveats(s: Pick<Summary, "type_probs" | "dominant" | "effective_severity" | "params">): string[] {
+  const out: string[] = [];
+  const tp = s.type_probs, strongest = Math.max(...s.effective_severity);
+  if ((tp.normal ?? 0) >= 0.1 || strongest < 0.25)
+    out.push("Typical colour vision cannot be ruled out: this test can only estimate a small strength, never exactly zero.");
+  const rg = [tp.protan ?? 0, tp.deutan ?? 0].sort((a, b) => b - a);
+  if (rg[1] >= 0.2) out.push("Red-weak and green-weak could not be told apart reliably: they confuse mostly the same colours.");
+  if (strongest >= 0.75) out.push("For strong colour-vision differences this estimate tends to be too low (in tests with simulated observers by about 0.1 to 0.4). Use the typed-values option if you know your values.");
+  return out;
+}
+
+/** Inverse mapping fitted on the synthetic-observer test (scripts/f_calib_fit.py: fit on clean-noise seeds 0,1; checked on seed 2 and a noisier observer;
+ *  artifacts/final-validation/followup2/calib_fit.json). Display only: the stored profile is unchanged. */
+export const REFINE = { a: 0.114, b: 1.038, normalP: 0.05, normalSev: 0.225, secondRatio: 0.85 } as const;
+export interface Refined { noDeficiency: boolean; severity: number; types: string[] }
+
+export function refine(s: Pick<Summary, "type_probs" | "effective_severity">): Refined {
+  const est = Math.max(...s.effective_severity), tp = s.type_probs;
+  const ranked = (["protan", "deutan", "tritan"] as const).map((k) => [k, tp[k] ?? 0] as const).sort((x, y) => y[1] - x[1]);
+  return {
+    noDeficiency: (tp.normal ?? 0) >= REFINE.normalP && est <= REFINE.normalSev,
+    severity: Math.min(1, Math.max(0, REFINE.a + REFINE.b * est)),
+    types: [ranked[0][0], ...(ranked[1][1] >= REFINE.secondRatio * ranked[0][1] ? [ranked[1][0]] : [])],
+  };
+}

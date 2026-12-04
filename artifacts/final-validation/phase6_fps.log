@@ -1,0 +1,8 @@
+road true 56.0
+industrial true 35.2
+railway true 23.9
+hospital true 8.6
+road false 54.8
+industrial false 33.8
+railway false 17.6
+hospital false 9.1

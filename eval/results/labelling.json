@@ -1,0 +1,39 @@
+{
+ "city_street": {
+  "authored": 168,
+  "total_meshes": 348,
+  "name_tier_fired": 143,
+  "coverage": 0.8511904761904762,
+  "agree_when_fired": 0.04895104895104895,
+  "agree_of_authored": 0.041666666666666664,
+  "sources": {
+   "cue": 115,
+   "authored": 168,
+   "name": 65
+  }
+ },
+ "road": {
+  "authored": 104,
+  "total_meshes": 104,
+  "name_tier_fired": 18,
+  "coverage": 0.17307692307692307,
+  "agree_when_fired": 0,
+  "agree_of_authored": 0,
+  "sources": {
+   "file": 104
+  }
+ },
+ "test": {
+  "authored": 3,
+  "total_meshes": 6,
+  "name_tier_fired": 3,
+  "coverage": 1,
+  "agree_when_fired": 0.3333333333333333,
+  "agree_of_authored": 0.3333333333333333,
+  "sources": {
+   "authored": 3,
+   "name": 2,
+   "cue": 1
+  }
+ }
+}

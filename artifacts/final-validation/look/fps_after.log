@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/Users/nayana/Downloads/SemanticVision/scripts/f_look_fps.py", line 22, in <module>
+    page.goto(WEB); page.evaluate("() => { localStorage.clear(); sessionStorage.clear(); localStorage.setItem('sv.dev','1'); }")
+    ^^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5173/
+Call log:
+  - navigating to "http://localhost:5173/", waiting until "load"
+

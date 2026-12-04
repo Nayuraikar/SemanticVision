@@ -1,0 +1,2 @@
+code,group,category,simulatedArm,correctionKind,correctionSeverity,conditionOrder,pilot,startedAt,completedAt,bankHash,seed
+SCRIPTPILOT01,cvd,protan,false,protan,1,"[""uncorrected"",""corrected""]",true,1796220892759,,cb021b38,2161428911

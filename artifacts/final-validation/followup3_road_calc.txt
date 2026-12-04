@@ -1,0 +1,6 @@
+sig_N_red orig [ 0.214  0.036  0.034] sim [ 0.118  0.077  0.032] corrected [ 0.092  0.021  0.021] corr-seen [ 0.054  0.037  0.02 ] px 9
+sig_N_green orig [ 0.056  1.     0.477] sim [ 0.667  0.764  0.499] corrected [ 0.056  1.     0.477] corr-seen [ 0.667  0.764  0.499] px 8
+sig_N_red vs sig_N_green dE00 orig 77.9 simulated before 48.8 simulated after 62.2
+sig_E_red orig [ 1.     0.035  0.025] sim [ 0.478  0.253  0.014] corrected [ 1.     0.035  0.025] corr-seen [ 0.478  0.253  0.014] px 57
+sig_E_green orig [ 0.005  0.048  0.021] sim [ 0.033  0.037  0.022] corrected [ 0.     0.004  0.002] corr-seen [ 0.003  0.003  0.002] px 56
+sig_E_red vs sig_E_green dE00 orig 61.8 simulated before 40.9 simulated after 51.5

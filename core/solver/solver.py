@@ -4,6 +4,7 @@ import time
 from dataclasses import dataclass, field
 import numpy as np
 from scipy.optimize import differential_evolution
+from core.perception import color as C
 from .problem import Problem, Scene, SolverConfig
 from .cues import assign_cues, VOCAB
 from .metrics import naturalness
@@ -101,10 +102,16 @@ def changed_groups(pb: Problem, P):
 
 
 def display_colors(pb: Problem, P):
-    """Per-object display colours: members of changed entries take the entry colour, all others keep their exact own."""
-    ch = changed_groups(pb, P)[pb.scene.groups]
-    rgb = pb.to_rgb(pb.project(np.asarray(P, float)[None])[0])
-    return np.where(ch[:, None], rgb[pb.scene.groups], pb.scene.colors)
+    """Per-object display colours: a changed entry's Lab change (from its original entry colour) is added to every
+    member's own colour, so member differences are preserved (then clipped to RGB gamut). All others keep their exact own,
+    and so do held members, also in an entry whose other members move."""
+    g = pb.scene.groups
+    ch = changed_groups(pb, P)[g]
+    if pb.scene.hold is not None:
+        ch = ch & ~pb.scene.hold
+    offset = pb.project(np.asarray(P, float)[None])[0] - pb.lab0
+    rgb = pb.to_rgb(C.linear_to_lab(pb.scene.colors) + offset[g])
+    return np.where(ch[:, None], rgb, pb.scene.colors)
 
 
 def _package(scene, pb, P, obj, t0, attempts, observers, fail=None):

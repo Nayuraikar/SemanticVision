@@ -1,0 +1,132 @@
+{
+ "hospital|realistic=false": {
+  "fps": 9.8,
+  "lights": {
+   "dir": 1,
+   "point": 0,
+   "spot": 0,
+   "other": 1
+  },
+  "meshes": 451,
+  "shadowCasters": 451,
+  "calls": 1926,
+  "triangles": 65336,
+  "geometries": 80,
+  "textures": 6,
+  "programs": 4,
+  "pixelRatio": 1,
+  "canvas": [
+   1200,
+   811
+  ],
+  "css": [
+   1200,
+   811
+  ],
+  "shadowEnabled": true,
+  "devicePixelRatio": 1,
+  "panes": 4
+ },
+ "hospital|realistic=true": {
+  "fps": 10.2,
+  "lights": {
+   "dir": 1,
+   "point": 0,
+   "spot": 0,
+   "other": 1
+  },
+  "meshes": 451,
+  "shadowCasters": 451,
+  "calls": 1306,
+  "triangles": 44208,
+  "geometries": 80,
+  "textures": 6,
+  "programs": 4,
+  "pixelRatio": 1,
+  "canvas": [
+   1200,
+   811
+  ],
+  "css": [
+   1200,
+   811
+  ],
+  "shadowEnabled": true,
+  "devicePixelRatio": 1,
+  "panes": 4
+ },
+ "hospital|realistic=true|shadow512": {
+  "fps": 10.8
+ },
+ "hospital|realistic=true|shadowsOff": {
+  "fps": 11.8
+ },
+ "hospital|frozen": {
+  "fps": 60.8
+ },
+ "road|realistic=false": {
+  "fps": 55.7,
+  "lights": {
+   "dir": 1,
+   "point": 0,
+   "spot": 0,
+   "other": 1
+  },
+  "meshes": 129,
+  "shadowCasters": 97,
+  "calls": 370,
+  "triangles": 14432,
+  "geometries": 137,
+  "textures": 7,
+  "programs": 5,
+  "pixelRatio": 1,
+  "canvas": [
+   1200,
+   811
+  ],
+  "css": [
+   1200,
+   811
+  ],
+  "shadowEnabled": true,
+  "devicePixelRatio": 1,
+  "panes": 4
+ },
+ "road|realistic=true": {
+  "fps": 54.8,
+  "lights": {
+   "dir": 1,
+   "point": 0,
+   "spot": 0,
+   "other": 1
+  },
+  "meshes": 129,
+  "shadowCasters": 97,
+  "calls": 358,
+  "triangles": 14288,
+  "geometries": 137,
+  "textures": 7,
+  "programs": 5,
+  "pixelRatio": 1,
+  "canvas": [
+   1200,
+   811
+  ],
+  "css": [
+   1200,
+   811
+  ],
+  "shadowEnabled": true,
+  "devicePixelRatio": 1,
+  "panes": 4
+ },
+ "road|realistic=true|shadow512": {
+  "fps": 54.3
+ },
+ "road|realistic=true|shadowsOff": {
+  "fps": 52.3
+ },
+ "road|frozen": {
+  "fps": 61.8
+ }
+}

@@ -1,0 +1,15 @@
+14 cases
+ok shipped_test_deutan_0.5_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 0}
+ok measurement_test_deutan_0.5_whole {'clear': 6, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_deutan_0.5_whole {'clear': 135, 'robust': 0, 'model-dependent': 0, 'unchecked': 14, 'cue': 5, 'unresolved': 1}
+ok measurement_city_street_deutan_0.5_whole {'clear': 140, 'robust': 0, 'model-dependent': 0, 'unchecked': 11, 'cue': 3, 'unresolved': 6}
+ok shipped_test_deutan_0.7_whole {'clear': 7, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 2, 'unresolved': 0}
+ok measurement_test_deutan_0.7_whole {'clear': 6, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_deutan_0.7_whole {'clear': 128, 'robust': 0, 'model-dependent': 0, 'unchecked': 14, 'cue': 2, 'unresolved': 4}
+ok measurement_city_street_deutan_0.7_whole {'clear': 122, 'robust': 0, 'model-dependent': 0, 'unchecked': 7, 'cue': 6, 'unresolved': 8}
+ok shipped_road_deutan_0.7_medium {'clear': 34, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 21, 'unresolved': 0}
+ok measurement_road_deutan_0.7_medium {'clear': 74, 'robust': 0, 'model-dependent': 0, 'unchecked': 2, 'cue': 19, 'unresolved': 1}
+ok shipped_road_deutan_0.7_whole {'clear': 34, 'robust': 0, 'model-dependent': 0, 'unchecked': 4, 'cue': 18, 'unresolved': 0}
+ok measurement_road_deutan_0.7_whole {'clear': 74, 'robust': 0, 'model-dependent': 0, 'unchecked': 10, 'cue': 12, 'unresolved': 0}
+ok shipped_road_deutan_0.5_whole {'clear': 37, 'robust': 0, 'model-dependent': 0, 'unchecked': 16, 'cue': 6, 'unresolved': 0}
+ok measurement_road_deutan_0.5_whole {'clear': 81, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 14, 'unresolved': 0}

@@ -1,0 +1,56 @@
+{
+ "file": "scene04_electronics_lab_named.glb",
+ "status": "ok",
+ "step": "re-upload",
+ "analysis_s": 139.5,
+ "analysis_state": "done",
+ "analysis_text": "Scene analysis finished: unknown 89% before analysis, 20% now.",
+ "analysis_stages": "reading 0.01 s\nparsing 0.02 s\npreparing 0.01 s\ncache lookup 0.22 s\nAI model 10.80 s\nclassifying 128.03 s\ntotal 139.08 s",
+ "offered": [
+  "operate_things",
+  "read_indicators",
+  "move_through"
+ ],
+ "applicability_failure": null,
+ "guided_stages": "activity matching 5.20 s\ntotal 5.20 s",
+ "unknown_rate": "Unknown rate: 20%",
+ "legend": "wire 100 | floor 66 | object (unrecognised) 62 | door 41 | indicator 32 | light 3",
+ "chips": [
+  "Operate things",
+  "Read indicators",
+  "Move through the space",
+  "Free explore"
+ ],
+ "activity": "Read indicators",
+ "tagged": 12,
+ "tooltip": "estimated priority 0.312\nrole weight (status_indicator) 1.00\ntime to contact 0.82 (proximity, 0.7 s walk)\nrecent state change 2.00 (0.0 s ago)\nCVD risk 0.19",
+ "objects_sent": 276,
+ "tags_added": 0,
+ "tags_only": true,
+ "payload_mentions_llm": false,
+ "critical": {
+  "changed": 14,
+  "before": 1965,
+  "after": 1912,
+  "ms": 2937.5
+ },
+ "whole": {
+  "changed": 100,
+  "before": 2194,
+  "after": 834
+ },
+ "llm_state": "ok",
+ "llm_text": "AI-suggested scene type: laboratory",
+ "chips_with_llm": [
+  "Operate things",
+  "Read indicators",
+  "Move through the space",
+  "Inspect Circuit Boards and WiresAI-suggested",
+  "Connect Wires to Circuit BoardsAI-suggested",
+  "Free explore"
+ ],
+ "reupload_s": 1.7,
+ "reupload_cached": "true",
+ "reupload_stages": "reading 0.01 s\nparsing 0.01 s\npreparing 0.01 s\ncache lookup 0.05 s\ntotal 0.09 s",
+ "page_errors": []
+}

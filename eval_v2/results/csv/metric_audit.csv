@@ -1,0 +1,9 @@
+metric,simulator / basis,independence
+"R_M1, gain_M1, disc_M1",Machado 2009,"shared with corrector (not independent for C2, C3, Track B tuned on it)"
+R_M2,Vienot 1999 constants,"independent of corrector; shared with X1, X4, X5 and C4 (their own simulator)"
+R_M3 / R_all,Brettel in cone space,independent of corrector and of tuning; shared with X2
+"kendall_sub, spearman_sub, stress, nn_rank",observer M1 distances vs typical-vision distances,uses M1: shared with corrector
+"SSIM, PSNR, S-CIELAB, pixel dE00, CAM16-UCS",none,independent of any simulator
+"tier1_changed, nat_rate",none,independent (labels from corrector rule)
+task accuracy (primary),M3 percept; models trained on C0/C6 only,independent of corrector and of tuning; M1 percept is a supplementary column
+solve time,none,"Python offline, not the app"

@@ -1,0 +1,120 @@
+{
+ "road": {
+  "head": [
+   "object",
+   "class",
+   "role",
+   "source",
+   "certainty"
+  ],
+  "n_shown": 108,
+  "by_source": {
+   "built-in": 108
+  },
+  "by_certainty": {
+   "identified": 108
+  },
+  "sample": [
+   [
+    "ground",
+    "grass",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "road_ew",
+    "road",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "road_ns",
+    "road",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "sidewalk_0",
+    "sidewalk",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "sidewalk_1",
+    "sidewalk",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "sidewalk_2",
+    "sidewalk",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "sidewalk_3",
+    "sidewalk",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "lawn_se",
+    "grass",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "lawn_nw",
+    "grass",
+    "surface_path",
+    "built-in",
+    "identified"
+   ],
+   [
+    "bld_nw",
+    "building",
+    "structure_decor",
+    "built-in",
+    "identified"
+   ],
+   [
+    "bld_ne",
+    "building",
+    "structure_decor",
+    "built-in",
+    "identified"
+   ],
+   [
+    "bld_sw",
+    "building",
+    "structure_decor",
+    "built-in",
+    "identified"
+   ]
+  ],
+  "lamp_classes": [
+   "brake light",
+   "lamp"
+  ]
+ },
+ "_errors": {
+  "console": [],
+  "net": [
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED"
+  ],
+  "http": [],
+  "page": []
+ }
+}

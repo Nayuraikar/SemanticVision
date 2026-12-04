@@ -1,0 +1,13 @@
+12 cases
+ok shipped_test_deutan_0.0_whole None
+ok measurement_test_deutan_0.0_whole None
+ok shipped_city_street_deutan_0.0_whole None
+ok measurement_city_street_deutan_0.0_whole None
+ok shipped_test_deutan_0.3_whole {'clear': 8, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 0}
+ok measurement_test_deutan_0.3_whole {'clear': 7, 'robust': 0, 'model-dependent': 0, 'unchecked': 1, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_deutan_0.3_whole {'clear': 144, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 6, 'unresolved': 6}
+ok measurement_city_street_deutan_0.3_whole {'clear': 146, 'robust': 0, 'model-dependent': 0, 'unchecked': 5, 'cue': 8, 'unresolved': 7}
+ok shipped_test_deutan_1.0_whole {'clear': 7, 'robust': 1, 'model-dependent': 0, 'unchecked': 0, 'cue': 2, 'unresolved': 0}
+ok measurement_test_deutan_1.0_whole {'clear': 5, 'robust': 3, 'model-dependent': 0, 'unchecked': 0, 'cue': 1, 'unresolved': 1}
+ok shipped_city_street_deutan_1.0_whole {'clear': 122, 'robust': 5, 'model-dependent': 0, 'unchecked': 0, 'cue': 8, 'unresolved': 8}
+ok measurement_city_street_deutan_1.0_whole {'clear': 119, 'robust': 12, 'model-dependent': 0, 'unchecked': 0, 'cue': 5, 'unresolved': 4}

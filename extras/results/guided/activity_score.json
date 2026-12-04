@@ -1,0 +1,515 @@
+{
+ "scene02_metro_station_named": {
+  "llm": {
+   "ok": true,
+   "cached": false,
+   "scene_type": "transportation_station",
+   "activities": [
+    {
+     "id": "ai_1",
+     "name": "Train Inspection",
+     "description": "Inspect the cars and underframes of trains moving on the tracks.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0.5,
+      "surface_path": 0.8,
+      "agent": 1,
+      "structure_decor": 0.2
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_2",
+     "name": "Signage Navigation",
+     "description": "Use signage and maps to navigate through the station.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0.3,
+      "wayfinding": 0.7,
+      "interactive": 0,
+      "surface_path": 0.2,
+      "agent": 1,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_3",
+     "name": "Fare Gate Operation",
+     "description": "Operate fare gates and ticket machines.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0.8,
+      "surface_path": 0.2,
+      "agent": 1,
+      "structure_decor": 0.5
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_4",
+     "name": "Train Movement Observation",
+     "description": "Observe the movement of trains on tracks and platforms.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0.7,
+      "interactive": 0,
+      "surface_path": 0.8,
+      "agent": 1,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    }
+   ]
+  },
+  "setups": {
+   "library": [
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "avoid_moving_things",
+     "activity": "Avoid moving things",
+     "source": "library",
+     "top": [
+      "agent"
+     ],
+     "hit": 1
+    }
+   ],
+   "llm": [
+    {
+     "row": "specific",
+     "activity": "Train Movement Observation",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "avoid_moving_things",
+     "activity": "Train Inspection",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Signage Navigation",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 0
+    },
+    {
+     "row": "operate_things",
+     "activity": "Fare Gate Operation",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 0
+    }
+   ],
+   "combined": [
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "avoid_moving_things",
+     "activity": "Train Inspection",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 1
+    }
+   ]
+  }
+ },
+ "scene04_electronics_lab_named": {
+  "llm": {
+   "ok": true,
+   "cached": false,
+   "scene_type": "laboratory",
+   "activities": [
+    {
+     "id": "ai_1",
+     "name": "Inspect Circuit Boards and Wires",
+     "description": "The agent will inspect circuit boards and wires for any issues or malfunctions. The presence of these objects is critical to the activity.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0.3,
+      "surface_path": 0.7,
+      "agent": 0,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_2",
+     "name": "Connect Wires to Circuit Boards",
+     "description": "The agent will connect wires to circuit boards, ensuring proper connections and testing for functionality. The presence of wires is essential.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0.2,
+      "surface_path": 0.8,
+      "agent": 0,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_3",
+     "name": "Monitor Diagnostic Panels",
+     "description": "The agent will monitor diagnostic panels to ensure all systems are functioning correctly. The presence of these panels is crucial.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0.1,
+      "wayfinding": 0,
+      "interactive": 0,
+      "surface_path": 0.9,
+      "agent": 0,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_4",
+     "name": "Test Resistor Values",
+     "description": "The agent will test the values of resistors to ensure they are within acceptable ranges. The presence of these objects is important.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0.4,
+      "surface_path": 0.6,
+      "agent": 0,
+      "structure_decor": 0
+     },
+     "source": "ai"
+    }
+   ]
+  },
+  "setups": {
+   "library": [
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 0.6666666666666666
+    }
+   ],
+   "llm": [
+    {
+     "row": "specific",
+     "activity": "Inspect Circuit Boards and Wires",
+     "source": "ai",
+     "top": [
+      "surface_path"
+     ],
+     "hit": 0
+    }
+   ],
+   "combined": [
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 0.6666666666666666
+    },
+    {
+     "row": "specific",
+     "activity": "Inspect Circuit Boards and Wires",
+     "source": "ai",
+     "top": [
+      "surface_path"
+     ],
+     "hit": 0
+    }
+   ]
+  }
+ },
+ "scene07_living_room_named": {
+  "llm": {
+   "ok": true,
+   "cached": false,
+   "scene_type": "living_room",
+   "activities": [
+    {
+     "id": "ai_1",
+     "name": "Reading Activity",
+     "description": "The agent reads books on the floor, with a focus on the green and pink colored books.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0,
+      "surface_path": 0.1,
+      "agent": 0.8,
+      "structure_decor": 0.05
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_2",
+     "name": "Playing Activity",
+     "description": "The agent plays with building blocks and plush toys, with a focus on the brown and yellow colored items.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0,
+      "surface_path": 0.15,
+      "agent": 0.7,
+      "structure_decor": 0.08
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_3",
+     "name": "Sitting Activity",
+     "description": "The agent sits on the sofa, with a focus on the cushions and base of the sofa.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0,
+      "surface_path": 0.25,
+      "agent": 1,
+      "structure_decor": 0.75
+     },
+     "source": "ai"
+    },
+    {
+     "id": "ai_4",
+     "name": "Using Lamp Activity",
+     "description": "The agent uses the table lamp, with a focus on the blue and green colored items.",
+     "weights": {
+      "hazard": 0,
+      "status_indicator": 0,
+      "wayfinding": 0,
+      "interactive": 0,
+      "surface_path": 0.35,
+      "agent": 0.6,
+      "structure_decor": 0.1
+     },
+     "source": "ai"
+    }
+   ]
+  },
+  "setups": {
+   "library": [
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 0.6666666666666666
+    },
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "avoid_moving_things",
+     "activity": "Avoid moving things",
+     "source": "library",
+     "top": [
+      "agent"
+     ],
+     "hit": 1
+    }
+   ],
+   "llm": [
+    {
+     "row": "specific",
+     "activity": "Playing Activity",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 0
+    },
+    {
+     "row": "read_indicators",
+     "activity": "Reading Activity",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 0
+    }
+   ],
+   "combined": [
+    {
+     "row": "operate_things",
+     "activity": "Operate things",
+     "source": "library",
+     "top": [
+      "interactive"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "move_through",
+     "activity": "Move through the space",
+     "source": "library",
+     "top": [
+      "hazard",
+      "wayfinding",
+      "surface_path"
+     ],
+     "hit": 0.6666666666666666
+    },
+    {
+     "row": "read_indicators",
+     "activity": "Read indicators",
+     "source": "library",
+     "top": [
+      "status_indicator"
+     ],
+     "hit": 1
+    },
+    {
+     "row": "specific",
+     "activity": "Playing Activity",
+     "source": "ai",
+     "top": [
+      "agent"
+     ],
+     "hit": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+scene,setup,llm,offered,matched,agreement_matched,agreement_all
+scene02_metro_station_named,library,ok,4,4,1.000,0.667
+scene02_metro_station_named,llm,ok,4,4,0.500,0.333
+scene02_metro_station_named,combined,ok,5,4,1.000,0.667
+scene04_electronics_lab_named,library,ok,3,3,0.889,0.444
+scene04_electronics_lab_named,llm,ok,4,1,0.000,0.000
+scene04_electronics_lab_named,combined,ok,5,4,0.667,0.444
+scene07_living_room_named,library,ok,4,4,0.917,0.611
+scene07_living_room_named,llm,ok,4,2,0.000,0.000
+scene07_living_room_named,combined,ok,5,4,0.667,0.444

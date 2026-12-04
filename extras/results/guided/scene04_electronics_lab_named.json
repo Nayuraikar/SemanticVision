@@ -1,0 +1,75 @@
+{
+ "hash": "bebfc07047bcd462e06373cb34c19e38bdee6d5a8ebecd382897ef8711bf250c",
+ "input": {
+  "classes": {
+   "floor": 66,
+   "object": 62,
+   "wire": 100,
+   "light": 3,
+   "door": 41,
+   "indicator": 32
+  },
+  "roles": {
+   "surface_path": 66,
+   "neutral": 62,
+   "structure_decor": 100,
+   "status_indicator": 35,
+   "interactive": 41
+  },
+  "names": [
+   "laboratory_floor",
+   "workbench_2_top",
+   "circuit_board_3_green",
+   "workbench_5_leg_a",
+   "workbench_7_top",
+   "circuit_board_8_green",
+   "wire_harness_006_orange",
+   "wire_harness_013_green",
+   "wire_harness_020_blue",
+   "wire_harness_026_orange",
+   "wire_harness_033_green",
+   "wire_harness_040_blue",
+   "wire_harness_046_orange",
+   "wire_harness_053_green",
+   "wire_harness_060_blue",
+   "wire_harness_066_orange",
+   "wire_harness_073_green",
+   "wire_harness_080_blue",
+   "wire_harness_086_orange",
+   "wire_harness_093_green",
+   "wire_harness_100_blue",
+   "resistor_1_band_6_green",
+   "resistor_3_band_1_brown",
+   "resistor_4_band_1_blue",
+   "resistor_5_band_2_grey",
+   "resistor_6_band_3_yellow",
+   "resistor_7_band_3_yellow",
+   "resistor_8_band_4_green",
+   "diagnostic_rack_5_panel",
+   "diagnostic_rack_11_panel",
+   "diagnostic_rack_18_panel",
+   "diagnostic_rack_25_panel",
+   "diagnostic_rack_31_panel",
+   "diagnostic_rack_38_panel",
+   "diagnostic_rack_45_panel",
+   "indicator_row_1_lamp_3_red",
+   "indicator_row_2_lamp_10_green",
+   "indicator_row_3_lamp_17_red",
+   "indicator_row_3_lamp_23_red",
+   "indicator_row_4_lamp_30_green"
+  ]
+ },
+ "offered": [
+  "operate_things",
+  "read_indicators",
+  "move_through"
+ ],
+ "scores": {
+  "move_through": 0.9048815676426211,
+  "avoid_moving_things": 0.898286128424005,
+  "read_indicators": 0.9055549194317526,
+  "operate_things": 0.9092555666046455,
+  "drive_ride": 0.8764312534023457
+ },
+ "applicability_failure": null
+}

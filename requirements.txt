@@ -12,3 +12,5 @@ pytest
 matplotlib
 pandas
 httpx
+playwright  # e2e only: PLAYWRIGHT_BROWSERS_PATH=.playwright-browsers python -m playwright install chromium
+transformers  # CLIP compat test only

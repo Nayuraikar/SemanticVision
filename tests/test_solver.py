@@ -48,8 +48,11 @@ def test_memory_colour_protected_and_consistency():
     sol = correct(s, tr(), SolverConfig(delta=15.0, delta_mem=3.0))
     d = C.ciede2000(C.linear_to_lab(s.colors), C.linear_to_lab(sol.colors))
     assert d[s.protected].max() <= 3.5
-    for g in range(s.n_groups):          # one palette entry per semantic group
-        assert np.allclose(sol.colors[s.groups == g], sol.colors[s.groups == g][0])
+    # one palette entry per semantic group = one shared Lab offset (SCOPE.md: members that differ slightly in the
+    # original keep their difference; the old test demanded identical output colours, which the offset design does not give)
+    off = C.linear_to_lab(sol.colors) - C.linear_to_lab(s.colors)
+    for g in range(s.n_groups):
+        assert np.ptp(off[s.groups == g], axis=0).max() <= 2.0
     assert (d <= 15.5).all()
     assert memory_mask(np.array([[0.2, 0.3, 0.8]]), classes=["sky/default"]).all()
 

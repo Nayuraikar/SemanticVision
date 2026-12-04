@@ -1,0 +1,829 @@
+[
+ {
+  "activity": "move and store goods",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "pallet (n25:pallet_01)",
+   "pallet (n26:pallet_02)",
+   "conveyor (n8:Conveyor_01)",
+   "forklift (n22:Forklift)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "monitor and control systems",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "control panel (n6:EStop_button)",
+   "control panel (n1:ControlPanel_A)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "enter or exit the space",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "door (n30:door_main)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "emergency evacuation",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "exit sign (n29:exit_sign)",
+   "door (n30:door_main)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "operate a machine",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "control panel (n6:EStop_button)",
+   "control panel (n1:ControlPanel_A)",
+   "start button (n7:Start_button)",
+   "machine press (n15:machine_press)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "supervise automated production",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "conveyor (n8:Conveyor_01)",
+   "robotic arm (n11:RoboticArm)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "inspect pipework",
+  "confidence": 1.0,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "pipe (n20:pipe_supply_red)",
+   "pipe (n21:pipe_return_green)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "present or teach",
+  "confidence": 0.999,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "whiteboard (n32:poster_board)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "read or study",
+  "confidence": 0.997,
+  "accepted": true,
+  "needs_user_confirmation": false,
+  "flags": [],
+  "evidence": [
+   "whiteboard (n32:poster_board)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "service a vehicle",
+  "confidence": 0.956,
+  "accepted": true,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)"
+  ],
+  "evidence": [
+   "conveyor (n8:Conveyor_01)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "request assistance",
+  "confidence": 0.519,
+  "accepted": true,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)",
+   "borderline confidence"
+  ],
+  "evidence": [
+   "pallet (n25:pallet_01)",
+   "pallet (n26:pallet_02)",
+   "start button (n7:Start_button)"
+  ],
+  "source": "sceneact"
+ },
+ {
+  "activity": "stop a machine in an emergency",
+  "confidence": 0.052,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "read equipment status",
+  "confidence": 0.003,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "work at a computer",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "print documents",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "drive through an intersection",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "board a flight",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "find your way",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "isolate equipment for maintenance",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "inspect equipment",
+  "confidence": 0.001,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "free-text activity (not in KB)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "store food",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "cook food",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "wash dishes",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "eat a meal",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "rest or sleep",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "sit and relax",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "watch television",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "use the bathroom",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "bathe",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "inspect laboratory equipment",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "conduct an experiment",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "build or repair with tools",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "attend a lesson",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "treat a patient",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "pilot a vehicle",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "do laundry",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "make a drink",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "sit and wait",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "cross the road",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "wait for a bus",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "cycle along the road",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "navigate road works",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "check in for a flight",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "pass security screening",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "collect baggage",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "select groceries",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "buy frozen food",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "pay for purchases",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "weigh produce",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "zero-shot activity (never trained on)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "adjust a valve",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "buy a ticket",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "pass the ticket gates",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "wait on the platform",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "board a train",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "drive a train",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "transport a patient",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "administer medication",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "wash hands",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "record patient observations",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "perform surgery",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "administer anaesthesia",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "resuscitate a patient",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "monitor vital signs",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "monitor air traffic",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "communicate with aircraft",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "manage runway lighting",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "sequence departures",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "assess weather conditions",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "switch a circuit",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "inspect a transformer",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "patrol the perimeter",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "explore the space",
+  "confidence": 0.0,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "free-text activity (not in KB)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ },
+ {
+  "activity": "inspect the robot cell",
+  "confidence": 0.015,
+  "accepted": false,
+  "needs_user_confirmation": true,
+  "flags": [
+   "free-text activity (not in KB)",
+   "no primary object"
+  ],
+  "evidence": [],
+  "source": "sceneact"
+ }
+]

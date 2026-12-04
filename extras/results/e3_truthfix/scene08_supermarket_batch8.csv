@@ -1,0 +1,509 @@
+# "one scene, simulation only, not general accuracy"
+metric,value
+scene,scene08_supermarket_junk.glb
+model,Xenova/clip-vit-base-patch32
+prompts_version,1
+min_confidence,0.35
+scored_meshes,44
+unlabelled_meshes,0
+excluded_no_truth,441
+labels_without_mesh,0
+class_accuracy,0.0000
+role_accuracy,0.5909
+unknown_rate,1.0000
+from_name,0
+from_clip,44
+runtime_s,308.74
+
+class,n,correct,accuracy
+lamp,4,0,0.0000
+food,26,0,0.0000
+furniture,12,0,0.0000
+wall,2,0,0.0000
+
+id,truth_class,predicted_class,truth_role,predicted_role,state,source,via,confidence,top3
+Mesh_001,,floor,,surface_path,default,clip,crop,0.5971,floor:0.5971;unknown:0.1351;traffic signal:0.0437
+Mesh_002,,unknown,,neutral,default,clip,crop,0.2096,floor:0.2096;wall:0.1495;door:0.1233
+Mesh_003,wall,unknown,structure_decor,neutral,default,clip,crop,0.2829,floor:0.2829;unknown:0.1378;wall:0.0864
+Mesh_004,wall,unknown,structure_decor,neutral,default,clip,crop,0.2096,floor:0.2096;wall:0.1495;door:0.1233
+Mesh_005,,floor,,surface_path,default,clip,crop,0.4778,floor:0.4778;unknown:0.1794;button:0.0576
+Mesh_006,,unknown,,neutral,default,clip,crop,0.1736,sign:0.1736;floor:0.1349;unknown:0.1311
+Mesh_007,,unknown,,neutral,default,clip,crop,0.1736,sign:0.1736;floor:0.1349;unknown:0.1311
+Mesh_008,,unknown,,neutral,default,clip,crop,0.1736,sign:0.1736;floor:0.1349;unknown:0.1311
+Mesh_009,,unknown,,neutral,default,clip,crop,0.1661,floor:0.1661;unknown:0.1568;sign:0.1566
+Mesh_010,,unknown,,neutral,default,clip,crop,0.1661,floor:0.1661;unknown:0.1568;sign:0.1566
+Mesh_011,,unknown,,neutral,default,clip,crop,0.1661,floor:0.1661;unknown:0.1568;sign:0.1566
+Mesh_012,,unknown,,neutral,default,clip,crop,0.2273,sign:0.2273;floor:0.1429;unknown:0.1415
+Mesh_013,,unknown,,neutral,default,clip,crop,0.2273,sign:0.2273;floor:0.1429;unknown:0.1415
+Mesh_014,,unknown,,neutral,default,clip,crop,0.2273,sign:0.2273;floor:0.1429;unknown:0.1415
+Mesh_015,,unknown,,neutral,default,clip,crop,0.1708,floor:0.1708;traffic signal:0.1118;unknown:0.1018
+Mesh_016,,unknown,,neutral,default,clip,crop,0.3082,floor:0.3082;pipe:0.1064;wall:0.1060
+Mesh_017,,unknown,,neutral,default,clip,crop,0.1703,floor:0.1703;pipe:0.1242;sign:0.1086
+Mesh_018,,unknown,,neutral,default,clip,crop,0.1703,floor:0.1703;pipe:0.1242;sign:0.1086
+Mesh_019,,unknown,,neutral,default,clip,crop,0.1703,floor:0.1703;pipe:0.1242;sign:0.1086
+Mesh_020,,unknown,,neutral,default,clip,crop,0.2588,unknown:0.2588;floor:0.1470;furniture:0.1401
+Mesh_021,,unknown,,neutral,default,clip,crop,0.2746,floor:0.2746;unknown:0.1479;button:0.1078
+Mesh_022,,unknown,,neutral,default,clip,crop,0.2588,unknown:0.2588;floor:0.1470;furniture:0.1401
+Mesh_023,,unknown,,neutral,default,clip,crop,0.2746,floor:0.2746;unknown:0.1479;button:0.1078
+Mesh_024,,unknown,,neutral,default,clip,crop,0.2588,unknown:0.2588;floor:0.1470;furniture:0.1401
+Mesh_025,,unknown,,neutral,default,clip,crop,0.2274,floor:0.2274;unknown:0.1541;button:0.1166
+Mesh_026,,unknown,,neutral,default,clip,crop,0.2079,unknown:0.2079;furniture:0.1724;floor:0.1413
+Mesh_027,,unknown,,neutral,default,clip,crop,0.2274,floor:0.2274;unknown:0.1541;button:0.1166
+Mesh_028,,unknown,,neutral,default,clip,crop,0.2079,unknown:0.2079;furniture:0.1724;floor:0.1413
+Mesh_029,,unknown,,neutral,default,clip,crop,0.2090,floor:0.2090;furniture:0.1568;unknown:0.1217
+Mesh_030,,unknown,,neutral,default,clip,crop,0.2700,unknown:0.2700;floor:0.2103;furniture:0.1058
+Mesh_031,,unknown,,neutral,default,clip,crop,0.2090,floor:0.2090;furniture:0.1568;unknown:0.1217
+Mesh_032,,unknown,,neutral,default,clip,crop,0.2700,unknown:0.2700;floor:0.2103;furniture:0.1058
+Mesh_033,,unknown,,neutral,default,clip,crop,0.2035,floor:0.2035;furniture:0.1947;unknown:0.1259
+Mesh_034,,unknown,,neutral,default,clip,crop,0.2829,unknown:0.2829;furniture:0.1698;floor:0.1606
+Mesh_035,,unknown,,neutral,default,clip,crop,0.2035,floor:0.2035;furniture:0.1947;unknown:0.1259
+Mesh_036,,unknown,,neutral,default,clip,crop,0.2829,unknown:0.2829;furniture:0.1698;floor:0.1606
+Mesh_037,,unknown,,neutral,default,clip,crop,0.2035,floor:0.2035;furniture:0.1947;unknown:0.1259
+Mesh_038,,unknown,,neutral,default,clip,crop,0.2710,pipe:0.2710;floor:0.1479;unknown:0.1078
+Mesh_039,,pipe,,structure_decor,default,clip,crop,0.3643,pipe:0.3643;floor:0.1077;unknown:0.1049
+Mesh_040,,unknown,,neutral,default,clip,crop,0.2710,pipe:0.2710;floor:0.1479;unknown:0.1078
+Mesh_041,,unknown,,neutral,default,clip,crop,0.3171,pipe:0.3171;floor:0.1309;lamp:0.1098
+Mesh_042,,unknown,,neutral,default,clip,crop,0.2475,pipe:0.2475;lamp:0.1721;floor:0.1189
+Mesh_043,,unknown,,neutral,default,clip,crop,0.3171,pipe:0.3171;floor:0.1309;lamp:0.1098
+Mesh_044,,unknown,,neutral,default,clip,crop,0.2475,pipe:0.2475;lamp:0.1721;floor:0.1189
+Mesh_045,,unknown,,neutral,default,clip,crop,0.3171,pipe:0.3171;floor:0.1309;lamp:0.1098
+Mesh_046,,unknown,,neutral,default,clip,crop,0.2475,pipe:0.2475;lamp:0.1721;floor:0.1189
+Mesh_047,,unknown,,neutral,default,clip,crop,0.1838,floor:0.1838;unknown:0.1761;wall:0.1241
+Mesh_048,,unknown,,neutral,default,clip,crop,0.2200,unknown:0.2200;floor:0.1676;wall:0.1014
+Mesh_049,,unknown,,neutral,default,clip,crop,0.1836,unknown:0.1836;floor:0.1642;wall:0.0958
+Mesh_050,,unknown,,neutral,default,clip,crop,0.2587,unknown:0.2587;floor:0.1703;button:0.1019
+Mesh_051,,unknown,,neutral,default,clip,crop,0.1836,unknown:0.1836;floor:0.1642;wall:0.0958
+Mesh_052,,unknown,,neutral,default,clip,crop,0.2587,unknown:0.2587;floor:0.1703;button:0.1019
+Mesh_053,,unknown,,neutral,default,clip,crop,0.1836,unknown:0.1836;floor:0.1642;wall:0.0958
+Mesh_054,,unknown,,neutral,default,clip,crop,0.2587,unknown:0.2587;floor:0.1703;button:0.1019
+Mesh_055,,unknown,,neutral,default,clip,crop,0.1836,unknown:0.1836;floor:0.1642;wall:0.0958
+Mesh_056,,unknown,,neutral,default,clip,crop,0.2936,pipe:0.2936;unknown:0.1556;lamp:0.1428
+Mesh_057,,pipe,,structure_decor,default,clip,crop,0.3606,pipe:0.3606;unknown:0.1174;floor:0.1127
+Mesh_058,,unknown,,neutral,default,clip,crop,0.2860,pipe:0.2860;unknown:0.1769;lamp:0.1273
+Mesh_059,,pipe,,structure_decor,default,clip,crop,0.3606,pipe:0.3606;unknown:0.1174;floor:0.1127
+Mesh_060,,unknown,,neutral,default,clip,crop,0.2860,pipe:0.2860;unknown:0.1769;lamp:0.1273
+Mesh_061,,pipe,,structure_decor,default,clip,crop,0.3606,pipe:0.3606;unknown:0.1174;floor:0.1127
+Mesh_062,,unknown,,neutral,default,clip,crop,0.2860,pipe:0.2860;unknown:0.1769;lamp:0.1273
+Mesh_063,,pipe,,structure_decor,default,clip,crop,0.3606,pipe:0.3606;unknown:0.1174;floor:0.1127
+Mesh_064,,unknown,,neutral,default,clip,crop,0.2860,pipe:0.2860;unknown:0.1769;lamp:0.1273
+Mesh_065,,unknown,,neutral,default,clip,crop,0.2276,unknown:0.2276;floor:0.1992;lamp:0.0908
+Mesh_066,,unknown,,neutral,default,clip,crop,0.2748,unknown:0.2748;floor:0.2392;wall:0.1076
+Mesh_067,,unknown,,neutral,default,clip,crop,0.2276,unknown:0.2276;floor:0.1992;lamp:0.0908
+Mesh_068,,unknown,,neutral,default,clip,crop,0.2748,unknown:0.2748;floor:0.2392;wall:0.1076
+Mesh_069,,unknown,,neutral,default,clip,crop,0.2276,unknown:0.2276;floor:0.1992;lamp:0.0908
+Mesh_070,,unknown,,neutral,default,clip,crop,0.2748,unknown:0.2748;floor:0.2392;wall:0.1076
+Mesh_071,,unknown,,neutral,default,clip,crop,0.2276,unknown:0.2276;floor:0.1992;lamp:0.0908
+Mesh_072,,unknown,,neutral,default,clip,crop,0.2748,unknown:0.2748;floor:0.2392;wall:0.1076
+Mesh_073,,unknown,,neutral,default,clip,crop,0.2471,unknown:0.2471;floor:0.1693;wall:0.0903
+Mesh_074,,unknown,,neutral,default,clip,crop,0.2072,floor:0.2072;traffic signal:0.0989;unknown:0.0870
+Mesh_075,,unknown,,neutral,default,clip,crop,0.3222,floor:0.3222;wall:0.1240;unknown:0.0847
+Mesh_076,,unknown,,neutral,default,clip,crop,0.1413,pipe:0.1413;floor:0.1325;sign:0.1324
+Mesh_077,,unknown,,neutral,default,clip,crop,0.1413,pipe:0.1413;floor:0.1325;sign:0.1324
+Mesh_078,,unknown,,neutral,default,clip,crop,0.1413,pipe:0.1413;floor:0.1325;sign:0.1324
+Mesh_079,,unknown,,neutral,default,clip,crop,0.1704,furniture:0.1704;door:0.1672;unknown:0.1560
+Mesh_080,,unknown,,neutral,default,clip,crop,0.2026,unknown:0.2026;floor:0.1918;button:0.1316
+Mesh_081,,unknown,,neutral,default,clip,crop,0.1756,door:0.1756;unknown:0.1586;floor:0.1115
+Mesh_082,,unknown,,neutral,default,clip,crop,0.2173,unknown:0.2173;floor:0.2118;button:0.0994
+Mesh_083,,unknown,,neutral,default,clip,crop,0.1756,door:0.1756;unknown:0.1586;floor:0.1115
+Mesh_084,,unknown,,neutral,default,clip,crop,0.2173,unknown:0.2173;floor:0.2118;button:0.0994
+Mesh_085,,unknown,,neutral,default,clip,crop,0.1756,door:0.1756;unknown:0.1586;floor:0.1115
+Mesh_086,,unknown,,neutral,default,clip,crop,0.2173,unknown:0.2173;floor:0.2118;button:0.0994
+Mesh_087,,unknown,,neutral,default,clip,crop,0.1756,door:0.1756;unknown:0.1586;floor:0.1115
+Mesh_088,,unknown,,neutral,default,clip,crop,0.2863,unknown:0.2863;floor:0.1733;wall:0.0890
+Mesh_089,,unknown,,neutral,default,clip,crop,0.3426,unknown:0.3426;floor:0.1329;button:0.1023
+Mesh_090,,unknown,,neutral,default,clip,crop,0.3226,unknown:0.3226;floor:0.1495;button:0.0969
+Mesh_091,,unknown,,neutral,default,clip,crop,0.3426,unknown:0.3426;floor:0.1329;button:0.1023
+Mesh_092,,unknown,,neutral,default,clip,crop,0.3226,unknown:0.3226;floor:0.1495;button:0.0969
+Mesh_093,,unknown,,neutral,default,clip,crop,0.3426,unknown:0.3426;floor:0.1329;button:0.1023
+Mesh_094,,unknown,,neutral,default,clip,crop,0.3226,unknown:0.3226;floor:0.1495;button:0.0969
+Mesh_095,,unknown,,neutral,default,clip,crop,0.3426,unknown:0.3426;floor:0.1329;button:0.1023
+Mesh_096,,unknown,,neutral,default,clip,crop,0.3226,unknown:0.3226;floor:0.1495;button:0.0969
+Mesh_097,,unknown,,neutral,default,clip,crop,0.2739,unknown:0.2739;furniture:0.1850;floor:0.1042
+Mesh_098,,unknown,,neutral,default,clip,crop,0.2673,floor:0.2673;unknown:0.1426;button:0.1036
+Mesh_099,,unknown,,neutral,default,clip,crop,0.2739,unknown:0.2739;furniture:0.1850;floor:0.1042
+Mesh_100,,unknown,,neutral,default,clip,crop,0.2673,floor:0.2673;unknown:0.1426;button:0.1036
+Mesh_101,,unknown,,neutral,default,clip,crop,0.2739,unknown:0.2739;furniture:0.1850;floor:0.1042
+Mesh_102,,unknown,,neutral,default,clip,crop,0.2673,floor:0.2673;unknown:0.1426;button:0.1036
+Mesh_103,,unknown,,neutral,default,clip,crop,0.2739,unknown:0.2739;furniture:0.1850;floor:0.1042
+Mesh_104,,unknown,,neutral,default,clip,crop,0.2673,floor:0.2673;unknown:0.1426;button:0.1036
+Mesh_105,,unknown,,neutral,default,clip,crop,0.2170,unknown:0.2170;furniture:0.1612;floor:0.1395
+Mesh_106,,unknown,,neutral,default,clip,crop,0.2767,unknown:0.2767;floor:0.1946;furniture:0.1415
+Mesh_107,,unknown,,neutral,default,clip,crop,0.1978,floor:0.1978;furniture:0.1854;unknown:0.1448
+Mesh_108,,unknown,,neutral,default,clip,crop,0.2767,unknown:0.2767;floor:0.1946;furniture:0.1415
+Mesh_109,,unknown,,neutral,default,clip,crop,0.1978,floor:0.1978;furniture:0.1854;unknown:0.1448
+Mesh_110,,unknown,,neutral,default,clip,crop,0.2767,unknown:0.2767;floor:0.1946;furniture:0.1415
+Mesh_111,,unknown,,neutral,default,clip,crop,0.1978,floor:0.1978;furniture:0.1854;unknown:0.1448
+Mesh_112,,unknown,,neutral,default,clip,crop,0.2767,unknown:0.2767;floor:0.1946;furniture:0.1415
+Mesh_113,,unknown,,neutral,default,clip,crop,0.2035,floor:0.2035;furniture:0.1947;unknown:0.1259
+Mesh_114,,unknown,,neutral,default,clip,crop,0.2829,unknown:0.2829;furniture:0.1698;floor:0.1606
+Mesh_115,,pipe,,structure_decor,default,clip,crop,0.3643,pipe:0.3643;floor:0.1077;unknown:0.1049
+Mesh_116,,unknown,,neutral,default,clip,crop,0.2710,pipe:0.2710;floor:0.1479;unknown:0.1078
+Mesh_117,,pipe,,structure_decor,default,clip,crop,0.3643,pipe:0.3643;floor:0.1077;unknown:0.1049
+Mesh_118,,unknown,,neutral,default,clip,crop,0.2710,pipe:0.2710;floor:0.1479;unknown:0.1078
+Mesh_119,,pipe,,structure_decor,default,clip,crop,0.3643,pipe:0.3643;floor:0.1077;unknown:0.1049
+Mesh_120,,unknown,,neutral,default,clip,crop,0.2710,pipe:0.2710;floor:0.1479;unknown:0.1078
+Mesh_121,,unknown,,neutral,default,clip,crop,0.3171,pipe:0.3171;floor:0.1309;lamp:0.1098
+Mesh_122,,unknown,,neutral,default,clip,crop,0.2475,pipe:0.2475;lamp:0.1721;floor:0.1189
+Mesh_123,,unknown,,neutral,default,clip,crop,0.3171,pipe:0.3171;floor:0.1309;lamp:0.1098
+Mesh_124,,unknown,,neutral,default,clip,crop,0.1838,floor:0.1838;unknown:0.1761;wall:0.1241
+Mesh_125,,unknown,,neutral,default,clip,crop,0.2200,unknown:0.2200;floor:0.1676;wall:0.1014
+Mesh_126,,unknown,,neutral,default,clip,crop,0.1838,floor:0.1838;unknown:0.1761;wall:0.1241
+Mesh_127,,unknown,,neutral,default,clip,crop,0.2200,unknown:0.2200;floor:0.1676;wall:0.1014
+Mesh_128,,unknown,,neutral,default,clip,crop,0.1838,floor:0.1838;unknown:0.1761;wall:0.1241
+Mesh_129,,unknown,,neutral,default,clip,crop,0.2877,unknown:0.2877;floor:0.1726;furniture:0.0981
+Mesh_130,,unknown,,neutral,default,clip,crop,0.2289,floor:0.2289;unknown:0.2015;wall:0.1051
+Mesh_131,,unknown,,neutral,default,clip,crop,0.2877,unknown:0.2877;floor:0.1726;furniture:0.0981
+Mesh_132,,unknown,,neutral,default,clip,crop,0.2289,floor:0.2289;unknown:0.2015;wall:0.1051
+Mesh_133,,unknown,,neutral,default,clip,crop,0.2042,floor:0.2042;screen:0.0861;wall:0.0849
+Mesh_134,,unknown,,neutral,default,clip,crop,0.2811,floor:0.2811;unknown:0.0962;pipe:0.0933
+Mesh_135,,unknown,,neutral,default,clip,crop,0.1733,floor:0.1733;sign:0.1702;unknown:0.1016
+Mesh_136,,unknown,,neutral,default,clip,crop,0.1733,floor:0.1733;sign:0.1702;unknown:0.1016
+Mesh_137,,unknown,,neutral,default,clip,crop,0.1607,sign:0.1607;floor:0.1558;unknown:0.1099
+Mesh_138,,unknown,,neutral,default,clip,crop,0.3203,pipe:0.3203;unknown:0.1644;lamp:0.0929
+Mesh_139,,unknown,,neutral,default,clip,crop,0.2528,pipe:0.2528;unknown:0.1752;floor:0.1279
+Mesh_140,,unknown,,neutral,default,clip,crop,0.3203,pipe:0.3203;unknown:0.1644;lamp:0.0929
+Mesh_141,,unknown,,neutral,default,clip,crop,0.2528,pipe:0.2528;unknown:0.1752;floor:0.1279
+Mesh_142,,unknown,,neutral,default,clip,crop,0.3203,pipe:0.3203;unknown:0.1644;lamp:0.0929
+Mesh_143,,unknown,,neutral,default,clip,crop,0.2528,pipe:0.2528;unknown:0.1752;floor:0.1279
+Mesh_144,,unknown,,neutral,default,clip,crop,0.3203,pipe:0.3203;unknown:0.1644;lamp:0.0929
+Mesh_145,,unknown,,neutral,default,clip,crop,0.2480,pipe:0.2480;unknown:0.1734;lamp:0.1110
+Mesh_146,,unknown,,neutral,default,clip,crop,0.3052,pipe:0.3052;unknown:0.1381;floor:0.1157
+Mesh_147,,unknown,,neutral,default,clip,crop,0.3322,unknown:0.3322;floor:0.2058;wall:0.1009
+Mesh_148,,unknown,,neutral,default,clip,crop,0.2246,unknown:0.2246;floor:0.2010;wall:0.0992
+Mesh_149,,unknown,,neutral,default,clip,crop,0.3322,unknown:0.3322;floor:0.2058;wall:0.1009
+Mesh_150,,unknown,,neutral,default,clip,crop,0.2246,unknown:0.2246;floor:0.2010;wall:0.0992
+Mesh_151,,unknown,,neutral,default,clip,crop,0.3322,unknown:0.3322;floor:0.2058;wall:0.1009
+Mesh_152,,unknown,,neutral,default,clip,crop,0.2246,unknown:0.2246;floor:0.2010;wall:0.0992
+Mesh_153,,unknown,,neutral,default,clip,crop,0.3358,unknown:0.3358;floor:0.2033;wall:0.0890
+Mesh_154,,unknown,,neutral,default,clip,crop,0.2323,floor:0.2323;unknown:0.2163;wall:0.1066
+Mesh_155,,unknown,,neutral,default,clip,crop,0.3358,unknown:0.3358;floor:0.2033;wall:0.0890
+Mesh_156,,unknown,,neutral,default,clip,crop,0.1855,door:0.1855;unknown:0.1506;floor:0.1200
+Mesh_157,,unknown,,neutral,default,clip,crop,0.2293,floor:0.2293;unknown:0.1782;button:0.1362
+Mesh_158,,unknown,,neutral,default,clip,crop,0.1855,door:0.1855;unknown:0.1506;floor:0.1200
+Mesh_159,,unknown,,neutral,default,clip,crop,0.2293,floor:0.2293;unknown:0.1782;button:0.1362
+Mesh_160,,unknown,,neutral,default,clip,crop,0.1855,door:0.1855;unknown:0.1506;floor:0.1200
+Mesh_161,,unknown,,neutral,default,clip,crop,0.1859,floor:0.1859;unknown:0.1635;button:0.1478
+Mesh_162,,unknown,,neutral,default,clip,crop,0.1810,door:0.1810;unknown:0.1407;floor:0.1282
+Mesh_163,,unknown,,neutral,default,clip,crop,0.1859,floor:0.1859;unknown:0.1635;button:0.1478
+Mesh_164,,unknown,,neutral,default,clip,crop,0.1810,door:0.1810;unknown:0.1407;floor:0.1282
+Mesh_165,,unknown,,neutral,default,clip,crop,0.2958,unknown:0.2958;floor:0.2157;button:0.0884
+Mesh_166,,unknown,,neutral,default,clip,crop,0.2710,unknown:0.2710;floor:0.1798;button:0.1159
+Mesh_167,,unknown,,neutral,default,clip,crop,0.2958,unknown:0.2958;floor:0.2157;button:0.0884
+Mesh_168,,unknown,,neutral,default,clip,crop,0.2710,unknown:0.2710;floor:0.1798;button:0.1159
+Mesh_169,,unknown,,neutral,default,clip,crop,0.3284,unknown:0.3284;floor:0.2225;traffic signal:0.0920
+Mesh_170,,unknown,,neutral,default,clip,crop,0.2965,unknown:0.2965;floor:0.1707;button:0.1214
+Mesh_171,,unknown,,neutral,default,clip,crop,0.3284,unknown:0.3284;floor:0.2225;traffic signal:0.0920
+Mesh_172,,unknown,,neutral,default,clip,crop,0.2965,unknown:0.2965;floor:0.1707;button:0.1214
+Mesh_173,,unknown,,neutral,default,clip,crop,0.3284,unknown:0.3284;floor:0.2225;traffic signal:0.0920
+Mesh_174,,unknown,,neutral,default,clip,crop,0.2885,floor:0.2885;unknown:0.1471;wall:0.1113
+Mesh_175,,unknown,,neutral,default,clip,crop,0.2372,unknown:0.2372;floor:0.2046;wall:0.1262
+Mesh_176,,unknown,,neutral,default,clip,crop,0.2885,floor:0.2885;unknown:0.1471;wall:0.1113
+Mesh_177,,unknown,,neutral,default,clip,crop,0.2530,unknown:0.2530;floor:0.1945;wall:0.1176
+Mesh_178,,unknown,,neutral,default,clip,crop,0.2890,floor:0.2890;unknown:0.1484;wall:0.1137
+Mesh_179,,unknown,,neutral,default,clip,crop,0.2530,unknown:0.2530;floor:0.1945;wall:0.1176
+Mesh_180,,unknown,,neutral,default,clip,crop,0.2890,floor:0.2890;unknown:0.1484;wall:0.1137
+Mesh_181,,unknown,,neutral,default,clip,crop,0.2530,unknown:0.2530;floor:0.1945;wall:0.1176
+Mesh_182,,unknown,,neutral,default,clip,crop,0.2890,floor:0.2890;unknown:0.1484;wall:0.1137
+Mesh_183,,unknown,,neutral,default,clip,crop,0.3004,floor:0.3004;unknown:0.2188;wall:0.1006
+Mesh_184,,unknown,,neutral,default,clip,crop,0.2729,floor:0.2729;furniture:0.1411;unknown:0.1123
+Mesh_185,,unknown,,neutral,default,clip,crop,0.2816,unknown:0.2816;floor:0.2186;wall:0.1049
+Mesh_186,,unknown,,neutral,default,clip,crop,0.2311,floor:0.2311;furniture:0.1490;unknown:0.1151
+Mesh_187,,unknown,,neutral,default,clip,crop,0.2816,unknown:0.2816;floor:0.2186;wall:0.1049
+Mesh_188,,unknown,,neutral,default,clip,crop,0.2311,floor:0.2311;furniture:0.1490;unknown:0.1151
+Mesh_189,,unknown,,neutral,default,clip,crop,0.2816,unknown:0.2816;floor:0.2186;wall:0.1049
+Mesh_190,,unknown,,neutral,default,clip,crop,0.2311,floor:0.2311;furniture:0.1490;unknown:0.1151
+Mesh_191,,unknown,,neutral,default,clip,crop,0.2816,unknown:0.2816;floor:0.2186;wall:0.1049
+Mesh_192,,unknown,,neutral,default,clip,crop,0.2009,floor:0.2009;unknown:0.0961;wall:0.0922
+Mesh_193,,unknown,,neutral,default,clip,crop,0.3000,floor:0.3000;pipe:0.1137;wall:0.0978
+Mesh_194,,unknown,,neutral,default,clip,crop,0.1715,sign:0.1715;floor:0.1584;unknown:0.1134
+Mesh_195,,unknown,,neutral,default,clip,crop,0.1715,sign:0.1715;floor:0.1584;unknown:0.1134
+Mesh_196,,unknown,,neutral,default,clip,crop,0.1715,sign:0.1715;floor:0.1584;unknown:0.1134
+Mesh_197,,unknown,,neutral,default,clip,crop,0.2493,pipe:0.2493;floor:0.1451;unknown:0.1139
+Mesh_198,,unknown,,neutral,default,clip,crop,0.2508,pipe:0.2508;lamp:0.1229;unknown:0.1160
+Mesh_199,,unknown,,neutral,default,clip,crop,0.2493,pipe:0.2493;floor:0.1451;unknown:0.1139
+Mesh_200,,unknown,,neutral,default,clip,crop,0.2508,pipe:0.2508;lamp:0.1229;unknown:0.1160
+Mesh_201,,unknown,,neutral,default,clip,crop,0.2634,pipe:0.2634;lamp:0.1397;floor:0.1202
+Mesh_202,,unknown,,neutral,default,clip,crop,0.3107,pipe:0.3107;floor:0.1132;lamp:0.1128
+Mesh_203,,unknown,,neutral,default,clip,crop,0.2634,pipe:0.2634;lamp:0.1397;floor:0.1202
+Mesh_204,,unknown,,neutral,default,clip,crop,0.3107,pipe:0.3107;floor:0.1132;lamp:0.1128
+Mesh_205,,unknown,,neutral,default,clip,crop,0.2634,pipe:0.2634;lamp:0.1397;floor:0.1202
+Mesh_206,,unknown,,neutral,default,clip,crop,0.2549,unknown:0.2549;floor:0.1581;button:0.1023
+Mesh_207,,unknown,,neutral,default,clip,crop,0.1758,unknown:0.1758;floor:0.1711;wall:0.1266
+Mesh_208,,unknown,,neutral,default,clip,crop,0.2549,unknown:0.2549;floor:0.1581;button:0.1023
+Mesh_209,,unknown,,neutral,default,clip,crop,0.2061,unknown:0.2061;floor:0.1786;wall:0.1213
+Mesh_210,,unknown,,neutral,default,clip,crop,0.2446,unknown:0.2446;floor:0.1534;button:0.1140
+Mesh_211,,unknown,,neutral,default,clip,crop,0.2061,unknown:0.2061;floor:0.1786;wall:0.1213
+Mesh_212,,unknown,,neutral,default,clip,crop,0.2446,unknown:0.2446;floor:0.1534;button:0.1140
+Mesh_213,,unknown,,neutral,default,clip,crop,0.2061,unknown:0.2061;floor:0.1786;wall:0.1213
+Mesh_214,,unknown,,neutral,default,clip,crop,0.2446,unknown:0.2446;floor:0.1534;button:0.1140
+Mesh_215,,unknown,,neutral,default,clip,crop,0.3155,pipe:0.3155;unknown:0.1644;floor:0.1022
+Mesh_216,,unknown,,neutral,default,clip,crop,0.2790,pipe:0.2790;unknown:0.1848;lamp:0.1193
+Mesh_217,,unknown,,neutral,default,clip,crop,0.3366,pipe:0.3366;floor:0.1235;unknown:0.1200
+Mesh_218,,unknown,,neutral,default,clip,crop,0.2440,pipe:0.2440;unknown:0.1603;lamp:0.1354
+Mesh_219,,unknown,,neutral,default,clip,crop,0.3366,pipe:0.3366;floor:0.1235;unknown:0.1200
+Mesh_220,,unknown,,neutral,default,clip,crop,0.2440,pipe:0.2440;unknown:0.1603;lamp:0.1354
+Mesh_221,,unknown,,neutral,default,clip,crop,0.3366,pipe:0.3366;floor:0.1235;unknown:0.1200
+Mesh_222,,unknown,,neutral,default,clip,crop,0.2440,pipe:0.2440;unknown:0.1603;lamp:0.1354
+Mesh_223,,unknown,,neutral,default,clip,crop,0.3366,pipe:0.3366;floor:0.1235;unknown:0.1200
+Mesh_224,,unknown,,neutral,default,clip,crop,0.2172,floor:0.2172;unknown:0.2137;wall:0.1117
+Mesh_225,,unknown,,neutral,default,clip,crop,0.3311,unknown:0.3311;floor:0.1897;wall:0.1090
+Mesh_226,,unknown,,neutral,default,clip,crop,0.2293,unknown:0.2293;floor:0.1571;lamp:0.1352
+Mesh_227,,unknown,,neutral,default,clip,crop,0.3311,unknown:0.3311;floor:0.1897;wall:0.1090
+Mesh_228,,unknown,,neutral,default,clip,crop,0.2293,unknown:0.2293;floor:0.1571;lamp:0.1352
+Mesh_229,,unknown,,neutral,default,clip,crop,0.3311,unknown:0.3311;floor:0.1897;wall:0.1090
+Mesh_230,,unknown,,neutral,default,clip,crop,0.2293,unknown:0.2293;floor:0.1571;lamp:0.1352
+Mesh_231,,unknown,,neutral,default,clip,crop,0.3311,unknown:0.3311;floor:0.1897;wall:0.1090
+Mesh_232,,unknown,,neutral,default,clip,crop,0.2293,unknown:0.2293;floor:0.1571;lamp:0.1352
+Mesh_233,,unknown,,neutral,default,clip,crop,0.2202,floor:0.2202;unknown:0.1533;button:0.1383
+Mesh_234,,unknown,,neutral,default,clip,crop,0.1714,unknown:0.1714;door:0.1531;floor:0.1137
+Mesh_235,,unknown,,neutral,default,clip,crop,0.2202,floor:0.2202;unknown:0.1533;button:0.1383
+Mesh_236,,unknown,,neutral,default,clip,crop,0.1714,unknown:0.1714;door:0.1531;floor:0.1137
+Mesh_237,,unknown,,neutral,default,clip,crop,0.2202,floor:0.2202;unknown:0.1533;button:0.1383
+Mesh_238,,unknown,,neutral,default,clip,crop,0.1714,unknown:0.1714;door:0.1531;floor:0.1137
+Mesh_239,,unknown,,neutral,default,clip,crop,0.2202,floor:0.2202;unknown:0.1533;button:0.1383
+Mesh_240,,unknown,,neutral,default,clip,crop,0.1714,unknown:0.1714;door:0.1531;floor:0.1137
+Mesh_241,,unknown,,neutral,default,clip,crop,0.2427,floor:0.2427;unknown:0.1435;button:0.1281
+Mesh_242,,unknown,,neutral,default,clip,crop,0.3004,unknown:0.3004;floor:0.1829;button:0.0930
+Mesh_243,,unknown,,neutral,default,clip,crop,0.2788,unknown:0.2788;floor:0.1534;button:0.1211
+Mesh_244,,unknown,,neutral,default,clip,crop,0.3004,unknown:0.3004;floor:0.1829;button:0.0930
+Mesh_245,,unknown,,neutral,default,clip,crop,0.2788,unknown:0.2788;floor:0.1534;button:0.1211
+Mesh_246,,unknown,,neutral,default,clip,crop,0.3004,unknown:0.3004;floor:0.1829;button:0.0930
+Mesh_247,,unknown,,neutral,default,clip,crop,0.2788,unknown:0.2788;floor:0.1534;button:0.1211
+Mesh_248,,unknown,,neutral,default,clip,crop,0.3004,unknown:0.3004;floor:0.1829;button:0.0930
+Mesh_249,,unknown,,neutral,default,clip,crop,0.2851,unknown:0.2851;floor:0.2108;button:0.1136
+Mesh_250,,unknown,,neutral,default,clip,crop,0.3407,unknown:0.3407;floor:0.1994;traffic signal:0.0862
+Mesh_251,,unknown,,neutral,default,clip,crop,0.2083,floor:0.2083;door:0.1455;wall:0.1260
+Mesh_252,,unknown,,neutral,default,clip,crop,0.2305,floor:0.2305;unknown:0.1711;wall:0.1485
+Mesh_253,,unknown,,neutral,default,clip,crop,0.1863,door:0.1863;floor:0.1816;wall:0.1513
+Mesh_254,,unknown,,neutral,default,clip,crop,0.2083,floor:0.2083;door:0.1455;wall:0.1260
+Mesh_255,,unknown,,neutral,default,clip,crop,0.2305,floor:0.2305;unknown:0.1711;wall:0.1485
+Mesh_256,,unknown,,neutral,default,clip,crop,0.1863,door:0.1863;floor:0.1816;wall:0.1513
+Mesh_257,,unknown,,neutral,default,clip,crop,0.2495,floor:0.2495;door:0.1299;wall:0.1143
+Mesh_258,,unknown,,neutral,default,clip,crop,0.2029,unknown:0.2029;floor:0.1839;traffic signal:0.1331
+Mesh_259,,unknown,,neutral,default,clip,crop,0.2333,floor:0.2333;wall:0.1467;traffic signal:0.1185
+Mesh_260,,unknown,,neutral,default,clip,crop,0.2495,floor:0.2495;door:0.1299;wall:0.1143
+Mesh_261,,unknown,,neutral,default,clip,crop,0.2029,unknown:0.2029;floor:0.1839;traffic signal:0.1331
+Mesh_262,,unknown,,neutral,default,clip,crop,0.2333,floor:0.2333;wall:0.1467;traffic signal:0.1185
+Mesh_263,,unknown,,neutral,default,clip,crop,0.2368,floor:0.2368;wall:0.1592;unknown:0.0960
+Mesh_264,,unknown,,neutral,default,clip,crop,0.2115,floor:0.2115;traffic signal:0.1343;unknown:0.0875
+Mesh_265,,unknown,,neutral,default,clip,crop,0.2484,floor:0.2484;traffic signal:0.1447;unknown:0.0917
+Mesh_266,,unknown,,neutral,default,clip,crop,0.3123,floor:0.3123;wall:0.1494;unknown:0.1453
+Mesh_267,,unknown,,neutral,default,clip,crop,0.2484,floor:0.2484;traffic signal:0.1447;unknown:0.0917
+Mesh_268,,unknown,,neutral,default,clip,crop,0.2484,floor:0.2484;traffic signal:0.1447;unknown:0.0917
+Mesh_269,,unknown,,neutral,default,clip,crop,0.2187,floor:0.2187;wall:0.1468;unknown:0.1272
+Mesh_270,,unknown,,neutral,default,clip,crop,0.2484,floor:0.2484;traffic signal:0.1447;unknown:0.0917
+Mesh_271,,unknown,,neutral,default,clip,crop,0.2634,floor:0.2634;traffic signal:0.1388;unknown:0.1070
+Mesh_272,,unknown,,neutral,default,clip,crop,0.2413,floor:0.2413;unknown:0.1569;wall:0.1509
+Mesh_273,,unknown,,neutral,default,clip,crop,0.2215,floor:0.2215;unknown:0.1134;traffic signal:0.1108
+Mesh_274,,unknown,,neutral,default,clip,crop,0.2215,floor:0.2215;unknown:0.1134;traffic signal:0.1108
+Mesh_275,,unknown,,neutral,default,clip,crop,0.2131,floor:0.2131;unknown:0.1555;traffic signal:0.1328
+Mesh_276,,unknown,,neutral,default,clip,crop,0.2215,floor:0.2215;unknown:0.1134;traffic signal:0.1108
+Mesh_277,,unknown,,neutral,default,clip,crop,0.2215,floor:0.2215;unknown:0.1134;traffic signal:0.1108
+Mesh_278,furniture,unknown,structure_decor,neutral,default,clip,crop,0.2095,floor:0.2095;door:0.1463;wall:0.1389
+Mesh_279,,unknown,,neutral,default,clip,crop,0.2099,floor:0.2099;unknown:0.1212;lamp:0.1167
+Mesh_280,,unknown,,neutral,default,clip,crop,0.1730,wire:0.1730;unknown:0.1518;lamp:0.1076
+Mesh_281,,unknown,,neutral,default,clip,crop,0.1492,wire:0.1492;unknown:0.1279;lamp:0.1083
+Mesh_282,,unknown,,neutral,default,clip,crop,0.3006,floor:0.3006;unknown:0.1906;wall:0.1150
+Mesh_283,,unknown,,neutral,default,clip,crop,0.2828,unknown:0.2828;floor:0.1855;wall:0.1260
+Mesh_284,,unknown,,neutral,default,clip,crop,0.3006,floor:0.3006;unknown:0.1906;wall:0.1150
+Mesh_285,food,unknown,neutral,neutral,default,clip,crop,0.2492,floor:0.2492;unknown:0.2113;wall:0.1112
+Mesh_286,,unknown,,neutral,default,clip,crop,0.3290,unknown:0.3290;floor:0.2263;wall:0.1096
+Mesh_287,food,unknown,neutral,neutral,default,clip,crop,0.2492,floor:0.2492;unknown:0.2113;wall:0.1112
+Mesh_288,,unknown,,neutral,default,clip,crop,0.2042,traffic signal:0.2042;pipe:0.1886;wire:0.1778
+Mesh_289,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1889,floor:0.1889;door:0.1485;wall:0.1392
+Mesh_290,,unknown,,neutral,default,clip,crop,0.2085,floor:0.2085;lamp:0.1210;unknown:0.1074
+Mesh_291,,unknown,,neutral,default,clip,crop,0.1376,wire:0.1376;unknown:0.1375;lamp:0.1271
+Mesh_292,,unknown,,neutral,default,clip,crop,0.1376,wire:0.1376;unknown:0.1375;lamp:0.1271
+Mesh_293,,unknown,,neutral,default,clip,crop,0.2761,floor:0.2761;unknown:0.1770;wall:0.1273
+Mesh_294,,unknown,,neutral,default,clip,crop,0.2603,unknown:0.2603;floor:0.2027;wall:0.1380
+Mesh_295,,unknown,,neutral,default,clip,crop,0.2761,floor:0.2761;unknown:0.1770;wall:0.1273
+Mesh_296,food,unknown,neutral,neutral,default,clip,crop,0.2775,floor:0.2775;unknown:0.2500;wall:0.1112
+Mesh_297,,unknown,,neutral,default,clip,crop,0.2745,unknown:0.2745;floor:0.2591;wall:0.1313
+Mesh_298,food,unknown,neutral,neutral,default,clip,crop,0.3125,floor:0.3125;unknown:0.2501;wall:0.1115
+Mesh_299,,unknown,,neutral,default,clip,crop,0.3051,traffic signal:0.3051;pipe:0.1609;wire:0.1277
+Mesh_300,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1705,floor:0.1705;door:0.1702;wall:0.1216
+Mesh_301,,unknown,,neutral,default,clip,crop,0.2329,floor:0.2329;lamp:0.1117;unknown:0.1086
+Mesh_302,,unknown,,neutral,default,clip,crop,0.1642,wire:0.1642;unknown:0.1360;lamp:0.1190
+Mesh_303,,unknown,,neutral,default,clip,crop,0.1642,wire:0.1642;unknown:0.1360;lamp:0.1190
+Mesh_304,,unknown,,neutral,default,clip,crop,0.2922,floor:0.2922;unknown:0.1769;wall:0.1029
+Mesh_305,,unknown,,neutral,default,clip,crop,0.2713,unknown:0.2713;floor:0.1560;door:0.1261
+Mesh_306,,unknown,,neutral,default,clip,crop,0.2586,floor:0.2586;unknown:0.1961;wall:0.1205
+Mesh_307,food,unknown,neutral,neutral,default,clip,crop,0.2683,floor:0.2683;unknown:0.2326;wall:0.0969
+Mesh_308,,unknown,,neutral,default,clip,crop,0.2755,unknown:0.2755;floor:0.2608;wall:0.1344
+Mesh_309,food,unknown,neutral,neutral,default,clip,crop,0.2683,floor:0.2683;unknown:0.2326;wall:0.0969
+Mesh_310,,unknown,,neutral,default,clip,crop,0.2032,wire:0.2032;traffic signal:0.1868;pipe:0.1847
+Mesh_311,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1668,floor:0.1668;wall:0.1462;door:0.1355
+Mesh_312,,unknown,,neutral,default,clip,crop,0.2105,floor:0.2105;lamp:0.1428;unknown:0.1122
+Mesh_313,,unknown,,neutral,default,clip,crop,0.1402,unknown:0.1402;lamp:0.1374;wire:0.1261
+Mesh_314,,unknown,,neutral,default,clip,crop,0.1402,unknown:0.1402;lamp:0.1374;wire:0.1261
+Mesh_315,,unknown,,neutral,default,clip,crop,0.2681,floor:0.2681;unknown:0.1434;wall:0.1180
+Mesh_316,,unknown,,neutral,default,clip,crop,0.2686,unknown:0.2686;floor:0.1752;wall:0.1387
+Mesh_317,,unknown,,neutral,default,clip,crop,0.2681,floor:0.2681;unknown:0.1434;wall:0.1180
+Mesh_318,food,unknown,neutral,neutral,default,clip,crop,0.2742,floor:0.2742;unknown:0.2007;wall:0.1068
+Mesh_319,,unknown,,neutral,default,clip,crop,0.2683,unknown:0.2683;floor:0.2358;wall:0.1378
+Mesh_320,food,unknown,neutral,neutral,default,clip,crop,0.2742,floor:0.2742;unknown:0.2007;wall:0.1068
+Mesh_321,,unknown,,neutral,default,clip,crop,0.2248,traffic signal:0.2248;pipe:0.1410;wire:0.1110
+Mesh_322,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1744,floor:0.1744;door:0.1406;wall:0.1283
+Mesh_323,,unknown,,neutral,default,clip,crop,0.3037,floor:0.3037;unknown:0.1437;wall:0.0881
+Mesh_324,,unknown,,neutral,default,clip,crop,0.1504,wire:0.1504;unknown:0.1412;lamp:0.1148
+Mesh_325,,unknown,,neutral,default,clip,crop,0.1504,wire:0.1504;unknown:0.1412;lamp:0.1148
+Mesh_326,,unknown,,neutral,default,clip,crop,0.2837,floor:0.2837;unknown:0.1947;wall:0.1046
+Mesh_327,,unknown,,neutral,default,clip,crop,0.2428,unknown:0.2428;floor:0.1623;wall:0.1250
+Mesh_328,,unknown,,neutral,default,clip,crop,0.2837,floor:0.2837;unknown:0.1947;wall:0.1046
+Mesh_329,food,unknown,neutral,neutral,default,clip,crop,0.2597,floor:0.2597;unknown:0.2349;wall:0.0932
+Mesh_330,,unknown,,neutral,default,clip,crop,0.2676,unknown:0.2676;floor:0.2588;wall:0.1404
+Mesh_331,food,unknown,neutral,neutral,default,clip,crop,0.2597,floor:0.2597;unknown:0.2349;wall:0.0932
+Mesh_332,,unknown,,neutral,default,clip,crop,0.2742,traffic signal:0.2742;pipe:0.1175;wire:0.0974
+Mesh_333,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1619,floor:0.1619;door:0.1413;unknown:0.1355
+Mesh_334,,unknown,,neutral,default,clip,crop,0.3039,floor:0.3039;unknown:0.1530;door:0.0955
+Mesh_335,,unknown,,neutral,default,clip,crop,0.1270,unknown:0.1270;wire:0.1209;lamp:0.1192
+Mesh_336,,unknown,,neutral,default,clip,crop,0.1270,unknown:0.1270;wire:0.1209;lamp:0.1192
+Mesh_337,,unknown,,neutral,default,clip,crop,0.2748,floor:0.2748;unknown:0.1863;wall:0.1234
+Mesh_338,,unknown,,neutral,default,clip,crop,0.2427,unknown:0.2427;floor:0.1908;button:0.1167
+Mesh_339,,unknown,,neutral,default,clip,crop,0.2748,floor:0.2748;unknown:0.1863;wall:0.1234
+Mesh_340,food,unknown,neutral,neutral,default,clip,crop,0.2520,floor:0.2520;unknown:0.2089;wall:0.0966
+Mesh_341,,unknown,,neutral,default,clip,crop,0.2818,floor:0.2818;unknown:0.2795;wall:0.1232
+Mesh_342,food,unknown,neutral,neutral,default,clip,crop,0.2520,floor:0.2520;unknown:0.2089;wall:0.0966
+Mesh_343,,traffic signal,,status_indicator,red,clip,crop,0.3813,traffic signal:0.3813;floor:0.0980;pipe:0.0823
+Mesh_344,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1805,floor:0.1805;unknown:0.1380;wall:0.1112
+Mesh_345,,unknown,,neutral,default,clip,crop,0.2569,floor:0.2569;unknown:0.1703;wall:0.0896
+Mesh_346,,unknown,,neutral,default,clip,crop,0.1702,unknown:0.1702;wire:0.1374;lamp:0.1061
+Mesh_347,,unknown,,neutral,default,clip,crop,0.1702,unknown:0.1702;wire:0.1374;lamp:0.1061
+Mesh_348,,unknown,,neutral,default,clip,crop,0.2730,floor:0.2730;unknown:0.1693;wall:0.1181
+Mesh_349,,unknown,,neutral,default,clip,crop,0.2599,unknown:0.2599;floor:0.1628;wall:0.1184
+Mesh_350,,unknown,,neutral,default,clip,crop,0.2730,floor:0.2730;unknown:0.1693;wall:0.1181
+Mesh_351,food,unknown,neutral,neutral,default,clip,crop,0.2528,floor:0.2528;unknown:0.2314;wall:0.0930
+Mesh_352,,unknown,,neutral,default,clip,crop,0.2862,floor:0.2862;unknown:0.2772;wall:0.1363
+Mesh_353,food,unknown,neutral,neutral,default,clip,crop,0.2425,floor:0.2425;unknown:0.2180;wall:0.1014
+Mesh_354,,unknown,,neutral,default,clip,crop,0.3012,traffic signal:0.3012;pipe:0.1216;floor:0.1069
+Mesh_355,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1603,floor:0.1603;door:0.1596;wall:0.1236
+Mesh_356,,unknown,,neutral,default,clip,crop,0.2625,floor:0.2625;unknown:0.1719;screen:0.0898
+Mesh_357,,unknown,,neutral,default,clip,crop,0.1453,wire:0.1453;unknown:0.1379;lamp:0.1205
+Mesh_358,,unknown,,neutral,default,clip,crop,0.1453,wire:0.1453;unknown:0.1379;lamp:0.1205
+Mesh_359,,unknown,,neutral,default,clip,crop,0.2728,floor:0.2728;unknown:0.1685;wall:0.1042
+Mesh_360,,unknown,,neutral,default,clip,crop,0.2081,unknown:0.2081;floor:0.1758;wall:0.1298
+Mesh_361,,unknown,,neutral,default,clip,crop,0.2564,floor:0.2564;unknown:0.1685;wall:0.1216
+Mesh_362,food,unknown,neutral,neutral,default,clip,crop,0.2488,floor:0.2488;unknown:0.2418;button:0.1059
+Mesh_363,,unknown,,neutral,default,clip,crop,0.2773,floor:0.2773;unknown:0.2670;wall:0.1023
+Mesh_364,food,unknown,neutral,neutral,default,clip,crop,0.2488,floor:0.2488;unknown:0.2418;button:0.1059
+Mesh_365,,unknown,,neutral,default,clip,crop,0.3297,traffic signal:0.3297;pipe:0.1003;floor:0.0877
+Mesh_366,,unknown,,neutral,default,clip,crop,0.2914,floor:0.2914;unknown:0.2320;door:0.0899
+Mesh_367,,unknown,,neutral,default,clip,crop,0.1919,unknown:0.1919;floor:0.1328;lamp:0.1218
+Mesh_368,,unknown,,neutral,default,clip,crop,0.1919,unknown:0.1919;floor:0.1328;lamp:0.1218
+Mesh_369,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_370,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_371,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_372,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_373,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_374,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_375,,unknown,,neutral,default,clip,crop,0.1891,unknown:0.1891;button:0.1547;floor:0.1401
+Mesh_376,,floor,,surface_path,default,clip,crop,0.3524,floor:0.3524;unknown:0.2227;door:0.0773
+Mesh_377,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_378,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_379,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_380,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_381,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_382,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_383,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_384,,unknown,,neutral,default,clip,crop,0.2222,plant:0.2222;button:0.1601;floor:0.1543
+Mesh_385,,unknown,,neutral,default,clip,crop,0.2724,plant:0.2724;button:0.1559;floor:0.1558
+Mesh_386,food,unknown,neutral,neutral,default,clip,crop,0.3228,unknown:0.3228;floor:0.2948;button:0.0686
+Mesh_387,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_388,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_389,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_390,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_391,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_392,food,unknown,neutral,neutral,default,clip,crop,0.2067,lamp:0.2067;food:0.1276;floor:0.1250
+Mesh_393,food,unknown,neutral,neutral,default,clip,crop,0.2368,lamp:0.2368;food:0.1299;floor:0.1066
+Mesh_394,food,unknown,neutral,neutral,default,clip,crop,0.2368,lamp:0.2368;food:0.1299;floor:0.1066
+Mesh_395,food,unknown,neutral,neutral,default,clip,crop,0.2368,lamp:0.2368;food:0.1299;floor:0.1066
+Mesh_396,,unknown,,neutral,default,clip,crop,0.3448,floor:0.3448;unknown:0.2726;button:0.0635
+Mesh_397,,unknown,,neutral,default,clip,crop,0.1446,lamp:0.1446;button:0.1396;unknown:0.1294
+Mesh_398,,unknown,,neutral,default,clip,crop,0.1446,lamp:0.1446;button:0.1396;unknown:0.1294
+Mesh_399,,unknown,,neutral,default,clip,crop,0.1446,lamp:0.1446;button:0.1396;unknown:0.1294
+Mesh_400,,unknown,,neutral,default,clip,crop,0.1446,lamp:0.1446;button:0.1396;unknown:0.1294
+Mesh_401,,unknown,,neutral,default,clip,crop,0.1355,unknown:0.1355;lamp:0.1310;floor:0.1138
+Mesh_402,,unknown,,neutral,default,clip,crop,0.1355,unknown:0.1355;lamp:0.1310;floor:0.1138
+Mesh_403,,unknown,,neutral,default,clip,crop,0.1355,unknown:0.1355;lamp:0.1310;floor:0.1138
+Mesh_404,,unknown,,neutral,default,clip,crop,0.1355,unknown:0.1355;lamp:0.1310;floor:0.1138
+Mesh_405,,unknown,,neutral,default,clip,crop,0.1355,unknown:0.1355;lamp:0.1310;floor:0.1138
+Mesh_406,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1669,floor:0.1669;door:0.1555;furniture:0.1240
+Mesh_407,,floor,,surface_path,default,clip,crop,0.5897,floor:0.5897;wall:0.0859;unknown:0.0662
+Mesh_408,,unknown,,neutral,default,clip,crop,0.2378,floor:0.2378;unknown:0.1612;button:0.1496
+Mesh_409,,unknown,,neutral,default,clip,crop,0.1345,floor:0.1345;wire:0.1290;pipe:0.1084
+Mesh_410,lamp,unknown,status_indicator,neutral,default,clip,crop,0.2614,traffic signal:0.2614;lamp:0.1708;unknown:0.1527
+Mesh_411,,unknown,,neutral,default,clip,crop,0.4243,unknown:0.4243;floor:0.1882;button:0.1212
+Mesh_412,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1487,floor:0.1487;door:0.1475;unknown:0.1353
+Mesh_413,,floor,,surface_path,default,clip,crop,0.5462,floor:0.5462;wall:0.0924;unknown:0.0503
+Mesh_414,,unknown,,neutral,default,clip,crop,0.2320,unknown:0.2320;floor:0.2257;button:0.1149
+Mesh_415,,unknown,,neutral,default,clip,crop,0.1345,floor:0.1345;wire:0.1290;pipe:0.1084
+Mesh_416,lamp,unknown,status_indicator,neutral,default,clip,crop,0.2614,traffic signal:0.2614;lamp:0.1708;unknown:0.1527
+Mesh_417,,unknown,,neutral,default,clip,crop,0.4098,unknown:0.4098;floor:0.2635;wall:0.0758
+Mesh_418,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1593,door:0.1593;floor:0.1388;furniture:0.1188
+Mesh_419,,floor,,surface_path,default,clip,crop,0.5738,floor:0.5738;unknown:0.0812;wall:0.0682
+Mesh_420,,unknown,,neutral,default,clip,crop,0.2256,unknown:0.2256;floor:0.2007;button:0.1198
+Mesh_421,,unknown,,neutral,default,clip,crop,0.1244,floor:0.1244;wire:0.1159;traffic signal:0.1155
+Mesh_422,lamp,unknown,status_indicator,neutral,default,clip,crop,0.1842,button:0.1842;lamp:0.1786;traffic signal:0.1669
+Mesh_423,,unknown,,neutral,default,clip,crop,0.3122,floor:0.3122;unknown:0.2898;door:0.0775
+Mesh_424,furniture,unknown,structure_decor,neutral,default,clip,crop,0.1593,door:0.1593;floor:0.1388;furniture:0.1188
+Mesh_425,,floor,,surface_path,default,clip,crop,0.5615,floor:0.5615;unknown:0.0727;wall:0.0681
+Mesh_426,,unknown,,neutral,default,clip,crop,0.2298,floor:0.2298;unknown:0.1694;button:0.1539
+Mesh_427,,unknown,,neutral,default,clip,crop,0.1334,floor:0.1334;unknown:0.1247;wire:0.1145
+Mesh_428,lamp,unknown,status_indicator,neutral,default,clip,crop,0.2479,traffic signal:0.2479;lamp:0.1977;button:0.1554
+Mesh_429,,unknown,,neutral,default,clip,crop,0.6489,unknown:0.6489;floor:0.1269;button:0.0567
+Mesh_431,,unknown,,neutral,default,clip,crop,0.3167,floor:0.3167;button:0.1154;unknown:0.0977
+Mesh_432,,unknown,,neutral,default,clip,crop,0.1845,pipe:0.1845;floor:0.1482;wall:0.1053
+Mesh_433,,floor,,surface_path,default,clip,crop,0.5510,floor:0.5510;unknown:0.0959;button:0.0559
+Mesh_434,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_435,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_436,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_437,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_439,,unknown,,neutral,default,clip,crop,0.2951,floor:0.2951;button:0.1218;unknown:0.1084
+Mesh_440,,unknown,,neutral,default,clip,crop,0.2246,pipe:0.2246;traffic signal:0.1531;floor:0.1090
+Mesh_441,,floor,,surface_path,default,clip,crop,0.4548,floor:0.4548;unknown:0.1109;button:0.0891
+Mesh_442,,unknown,,neutral,default,clip,crop,0.2444,floor:0.2444;unknown:0.1648;button:0.1616
+Mesh_443,,unknown,,neutral,default,clip,crop,0.2222,floor:0.2222;unknown:0.1912;button:0.1749
+Mesh_444,,unknown,,neutral,default,clip,crop,0.2222,floor:0.2222;unknown:0.1912;button:0.1749
+Mesh_445,,unknown,,neutral,default,clip,crop,0.2222,floor:0.2222;unknown:0.1912;button:0.1749
+Mesh_447,,unknown,,neutral,default,clip,crop,0.3197,floor:0.3197;button:0.1167;unknown:0.1010
+Mesh_448,,unknown,,neutral,default,clip,crop,0.2642,pipe:0.2642;floor:0.1206;unknown:0.1144
+Mesh_449,,floor,,surface_path,default,clip,crop,0.4948,floor:0.4948;unknown:0.1297;traffic signal:0.0689
+Mesh_450,,unknown,,neutral,default,clip,crop,0.2297,floor:0.2297;unknown:0.1753;button:0.1657
+Mesh_451,,unknown,,neutral,default,clip,crop,0.2297,floor:0.2297;unknown:0.1753;button:0.1657
+Mesh_452,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_453,,unknown,,neutral,default,clip,crop,0.2460,floor:0.2460;button:0.1414;unknown:0.1234
+Mesh_455,,unknown,,neutral,default,clip,crop,0.2951,floor:0.2951;button:0.1218;unknown:0.1084
+Mesh_456,,unknown,,neutral,default,clip,crop,0.2246,pipe:0.2246;traffic signal:0.1531;floor:0.1090
+Mesh_457,,floor,,surface_path,default,clip,crop,0.4548,floor:0.4548;unknown:0.1109;button:0.0891
+Mesh_458,,unknown,,neutral,default,clip,crop,0.2444,floor:0.2444;unknown:0.1648;button:0.1616
+Mesh_459,,unknown,,neutral,default,clip,crop,0.2444,floor:0.2444;unknown:0.1648;button:0.1616
+Mesh_460,,unknown,,neutral,default,clip,crop,0.2444,floor:0.2444;unknown:0.1648;button:0.1616
+Mesh_461,,unknown,,neutral,default,clip,crop,0.2472,floor:0.2472;button:0.1957;unknown:0.1786
+Mesh_463,,unknown,,neutral,default,clip,crop,0.2532,floor:0.2532;unknown:0.1830;traffic signal:0.0889
+Mesh_464,,unknown,,neutral,default,clip,crop,0.2814,floor:0.2814;button:0.1511;lamp:0.1381
+Mesh_465,,unknown,,neutral,default,clip,crop,0.2456,unknown:0.2456;lamp:0.1617;floor:0.1091
+Mesh_467,,unknown,,neutral,default,clip,crop,0.2038,floor:0.2038;unknown:0.1382;wall:0.1332
+Mesh_468,,unknown,,neutral,default,clip,crop,0.1841,unknown:0.1841;floor:0.1756;traffic signal:0.1585
+Mesh_469,,unknown,,neutral,default,clip,crop,0.1604,floor:0.1604;traffic signal:0.1397;unknown:0.1369
+Mesh_470,,unknown,,neutral,default,clip,crop,0.2342,floor:0.2342;pipe:0.1428;unknown:0.0936
+Mesh_471,,unknown,,neutral,default,clip,crop,0.1886,floor:0.1886;traffic signal:0.1638;unknown:0.0843
+Mesh_472,,unknown,,neutral,default,clip,crop,0.1753,unknown:0.1753;floor:0.1672;traffic signal:0.1452
+Mesh_473,,unknown,,neutral,default,clip,crop,0.1536,unknown:0.1536;floor:0.1446;traffic signal:0.1139
+Mesh_474,,unknown,,neutral,default,clip,crop,0.2157,floor:0.2157;pipe:0.1113;traffic signal:0.0977
+Mesh_475,,unknown,,neutral,default,clip,crop,0.1886,floor:0.1886;traffic signal:0.1638;unknown:0.0843
+Mesh_476,,unknown,,neutral,default,clip,crop,0.1850,floor:0.1850;traffic signal:0.1611;unknown:0.1259
+Mesh_477,,unknown,,neutral,default,clip,crop,0.1965,floor:0.1965;pipe:0.1299;wall:0.1051
+Mesh_478,,unknown,,neutral,default,clip,crop,0.2374,floor:0.2374;traffic signal:0.1604;wall:0.0987
+Mesh_479,,unknown,,neutral,default,clip,crop,0.2264,traffic signal:0.2264;floor:0.1820;unknown:0.1111
+Mesh_480,,unknown,,neutral,default,clip,crop,0.2111,floor:0.2111;traffic signal:0.1457;unknown:0.1089
+Mesh_481,,unknown,,neutral,default,clip,crop,0.1759,floor:0.1759;pipe:0.1389;door:0.1019
+Mesh_482,,unknown,,neutral,default,clip,crop,0.2264,floor:0.2264;traffic signal:0.1327;button:0.0778
+Mesh_483,,unknown,,neutral,default,clip,crop,0.2264,traffic signal:0.2264;floor:0.1820;unknown:0.1111
+Mesh_484,,floor,,surface_path,default,clip,crop,0.4500,floor:0.4500;unknown:0.1465;traffic signal:0.0987
+Mesh_485,,floor,,surface_path,default,clip,crop,0.5539,floor:0.5539;unknown:0.0885;traffic signal:0.0837
+Mesh_486,,floor,,surface_path,default,clip,crop,0.4500,floor:0.4500;unknown:0.1465;traffic signal:0.0987
+Mesh_487,,floor,,surface_path,default,clip,crop,0.4827,floor:0.4827;traffic signal:0.0901;unknown:0.0856
+Mesh_488,,floor,,surface_path,default,clip,crop,0.4230,floor:0.4230;unknown:0.1713;traffic signal:0.1140
+Mesh_489,,floor,,surface_path,default,clip,crop,0.5865,floor:0.5865;unknown:0.0874;traffic signal:0.0643
+Mesh_490,,floor,,surface_path,default,clip,crop,0.4230,floor:0.4230;unknown:0.1713;traffic signal:0.1140
+Mesh_491,,floor,,surface_path,default,clip,crop,0.5865,floor:0.5865;unknown:0.0874;traffic signal:0.0643

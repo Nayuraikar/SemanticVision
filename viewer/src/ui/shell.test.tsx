@@ -65,7 +65,10 @@ describe("prefs and shell", () => {
     expect(toggle.getAttribute("aria-expanded")).toBe("true");
     for (const name of ["Light theme", "Reduce motion", "Performance mode"]) fireEvent.click(screen.getByLabelText(name));
     expect(document.documentElement.dataset).toMatchObject({ theme: "light", motion: "reduced", perf: "true" });
-    expect(loadPrefs()).toEqual({ theme: "light", reduceMotion: true, performance: true });
+    expect(loadPrefs()).toEqual({ ...DEFAULT_PREFS, theme: "light", reduceMotion: true, performance: true });
+    const saved = Object.keys(JSON.parse(store.get(PREFS_KEY)!)).sort();
+    process.stdout.write(`saved preference keys: ${saved.join(", ")}\n`);
+    expect(saved).toEqual([...Object.keys(DEFAULT_PREFS), "v"].sort());
     fireEvent.keyDown(window, { key: "Escape" });
     expect(toggle.getAttribute("aria-expanded")).toBe("false");
   });

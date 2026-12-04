@@ -1,0 +1,2 @@
+eval_v2/run_eval.py --scenes hospital,railway,g12,g13,g14,g15 --kinds deutan,protan,tritan --sevs 0.3,0.5,0.7,1.0 --conds C0,C1,C2,C3,C4,C5,C6s0,C6s1,C6s2,B1,B6,B3,X1,X2,X3,X4,X5,X6 --tag test_final --heavy --workers 3
+eval_v2/task_eval.py --scenes hospital,railway,g12,g13,g14,g15 --kinds deutan,protan,tritan --sevs 0.5,0.7,1.0 --conds C0,C2,C3,C4,B1,B6,B3 --tag task_test --workers 3

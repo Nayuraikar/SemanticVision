@@ -1,0 +1,96 @@
+{
+ "floor_main": {
+  "class": "grass",
+  "role": "surface_path"
+ },
+ "tree_1a": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "tree_1b": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "bush_2a": {
+  "class": "bush",
+  "role": "structure_decor"
+ },
+ "bush_2b": {
+  "class": "bush",
+  "role": "structure_decor"
+ },
+ "flower_bed_3a": {
+  "class": "flower bed",
+  "role": "structure_decor"
+ },
+ "flower_bed_3b": {
+  "class": "flower bed",
+  "role": "structure_decor"
+ },
+ "bench_4a": {
+  "class": "bench",
+  "role": "interactive"
+ },
+ "bench_4b": {
+  "class": "bench",
+  "role": "interactive"
+ },
+ "kiosk_5a": {
+  "class": "kiosk",
+  "role": "structure_decor"
+ },
+ "kiosk_5b": {
+  "class": "kiosk",
+  "role": "structure_decor"
+ },
+ "sign_0_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_0_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_1_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "street_lamp_2_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "street_lamp_2_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "street_lamp_2_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "street_lamp_2_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ }
+}

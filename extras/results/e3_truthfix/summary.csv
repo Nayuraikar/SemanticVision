@@ -1,0 +1,5 @@
+scene,batch,meshes,scored,excluded_no_truth,class_accuracy,unknown_rate,role_accuracy,top1_before_cutoff,scored_with_score,runtime_s,crops,changed_class_all,changed_class_scored,changed_top1_all,truth_sha256
+scene08_supermarket,1,485,44,441,0,1,0.5909,0,44,1204.4,485,12,0,70,8b0d7bbf14396d4361d4f90b3de9d7d0a75fdea4bfa60d1c6792019d82091d71
+scene08_supermarket,8,485,44,441,0,1,0.5909,0,44,308.7,485,0,0,0,8b0d7bbf14396d4361d4f90b3de9d7d0a75fdea4bfa60d1c6792019d82091d71
+scene09_school,8,380,21,359,0.0476,0.9524,0.4286,6,21,245.8,380,0,0,0,8b0d7bbf14396d4361d4f90b3de9d7d0a75fdea4bfa60d1c6792019d82091d71
+scene10_train_cab,8,367,33,334,0,0.9394,0,4,16,196.1,286,0,0,0,8b0d7bbf14396d4361d4f90b3de9d7d0a75fdea4bfa60d1c6792019d82091d71

@@ -1,0 +1,11 @@
+{
+ "cpu": "Apple M1",
+ "mem_gb": 8.0,
+ "power": "Now drawing from 'AC Power'",
+ "load_before": "6:54  up 21:46, 2 users, load averages: 1.39 1.67 2.11",
+ "procs": "88.1 /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python\n 16.0 /usr/libexec/xprotectd\n  8.0 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer\n  3.6 claude\n  3.2 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal",
+ "python": "3.12.6",
+ "date": "2026-12-04T06:54:07",
+ "load_after": "6:54  up 21:47, 2 users, load averages: 2.51 1.90 2.16",
+ "maxrss_mb": 281.21875
+}

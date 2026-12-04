@@ -1,0 +1,359 @@
+{
+ "hospital": {
+  "header": [
+   "A",
+   "T",
+   "S",
+   "V",
+   "F",
+   "P"
+  ],
+  "faults": {
+   "warning": [
+    "icu_bay_2_iv_pump_lamp"
+   ],
+   "critical": [
+    "icu_bay_3_monitor_alarm_lamp"
+   ]
+  },
+  "health": {
+   "off": 38,
+   "normal": 61,
+   "warning": 1,
+   "critical": 1
+  },
+  "runs": {
+   "Find a department": [
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     [
+      "0.05",
+      "0.50",
+      "0.50",
+      "0.07",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "central_monitor_bay3_alarm_lamp",
+     [
+      "0.05",
+      "0.50",
+      "1.00",
+      "0.02",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "annunciator_bay3_red_lamp",
+     [
+      "0.05",
+      "0.50",
+      "1.00",
+      "0.11",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_2_iv_pump_lamp",
+     [
+      "0.05",
+      "0.50",
+      "0.50",
+      "0.00",
+      "0.60"
+     ],
+     "0.600"
+    ],
+    [
+     "icu_bay_2_monitor_alarm_lamp",
+     [
+      "0.05",
+      "0.50",
+      "1.00",
+      "0.00",
+      "0.60"
+     ],
+     "0.600"
+    ]
+   ],
+   "Find equipment": [
+    [
+     "icu_bay_2_monitor_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.02",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "0.50",
+      "0.08",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "central_monitor_bay2_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.02",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "central_monitor_bay6_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.02",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "annunciator_bay2_red_lamp",
+     [
+      "0.05",
+      "0.50",
+      "1.00",
+      "0.12",
+      "0.80"
+     ],
+     "0.800"
+    ]
+   ],
+   "Navigate to exit": [
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     [
+      "0.05",
+      "0.50",
+      "0.50",
+      "0.07",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_2_iv_pump_lamp",
+     [
+      "0.05",
+      "0.50",
+      "0.50",
+      "0.00",
+      "0.60"
+     ],
+     "0.600"
+    ],
+    [
+     "exit_sign_west_lamp",
+     [
+      "1.00",
+      "0.50",
+      "0.57",
+      "0.00",
+      "0.00"
+     ],
+     "0.502"
+    ],
+    [
+     "wayfinding_sign_c_arrow",
+     [
+      "1.00",
+      "0.50",
+      "0.50",
+      "0.01",
+      "0.00"
+     ],
+     "0.495"
+    ],
+    [
+     "wayfinding_sign_b_arrow",
+     [
+      "1.00",
+      "0.50",
+      "0.50",
+      "0.01",
+      "0.00"
+     ],
+     "0.494"
+    ]
+   ],
+   "Inspect equipment": [
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "0.50",
+      "0.07",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_4_monitor_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.07",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "central_monitor_bay4_alarm_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.07",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "annunciator_bay4_red_lamp",
+     [
+      "1.00",
+      "0.50",
+      "1.00",
+      "0.08",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_2_iv_pump_lamp",
+     [
+      "0.60",
+      "0.50",
+      "0.50",
+      "0.00",
+      "0.60"
+     ],
+     "0.600"
+    ]
+   ],
+   "Free explore": [
+    [
+     "icu_bay_3_monitor_alarm_lamp",
+     [
+      "0.50",
+      "0.50",
+      "0.50",
+      "0.08",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "icu_bay_4_monitor_alarm_lamp",
+     [
+      "0.50",
+      "0.50",
+      "1.00",
+      "0.08",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "central_monitor_bay4_alarm_lamp",
+     [
+      "0.50",
+      "0.50",
+      "1.00",
+      "0.08",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "annunciator_bay4_red_lamp",
+     [
+      "0.50",
+      "0.50",
+      "1.00",
+      "0.09",
+      "0.80"
+     ],
+     "0.800"
+    ],
+    [
+     "gurney_iv_pump_lamp",
+     [
+      "0.50",
+      "0.86",
+      "0.97",
+      "0.08",
+      "0.60"
+     ],
+     "0.600"
+    ]
+   ]
+  },
+  "top1": {
+   "Find a department": "icu_bay_3_monitor_alarm_lamp",
+   "Find equipment": "icu_bay_2_monitor_alarm_lamp",
+   "Navigate to exit": "icu_bay_3_monitor_alarm_lamp",
+   "Inspect equipment": "icu_bay_3_monitor_alarm_lamp",
+   "Free explore": "icu_bay_3_monitor_alarm_lamp"
+  },
+  "top3": {
+   "Find a department": [
+    "icu_bay_3_monitor_alarm_lamp",
+    "central_monitor_bay3_alarm_lamp",
+    "annunciator_bay3_red_lamp"
+   ],
+   "Find equipment": [
+    "icu_bay_2_monitor_alarm_lamp",
+    "icu_bay_3_monitor_alarm_lamp",
+    "central_monitor_bay2_alarm_lamp"
+   ],
+   "Navigate to exit": [
+    "icu_bay_3_monitor_alarm_lamp",
+    "icu_bay_2_iv_pump_lamp",
+    "exit_sign_west_lamp"
+   ],
+   "Inspect equipment": [
+    "icu_bay_3_monitor_alarm_lamp",
+    "icu_bay_4_monitor_alarm_lamp",
+    "central_monitor_bay4_alarm_lamp"
+   ],
+   "Free explore": [
+    "icu_bay_3_monitor_alarm_lamp",
+    "icu_bay_4_monitor_alarm_lamp",
+    "central_monitor_bay4_alarm_lamp"
+   ]
+  }
+ },
+ "_errors": {
+  "console": [],
+  "net": [
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/observers net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED"
+  ],
+  "http": [],
+  "page": []
+ }
+}

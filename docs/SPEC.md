@@ -458,3 +458,38 @@ semanticvision/
 ## 17. How to describe the novelty
 
 The novelty is the combination: an observer-conditioned amortised solver, correction that is robust to calibration uncertainty, lighting- and adaptation-aware confusion prediction, budgeted allocation with temporal stability, and an engine-agnostic contract that works with or without privileged scene access. Each piece has its own experiment, and every comparison is against held-out observers and scenes, so the results cannot be dismissed as self-graded.
+
+## 19. Generic scene upload and context-aware importance (v1.2)
+
+This is a proposed additive feature; the current app uses a static scene registry and has no GLB upload route (`adapters/threejs/scenes/registry.ts:1-25`; `viewer/src/appState.tsx:12-24`). The existing snapshot contract carries per-object id, class, state, albedo, emissive, geometry, motion, and task tags (`protocol/models.py:33-48`).
+
+### Upload and labelling pipeline
+
+GLB/glTF load -> assign each mesh a stable id, extract albedo and emissive, use texture average for solving and add the `textured` tag -> labeller tiers -> semantic class -> semantic ROLE -> ordinary snapshot -> unchanged `POST /correct`. The current adapter already discovers meshes with `userData.sv` and exports snapshots; the viewer sends snapshots to `/correct` (`adapters/threejs/snapshot.ts:6-22,67-76`; `viewer/src/App.tsx:610-625`; `core/server.py:281-295`).
+
+- Tier 1: editable names and user-provided labels.
+- Tier 2: CLIP/SigLIP zero-shot classification on mesh crops. The instance-ID pass may map a crop to a mesh id only; it must not supply class/state labels (`adapters/threejs/gt.ts:1-35,79-108`). Model/runtime availability is UNVERIFIED (`viewer/package.json:10-29`).
+- Tier 3: optional linear probe.
+- Map class to a semantic ROLE: `hazard`, `status_indicator`, `wayfinding`, `interactive`, `surface_path`, `agent`, or `structure_decor`. Class/state and `task_tags` are existing snapshot fields (`protocol/models.py:33-48`).
+
+### Generic context engine
+
+Contexts come from motion and change, not road-specific classes: `stopped_looking`, `moving_fast`, `approaching`, `state_changed`. Existing snapshots provide velocity, bbox, depth and state; the current feature tracker already derives speed, collision proximity and state-change signals (`protocol/models.py:37-48`; `core/importance/features.py:55-103`).
+
+Proposed importance:
+
+`role_prior[context][role] × view(gaze, distance, size) × recent_change × (1 + 0.5 × confusable_for_this_person)`
+
+Use EMA smoothing, hysteresis dwell >= 1 s, and update at <= 10 Hz. Optional JSON domain packs (traffic, lab) may override priors only; unknown classes receive a neutral prior. Author priors once before evaluation and never tune them after seeing results. These policies are new and UNVERIFIED; the current scorer uses fixed feature classes, states and tags (`core/importance/features.py:7-18,85-103`; `core/importance/rules.py:7-21`).
+
+**Safety property:** labels only reprioritise objects. They do not determine which colour pairs are confusable; pairs continue to be derived from colours and the selected person's calibrated profile (`core/perception/graph.py:39-46,56-82`; `core/server.py:119-126`).
+
+### Explore mode
+
+Provide first-person exploration on any loaded scene, corrected view on by default, a hold-to-compare key, and a context toast with one-line reason. Explore has no missions or scoring; existing Play mode remains untouched. Reusable movement/camera pieces are currently wrapped around a fixed three-world PlaySession (`adapters/threejs/play/session.ts:17-40,77-84`; `adapters/threejs/play/movement.ts:1-77`; `viewer/src/play/missions.ts:1-22,48-86`).
+
+### Evaluation and limits
+
+Evaluate on >= 10 hand-labelled held-out GLBs that were not used to write prompts or priors. Targets: role accuracy >= 80%, state accuracy >= 90%, critical-pair recall >= 95%; report each scene with intervals. Results are simulation-only. This is a proposed protocol, not an existing result (UNVERIFIED; current scope evaluates K1-K5 and has no GLB labeller, `docs/SCOPE.md:1-11`; `tests/test_dashboard_heldout.py:63-96`).
+
+Known limits to report: texture averages lose spatial variation; baked lighting may not map to editable materials; polygon-soup meshes may have junk names; scenes above 600 objects may be expensive; model download size may be large. Browser verification has not been performed for this feature (UNVERIFIED).

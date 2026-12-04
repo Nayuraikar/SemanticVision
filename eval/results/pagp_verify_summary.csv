@@ -1,0 +1,3 @@
+kind,runs,bit_identical,outside_tolerance,worst_diff_seq_de00,worst_diff_seq_lab
+cpu,168,168,0,0.0,0.0
+gpu,126,16,0,2.489741746103391e-11,1.4139800441625994e-11

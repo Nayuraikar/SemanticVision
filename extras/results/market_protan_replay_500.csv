@@ -1,0 +1,5 @@
+variant,budget_ms,changed,max_change_de00,confusable_pairs,confusable_after,reported_pairs,min_confusable_before,min_confusable_after,solver_tier,tier_counts,wall_first_s,wall_second_cached_s
+dumped_reply,500.0,2,5.153,4799,4785,5162,0.042,0.042,cached,{},,
+with,500,15,4.603,4799,4757,5162,0.042,0.042,allocated,"{""coarse"": 2, ""fine"": 0, ""learned"": 3, ""reuse"": 0, ""skip"": 37}",3.12,0.004
+without_steer,500,11,4.603,4799,4749,5162,0.042,0.042,allocated,"{""coarse"": 2, ""fine"": 0, ""learned"": 3, ""reuse"": 0, ""skip"": 37}",3.12,0.004
+without_signal,500,126,27.016,5064,4169,5427,0.042,0.042,allocated,"{""coarse"": 0, ""fine"": 0, ""learned"": 7, ""reuse"": 0, ""skip"": 35}",3.29,0.004

@@ -1,0 +1,906 @@
+{
+ "file": "test_industrial_cell.glb",
+ "roots": [
+  0,
+  1,
+  8,
+  11,
+  15,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "nodes": [
+  {
+   "index": 0,
+   "name": "Floor",
+   "mesh": 0,
+   "children": [],
+   "object_id": "n0:Floor",
+   "world_translation": [
+    0.0,
+    -0.025,
+    0.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 1,
+   "name": "ControlPanel_A",
+   "mesh": null,
+   "children": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "object_id": null,
+   "world_translation": [
+    -4.0,
+    0.0,
+    -4.2
+   ],
+   "extras": null
+  },
+  {
+   "index": 2,
+   "name": "panel_body",
+   "mesh": 1,
+   "children": [],
+   "object_id": "n1:ControlPanel_A",
+   "world_translation": [
+    -4.0,
+    0.8,
+    -4.2
+   ],
+   "extras": null
+  },
+  {
+   "index": 3,
+   "name": "lamp_run",
+   "mesh": 2,
+   "children": [],
+   "object_id": "n3:lamp_run",
+   "world_translation": [
+    -4.2,
+    1.4,
+    -3.98
+   ],
+   "extras": null
+  },
+  {
+   "index": 4,
+   "name": "lamp_fault",
+   "mesh": 3,
+   "children": [],
+   "object_id": "n4:lamp_fault",
+   "world_translation": [
+    -4.0,
+    1.4,
+    -3.98
+   ],
+   "extras": null
+  },
+  {
+   "index": 5,
+   "name": "lamp_warn",
+   "mesh": 4,
+   "children": [],
+   "object_id": "n5:lamp_warn",
+   "world_translation": [
+    -3.8,
+    1.4,
+    -3.98
+   ],
+   "extras": null
+  },
+  {
+   "index": 6,
+   "name": "EStop_button",
+   "mesh": 5,
+   "children": [],
+   "object_id": "n6:EStop_button",
+   "world_translation": [
+    -4.15,
+    1.1,
+    -3.97
+   ],
+   "extras": {
+    "semanticvision_safety": "critical"
+   }
+  },
+  {
+   "index": 7,
+   "name": "Start_button",
+   "mesh": 6,
+   "children": [],
+   "object_id": "n7:Start_button",
+   "world_translation": [
+    -3.85,
+    1.1,
+    -3.98
+   ],
+   "extras": null
+  },
+  {
+   "index": 8,
+   "name": "Conveyor_01",
+   "mesh": null,
+   "children": [
+    9,
+    10
+   ],
+   "object_id": null,
+   "world_translation": [
+    0.0,
+    0.0,
+    -1.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 9,
+   "name": "conveyor_frame",
+   "mesh": 7,
+   "children": [],
+   "object_id": "n8:Conveyor_01",
+   "world_translation": [
+    0.0,
+    0.375,
+    -1.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 10,
+   "name": "belt",
+   "mesh": 8,
+   "children": [],
+   "object_id": "n8:Conveyor_01",
+   "world_translation": [
+    0.0,
+    0.77,
+    -1.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 11,
+   "name": "RoboticArm",
+   "mesh": null,
+   "children": [
+    12,
+    13
+   ],
+   "object_id": null,
+   "world_translation": [
+    2.8,
+    0.0,
+    -0.4
+   ],
+   "extras": null
+  },
+  {
+   "index": 12,
+   "name": "arm_base",
+   "mesh": 9,
+   "children": [],
+   "object_id": "n11:RoboticArm",
+   "world_translation": [
+    2.8,
+    0.2,
+    -0.4
+   ],
+   "extras": null
+  },
+  {
+   "index": 13,
+   "name": "arm_link1",
+   "mesh": 10,
+   "children": [
+    14
+   ],
+   "object_id": "n11:RoboticArm",
+   "world_translation": [
+    2.8,
+    0.85,
+    -0.4
+   ],
+   "extras": null
+  },
+  {
+   "index": 14,
+   "name": "arm_link2",
+   "mesh": 11,
+   "children": [],
+   "object_id": "n11:RoboticArm",
+   "world_translation": [
+    3.05,
+    1.35,
+    -0.4
+   ],
+   "extras": null
+  },
+  {
+   "index": 15,
+   "name": "machine_press",
+   "mesh": 12,
+   "children": [
+    16
+   ],
+   "object_id": "n15:machine_press",
+   "world_translation": [
+    -1.5,
+    1.2,
+    2.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 16,
+   "name": "warning_light",
+   "mesh": 13,
+   "children": [],
+   "object_id": "n16:warning_light",
+   "world_translation": [
+    -1.1,
+    2.55,
+    2.9
+   ],
+   "extras": {
+    "semanticvision_safety": "warning"
+   }
+  },
+  {
+   "index": 17,
+   "name": "SafetyBarrier_0",
+   "mesh": 14,
+   "children": [],
+   "object_id": "n17:SafetyBarrier_0",
+   "world_translation": [
+    -3.0,
+    0.55,
+    0.6
+   ],
+   "extras": null
+  },
+  {
+   "index": 18,
+   "name": "SafetyBarrier_1",
+   "mesh": 15,
+   "children": [],
+   "object_id": "n18:SafetyBarrier_1",
+   "world_translation": [
+    -1.0,
+    0.55,
+    0.6
+   ],
+   "extras": null
+  },
+  {
+   "index": 19,
+   "name": "SafetyBarrier_2",
+   "mesh": 16,
+   "children": [],
+   "object_id": "n19:SafetyBarrier_2",
+   "world_translation": [
+    1.0,
+    0.55,
+    0.6
+   ],
+   "extras": null
+  },
+  {
+   "index": 20,
+   "name": "pipe_supply_red",
+   "mesh": 17,
+   "children": [],
+   "object_id": "n20:pipe_supply_red",
+   "world_translation": [
+    1.0,
+    2.6,
+    -4.6
+   ],
+   "extras": null
+  },
+  {
+   "index": 21,
+   "name": "pipe_return_green",
+   "mesh": 18,
+   "children": [],
+   "object_id": "n21:pipe_return_green",
+   "world_translation": [
+    1.0,
+    2.9,
+    -4.6
+   ],
+   "extras": null
+  },
+  {
+   "index": 22,
+   "name": "Forklift",
+   "mesh": null,
+   "children": [
+    23,
+    24
+   ],
+   "object_id": null,
+   "world_translation": [
+    4.5,
+    0.0,
+    0.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 23,
+   "name": "forklift_body",
+   "mesh": 19,
+   "children": [],
+   "object_id": "n22:Forklift",
+   "world_translation": [
+    4.5,
+    0.9,
+    0.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 24,
+   "name": "forks",
+   "mesh": 20,
+   "children": [],
+   "object_id": "n22:Forklift",
+   "world_translation": [
+    4.5,
+    0.1,
+    -1.1
+   ],
+   "extras": null
+  },
+  {
+   "index": 25,
+   "name": "pallet_01",
+   "mesh": 21,
+   "children": [],
+   "object_id": "n25:pallet_01",
+   "world_translation": [
+    -5.0,
+    0.075,
+    2.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 26,
+   "name": "pallet_02",
+   "mesh": 21,
+   "children": [],
+   "object_id": "n26:pallet_02",
+   "world_translation": [
+    -5.0,
+    0.075,
+    3.4
+   ],
+   "extras": null
+  },
+  {
+   "index": 27,
+   "name": "box_01",
+   "mesh": 22,
+   "children": [],
+   "object_id": "n27:box_01",
+   "world_translation": [
+    -5.0,
+    0.4,
+    2.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 28,
+   "name": null,
+   "mesh": 23,
+   "children": [],
+   "object_id": "n28:unnamed",
+   "world_translation": [
+    5.5,
+    0.2,
+    -3.5
+   ],
+   "extras": null
+  },
+  {
+   "index": 29,
+   "name": "exit_sign",
+   "mesh": 24,
+   "children": [],
+   "object_id": "n29:exit_sign",
+   "world_translation": [
+    6.9,
+    2.3,
+    0.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 30,
+   "name": "door_main",
+   "mesh": 25,
+   "children": [],
+   "object_id": "n30:door_main",
+   "world_translation": [
+    6.95,
+    1.0,
+    1.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 31,
+   "name": "warning_sign_hv",
+   "mesh": 26,
+   "children": [],
+   "object_id": "n31:warning_sign_hv",
+   "world_translation": [
+    -1.5,
+    1.6,
+    3.27
+   ],
+   "extras": null
+  },
+  {
+   "index": 32,
+   "name": "poster_board",
+   "mesh": 27,
+   "children": [],
+   "object_id": "n32:poster_board",
+   "world_translation": [
+    -6.9,
+    1.5,
+    -1.0
+   ],
+   "extras": null
+  },
+  {
+   "index": 33,
+   "name": "cable_tray",
+   "mesh": 28,
+   "children": [],
+   "object_id": "n33:cable_tray",
+   "world_translation": [
+    -2.0,
+    2.4,
+    -3.0
+   ],
+   "extras": null
+  }
+ ],
+ "animations": [
+  {
+   "index": 0,
+   "name": "forklift_drive",
+   "duration": 4.0,
+   "channels": 1
+  }
+ ],
+ "extensions_used": [],
+ "objects": [
+  {
+   "object_id": "n0:Floor",
+   "label": "structure",
+   "node": 0
+  },
+  {
+   "object_id": "n1:ControlPanel_A",
+   "label": "control panel",
+   "node": 1
+  },
+  {
+   "object_id": "n3:lamp_run",
+   "label": "indicator lamp",
+   "node": 3
+  },
+  {
+   "object_id": "n4:lamp_fault",
+   "label": "indicator lamp",
+   "node": 4
+  },
+  {
+   "object_id": "n5:lamp_warn",
+   "label": "indicator lamp",
+   "node": 5
+  },
+  {
+   "object_id": "n6:EStop_button",
+   "label": "control panel",
+   "node": 6
+  },
+  {
+   "object_id": "n7:Start_button",
+   "label": "start button",
+   "node": 7
+  },
+  {
+   "object_id": "n8:Conveyor_01",
+   "label": "conveyor",
+   "node": 8
+  },
+  {
+   "object_id": "n11:RoboticArm",
+   "label": "robotic arm",
+   "node": 11
+  },
+  {
+   "object_id": "n15:machine_press",
+   "label": "machine press",
+   "node": 15
+  },
+  {
+   "object_id": "n16:warning_light",
+   "label": "warning light",
+   "node": 16
+  },
+  {
+   "object_id": "n17:SafetyBarrier_0",
+   "label": "safety barrier",
+   "node": 17
+  },
+  {
+   "object_id": "n18:SafetyBarrier_1",
+   "label": "safety barrier",
+   "node": 18
+  },
+  {
+   "object_id": "n19:SafetyBarrier_2",
+   "label": "safety barrier",
+   "node": 19
+  },
+  {
+   "object_id": "n20:pipe_supply_red",
+   "label": "pipe",
+   "node": 20
+  },
+  {
+   "object_id": "n21:pipe_return_green",
+   "label": "pipe",
+   "node": 21
+  },
+  {
+   "object_id": "n22:Forklift",
+   "label": "forklift",
+   "node": 22
+  },
+  {
+   "object_id": "n25:pallet_01",
+   "label": "pallet",
+   "node": 25
+  },
+  {
+   "object_id": "n26:pallet_02",
+   "label": "pallet",
+   "node": 26
+  },
+  {
+   "object_id": "n27:box_01",
+   "label": "box",
+   "node": 27
+  },
+  {
+   "object_id": "n28:unnamed",
+   "label": "box",
+   "node": 28
+  },
+  {
+   "object_id": "n29:exit_sign",
+   "label": "exit sign",
+   "node": 29
+  },
+  {
+   "object_id": "n30:door_main",
+   "label": "door",
+   "node": 30
+  },
+  {
+   "object_id": "n31:warning_sign_hv",
+   "label": "warning sign",
+   "node": 31
+  },
+  {
+   "object_id": "n32:poster_board",
+   "label": "whiteboard",
+   "node": 32
+  },
+  {
+   "object_id": "n33:cable_tray",
+   "label": "cable tray",
+   "node": 33
+  }
+ ],
+ "edges": [
+  {
+   "source": "panel_body",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "lamp_run",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "lamp_fault",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "lamp_warn",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "EStop_button",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "Start_button",
+   "relation": "child_of",
+   "target": "ControlPanel_A",
+   "provenance": "gltf"
+  },
+  {
+   "source": "conveyor_frame",
+   "relation": "child_of",
+   "target": "Conveyor_01",
+   "provenance": "gltf"
+  },
+  {
+   "source": "belt",
+   "relation": "child_of",
+   "target": "Conveyor_01",
+   "provenance": "gltf"
+  },
+  {
+   "source": "arm_base",
+   "relation": "child_of",
+   "target": "RoboticArm",
+   "provenance": "gltf"
+  },
+  {
+   "source": "arm_link1",
+   "relation": "child_of",
+   "target": "RoboticArm",
+   "provenance": "gltf"
+  },
+  {
+   "source": "arm_link2",
+   "relation": "child_of",
+   "target": "arm_link1",
+   "provenance": "gltf"
+  },
+  {
+   "source": "warning_light",
+   "relation": "child_of",
+   "target": "machine_press",
+   "provenance": "gltf"
+  },
+  {
+   "source": "forklift_body",
+   "relation": "child_of",
+   "target": "Forklift",
+   "provenance": "gltf"
+  },
+  {
+   "source": "forks",
+   "relation": "child_of",
+   "target": "Forklift",
+   "provenance": "gltf"
+  },
+  {
+   "source": "n16:warning_light",
+   "relation": "on",
+   "target": "n15:machine_press",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n27:box_01",
+   "relation": "on",
+   "target": "n25:pallet_01",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "inside",
+   "target": "n1:ControlPanel_A",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n4:lamp_fault",
+   "relation": "inside",
+   "target": "n1:ControlPanel_A",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n5:lamp_warn",
+   "relation": "inside",
+   "target": "n1:ControlPanel_A",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n6:EStop_button",
+   "relation": "inside",
+   "target": "n1:ControlPanel_A",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n7:Start_button",
+   "relation": "inside",
+   "target": "n1:ControlPanel_A",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n31:warning_sign_hv",
+   "relation": "inside",
+   "target": "n15:machine_press",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "above",
+   "target": "n6:EStop_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n5:lamp_warn",
+   "relation": "above",
+   "target": "n7:Start_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n21:pipe_return_green",
+   "relation": "above",
+   "target": "n20:pipe_supply_red",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "next_to",
+   "target": "n4:lamp_fault",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "next_to",
+   "target": "n5:lamp_warn",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "next_to",
+   "target": "n6:EStop_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "next_to",
+   "target": "n7:Start_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n4:lamp_fault",
+   "relation": "next_to",
+   "target": "n5:lamp_warn",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n4:lamp_fault",
+   "relation": "next_to",
+   "target": "n6:EStop_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n4:lamp_fault",
+   "relation": "next_to",
+   "target": "n7:Start_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n5:lamp_warn",
+   "relation": "next_to",
+   "target": "n6:EStop_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n5:lamp_warn",
+   "relation": "next_to",
+   "target": "n7:Start_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n6:EStop_button",
+   "relation": "next_to",
+   "target": "n7:Start_button",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n17:SafetyBarrier_0",
+   "relation": "next_to",
+   "target": "n18:SafetyBarrier_1",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n18:SafetyBarrier_1",
+   "relation": "next_to",
+   "target": "n19:SafetyBarrier_2",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n20:pipe_supply_red",
+   "relation": "next_to",
+   "target": "n21:pipe_return_green",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n25:pallet_01",
+   "relation": "next_to",
+   "target": "n26:pallet_02",
+   "provenance": "geometric"
+  },
+  {
+   "source": "n3:lamp_run",
+   "relation": "part_of",
+   "target": "n1:ControlPanel_A",
+   "provenance": "scene_hierarchy"
+  },
+  {
+   "source": "n4:lamp_fault",
+   "relation": "part_of",
+   "target": "n1:ControlPanel_A",
+   "provenance": "scene_hierarchy"
+  },
+  {
+   "source": "n5:lamp_warn",
+   "relation": "part_of",
+   "target": "n1:ControlPanel_A",
+   "provenance": "scene_hierarchy"
+  },
+  {
+   "source": "n6:EStop_button",
+   "relation": "part_of",
+   "target": "n1:ControlPanel_A",
+   "provenance": "scene_hierarchy"
+  },
+  {
+   "source": "n7:Start_button",
+   "relation": "part_of",
+   "target": "n1:ControlPanel_A",
+   "provenance": "scene_hierarchy"
+  },
+  {
+   "source": "n16:warning_light",
+   "relation": "part_of",
+   "target": "n15:machine_press",
+   "provenance": "scene_hierarchy"
+  }
+ ]
+}

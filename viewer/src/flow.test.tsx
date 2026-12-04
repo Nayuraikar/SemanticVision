@@ -75,16 +75,10 @@ afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 const correctIds = () => calls.filter((c) => c.url === "/correct").map((c) => c.body.observer_id);
 
+/** the scene library replaced the old picker; the sim screens are reached by their own address */
 async function toSim() {
-  await screen.findByText("Choose a scene to explore");
-  for (const t of ["Cockpit", "ICU", "Construction site", "Rail / airport"]) {
-    const card = screen.getByText(t).closest("div")!;
-    expect(card.querySelector("button")!.disabled).toBe(true);
-    expect(card.textContent).toContain("Coming soon");
-  }
-  const traffic = screen.getByText("Traffic intersection").closest("div")!;
-  expect(traffic.querySelector("button")!.disabled).toBe(false);
-  fireEvent.click(screen.getByText("Toy scene").closest("div")!.querySelector("button")!);
+  await screen.findByText("Choose a scene");
+  location.hash = "#/sim/toy";
   await waitFor(() => expect(location.hash).toBe("#/sim/toy"));
 }
 
@@ -92,8 +86,7 @@ describe("app flow", () => {
   it("welcome -> preset -> scenes -> sim", async () => {
     render(<Root />);
     await screen.findByText(/not a diagnosis/);
-    expect(location.hash).toBe("#/welcome");
-    fireEvent.click(screen.getByText("Continue"));
+    expect(location.hash).toBe("#/observer");
     fireEvent.click(await screen.findByText(/preset t0/));
     await toSim();
     await waitFor(() => expect(correctIds().length).toBeGreaterThan(0));
@@ -105,7 +98,6 @@ describe("app flow", () => {
   it("calibration finish stores profile id and sim uses profile:<id>", async () => {
     render(<Root />);
     await screen.findByText(/not a diagnosis/);
-    fireEvent.click(screen.getByText("Continue"));
     fireEvent.click(await screen.findByText("Run calibration"));
     expect(location.hash).toBe("#/calibrate");
     fireEvent.click(await screen.findByText("Start"));
@@ -216,6 +208,7 @@ describe("app flow", () => {
   });
 
   it("Watch | Play: mission HUD, pause menu, a scored mission, then back to Watch", async () => {
+    localStorage.setItem("sv.dev", "1"); // Play is a dev tool (devTools.ts)
     localStorage.setItem(OBS_KEY, "t0");
     render(<Root />);
     await toSim();
@@ -260,7 +253,7 @@ describe("app flow", () => {
     profiles.push(profileRow("abc123"));
     localStorage.setItem(OBS_KEY, "profile:abc123");
     render(<Root />);
-    await screen.findByText("Choose a scene to explore");
+    await screen.findByText("Choose a scene");
     await toSim();
     fireEvent.click(await screen.findByRole("button", { name: "Diagnostics" }));
     expect(await screen.findByRole("img", { name: "deutan severity 0.80 (0.70–0.90)" })).toBeTruthy();
@@ -272,15 +265,15 @@ describe("app flow", () => {
     profiles.push(profileRow("abc123"));
     localStorage.setItem(OBS_KEY, "profile:abc123");
     render(<Root />);
-    await screen.findByText("Choose a scene to explore");
+    await screen.findByText("Choose a scene");
     expect(location.hash).toBe("#/scenes");
   });
 
-  it("saved observer that no longer exists goes to welcome", async () => {
+  it("saved observer that no longer exists goes to observer setup", async () => {
     localStorage.setItem(OBS_KEY, "profile:gone");
     render(<Root />);
     await screen.findByText(/not a diagnosis/);
-    expect(location.hash).toBe("#/welcome");
+    expect(location.hash).toBe("#/observer");
     expect(localStorage.getItem(OBS_KEY)).toBeNull();
   });
 });

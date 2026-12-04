@@ -1,17 +1,20 @@
 // View renderer: one scene state, A original | B CVD(original) | C CVD(corrected), laid out as tiles.
 // Per frame: original colours -> RT_orig (A,B), overrides -> RT_corr (C), composite each tile via the CVD shader.
 import * as THREE from "three";
-import { svMeshes, originalColors, type Overrides, type SVMesh } from "../../adapters/threejs";
+import { svMeshes, originalColors, setAlbedo, setEmissive, type Overrides, type SVMesh } from "../../adapters/threejs";
 import { FRAG, VERT } from "./shaders";
 import { Cinematic } from "./sim/cinematic";
 import { isSafetyLamp } from "./sim/scope";
 import { buildCvdUniforms, IDENTITY_CVD, type CvdUniforms, type ObserverLike } from "./cvd";
-import { isVisible, type Rect, type Tile } from "./sim/view/layout";
+import { isVisible, type Pane, type Rect, type Tile } from "./sim/view/layout";
 
 type Mode = "orig" | "corr";
 type Rgb = [number, number, number];
 interface Corrected { albedo: Rgb; emissive: Rgb | null; base: number[]; lamp: boolean }
+const GAP_COLOUR = 0x07080c;
 const SAME_EMISSION = 1e-3; // linear RGB; snapshots round to 6 decimals
+
+export interface Levels { ids: Uint16Array; width: number; height: number; before: Float32Array; after: Float32Array }
 
 /** Display-only extras: neither reaches the scene render targets. */
 export interface PanelFx {
@@ -19,6 +22,9 @@ export interface PanelFx {
   /** comparison switch: view C temporarily shows the uncorrected colours (the same image as B) */
   uncorrected?: boolean;
 }
+
+/** C (as seen) and D (plain) draw the corrected render; the comparison switch gives both the original image */
+export const paneUsesCorrected = (pane: Pane, uncorrected: boolean) => (pane === "C" || pane === "D") && !uncorrected;
 
 export class ThreePanels {
   readonly renderer: THREE.WebGLRenderer;
@@ -31,11 +37,12 @@ export class ThreePanels {
   private pal = new Map<string, Corrected>();
   /** Non-colour cues are white outlines/wireframes/labels in the 3D scene: opt-in, they hide the colours being compared. */
   showCues = false;
-  private cvd: CvdUniforms = IDENTITY_CVD;
+  cvd: CvdUniforms = IDENTITY_CVD;
   private post: Cinematic | null = null;
   private w = 1;
   private h = 1;
   private ratio = 1;
+  private clearWas = new THREE.Color();
 
   constructor(canvas: HTMLCanvasElement) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: false });
@@ -108,9 +115,8 @@ export class ThreePanels {
       const same = !!c0 && c0.base.every((v, k) => Math.abs(v - orig.emissive[k]) <= SAME_EMISSION);
       const a = c0 && (same || !c0.lamp) ? c0.albedo : orig.albedo;
       const e = c0?.emissive && same ? c0.emissive : orig.emissive;
-      m.material.color.setRGB(a[0], a[1], a[2]);
-      m.material.emissiveIntensity = 1;
-      m.material.emissive.setRGB(e[0], e[1], e[2]);
+      setAlbedo(m, a);
+      setEmissive(m, e);
       for (const c of m.children) if (c.userData.svCue) c.visible = mode === "corr" && !!this.showCues;
     }
   }
@@ -125,8 +131,9 @@ export class ThreePanels {
     for (const rt of [this.rtOrig, this.rtCorr]) if (rt.width !== rw || rt.height !== rh) rt.setSize(rw, rh);
     const shown = tiles.filter(isVisible);
     this.show(scene, "orig");
-    if (shown.some((t) => t.pane !== "C")) { r.setRenderTarget(this.rtOrig); r.clear(); r.render(scene, camera); }
-    if (shown.some((t) => t.pane === "C")) {
+    // the comparison switch makes view C sample the original image, so it must be drawn then too
+    if (shown.some((t) => !paneUsesCorrected(t.pane, false) || fx?.uncorrected)) { r.setRenderTarget(this.rtOrig); r.clear(); r.render(scene, camera); }
+    if (shown.some((t) => paneUsesCorrected(t.pane, false))) {
       this.show(scene, "corr");
       r.setRenderTarget(this.rtCorr); r.clear(); r.render(scene, camera);
       this.show(scene, "orig");
@@ -145,12 +152,16 @@ export class ThreePanels {
     if (out) { out.scissorTest = false; }
     r.setRenderTarget(out);
     r.setScissorTest(false);
+    // the gaps between panels are not part of any picture: dark, not the scene's sky
+    const clear = r.getClearColor(this.clearWas), alpha = r.getClearAlpha();
+    r.setClearColor(GAP_COLOUR, 1);
     r.clear();
+    r.setClearColor(clear, alpha);
     if (!out) r.setScissorTest(true);
     r.autoClear = false;
     for (const t of shown) {
       place(t.view, t.clip);
-      this.mat.uniforms.uTex.value = (t.pane === "C" && !fx?.uncorrected ? this.rtCorr : this.rtOrig).texture;
+      this.mat.uniforms.uTex.value = (paneUsesCorrected(t.pane, !!fx?.uncorrected) ? this.rtCorr : this.rtOrig).texture;
       this.mat.uniforms.uSim.value = t.sim;
       r.render(this.qScene, this.qCam);
       if (fx?.overlay) r.render(fx.overlay, camera);
@@ -158,12 +169,65 @@ export class ThreePanels {
     r.autoClear = true;
     r.setScissorTest(false);
     if (this.post) {
-      this.post.setTiles(shown.length > 1 && shown[0].view.w < this.w * 0.5 ? 3 : 1);
+      this.post.setTiles(shown.length > 1 && shown[0].view.w < this.w * 0.5 ? Math.max(3, shown.length) : 1);
       r.setRenderTarget(null);
       r.setViewport(0, 0, this.w, this.h);
       this.post.render();
     }
     r.toneMapping = prevTM;
+  }
+
+  /** docs/CORRECTION_V2.md E: the two renders BEFORE the observer pass, and an id pass of the same size and camera.
+   *  Call in the same task as render(). null: no corrected picture was drawn. `pick`: the meshes given an id. */
+  readLevels(scene: THREE.Scene, camera: THREE.PerspectiveCamera, pick: readonly THREE.Mesh[]): Levels | null {
+    const r = this.renderer, w = this.rtCorr.width, h = this.rtCorr.height;
+    if (w < 3 || h < 3 || this.rtOrig.width !== w) return null;
+    const read = (rt: THREE.WebGLRenderTarget) => {
+      const half = new Uint16Array(w * h * 4), out = new Float32Array(w * h * 4);
+      r.readRenderTargetPixels(rt, 0, 0, w, h, half);
+      for (let i = 0; i < half.length; i++) out[i] = THREE.DataUtils.fromHalfFloat(half[i]);
+      return out;
+    };
+    const before = read(this.rtOrig), after = read(this.rtCorr);
+    const target = new THREE.WebGLRenderTarget(w, h, { type: THREE.UnsignedByteType, depthBuffer: true });
+    const flat = (id: number, side: THREE.Side) => {
+      const m = new THREE.MeshBasicMaterial({ side, toneMapped: false, fog: false });
+      m.color.setRGB((id & 255) / 255, ((id >> 8) & 255) / 255, 0, THREE.LinearSRGBColorSpace);
+      return m;
+    };
+    const index = new Map(pick.map((m, k) => [m as THREE.Object3D, k + 1]));
+    const swapped: [THREE.Mesh, THREE.Material | THREE.Material[]][] = [], hidden: THREE.Object3D[] = [], made: THREE.Material[] = [];
+    // everything else still hides what is behind it; sprites, lines and cue children are left out
+    scene.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (mesh.isMesh && !o.userData.svCue) {
+        const own = [mesh.material].flat()[0];
+        const m = flat(index.get(o) ?? 0, own.side);
+        m.visible = own.visible && !(own.transparent && own.opacity < 0.5);
+        made.push(m); swapped.push([mesh, mesh.material]); mesh.material = m;
+      } else if (o.visible && (o.userData.svCue || (o as THREE.Sprite).isSprite || (o as THREE.Line).isLine || (o as THREE.Points).isPoints)) {
+        o.visible = false; hidden.push(o);
+      }
+    });
+    const background = scene.background, clear = r.getClearColor(this.clearWas).clone(), alpha = r.getClearAlpha();
+    const bytes = new Uint8Array(w * h * 4);
+    try {
+      scene.background = null;
+      r.setClearColor(0x000000, 1);
+      r.setRenderTarget(target); r.clear(); r.render(scene, camera);
+      r.readRenderTargetPixels(target, 0, 0, w, h, bytes);
+    } finally {
+      for (const [mesh, m] of swapped) mesh.material = m;
+      for (const o of hidden) o.visible = true;
+      scene.background = background;
+      r.setClearColor(clear, alpha);
+      r.setRenderTarget(null);
+      target.dispose();
+      for (const m of made) m.dispose();
+    }
+    const ids = new Uint16Array(w * h);
+    for (let i = 0; i < ids.length; i++) ids[i] = bytes[4 * i] | (bytes[4 * i + 1] << 8);
+    return { ids, width: w, height: h, before, after };
   }
 
   /** The drawn sRGB pixel at view CSS position (x, y). Call in the same task as render(), before the frame is shown. */

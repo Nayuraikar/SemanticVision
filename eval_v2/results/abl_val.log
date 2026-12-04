@@ -1,0 +1,7 @@
+cond
+coarse_grid             0.8720
+full                    0.8957
+no_chroma_boost         0.8938
+no_displacement_cost    0.8563
+single_pass             0.8822
+Name: J_M1M2, dtype: float64

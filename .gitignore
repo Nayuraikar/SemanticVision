@@ -18,3 +18,19 @@ node_modules/
 .venv/
 learning/cache/
 learning/artifacts/*.pt
+.playwright-browsers/
+.e2e-cache/
+
+# --- pre-push additions (see PUSH_CHECK.md) ---
+.env
+.env.*
+*.pyc
+dist/
+# raw captures: 582 MB (eval/data) + 1.5 GB (eval_v2/data); JSON sidecars are kept
+eval/data/**/*.png
+eval/data/**/*.npy
+eval_v2/data/**/*.png
+eval_v2/data/**/*.npy
+# single files > 100 MB (GitHub limit)
+extras/clip_check/hf/
+archive/artifacts/priority-playwright/.profile/

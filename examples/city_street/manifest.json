@@ -1,0 +1,15 @@
+{
+ "file": "scene.glb",
+ "units": "metres",
+ "title": "City street",
+ "description": "A street with a zebra crossing, two traffic lights, a pedestrian signal, six cars, five buildings, trees and street furniture.",
+ "spawn": {
+  "node": "fp_camera_spawn",
+  "position": [
+   -5.0,
+   1.7,
+   5.4
+  ],
+  "yaw_deg": -43
+ }
+}

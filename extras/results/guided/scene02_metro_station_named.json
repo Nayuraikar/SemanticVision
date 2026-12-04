@@ -1,0 +1,83 @@
+{
+ "hash": "cff8fea5f3ea30d156b935980a20411a047ff750db631b1a3b705c2ef24b933e",
+ "input": {
+  "classes": {
+   "floor": 51,
+   "object": 198,
+   "wall": 12,
+   "pipe": 20,
+   "car": 42,
+   "light": 65,
+   "sign": 44,
+   "indicator": 17,
+   "door": 22,
+   "screen": 9,
+   "furniture": 16
+  },
+  "roles": {
+   "surface_path": 51,
+   "neutral": 198,
+   "structure_decor": 48,
+   "agent": 42,
+   "status_indicator": 91,
+   "wayfinding": 44,
+   "interactive": 22
+  },
+  "names": [
+   "track_bed_floor",
+   "tunnel_lintel_south_east",
+   "mezz_floor_centre_mid",
+   "column_east",
+   "train_line1_west_car1_body",
+   "train_line1_west_car2_underframe",
+   "train_line1_west_car3_window_strip",
+   "train_line1_west_tail_lamp_r",
+   "train_line2_east_car2_underframe",
+   "train_line2_east_car3_window_strip",
+   "train_line2_east_tail_lamp_r",
+   "escalator_south_up_bottom_lamp",
+   "escalator_south_down_bottom_lamp",
+   "escalator_north_up_bottom_lamp",
+   "escalator_north_down_bottom_lamp",
+   "platform_sign_b_badge_line_05_brown",
+   "platform_sign_d_arrow",
+   "mezz_sign_b_arrow",
+   "mezz_sign_d_arrow",
+   "arrival_board_west_south_row3_text_bar",
+   "arrival_board_west_north_row3_chip_line_05_brown",
+   "arrival_board_east_south_row2_status_lamp",
+   "arrival_board_east_north_row2_text_bar",
+   "mezz_departure_board_row2_chip_line_02_green",
+   "mezz_departure_board_row5_status_lamp",
+   "route_map_mezz_line_03_orange_seg2",
+   "route_map_mezz_line_08_grey_seg2",
+   "route_map_mezz_line_13_teal_seg2",
+   "route_map_mezz_legend_line_08_grey",
+   "route_map_platform_line_01_red_seg2",
+   "route_map_platform_line_06_forest_green_seg1",
+   "route_map_platform_legend_line_05_brown",
+   "fare_gate_south_lane4_lamp",
+   "fare_gate_north_lane3_flap",
+   "exit_sign_B_lamp",
+   "ticket_machine_1_btn_red_cancel",
+   "ticket_machine_3_screen",
+   "bench_2_back_green",
+   "bin_w2_lid",
+   "station_name_plate_west_01_chip_line_05_brown"
+  ]
+ },
+ "offered": [
+  "read_indicators",
+  "operate_things",
+  "move_through",
+  "avoid_moving_things"
+ ],
+ "scores": {
+  "move_through": 0.9016392224011605,
+  "avoid_moving_things": 0.8995440795844785,
+  "read_indicators": 0.9118731190527775,
+  "operate_things": 0.9040930080211169,
+  "drive_ride": 0.8780543611974204
+ },
+ "applicability_failure": null
+}

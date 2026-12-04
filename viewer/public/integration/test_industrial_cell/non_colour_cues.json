@@ -1,0 +1,29 @@
+[
+ {
+  "object_id": "n25:pallet_01",
+  "symbol": "\u25cf",
+  "pattern": "//",
+  "outline": "solid",
+  "label": "pallet \u00b7 amber",
+  "placement": "outline around the projected box + tag above it; no fill over the object",
+  "view": "corrected only"
+ },
+ {
+  "object_id": "n27:box_01",
+  "symbol": "\u25b2",
+  "pattern": "//",
+  "outline": "dashed",
+  "label": "box \u00b7 amber",
+  "placement": "outline around the projected box + tag above it; no fill over the object",
+  "view": "corrected only"
+ },
+ {
+  "object_id": "n28:unnamed",
+  "symbol": "\u25a0",
+  "pattern": "//",
+  "outline": "dotted",
+  "label": "box \u00b7 amber",
+  "placement": "outline around the projected box + tag above it; no fill over the object",
+  "view": "corrected only"
+ }
+]

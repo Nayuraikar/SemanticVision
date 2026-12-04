@@ -1,0 +1,1254 @@
+{
+ "metrics": {
+  "candidate_pairs": 21,
+  "palette_size": 20,
+  "palette_over_cap": 0,
+  "confusable_before": 12,
+  "confusable_after": 2,
+  "high_priority_pairs": 10,
+  "high_priority_pass_rate": 1.0,
+  "protected_pairs": 11,
+  "protected_regressions": 0,
+  "mean_shift_de00": 8.82717556110113,
+  "max_shift_de00": 15.712374461251143,
+  "cue_pairs": 2,
+  "cue_objects": 3,
+  "overrides_attempted": 7,
+  "overrides_verified": 7,
+  "override_success_rate": 1.0,
+  "material_coverage": 0.9259259259259259,
+  "unsupported_regions": [
+   "n32:poster_board|m22: base-colour texture (texture recolouring not implemented)",
+   "n33:cable_tray|m21: vertex colours (COLOR_0) multiply the factor; per-vertex recolouring not implemented"
+  ],
+  "palette_claims_rejected_by_verification": 0,
+  "separated_by_colour": 10,
+  "falsely_reported_successes": 0,
+  "false_correction_rate": 0.0,
+  "optimiser": {
+   "shortfall": 0.0,
+   "evaluations": 400,
+   "final_step": 0.045
+  }
+ },
+ "pairs": [
+  {
+   "region_a": "n1:ControlPanel_A|m1",
+   "region_b": "n3:lamp_run|m2",
+   "object_a": "n1:ControlPanel_A",
+   "object_b": "n3:lamp_run",
+   "label_a": "control panel",
+   "label_b": "indicator lamp",
+   "colour_a": "grey",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 31.91,
+   "sim_de00_before": 28.79,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb_b": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "sim_de00_after": 28.64,
+   "shift_a": 0.0,
+   "shift_b": 7.35,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n1:ControlPanel_A|m1",
+   "region_b": "n4:lamp_fault|m3",
+   "object_a": "n1:ControlPanel_A",
+   "object_b": "n4:lamp_fault",
+   "label_a": "control panel",
+   "label_b": "indicator lamp",
+   "colour_a": "grey",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 38.4,
+   "sim_de00_before": 32.9,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb_b": [
+    0.6584,
+    0.2673,
+    0.2946
+   ],
+   "sim_de00_after": 27.43,
+   "shift_a": 0.0,
+   "shift_b": 12.88,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n1:ControlPanel_A|m1",
+   "region_b": "n5:lamp_warn|m4",
+   "object_a": "n1:ControlPanel_A",
+   "object_b": "n5:lamp_warn",
+   "label_a": "control panel",
+   "label_b": "indicator lamp",
+   "colour_a": "grey",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 37.61,
+   "sim_de00_before": 32.13,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb_b": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "sim_de00_after": 39.65,
+   "shift_a": 0.0,
+   "shift_b": 11.51,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n1:ControlPanel_A|m1",
+   "region_b": "n6:EStop_button|m5",
+   "object_a": "n1:ControlPanel_A",
+   "object_b": "n6:EStop_button",
+   "label_a": "control panel",
+   "label_b": "control panel",
+   "colour_a": "grey",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent",
+    "colour-coded set"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 39.58,
+   "sim_de00_before": 34.01,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb_b": [
+    0.6401,
+    0.2482,
+    0.2804
+   ],
+   "sim_de00_after": 28.87,
+   "shift_a": 0.0,
+   "shift_b": 13.15,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n1:ControlPanel_A|m1",
+   "region_b": "n7:Start_button|m6",
+   "object_a": "n1:ControlPanel_A",
+   "object_b": "n7:Start_button",
+   "label_a": "control panel",
+   "label_b": "start button",
+   "colour_a": "grey",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 31.48,
+   "sim_de00_before": 28.56,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb_b": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "sim_de00_after": 31.12,
+   "shift_a": 0.0,
+   "shift_b": 5.14,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n3:lamp_run|m2",
+   "region_b": "n4:lamp_fault|m3",
+   "object_a": "n3:lamp_run",
+   "object_b": "n4:lamp_fault",
+   "label_a": "indicator lamp",
+   "label_b": "indicator lamp",
+   "colour_a": "green",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent",
+    "colour-coded set",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 74.98,
+   "sim_de00_before": 24.33,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "corrected_srgb_b": [
+    0.6584,
+    0.2673,
+    0.2946
+   ],
+   "sim_de00_after": 32.5,
+   "shift_a": 7.35,
+   "shift_b": 12.88,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n3:lamp_run|m2",
+   "region_b": "n5:lamp_warn|m4",
+   "object_a": "n3:lamp_run",
+   "object_b": "n5:lamp_warn",
+   "label_a": "indicator lamp",
+   "label_b": "indicator lamp",
+   "colour_a": "green",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent",
+    "colour-coded set",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 75.83,
+   "sim_de00_before": 23.35,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "corrected_srgb_b": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "sim_de00_after": 38.93,
+   "shift_a": 7.35,
+   "shift_b": 11.51,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n3:lamp_run|m2",
+   "region_b": "n6:EStop_button|m5",
+   "object_a": "n3:lamp_run",
+   "object_b": "n6:EStop_button",
+   "label_a": "indicator lamp",
+   "label_b": "control panel",
+   "colour_a": "green",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 75.59,
+   "sim_de00_before": 25.57,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "corrected_srgb_b": [
+    0.6401,
+    0.2482,
+    0.2804
+   ],
+   "sim_de00_after": 34.07,
+   "shift_a": 7.35,
+   "shift_b": 13.15,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n3:lamp_run|m2",
+   "region_b": "n7:Start_button|m6",
+   "object_a": "n3:lamp_run",
+   "object_b": "n7:Start_button",
+   "label_a": "indicator lamp",
+   "label_b": "start button",
+   "colour_a": "green",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 7.88,
+   "sim_de00_before": 7.72,
+   "target_de00": 12.0,
+   "corrected_srgb_a": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "corrected_srgb_b": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "sim_de00_after": 12.65,
+   "shift_a": 7.35,
+   "shift_b": 5.14,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n4:lamp_fault|m3",
+   "region_b": "n5:lamp_warn|m4",
+   "object_a": "n4:lamp_fault",
+   "object_b": "n5:lamp_warn",
+   "label_a": "indicator lamp",
+   "label_b": "indicator lamp",
+   "colour_a": "red",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent",
+    "colour-coded set",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 2.43,
+   "sim_de00_before": 2.65,
+   "target_de00": 12.0,
+   "corrected_srgb_a": [
+    0.6584,
+    0.2673,
+    0.2946
+   ],
+   "corrected_srgb_b": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "sim_de00_after": 12.79,
+   "shift_a": 12.88,
+   "shift_b": 11.51,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n4:lamp_fault|m3",
+   "region_b": "n7:Start_button|m6",
+   "object_a": "n4:lamp_fault",
+   "object_b": "n7:Start_button",
+   "label_a": "indicator lamp",
+   "label_b": "start button",
+   "colour_a": "red",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 69.86,
+   "sim_de00_before": 20.14,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.6584,
+    0.2673,
+    0.2946
+   ],
+   "corrected_srgb_b": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "sim_de00_after": 25.17,
+   "shift_a": 12.88,
+   "shift_b": 5.14,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n5:lamp_warn|m4",
+   "region_b": "n6:EStop_button|m5",
+   "object_a": "n5:lamp_warn",
+   "object_b": "n6:EStop_button",
+   "label_a": "indicator lamp",
+   "label_b": "control panel",
+   "colour_a": "red",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 3.89,
+   "sim_de00_before": 4.22,
+   "target_de00": 12.0,
+   "corrected_srgb_a": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "corrected_srgb_b": [
+    0.6401,
+    0.2482,
+    0.2804
+   ],
+   "sim_de00_after": 12.11,
+   "shift_a": 11.51,
+   "shift_b": 13.15,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n5:lamp_warn|m4",
+   "region_b": "n7:Start_button|m6",
+   "object_a": "n5:lamp_warn",
+   "object_b": "n7:Start_button",
+   "label_a": "indicator lamp",
+   "label_b": "start button",
+   "colour_a": "red",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent",
+    "lamp pair"
+   ],
+   "lamp_pair": true,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 70.92,
+   "sim_de00_before": 19.99,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "corrected_srgb_b": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "sim_de00_after": 27.44,
+   "shift_a": 11.51,
+   "shift_b": 5.14,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n6:EStop_button|m5",
+   "region_b": "n7:Start_button|m6",
+   "object_a": "n6:EStop_button",
+   "object_b": "n7:Start_button",
+   "label_a": "control panel",
+   "label_b": "start button",
+   "colour_a": "red",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 70.26,
+   "sim_de00_before": 20.95,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.6401,
+    0.2482,
+    0.2804
+   ],
+   "corrected_srgb_b": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "sim_de00_after": 26.24,
+   "shift_a": 13.15,
+   "shift_b": 5.14,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n8:Conveyor_01|m7",
+   "region_b": "n8:Conveyor_01|m8",
+   "object_a": "n8:Conveyor_01",
+   "object_b": "n8:Conveyor_01",
+   "label_a": "conveyor",
+   "label_b": "conveyor",
+   "colour_a": "grey",
+   "colour_b": "black",
+   "reasons": [
+    "same object"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 15.95,
+   "sim_de00_before": 15.91,
+   "target_de00": 15.95,
+   "corrected_srgb_a": [
+    0.25,
+    0.27,
+    0.3
+   ],
+   "corrected_srgb_b": [
+    0.0627,
+    0.0627,
+    0.0627
+   ],
+   "sim_de00_after": 16.94,
+   "shift_a": 0.0,
+   "shift_b": 1.09,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n15:machine_press|m10",
+   "region_b": "n16:warning_light|m4",
+   "object_a": "n15:machine_press",
+   "object_b": "n16:warning_light",
+   "label_a": "machine press",
+   "label_b": "warning light",
+   "colour_a": "blue",
+   "colour_b": "red",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 41.74,
+   "sim_de00_before": 42.42,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "corrected_srgb_b": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "sim_de00_after": 39.85,
+   "shift_a": 0.0,
+   "shift_b": 11.51,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n15:machine_press|m10",
+   "region_b": "n31:warning_sign_hv|m20",
+   "object_a": "n15:machine_press",
+   "object_b": "n31:warning_sign_hv",
+   "label_a": "machine press",
+   "label_b": "warning sign",
+   "colour_a": "blue",
+   "colour_b": "yellow",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 58.87,
+   "sim_de00_before": 60.58,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "corrected_srgb_b": [
+    0.95,
+    0.82,
+    0.1
+   ],
+   "sim_de00_after": 60.58,
+   "shift_a": 0.0,
+   "shift_b": 0.0,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n20:pipe_supply_red|m12",
+   "region_b": "n21:pipe_return_green|m13",
+   "object_a": "n20:pipe_supply_red",
+   "object_b": "n21:pipe_return_green",
+   "label_a": "pipe",
+   "label_b": "pipe",
+   "colour_a": "red",
+   "colour_b": "green",
+   "reasons": [
+    "adjacent",
+    "colour-coded set"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": true,
+   "protected": false,
+   "orig_de00": 57.06,
+   "sim_de00_before": 17.18,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.3894,
+    0.1774,
+    0.1995
+   ],
+   "corrected_srgb_b": [
+    0.25,
+    0.5,
+    0.15
+   ],
+   "sim_de00_after": 25.82,
+   "shift_a": 15.71,
+   "shift_b": 0.0,
+   "passed": true,
+   "status": "separated by colour",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n22:Forklift|m14",
+   "region_b": "n22:Forklift|m8",
+   "object_a": "n22:Forklift",
+   "object_b": "n22:Forklift",
+   "label_a": "forklift",
+   "label_b": "forklift",
+   "colour_a": "amber",
+   "colour_b": "black",
+   "reasons": [
+    "same object"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.6,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 57.12,
+   "sim_de00_before": 58.58,
+   "target_de00": 25.0,
+   "corrected_srgb_a": [
+    0.9,
+    0.55,
+    0.1
+   ],
+   "corrected_srgb_b": [
+    0.0627,
+    0.0627,
+    0.0627
+   ],
+   "sim_de00_after": 59.38,
+   "shift_a": 0.0,
+   "shift_b": 1.09,
+   "passed": true,
+   "status": "already clear",
+   "cue_required": false,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n25:pallet_01|m15",
+   "region_b": "n27:box_01|m16",
+   "object_a": "n25:pallet_01",
+   "object_b": "n27:box_01",
+   "label_a": "pallet",
+   "label_b": "box",
+   "colour_a": "amber",
+   "colour_b": "amber",
+   "reasons": [
+    "adjacent"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 9.25,
+   "sim_de00_before": 8.98,
+   "target_de00": 12.0,
+   "corrected_srgb_a": [
+    0.6,
+    0.45,
+    0.28
+   ],
+   "corrected_srgb_b": [
+    0.7,
+    0.55,
+    0.35
+   ],
+   "sim_de00_after": 8.98,
+   "shift_a": 0.0,
+   "shift_b": 0.0,
+   "passed": false,
+   "status": "needs additional cue",
+   "cue_required": true,
+   "protected_regression": false,
+   "unsupported": []
+  },
+  {
+   "region_a": "n27:box_01|m16",
+   "region_b": "n28:unnamed|m17",
+   "object_a": "n27:box_01",
+   "object_b": "n28:unnamed",
+   "label_a": "box",
+   "label_b": "box",
+   "colour_a": "amber",
+   "colour_b": "amber",
+   "reasons": [
+    "colour-coded set"
+   ],
+   "lamp_pair": false,
+   "pair_priority": 0.0287,
+   "selected": false,
+   "protected": true,
+   "orig_de00": 23.84,
+   "sim_de00_before": 23.73,
+   "target_de00": 23.84,
+   "corrected_srgb_a": [
+    0.7,
+    0.55,
+    0.35
+   ],
+   "corrected_srgb_b": [
+    0.45,
+    0.32,
+    0.2
+   ],
+   "sim_de00_after": 23.73,
+   "shift_a": 0.0,
+   "shift_b": 0.0,
+   "passed": false,
+   "status": "needs additional cue",
+   "cue_required": true,
+   "protected_regression": false,
+   "unsupported": []
+  }
+ ],
+ "palette": [
+  {
+   "entry": 0,
+   "original_srgb": [
+    0.78,
+    0.08,
+    0.08
+   ],
+   "corrected_srgb": [
+    0.6401,
+    0.2482,
+    0.2804
+   ],
+   "members": [
+    "n6:EStop_button|m5",
+    "n4:lamp_fault|m3"
+   ],
+   "optimised": true,
+   "lamp": true,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 1,
+   "original_srgb": [
+    0.85,
+    0.1,
+    0.1
+   ],
+   "corrected_srgb": [
+    0.6426,
+    0.0,
+    0.0
+   ],
+   "members": [
+    "n16:warning_light|m4",
+    "n5:lamp_warn|m4"
+   ],
+   "optimised": true,
+   "lamp": true,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 2,
+   "original_srgb": [
+    0.9,
+    0.55,
+    0.1
+   ],
+   "corrected_srgb": [
+    0.9,
+    0.55,
+    0.1
+   ],
+   "members": [
+    "n22:Forklift|m14"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 3,
+   "original_srgb": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "corrected_srgb": [
+    0.0627,
+    0.0627,
+    0.0627
+   ],
+   "members": [
+    "n22:Forklift|m8",
+    "n8:Conveyor_01|m8"
+   ],
+   "optimised": true,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 4,
+   "original_srgb": [
+    0.95,
+    0.5,
+    0.05
+   ],
+   "corrected_srgb": [
+    0.95,
+    0.5,
+    0.05
+   ],
+   "members": [
+    "n11:RoboticArm|m9"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 5,
+   "original_srgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "corrected_srgb": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "members": [
+    "n1:ControlPanel_A|m1"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 6,
+   "original_srgb": [
+    0.1,
+    0.7,
+    0.2
+   ],
+   "corrected_srgb": [
+    0.259,
+    0.8028,
+    0.3106
+   ],
+   "members": [
+    "n3:lamp_run|m2"
+   ],
+   "optimised": true,
+   "lamp": true,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 7,
+   "original_srgb": [
+    0.15,
+    0.6,
+    0.2
+   ],
+   "corrected_srgb": [
+    0.0,
+    0.6375,
+    0.0
+   ],
+   "members": [
+    "n7:Start_button|m6"
+   ],
+   "optimised": true,
+   "lamp": true,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 8,
+   "original_srgb": [
+    0.25,
+    0.27,
+    0.3
+   ],
+   "corrected_srgb": [
+    0.25,
+    0.27,
+    0.3
+   ],
+   "members": [
+    "n8:Conveyor_01|m7"
+   ],
+   "optimised": true,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 9,
+   "original_srgb": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "corrected_srgb": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "members": [
+    "n15:machine_press|m10"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 10,
+   "original_srgb": [
+    0.95,
+    0.8,
+    0.1
+   ],
+   "corrected_srgb": [
+    0.95,
+    0.8,
+    0.1
+   ],
+   "members": [
+    "n17:SafetyBarrier_0|m11",
+    "n18:SafetyBarrier_1|m11",
+    "n19:SafetyBarrier_2|m11",
+    "n31:warning_sign_hv|m20"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 11,
+   "original_srgb": [
+    0.6,
+    0.15,
+    0.1
+   ],
+   "corrected_srgb": [
+    0.3894,
+    0.1774,
+    0.1995
+   ],
+   "members": [
+    "n20:pipe_supply_red|m12"
+   ],
+   "optimised": true,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 12,
+   "original_srgb": [
+    0.25,
+    0.5,
+    0.15
+   ],
+   "corrected_srgb": [
+    0.25,
+    0.5,
+    0.15
+   ],
+   "members": [
+    "n21:pipe_return_green|m13"
+   ],
+   "optimised": true,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 13,
+   "original_srgb": [
+    0.6,
+    0.45,
+    0.28
+   ],
+   "corrected_srgb": [
+    0.6,
+    0.45,
+    0.28
+   ],
+   "members": [
+    "n25:pallet_01|m15",
+    "n26:pallet_02|m15"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 14,
+   "original_srgb": [
+    0.7,
+    0.55,
+    0.35
+   ],
+   "corrected_srgb": [
+    0.7,
+    0.55,
+    0.35
+   ],
+   "members": [
+    "n27:box_01|m16"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 15,
+   "original_srgb": [
+    0.45,
+    0.32,
+    0.2
+   ],
+   "corrected_srgb": [
+    0.45,
+    0.32,
+    0.2
+   ],
+   "members": [
+    "n28:unnamed|m17"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 16,
+   "original_srgb": [
+    0.1,
+    0.65,
+    0.25
+   ],
+   "corrected_srgb": [
+    0.1,
+    0.65,
+    0.25
+   ],
+   "members": [
+    "n29:exit_sign|m18"
+   ],
+   "optimised": false,
+   "lamp": true,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 17,
+   "original_srgb": [
+    0.4,
+    0.4,
+    0.45
+   ],
+   "corrected_srgb": [
+    0.4,
+    0.4,
+    0.45
+   ],
+   "members": [
+    "n30:door_main|m19"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": true,
+   "within_cap": true
+  },
+  {
+   "entry": 18,
+   "original_srgb": [
+    0.5725,
+    0.4593,
+    0.1385
+   ],
+   "corrected_srgb": [
+    0.5725,
+    0.4593,
+    0.1385
+   ],
+   "members": [
+    "n32:poster_board|m22"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": false,
+   "within_cap": true
+  },
+  {
+   "entry": 19,
+   "original_srgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "corrected_srgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "members": [
+    "n33:cable_tray|m21"
+   ],
+   "optimised": false,
+   "lamp": false,
+   "supported": false,
+   "within_cap": true
+  }
+ ]
+}

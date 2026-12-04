@@ -1,0 +1,74 @@
+{
+ "hash": "e9718f7312481ef15ba4a45e738e56cb83e136f580074615aa585992096eabd2",
+ "input": {
+  "classes": {
+   "floor": 32,
+   "wall": 37,
+   "object": 185,
+   "furniture": 21,
+   "light": 12
+  },
+  "roles": {
+   "surface_path": 32,
+   "structure_decor": 58,
+   "neutral": 185,
+   "status_indicator": 12
+  },
+  "names": [
+   "living_room_floor",
+   "book_1_2_green",
+   "book_1_9_pink",
+   "book_1_16_olive",
+   "book_1_23_yellow",
+   "book_1_30_forest",
+   "book_1_37_red",
+   "book_1_44_purple",
+   "book_2_1_olive",
+   "book_2_8_yellow",
+   "book_2_15_forest",
+   "book_2_21_lime",
+   "book_2_28_blue",
+   "book_2_35_green",
+   "book_2_42_pink",
+   "sofa_base",
+   "coffee_table_leg",
+   "rug_pattern_6_blue",
+   "floor_cushion_4_forest",
+   "building_block_1_4_olive",
+   "building_block_1_11_yellow",
+   "building_block_2_4_brown",
+   "building_block_2_11_lime",
+   "building_block_3_5_blue",
+   "building_block_3_12_green",
+   "building_block_4_6_pink",
+   "toy_storage_box_5_brown",
+   "building_block_5_7_yellow",
+   "building_block_6_1_forest",
+   "building_block_6_8_red",
+   "plush_toy_3_yellow",
+   "plush_toy_9_brown",
+   "plush_toy_16_olive",
+   "plush_toy_23_orange",
+   "wall_art_1_paint_4_olive",
+   "wall_art_2_paint_4_brown",
+   "wall_art_3_paint_4_forest",
+   "wall_art_4_paint_4_blue",
+   "wall_art_5_paint_4_purple",
+   "table_lamp_2_bulb"
+  ]
+ },
+ "offered": [
+  "operate_things",
+  "move_through",
+  "read_indicators",
+  "avoid_moving_things"
+ ],
+ "scores": {
+  "move_through": 0.9014241264143759,
+  "avoid_moving_things": 0.8975946882169998,
+  "read_indicators": 0.9006162532663959,
+  "operate_things": 0.9031295498677792,
+  "drive_ride": 0.870913305180002
+ },
+ "applicability_failure": null
+}

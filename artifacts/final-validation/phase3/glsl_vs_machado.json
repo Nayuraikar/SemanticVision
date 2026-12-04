@@ -1,0 +1,171 @@
+{
+ "max_err_8bit": 0.0,
+ "negative_control_err": 46.0,
+ "rows": [
+  {
+   "kind": "protan",
+   "sev": 0.0,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.1,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.2,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.3,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.4,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.5,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.6,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.7,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.8,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 0.9,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "protan",
+   "sev": 1.0,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.0,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.1,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.2,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.3,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.4,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.5,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.6,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.7,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.8,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 0.9,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "deutan",
+   "sev": 1.0,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.0,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.1,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.2,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.3,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.4,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.5,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.6,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.7,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.8,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 0.9,
+   "max_err_8bit": 0.0
+  },
+  {
+   "kind": "tritan",
+   "sev": 1.0,
+   "max_err_8bit": 0.0
+  }
+ ]
+}

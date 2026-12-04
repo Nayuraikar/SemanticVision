@@ -1,7 +1,7 @@
 // Apply Overrides (palette_overrides, cues) to Three.js materials (SPEC 4.3).
 import * as THREE from "three";
 import type { Cue, Overrides } from "./protocol.gen";
-import { originalColors, svMeshes, type SVMesh } from "./snapshot";
+import { originalColors, setAlbedo, setEmissive, svMeshes, type SVMesh } from "./snapshot";
 
 const CUE_FLAG = "svCue";
 
@@ -71,10 +71,8 @@ export function applyOverrides(scene: THREE.Object3D, ov: Overrides): void {
     m.userData.svHasOv = !!p;   // animated scenes may keep writing authored colours to un-overridden meshes
     const a = p ? p.albedo : orig.albedo;
     const e = p?.emissive ?? orig.emissive;
-    m.material.color.setRGB(a[0], a[1], a[2]);
-    // emissive: fold intensity into the colour so HDR values round-trip
-    m.material.emissiveIntensity = 1;
-    m.material.emissive.setRGB(e[0], e[1], e[2]);
+    setAlbedo(m, a);
+    setEmissive(m, e);
     clearCues(m);
     for (const c of cues.get(id) ?? []) {
       const o = makeCue(m, c);

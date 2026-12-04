@@ -1,0 +1,279 @@
+
+ RUN  v2.1.9 /Users/nayana/Downloads/SemanticVision/viewer
+
+
+######## supermarket
+=== supermarket at t = 2 s
+-- find_product: category_band_left_07_bakery_brown [wall] 0.531 | category_band_right_06_bakery_brown [wall] 0.531 | category_band_left_03_bakery_brown [wall] 0.531 | category_band_right_02_bakery_brown [wall] 0.529 | category_band_right_03_greens_olive [wall] 0.519 | category_band_left_08_greens_olive [wall] 0.518 | category_band_right_07_greens_olive [wall] 0.518 | category_band_left_04_greens_olive [wall] 0.518
+-- compare: endcap_2_tab_local [object] 0.513 | endcap_3_tab_local [object] 0.513 | endcap_1_tab_local [object] 0.513 | endcap_4_tab_local [object] 0.513 | endcap_3_tab_clearance [object] 0.510 | endcap_2_tab_clearance [object] 0.510 | endcap_4_tab_clearance [object] 0.510 | endcap_1_tab_clearance [object] 0.510
+-- shop: belt_item_3 [object] 0.537 | produce_stand_pear_green [bin] 0.532 | produce_stand_pepper_red [bin] 0.532 | pack_soap_marine_blue_gondola_2_east_l2_09 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_07 [object] 0.531 | pack_soap_marine_blue_gondola_4_west_l1_08 [object] 0.531 | pack_soap_marine_blue_gondola_1_west_l3_08 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_05 [object] 0.531
+-- checkout: checkout_1_pole [pole] 0.513 | checkout_4_pole [pole] 0.513 | checkout_2_pole [pole] 0.512 | checkout_3_pole [pole] 0.512 | checkout_2_beacon [beacon] 0.506 | checkout_4_beacon [beacon] 0.506 | checkout_2_desk [desk] 0.505 | checkout_3_desk [desk] 0.505
+-- free_explore: floor_scrubber_strobe [floor] 0.286 | floor_scrubber_hull [floor] 0.269 | trolley_shopper_b_grip [trolley] 0.267 | trolley_shopper_b_basket [basket] 0.267 | produce_stand_pear_green [bin] 0.266 | produce_stand_pepper_red [bin] 0.266 | category_band_left_07_bakery_brown [wall] 0.265 | category_band_right_06_bakery_brown [wall] 0.265
+overlap (shared of 8 / Jaccard)
+   find_product x compare: 0 / 0.00
+   find_product x shop: 0 / 0.00
+   find_product x checkout: 0 / 0.00
+   find_product x free_explore: 2 / 0.14
+   compare x shop: 0 / 0.00
+   compare x checkout: 0 / 0.00
+   compare x free_explore: 0 / 0.00
+   shop x checkout: 0 / 0.00
+   shop x free_explore: 2 / 0.14
+   checkout x free_explore: 0 / 0.00
+PASS overlap: fewest shared 0; mean Jaccard 0.029
+PASS checkout: top 3 are checkout objects
+PASS find_product: top 3 are signs / category bands
+PASS shop: top 3 are products
+=== supermarket at t = 6 s
+-- find_product: category_band_left_07_bakery_brown [wall] 0.531 | category_band_right_06_bakery_brown [wall] 0.531 | category_band_left_03_bakery_brown [wall] 0.531 | category_band_right_02_bakery_brown [wall] 0.529 | category_band_right_03_greens_olive [wall] 0.519 | category_band_left_08_greens_olive [wall] 0.518 | category_band_right_07_greens_olive [wall] 0.518 | category_band_left_04_greens_olive [wall] 0.518
+-- compare: endcap_2_tab_local [object] 0.513 | endcap_3_tab_local [object] 0.513 | endcap_1_tab_local [object] 0.513 | endcap_4_tab_local [object] 0.513 | endcap_3_tab_clearance [object] 0.510 | endcap_2_tab_clearance [object] 0.510 | endcap_4_tab_clearance [object] 0.510 | endcap_1_tab_clearance [object] 0.510
+-- shop: produce_stand_pear_green [bin] 0.532 | produce_stand_pepper_red [bin] 0.532 | pack_soap_marine_blue_gondola_2_east_l2_09 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_07 [object] 0.531 | pack_soap_marine_blue_gondola_4_west_l1_08 [object] 0.531 | pack_soap_marine_blue_gondola_1_west_l3_08 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_05 [object] 0.531 | pack_soap_marine_blue_gondola_4_west_l1_06 [object] 0.531
+-- checkout: checkout_3_beacon [beacon] 0.560 | checkout_1_beacon [beacon] 0.560 | checkout_2_beacon [beacon] 0.544 | checkout_4_beacon [beacon] 0.544 | checkout_1_pole [pole] 0.513 | checkout_4_pole [pole] 0.513 | checkout_2_pole [pole] 0.512 | checkout_3_pole [pole] 0.512
+-- free_explore: checkout_3_beacon [beacon] 0.280 | checkout_1_beacon [beacon] 0.280 | floor_scrubber_strobe [floor] 0.278 | checkout_2_beacon [beacon] 0.272 | checkout_4_beacon [beacon] 0.272 | trolley_shopper_b_grip [trolley] 0.269 | trolley_shopper_b_basket [basket] 0.268 | produce_stand_pear_green [bin] 0.266
+overlap (shared of 8 / Jaccard)
+   find_product x compare: 0 / 0.00
+   find_product x shop: 0 / 0.00
+   find_product x checkout: 0 / 0.00
+   find_product x free_explore: 0 / 0.00
+   compare x shop: 0 / 0.00
+   compare x checkout: 0 / 0.00
+   compare x free_explore: 0 / 0.00
+   shop x checkout: 0 / 0.00
+   shop x free_explore: 1 / 0.07
+   checkout x free_explore: 4 / 0.33
+PASS overlap: fewest shared 0; mean Jaccard 0.040
+PASS checkout: top 3 are checkout objects
+PASS find_product: top 3 are signs / category bands
+PASS shop: top 3 are products
+=== supermarket at t = 10 s
+-- find_product: category_band_left_07_bakery_brown [wall] 0.531 | category_band_right_06_bakery_brown [wall] 0.531 | category_band_left_03_bakery_brown [wall] 0.531 | category_band_right_02_bakery_brown [wall] 0.529 | category_band_right_03_greens_olive [wall] 0.519 | category_band_left_08_greens_olive [wall] 0.518 | category_band_right_07_greens_olive [wall] 0.518 | category_band_left_04_greens_olive [wall] 0.518
+-- compare: endcap_2_tab_local [object] 0.513 | endcap_3_tab_local [object] 0.513 | endcap_1_tab_local [object] 0.513 | endcap_4_tab_local [object] 0.513 | endcap_3_tab_clearance [object] 0.510 | endcap_2_tab_clearance [object] 0.510 | endcap_4_tab_clearance [object] 0.510 | endcap_1_tab_clearance [object] 0.510
+-- shop: produce_stand_pear_green [bin] 0.532 | produce_stand_pepper_red [bin] 0.532 | pack_soap_marine_blue_gondola_2_east_l2_09 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_07 [object] 0.531 | pack_soap_marine_blue_gondola_4_west_l1_08 [object] 0.531 | pack_soap_marine_blue_gondola_1_west_l3_08 [object] 0.531 | pack_soap_marine_blue_gondola_2_east_l2_05 [object] 0.531 | pack_soap_marine_blue_gondola_4_west_l1_06 [object] 0.531
+-- checkout: checkout_3_beacon [beacon] 0.520 | checkout_1_beacon [beacon] 0.520 | checkout_1_pole [pole] 0.513 | checkout_4_pole [pole] 0.513 | checkout_2_pole [pole] 0.512 | checkout_3_pole [pole] 0.512 | checkout_2_beacon [beacon] 0.506 | checkout_4_beacon [beacon] 0.506
+-- free_explore: floor_scrubber_strobe [floor] 0.281 | freezer_lamp_04_bar [lamp] 0.277 | freezer_lamp_08_bar [lamp] 0.277 | freezer_lamp_06_bar [lamp] 0.272 | freezer_lamp_02_bar [lamp] 0.272 | floor_scrubber_hull [floor] 0.269 | trolley_shopper_a_grip [trolley] 0.268 | trolley_shopper_a_basket [basket] 0.267
+overlap (shared of 8 / Jaccard)
+   find_product x compare: 0 / 0.00
+   find_product x shop: 0 / 0.00
+   find_product x checkout: 0 / 0.00
+   find_product x free_explore: 0 / 0.00
+   compare x shop: 0 / 0.00
+   compare x checkout: 0 / 0.00
+   compare x free_explore: 0 / 0.00
+   shop x checkout: 0 / 0.00
+   shop x free_explore: 0 / 0.00
+   checkout x free_explore: 0 / 0.00
+PASS overlap: fewest shared 0; mean Jaccard 0.000
+PASS checkout: top 3 are checkout objects
+PASS find_product: top 3 are signs / category bands
+PASS shop: top 3 are products
+
+######## road
+=== road at t = 2 s
+-- cross_road: veh6 [car] 0.657 | veh6_ind_r [vehicle indicator] 0.627 | veh7 [car] 0.623 | veh7_ind_r [vehicle indicator] 0.617 | veh6_ind [vehicle indicator] 0.609 | veh7_ind [vehicle indicator] 0.601 | works_lamp [warning lamp] 0.600 | veh6_brake [brake light] 0.600
+-- walk_pavement: works_lamp [warning lamp] 0.600 | veh6_ind [vehicle indicator] 0.600 | veh6 [car] 0.600 | veh6_brake [brake light] 0.600 | veh6_ind_r [vehicle indicator] 0.600 | veh7_ind [vehicle indicator] 0.600 | veh7 [car] 0.600 | cone_0 [cone] 0.546
+-- drive_car: veh6 [car] 0.657 | veh6_ind_r [vehicle indicator] 0.627 | veh7 [car] 0.623 | veh7_ind_r [vehicle indicator] 0.617 | veh6_ind [vehicle indicator] 0.609 | veh7_ind [vehicle indicator] 0.601 | works_lamp [warning lamp] 0.600 | veh6_brake [brake light] 0.600
+-- free_explore: works_lamp [warning lamp] 0.600 | veh6_ind [vehicle indicator] 0.600 | veh6 [car] 0.600 | veh6_brake [brake light] 0.600 | veh6_ind_r [vehicle indicator] 0.600 | veh7_ind [vehicle indicator] 0.600 | veh7 [car] 0.600 | veh7_ind_r [vehicle indicator] 0.309
+overlap (shared of 8 / Jaccard)
+   cross_road x walk_pavement: 7 / 0.78
+   cross_road x drive_car: 8 / 1.00
+   cross_road x free_explore: 8 / 1.00
+   walk_pavement x drive_car: 7 / 0.78
+   walk_pavement x free_explore: 7 / 0.78
+   drive_car x free_explore: 8 / 1.00
+FAIL overlap: fewest shared 7; mean Jaccard 0.889
+PASS drive_car: first is a signal or car
+FAIL walk_pavement: first is a sign or obstacle
+=== road at t = 6 s
+-- cross_road: veh9_ind_r [vehicle indicator] 0.632 | veh9_ind [vehicle indicator] 0.631 | veh8_ind_r [vehicle indicator] 0.609 | sig_W_red [traffic signal] 0.608 | veh8 [car] 0.605 | veh9 [car] 0.600 | veh9_brake [brake light] 0.600 | works_lamp [warning lamp] 0.600
+-- walk_pavement: veh9_ind [vehicle indicator] 0.600 | veh9 [car] 0.600 | veh9_brake [brake light] 0.600 | veh9_ind_r [vehicle indicator] 0.600 | works_lamp [warning lamp] 0.600 | veh8_ind [vehicle indicator] 0.600 | veh8 [car] 0.600 | cone_0 [cone] 0.546
+-- drive_car: veh9_ind_r [vehicle indicator] 0.632 | veh9_ind [vehicle indicator] 0.631 | veh8_ind_r [vehicle indicator] 0.609 | sig_W_red [traffic signal] 0.608 | veh8 [car] 0.605 | veh9 [car] 0.600 | veh9_brake [brake light] 0.600 | works_lamp [warning lamp] 0.600
+-- free_explore: veh9_ind [vehicle indicator] 0.600 | veh9 [car] 0.600 | veh9_brake [brake light] 0.600 | veh9_ind_r [vehicle indicator] 0.600 | works_lamp [warning lamp] 0.600 | veh8_ind [vehicle indicator] 0.600 | veh8 [car] 0.600 | veh8_brake [brake light] 0.341
+overlap (shared of 8 / Jaccard)
+   cross_road x walk_pavement: 6 / 0.60
+   cross_road x drive_car: 8 / 1.00
+   cross_road x free_explore: 6 / 0.60
+   walk_pavement x drive_car: 6 / 0.60
+   walk_pavement x free_explore: 7 / 0.78
+   drive_car x free_explore: 6 / 0.60
+FAIL overlap: fewest shared 6; mean Jaccard 0.696
+PASS drive_car: first is a signal or car
+FAIL walk_pavement: first is a sign or obstacle
+=== road at t = 10 s
+-- cross_road: veh11_ind_r [vehicle indicator] 0.627 | veh5 [car] 0.625 | veh13 [car] 0.615 | veh14_ind [vehicle indicator] 0.612 | veh11_ind [vehicle indicator] 0.612 | veh14 [car] 0.610 | veh14_ind_r [vehicle indicator] 0.607 | veh13_ind [vehicle indicator] 0.605
+-- walk_pavement: works_lamp [warning lamp] 0.600 | veh11_ind [vehicle indicator] 0.600 | veh11 [car] 0.600 | veh11_brake [brake light] 0.600 | veh11_ind_r [vehicle indicator] 0.600 | veh14_ind [vehicle indicator] 0.600 | veh14 [car] 0.600 | cone_2 [cone] 0.543
+-- drive_car: veh11_ind_r [vehicle indicator] 0.627 | veh5 [car] 0.625 | veh13 [car] 0.615 | veh14_ind [vehicle indicator] 0.612 | veh11_ind [vehicle indicator] 0.612 | veh14 [car] 0.610 | veh14_ind_r [vehicle indicator] 0.607 | veh13_ind [vehicle indicator] 0.605
+-- free_explore: works_lamp [warning lamp] 0.600 | veh11_ind [vehicle indicator] 0.600 | veh11 [car] 0.600 | veh11_brake [brake light] 0.600 | veh11_ind_r [vehicle indicator] 0.600 | veh14_ind [vehicle indicator] 0.600 | veh14 [car] 0.600 | veh12_brake [brake light] 0.335
+overlap (shared of 8 / Jaccard)
+   cross_road x walk_pavement: 4 / 0.33
+   cross_road x drive_car: 8 / 1.00
+   cross_road x free_explore: 4 / 0.33
+   walk_pavement x drive_car: 4 / 0.33
+   walk_pavement x free_explore: 7 / 0.78
+   drive_car x free_explore: 4 / 0.33
+PASS overlap: fewest shared 4; mean Jaccard 0.519
+PASS drive_car: first is a signal or car
+FAIL walk_pavement: first is a sign or obstacle
+
+######## industrial
+=== industrial at t = 2 s
+-- monitor: valve_10_indicator_green [indicator light] 0.597 | valve_18_indicator_green [indicator light] 0.594 | valve_4_indicator_green [indicator light] 0.594 | valve_12_indicator_green [indicator light] 0.594 | valve_2_indicator_green [indicator light] 0.593 | annunciator_panel_1_lamp_3_green [lamp] 0.593 | annunciator_panel_2_lamp_15_green [lamp] 0.593 | annunciator_panel_3_lamp_27_green [lamp] 0.593
+-- operate: valve_17_handle_red [valve] 0.543 | valve_15_handle_red [valve] 0.543 | valve_19_handle_red [valve] 0.543 | valve_9_handle_red [valve] 0.542 | valve_11_handle_red [valve] 0.542 | valve_3_handle_red [valve] 0.542 | valve_1_handle_red [valve] 0.541 | valve_7_handle_red [valve] 0.538
+-- inspect_fault: valve_10_indicator_green [indicator light] 0.597 | valve_18_indicator_green [indicator light] 0.594 | valve_4_indicator_green [indicator light] 0.594 | valve_12_indicator_green [indicator light] 0.594 | valve_2_indicator_green [indicator light] 0.593 | annunciator_panel_1_lamp_3_green [lamp] 0.593 | annunciator_panel_2_lamp_15_green [lamp] 0.593 | annunciator_panel_3_lamp_27_green [lamp] 0.593
+-- free_explore: valve_10_indicator_green [indicator light] 0.298 | valve_18_indicator_green [indicator light] 0.297 | valve_4_indicator_green [indicator light] 0.297 | valve_12_indicator_green [indicator light] 0.297 | valve_2_indicator_green [indicator light] 0.297 | annunciator_panel_1_lamp_3_green [lamp] 0.296 | annunciator_panel_2_lamp_15_green [lamp] 0.296 | annunciator_panel_3_lamp_27_green [lamp] 0.296
+overlap (shared of 8 / Jaccard)
+   monitor x operate: 0 / 0.00
+   monitor x inspect_fault: 8 / 1.00
+   monitor x free_explore: 8 / 1.00
+   operate x inspect_fault: 0 / 0.00
+   operate x free_explore: 0 / 0.00
+   inspect_fault x free_explore: 8 / 1.00
+PASS overlap: fewest shared 0; mean Jaccard 0.500
+PASS operate: first is a control / switch
+=== industrial at t = 6 s
+-- monitor: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- operate: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- inspect_fault: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- free_explore: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+overlap (shared of 8 / Jaccard)
+   monitor x operate: 8 / 1.00
+   monitor x inspect_fault: 8 / 1.00
+   monitor x free_explore: 8 / 1.00
+   operate x inspect_fault: 8 / 1.00
+   operate x free_explore: 8 / 1.00
+   inspect_fault x free_explore: 8 / 1.00
+FAIL overlap: fewest shared 8; mean Jaccard 1.000
+FAIL operate: first is a control / switch
+=== industrial at t = 10 s
+-- monitor: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- operate: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- inspect_fault: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+-- free_explore: annunciator_panel_1_lamp_7_red [lamp] 0.800 | annunciator_panel_2_lamp_19_red [lamp] 0.800 | annunciator_panel_3_lamp_31_red [lamp] 0.800 | annunciator_panel_4_lamp_43_red [lamp] 0.800 | annunciator_panel_1_lamp_4_red [lamp] 0.800 | annunciator_panel_2_lamp_16_red [lamp] 0.800 | annunciator_panel_3_lamp_28_red [lamp] 0.800 | annunciator_panel_4_lamp_40_red [lamp] 0.800
+overlap (shared of 8 / Jaccard)
+   monitor x operate: 8 / 1.00
+   monitor x inspect_fault: 8 / 1.00
+   monitor x free_explore: 8 / 1.00
+   operate x inspect_fault: 8 / 1.00
+   operate x free_explore: 8 / 1.00
+   inspect_fault x free_explore: 8 / 1.00
+FAIL overlap: fewest shared 8; mean Jaccard 1.000
+FAIL operate: first is a control / switch
+
+######## airport
+=== airport at t = 2 s
+-- find_gate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.516 | gate_8_sign_board [sign] 0.514 | gate_7_sign_board [sign] 0.513 | gate_6_sign_board [sign] 0.512 | gate_3_sign_board [sign] 0.504 | gate_2_sign_board [sign] 0.501 | gate_1_sign_board [sign] 0.501
+-- collect_baggage: baggage_suitcase_1_red [suitcase] 0.527 | baggage_suitcase_2_green [suitcase] 0.524 | baggage_suitcase_25_red [suitcase] 0.523 | baggage_tag_12_lime [object] 0.522 | baggage_suitcase_12_lime [suitcase] 0.522 | baggage_tag_25_red [object] 0.521 | baggage_tag_16_olive [object] 0.520 | baggage_suitcase_28_olive [suitcase] 0.520
+-- navigate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.516 | apron_service_zone_cone_12 [object] 0.515 | gate_8_sign_board [sign] 0.514 | gate_7_sign_board [sign] 0.513 | apron_service_zone_cone_23 [object] 0.512 | gate_6_sign_board [sign] 0.512 | apron_service_zone_cone_24 [object] 0.512
+-- board_flight: gate_4_red_status_lamp [lamp] 0.588 | gate_3_red_status_lamp [lamp] 0.588 | gate_8_red_status_lamp [lamp] 0.588 | gate_1_red_status_lamp [lamp] 0.588 | gate_5_red_status_lamp [lamp] 0.587 | gate_6_red_status_lamp [lamp] 0.587 | gate_7_red_status_lamp [lamp] 0.587 | gate_2_red_status_lamp [lamp] 0.587
+-- free_explore: gate_4_red_status_lamp [lamp] 0.294 | gate_3_red_status_lamp [lamp] 0.294 | gate_8_red_status_lamp [lamp] 0.294 | gate_1_red_status_lamp [lamp] 0.294 | gate_5_red_status_lamp [lamp] 0.294 | gate_6_red_status_lamp [lamp] 0.294 | gate_7_red_status_lamp [lamp] 0.294 | gate_2_red_status_lamp [lamp] 0.294
+overlap (shared of 8 / Jaccard)
+   find_gate x collect_baggage: 0 / 0.00
+   find_gate x navigate: 5 / 0.45
+   find_gate x board_flight: 0 / 0.00
+   find_gate x free_explore: 0 / 0.00
+   collect_baggage x navigate: 0 / 0.00
+   collect_baggage x board_flight: 0 / 0.00
+   collect_baggage x free_explore: 0 / 0.00
+   navigate x board_flight: 0 / 0.00
+   navigate x free_explore: 0 / 0.00
+   board_flight x free_explore: 8 / 1.00
+PASS overlap: fewest shared 0; mean Jaccard 0.145
+=== airport at t = 6 s
+-- find_gate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.514 | gate_8_sign_board [sign] 0.512 | gate_6_sign_board [sign] 0.510 | gate_7_sign_board [sign] 0.510 | gate_3_sign_board [sign] 0.504 | gate_1_sign_board [sign] 0.501 | gate_2_sign_board [sign] 0.501
+-- collect_baggage: baggage_tag_25_red [object] 0.519 | baggage_suitcase_28_olive [suitcase] 0.519 | baggage_tag_28_olive [object] 0.519 | baggage_suitcase_4_olive [suitcase] 0.519 | baggage_suitcase_1_red [suitcase] 0.518 | baggage_tag_4_olive [object] 0.518 | baggage_suitcase_25_red [suitcase] 0.517 | baggage_tag_1_red [object] 0.517
+-- navigate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.514 | gate_8_sign_board [sign] 0.512 | apron_service_zone_cone_12 [object] 0.510 | gate_6_sign_board [sign] 0.510 | gate_7_sign_board [sign] 0.510 | apron_service_zone_cone_23 [object] 0.508 | apron_service_zone_cone_24 [object] 0.507
+-- board_flight: gate_6_green_status_lamp [lamp] 0.554 | gate_2_green_status_lamp [lamp] 0.554 | gate_7_green_status_lamp [lamp] 0.554 | gate_1_green_status_lamp [lamp] 0.554 | gate_8_green_status_lamp [lamp] 0.554 | gate_5_green_status_lamp [lamp] 0.550 | gate_3_green_status_lamp [lamp] 0.549 | gate_5_red_status_lamp [lamp] 0.548
+-- free_explore: gate_6_green_status_lamp [lamp] 0.277 | gate_2_green_status_lamp [lamp] 0.277 | gate_7_green_status_lamp [lamp] 0.277 | gate_1_green_status_lamp [lamp] 0.277 | gate_8_green_status_lamp [lamp] 0.277 | gate_5_green_status_lamp [lamp] 0.275 | gate_3_green_status_lamp [lamp] 0.275 | gate_5_red_status_lamp [lamp] 0.274
+overlap (shared of 8 / Jaccard)
+   find_gate x collect_baggage: 0 / 0.00
+   find_gate x navigate: 5 / 0.45
+   find_gate x board_flight: 0 / 0.00
+   find_gate x free_explore: 0 / 0.00
+   collect_baggage x navigate: 0 / 0.00
+   collect_baggage x board_flight: 0 / 0.00
+   collect_baggage x free_explore: 0 / 0.00
+   navigate x board_flight: 0 / 0.00
+   navigate x free_explore: 0 / 0.00
+   board_flight x free_explore: 8 / 1.00
+PASS overlap: fewest shared 0; mean Jaccard 0.145
+=== airport at t = 10 s
+-- find_gate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.515 | gate_8_sign_board [sign] 0.512 | gate_6_sign_board [sign] 0.510 | gate_7_sign_board [sign] 0.510 | gate_3_sign_board [sign] 0.504 | gate_1_sign_board [sign] 0.501 | gate_2_sign_board [sign] 0.501
+-- collect_baggage: baggage_tag_25_red [object] 0.519 | baggage_suitcase_28_olive [suitcase] 0.519 | baggage_tag_28_olive [object] 0.519 | baggage_suitcase_4_olive [suitcase] 0.519 | baggage_suitcase_1_red [suitcase] 0.518 | baggage_tag_4_olive [object] 0.518 | baggage_suitcase_25_red [suitcase] 0.517 | baggage_tag_1_red [object] 0.517
+-- navigate: gate_4_sign_board [sign] 0.528 | gate_5_sign_board [sign] 0.515 | gate_8_sign_board [sign] 0.512 | apron_service_zone_cone_12 [object] 0.510 | gate_6_sign_board [sign] 0.510 | gate_7_sign_board [sign] 0.510 | apron_service_zone_cone_23 [object] 0.508 | apron_service_zone_cone_24 [object] 0.507
+-- board_flight: gate_6_green_status_lamp [lamp] 0.556 | gate_2_green_status_lamp [lamp] 0.556 | gate_7_green_status_lamp [lamp] 0.556 | gate_1_green_status_lamp [lamp] 0.556 | gate_8_green_status_lamp [lamp] 0.556 | gate_5_green_status_lamp [lamp] 0.555 | gate_3_green_status_lamp [lamp] 0.553 | gate_5_red_status_lamp [lamp] 0.548
+-- free_explore: gate_6_green_status_lamp [lamp] 0.278 | gate_2_green_status_lamp [lamp] 0.278 | gate_7_green_status_lamp [lamp] 0.278 | gate_1_green_status_lamp [lamp] 0.278 | gate_8_green_status_lamp [lamp] 0.278 | gate_5_green_status_lamp [lamp] 0.277 | gate_3_green_status_lamp [lamp] 0.277 | gate_5_red_status_lamp [lamp] 0.274
+overlap (shared of 8 / Jaccard)
+   find_gate x collect_baggage: 0 / 0.00
+   find_gate x navigate: 5 / 0.45
+   find_gate x board_flight: 0 / 0.00
+   find_gate x free_explore: 0 / 0.00
+   collect_baggage x navigate: 0 / 0.00
+   collect_baggage x board_flight: 0 / 0.00
+   collect_baggage x free_explore: 0 / 0.00
+   navigate x board_flight: 0 / 0.00
+   navigate x free_explore: 0 / 0.00
+   board_flight x free_explore: 8 / 1.00
+PASS overlap: fewest shared 0; mean Jaccard 0.145
+ ❯ src/live/priority.test.ts (10 tests | 2 failed) 2659ms
+   ✓ headless activity overlap (typed protan 1.0) > supermarket 1095ms
+   × headless activity overlap (typed protan 1.0) > road 340ms
+     → expected [ …(5) ] to deeply equal []
+   × headless activity overlap (typed protan 1.0) > industrial 855ms
+     → expected [ …(4) ] to deeply equal []
+   ✓ headless activity overlap (typed protan 1.0) > airport 345ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/live/priority.test.ts > headless activity overlap (typed protan 1.0) > road
+AssertionError: expected [ …(5) ] to deeply equal []
+
+- Expected
++ Received
+
+- Array []
++ Array [
++   "t=2: every pair shares more than 4 of 8",
++   "t=2 walk_pavement: first is a sign or obstacle; got works_lamp, veh6_ind, veh6",
++   "t=6: every pair shares more than 4 of 8",
++   "t=6 walk_pavement: first is a sign or obstacle; got veh9_ind, veh9, veh9_brake",
++   "t=10 walk_pavement: first is a sign or obstacle; got works_lamp, veh11_ind, veh11",
++ ]
+
+ ❯ src/live/priority.test.ts:134:24
+    132|       expect(tagSets.size).toBeGreaterThan(1); // switching activity c…
+    133|       sim.dispose();
+    134|       expect(failures).toEqual([]);
+       |                        ^
+    135|     }, 120_000);
+    136|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/live/priority.test.ts > headless activity overlap (typed protan 1.0) > industrial
+AssertionError: expected [ …(4) ] to deeply equal []
+
+- Expected
++ Received
+
+- Array []
++ Array [
++   "t=6: every pair shares more than 4 of 8",
++   "t=6 operate: first is a control / switch; got annunciator_panel_1_lamp_7_red, annunciator_panel_2_lamp_19_red, annunciator_panel_3_lamp_31_red",
++   "t=10: every pair shares more than 4 of 8",
++   "t=10 operate: first is a control / switch; got annunciator_panel_1_lamp_7_red, annunciator_panel_2_lamp_19_red, annunciator_panel_3_lamp_31_red",
++ ]
+
+ ❯ src/live/priority.test.ts:134:24
+    132|       expect(tagSets.size).toBeGreaterThan(1); // switching activity c…
+    133|       sim.dispose();
+    134|       expect(failures).toEqual([]);
+       |                        ^
+    135|     }, 120_000);
+    136|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 8 passed (10)
+   Start at  23:44:52
+   Duration  4.40s (transform 464ms, setup 0ms, collect 687ms, tests 2.66s, environment 529ms, prepare 96ms)
+

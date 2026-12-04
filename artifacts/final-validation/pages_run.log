@@ -1,0 +1,128 @@
+observer in app: requested protan 1.0; top bar: Observer profile:38ca4a6bae3e
+{
+ "pagp_page": {
+  "route": "pagp",
+  "chars": 4459,
+  "new_errors": {
+   "console": [],
+   "net": [
+    "http://localhost:8000/profiles net::ERR_ABORTED",
+    "http://localhost:5173/library-glb/supermarket.glb net::ERR_ABORTED"
+   ],
+   "http": [],
+   "page": []
+  },
+  "no_data_message": false,
+  "svgs_or_canvases": {
+   "svg": 0,
+   "canvas": 1,
+   "rows": 0
+  },
+  "data_json": {
+   "status": 200,
+   "type": "application/json"
+  }
+ },
+ "integration_page": {
+  "route": "integration",
+  "chars": 6116,
+  "new_errors": {
+   "console": [],
+   "net": [
+    "http://localhost:5173/pagp/data.json net::ERR_ABORTED"
+   ],
+   "http": [],
+   "page": []
+  },
+  "offline_label": true
+ },
+ "study_results_empty": {
+  "route": "study/results",
+  "chars": 484,
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  },
+  "empty_testid": 1
+ },
+ "study_walk": {
+  "pilot_default_checked": true,
+  "reached_practice_intro": true,
+  "trials": [
+   {
+    "prompt": "Which of the marked objects is a pedestrian?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked lights is showing GREEN?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the two marked objects is the traffic signal (the other is a bark)?",
+    "options": 2,
+    "answer": "skip"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   }
+  ],
+  "main_answered": 4
+ },
+ "study_results_after": {
+  "route": "study/results",
+  "chars": 1853,
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  },
+  "participants_text": [
+   "Participants: 1 \u00b7 Completed trials: 4 \u00b7 back to study"
+  ],
+  "csv_download": "participants.csv",
+  "csv_head": "code,group,category,simulatedArm,correctionKind,correctionSeverity,conditionOrder,pilot,startedAt,completedAt,bankHash,seed\nSCRIPTPILOT01,cvd,protan,false,protan,1,\"[\"\"uncorrected\"\",\"\"corrected\"\"]\",true,1796220892759,,cb021b38,2161428911\n",
+  "after_delete": "Menu | Human evaluation | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | Study results (this device only) |  | Data never leaves this browser unless you export it. Self-reported CVD categor"
+ },
+ "welcome_menu": {
+  "route": "welcome",
+  "chars": 2282,
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  }
+ },
+ "_errors": {
+  "console": [],
+  "net": [
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:5173/library-glb/supermarket.glb net::ERR_ABORTED",
+   "http://localhost:5173/pagp/data.json net::ERR_ABORTED"
+  ],
+  "http": [],
+  "page": []
+ }
+}

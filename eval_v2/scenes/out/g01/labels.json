@@ -1,0 +1,96 @@
+{
+ "floor_main": {
+  "class": "road",
+  "role": "surface_path"
+ },
+ "car_1a": {
+  "class": "car",
+  "role": "agent"
+ },
+ "car_1b": {
+  "class": "car",
+  "role": "agent"
+ },
+ "bus_2a": {
+  "class": "bus",
+  "role": "agent"
+ },
+ "bus_2b": {
+  "class": "bus",
+  "role": "agent"
+ },
+ "van_3a": {
+  "class": "van",
+  "role": "agent"
+ },
+ "van_3b": {
+  "class": "van",
+  "role": "agent"
+ },
+ "building_4a": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "building_4b": {
+  "class": "building",
+  "role": "structure_decor"
+ },
+ "tree_5a": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "tree_5b": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "traffic_light_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "traffic_light_0_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_0_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "traffic_light_0_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "sign_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_1_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_2_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ }
+}

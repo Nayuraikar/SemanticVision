@@ -1,0 +1,4 @@
+road|protan|0.5 {'clear': 99, 'robust': 0, 'model-dependent': 0, 'unchecked': 8, 'cue': 14, 'unresolved': 1} changed 13 cues 11 19.4 s
+industrial|protan|0.5 {'clear': 70, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 9, 'unresolved': 11} changed 0 cues 10 19.6 s
+railway|protan|0.5 {'clear': 77, 'robust': 0, 'model-dependent': 0, 'unchecked': 4, 'cue': 4, 'unresolved': 12} changed 4 cues 7 34.8 s
+hospital|protan|0.5 {'clear': 16, 'robust': 0, 'model-dependent': 0, 'unchecked': 0, 'cue': 0, 'unresolved': 20} changed 0 cues 4 16.8 s

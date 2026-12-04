@@ -1,0 +1,53 @@
+road 0 1328
+road 120 1872
+road 240 2816
+industrial 0 5104
+industrial 120 6992
+industrial 240 8912
+g01 0 9472
+g01 120 9888
+g01 240 10320
+g02 0 10864
+g02 120 11296
+g02 240 11712
+g03 0 12304
+g03 120 12832
+g03 240 13280
+g04 0 13856
+g04 120 14352
+g04 240 14736
+g05 0 15216
+g05 120 15648
+g05 240 16032
+g06 0 16688
+g06 120 17184
+g06 240 17632
+g07 0 18128
+g07 120 18592
+g07 240 19008
+train rows 19008
+template 0.3 0.57 64
+template 0.5 0.581 64
+template 0.75 0.611 64
+template 1.0 0.558 64
+template 1.5 0.563 64
+template 2.0 0.545 64
+template 3.0 0.584 64
+template 4.0 0.571 64
+logistic 0.3 0.564 64
+logistic 0.5 0.613 64
+logistic 0.75 0.547 64
+logistic 1.0 0.556 64
+logistic 1.5 0.529 64
+logistic 2.0 0.562 64
+logistic 3.0 0.538 64
+logistic 4.0 0.536 64
+cnn 0.3 0.554 64
+cnn 0.5 0.55 64
+cnn 0.75 0.575 64
+cnn 1.0 0.588 64
+cnn 1.5 0.533 64
+cnn 2.0 0.599 64
+cnn 3.0 0.572 64
+cnn 4.0 0.596 64
+{'template': {'scale': 0.75, 'mid_acc_C0': 0.6110615079365079, 'ok': True}, 'logistic': {'scale': 0.5, 'mid_acc_C0': 0.6129340277777778, 'ok': True}, 'cnn': {'scale': 2.0, 'mid_acc_C0': 0.599094742063492, 'ok': True}}

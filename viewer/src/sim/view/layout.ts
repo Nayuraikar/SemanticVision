@@ -1,6 +1,7 @@
 // Pure view-mode geometry (CSS px, origin top-left). One shared camera: every tile has the same view aspect.
 export type ViewMode = "split" | "wipe" | "single";
-export type Pane = "A" | "B" | "C";
+/** D: corrected colours drawn plainly (live screen only, not in PANES: the simulation screen keeps three) */
+export type Pane = "A" | "B" | "C" | "D";
 export const PANES: Pane[] = ["A", "B", "C"];
 export const TILE_GAP = 6;
 
@@ -8,6 +9,7 @@ export const PANE_INFO: Record<Pane, { name: string; hint: string }> = {
   A: { name: "Original", hint: "the scene as it was made" },
   B: { name: "How you see it", hint: "the original through your colour-vision model" },
   C: { name: "Corrected, as you see it", hint: "corrected colours through the same model" },
+  D: { name: "Corrected, no simulation", hint: "corrected colours as they are, without the colour-vision model" },
 };
 
 export interface Rect { x: number; y: number; w: number; h: number }
@@ -24,7 +26,7 @@ export interface ViewState {
 export const DEFAULT_VIEW: ViewState = { mode: "split", left: "B", right: "C", divider: 0.5, source: "original", feel: 0 };
 
 export const clamp = (x: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, x));
-const simOf = (p: Pane) => (p === "A" ? 0 : 1);
+const simOf = (p: Pane) => (p === "A" || p === "D" ? 0 : 1);
 
 export function layoutTiles(s: ViewState, w: number, h: number): Tile[] {
   const full: Rect = { x: 0, y: 0, w, h };

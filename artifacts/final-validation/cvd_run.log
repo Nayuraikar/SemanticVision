@@ -1,0 +1,28 @@
+observer in app: requested protan 0.0; top bar: Observer profile:143ced1bfa57 · protan 0.00
+road|protan|0.0 {'cue': 4, 'unresolved': 10, 'colour': 6} cues 11
+industrial|protan|0.0 {'cue': 3, 'unresolved': 17} cues 9
+observer in app: requested protan 0.5; top bar: Observer profile:b50d075b579e
+road|protan|0.5 {'cue': 12, 'unresolved': 4, 'colour': 6} cues 10
+industrial|protan|0.5 {'cue': 5, 'unresolved': 16} cues 10
+observer in app: requested protan 1.0; top bar: Observer profile:f18d0ebd126e · protan 1.00
+road|protan|1.0 {'cue': 11, 'model-dependent': 2, 'unresolved': 3, 'colour': 10} cues 8
+industrial|protan|1.0 {'cue': 6, 'unresolved': 9, 'colour': 7} cues 10
+observer in app: requested deutan 0.0; top bar: Observer profile:f3a08a6eebdd · protan 0.00
+road|deutan|0.0 {'cue': 9, 'unresolved': 10, 'colour': 1} cues 10
+industrial|deutan|0.0 {'cue': 3, 'unresolved': 17} cues 11
+observer in app: requested deutan 0.5; top bar: Observer profile:a107fa184fbe · deutan 0.50
+road|deutan|0.5 {'cue': 20, 'colour': 2} cues 10
+industrial|deutan|0.5 {'cue': 3, 'unresolved': 19} cues 9
+observer in app: requested deutan 1.0; top bar: Observer profile:e209b581e3be
+road|deutan|1.0 {'cue': 17, 'unresolved': 4, 'colour': 2} cues 9
+industrial|deutan|1.0 {'cue': 5, 'unresolved': 10, 'colour': 5} cues 8
+observer in app: requested tritan 0.0; top bar: Observer profile:104ec6455e04 · protan 0.00
+road|tritan|0.0 {'cue': 10, 'unresolved': 10} cues 10
+industrial|tritan|0.0 {'cue': 5, 'unresolved': 15} cues 9
+observer in app: requested tritan 0.5; top bar: Observer profile:5dbd9b988fc5 · tritan 0.50
+road|tritan|0.5 {'cue': 11, 'unresolved': 2, 'colour': 7} cues 10
+industrial|tritan|0.5 {'cue': 3, 'unresolved': 17} cues 8
+observer in app: requested tritan 1.0; top bar: Observer profile:ed926e4c94c0 · tritan 1.00
+road|tritan|1.0 {'cue': 14, 'unresolved': 6, 'colour': 2} cues 9
+industrial|tritan|1.0 {'cue': 2, 'model-dependent': 3, 'unresolved': 9, 'colour': 7} cues 9
+done {'console': 0, 'net': 38, 'http': 0, 'page': 0}

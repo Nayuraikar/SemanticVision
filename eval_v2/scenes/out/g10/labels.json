@@ -1,0 +1,119 @@
+{
+ "floor_main": {
+  "class": "apron",
+  "role": "surface_path"
+ },
+ "aircraft_1a": {
+  "class": "aircraft",
+  "role": "agent"
+ },
+ "aircraft_1b": {
+  "class": "aircraft",
+  "role": "agent"
+ },
+ "tug_2a": {
+  "class": "tug",
+  "role": "agent"
+ },
+ "tug_2b": {
+  "class": "tug",
+  "role": "agent"
+ },
+ "baggage_cart_3a": {
+  "class": "baggage cart",
+  "role": "agent"
+ },
+ "baggage_cart_3b": {
+  "class": "baggage cart",
+  "role": "agent"
+ },
+ "container_4a": {
+  "class": "container",
+  "role": "interactive"
+ },
+ "container_4b": {
+  "class": "container",
+  "role": "interactive"
+ },
+ "cone_5a": {
+  "class": "cone",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "cone_5b": {
+  "class": "cone",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "signal_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_0_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "sign_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_1_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "beacon_2_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "beacon_2_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "beacon_2_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "beacon_2_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ }
+}

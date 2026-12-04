@@ -1,0 +1,60 @@
+{
+ "file": "scene07_living_room_named.glb",
+ "status": "ok",
+ "step": "re-upload",
+ "analysis_s": 147.2,
+ "analysis_state": "done",
+ "analysis_text": "Scene analysis finished: unknown 83% before analysis, 64% now.",
+ "analysis_stages": "reading 0.01 s\nparsing 0.02 s\npreparing 0.01 s\ncache lookup 0.18 s\nAI model 10.84 s\nclassifying 135.56 s\ntotal 146.62 s",
+ "offered": [
+  "operate_things",
+  "move_through",
+  "read_indicators",
+  "avoid_moving_things"
+ ],
+ "applicability_failure": null,
+ "guided_stages": "activity matching 4.71 s\ntotal 4.71 s",
+ "unknown_rate": "Unknown rate: 64%",
+ "legend": "object (unrecognised) 185 | wall 37 | floor 32 | furniture 21 | light 12",
+ "chips": [
+  "Operate things",
+  "Move through the space",
+  "Read indicators",
+  "Avoid moving things",
+  "Free explore"
+ ],
+ "activity": "Read indicators",
+ "tagged": 12,
+ "in_view": "3 of 12 ranked objects are within this view's frame (a numbered one may be hidden behind another object). Drag to look around.",
+ "badges_outside_view": 0,
+ "tooltip": "estimated priority 0.247\nrole weight (status_indicator) 1.00\ntime to contact 0.47 (proximity, 3.4 s walk)\nrecent state change 1.72 (1.0 s ago)\nCVD risk 0.30",
+ "objects_sent": 268,
+ "tags_added": 0,
+ "tags_only": true,
+ "payload_mentions_llm": false,
+ "critical": {
+  "changed": 0,
+  "before": 2347,
+  "after": 2344,
+  "ms": 2067.199999999255
+ },
+ "whole": {
+  "changed": 6,
+  "before": 2606,
+  "after": 1891
+ },
+ "llm_state": "ok",
+ "llm_text": "AI-suggested scene type: living_room",
+ "chips_with_llm": [
+  "Operate things",
+  "Move through the space",
+  "Read indicators",
+  "Reading ActivityAI-suggested",
+  "Playing with BlocksAI-suggested",
+  "Free explore"
+ ],
+ "reupload_s": 0.9,
+ "reupload_cached": "true",
+ "reupload_stages": "reading 0.01 s\nparsing 0.01 s\npreparing 0.01 s\ncache lookup 0.06 s\ntotal 0.08 s",
+ "page_errors": []
+}

@@ -13,7 +13,16 @@ improved, every lamp change is reverted (two entries could justify only each oth
 as a regression in tests/test_lamp_gate.py); it covers the B/C trace audit, and bench/gate_prev.py is a verbatim copy
 of its gate. core_hash.json differs from v7 in core/gate.py only: pruning also keeps an entry that adds more than
 MIN_GAIN on a needed pair (controlled product experiment, bench/gate_experiment.py; user approved; evidence: one
-observer's captured traffic requests; guarantees and thresholds unchanged). v5 differs from v4 in
+observer's captured traffic requests; guarantees and thresholds unchanged). core_hash.json now also differs from
+core_hash_v9.json (the previous baseline) in core/solver/problem.py, core/server.py and core/gate.py: speed only
+(batched _cluster, one scene per /correct request), checked by tests/test_perf_identity.py. core_hash_v10.json
+(the previous baseline) differs from core_hash.json in core/allocator/allocator.py only: the enforced
+no-new-confusion guard (docs/SCOPE.md, approved; it FAILED the retained-share bar, extras/results/guard_eval.csv). core_hash_v11.json (the
+previous baseline) differs from core_hash.json in core/allocator/allocator.py (guard behind the disabled
+GUARD_CONFUSION flag) and core/solver/solver.py (display_colors adds each entry's Lab change to every member's own
+colour); docs/SCOPE.md, approved. core_hash_v12.json (the previous baseline) differs from core_hash.json in
+protocol/models.py, core/server.py, core/solver/problem.py, core/solver/solver.py, core/allocator/allocator.py and
+core/stabiliser/stabiliser.py: per-object hold (docs/SCOPE.md, approved). v5 differs from v4 in
 core/solver/problem.py and core/allocator/allocator.py for safety-lamp priority (neutral lamp pairs are not targets,
 informative ones get full weight and are planned first, lit safety lamps are held like memory colours, no new
 informative confusion under the solver observers; traffic and synthetic evidence only, the transfer run was not

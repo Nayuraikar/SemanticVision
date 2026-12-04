@@ -1,0 +1,17 @@
+model                        M1     M2
+cond           test_g                 
+C0_none        bright0.8  0.001  0.119
+               bright1.2  0.162  0.312
+               gamma2.2   0.084  0.267
+               nominal    0.012  0.199
+               perturb    0.256  0.370
+C2_standard_v2 bright0.8  0.096  0.218
+               bright1.2  0.269  0.400
+               gamma2.2   0.184  0.357
+               nominal    0.111  0.299
+               perturb    0.335  0.446
+C3_enhanced    bright0.8  0.139  0.245
+               bright1.2  0.296  0.442
+               gamma2.2   0.230  0.379
+               nominal    0.162  0.331
+               perturb    0.346  0.448

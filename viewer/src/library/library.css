@@ -1,0 +1,17 @@
+.lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.lib-card { display: flex; flex-direction: column; gap: 8px; padding: 0 0 12px; overflow: hidden; border: 1px solid var(--sv-border);
+  border-radius: 14px; color: var(--sv-text); font: inherit; text-align: left; cursor: pointer; }
+.lib-card:hover:not(:disabled) { border-color: var(--sv-accent); }
+.lib-card:disabled { opacity: 0.55; cursor: default; }
+.lib-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #10121a; }
+.lib-card b { padding: 0 14px; font-size: 16px; }
+.lib-card span { padding: 0 14px; font-size: 13px; color: var(--sv-text-dim); }
+.lib-card ul { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0 14px; list-style: none; }
+.lib-card li { padding: 1px 8px; border: 1px solid var(--sv-border); border-radius: 999px; font-size: 11px; }
+.lib-upload { align-items: center; justify-content: center; text-align: center; border-style: dashed; padding-top: 24px; }
+.lib-upload i { font-size: 52px; font-style: normal; line-height: 1; }
+.lib-badge { align-self: flex-start; padding: 1px 8px; border: 1px solid #e0a100; border-radius: 999px; color: #ffd45c;
+  background: #2a2206; font-size: 11px; font-style: normal; font-weight: 700; }
+.lib-card small { display: block; font-size: 11.5px; opacity: 0.8; }
+.lib-nopreview { display: grid; place-items: center; aspect-ratio: 16 / 9; border: 1px dashed #666; border-radius: 8px; font-size: 12px; }
+.lib-card small, .lib-card .lib-badge, .lib-card .lib-nopreview { margin: 0 14px; }

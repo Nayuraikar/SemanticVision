@@ -1,0 +1,16 @@
+{
+ "shortlist": [
+  "B1",
+  "B6",
+  "B3"
+ ],
+ "rule": "top 3 by VAL J_M1M2 among feasible Track B methods",
+ "tried": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B6",
+  "B7"
+ ]
+}

@@ -53,6 +53,7 @@ export type SceneObject = {
   "depth": number;
   "velocity"?: [number, number];
   "task_tags"?: Array<string>;
+  "hold"?: boolean;
   "lit_color"?: [number, number, number] | null;
   "normal"?: [number, number, number] | null;
   "position"?: [number, number, number] | null;

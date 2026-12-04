@@ -1,0 +1,5 @@
+airport.glb {'mb': 0.1, 'load_s': 59.6, 'state': 'ok', 'status': '260 meshes loaded, 0 skipped', 'analysis_s': 59.7, 'analysis': 'Scene analysis finished: unknown 71% before analysis, 0% now.'}
+hospital.glb {'mb': 0.3, 'load_s': 48.8, 'state': 'ok', 'status': '451 meshes loaded, 0 skipped', 'analysis_s': 48.9, 'analysis': 'Scene analysis finished: unknown 78% before analysis, 3% now.'}
+industrial.glb {'mb': 0.2, 'load_s': 102.8, 'state': 'ok', 'status': '436 meshes loaded, 0 skipped', 'analysis_s': 102.8, 'analysis': 'Scene analysis finished: unknown 83% before analysis, 0% now.'}
+railway.glb {'mb': 0.3, 'load_s': 93.0, 'state': 'ok', 'status': '496 meshes loaded, 0 skipped', 'analysis_s': 93.1, 'analysis': 'Scene analysis finished: unknown 68% before analysis, 0% now.'}
+supermarket.glb {'mb': 0.2, 'error': 'Page.wait_for_function: Timeout 180000ms exceeded.'}

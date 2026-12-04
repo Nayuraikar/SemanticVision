@@ -119,15 +119,25 @@ export function exportLightingSH(scene: THREE.Scene, centroid: THREE.Vector3): S
   return { kind: "sh2", coeffs: coeffs.map((v) => v.map(r6) as Vec3), dominant: dom ?? null, exposure: 1 } as SHLighting;
 }
 
-/** Fraction of the dominant light visible from the object's camera-facing surface (other meshes occlude; self excluded). */
+/** Occluders of one export: every visible mesh (decor from the look pass excluded: it is rendering only), with a world box for a cheap pre-test.
+ *  Build one per exportSnapshot call and pass it to every shadowVisibility call of that export (positions do not change inside it). */
+export class Occluders {
+  readonly list: { o: THREE.Mesh; box: THREE.Box3 }[] = [];
+  constructor(scene: THREE.Scene) {
+    scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && (o as THREE.Mesh).visible && !o.userData.svDecor) this.list.push({ o: o as THREE.Mesh, box: new THREE.Box3().setFromObject(o) }); });
+  }
+}
+
+/** Fraction of the dominant light visible from the object's camera-facing surface (other meshes occlude; self excluded).
+ *  `cache` only makes it faster: with or without it the answer is the same. */
 export function shadowVisibility(
-  scene: THREE.Scene, self: THREE.Object3D, point: THREE.Vector3, halfExtent: number, dom: DominantLight | null | undefined,
+  scene: THREE.Scene, self: THREE.Object3D, point: THREE.Vector3, halfExtent: number, dom: DominantLight | null | undefined, cache?: Occluders,
 ): number | null {
   if (!dom) return null;
   const own = new Set<THREE.Object3D>();
   self.traverse((o) => own.add(o));
-  const occ: THREE.Object3D[] = [];
-  scene.traverse((o) => { if ((o as THREE.Mesh).isMesh && !own.has(o) && (o as THREE.Mesh).visible) occ.push(o); });
+  const all = (cache ?? new Occluders(scene)).list;
+  const occ = all.filter((e) => !own.has(e.o));
   const rc = new THREE.Raycaster();
   const K = 8;
   let free = 0;
@@ -142,7 +152,8 @@ export function shadowVisibility(
     rc.set(o, l);
     rc.near = 1e-3;
     rc.far = target ? o.distanceTo(target) : 1e4;
-    if (rc.intersectObjects(occ, false).length === 0) free++;
+    // world-box pre-test (a superset of Mesh.raycast's own bounding-sphere test): same answer, far fewer full tests
+    if (!occ.some((e) => rc.ray.intersectsBox(e.box) && rc.intersectObject(e.o, false).length > 0)) free++;
   }
   return r6(free / K);
 }

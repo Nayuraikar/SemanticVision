@@ -2,7 +2,7 @@
 
 ## Launch (two terminals, from the repository root)
 
-    .venv/bin/uvicorn core.server:app --port 8000     # correction server (the app itself)
+    .venv/bin/uvicorn extras.profile_app:app --port 8000     # correction server (the app itself)
     .venv/bin/python -m bench.pagp_report demo        # PAGP live service (:8010) + viewer (:5173)
 
 Open <http://localhost:5173>, enter a scene and press **PAGP** (top right, or the P key). If the viewer is already
@@ -112,7 +112,7 @@ correction by that long.
 
     (cd viewer && npm install)
     make -C native                        # Apple Silicon, Command Line Tools, Homebrew libomp
-    .venv/bin/python -m bench.pagp_cpu    # CPU thread scaling (over 5 minutes on the M4 used here)
+    .venv/bin/python -m bench.pagp_cpu    # CPU thread scaling (about 6 minutes on the M1 used here)
     .venv/bin/python -m bench.pagp_gpu    # all five backends
     .venv/bin/python -m bench.pagp_gpu --repeat-check
     .venv/bin/python -m native.verify --gpu-edges
@@ -222,7 +222,7 @@ Do not compare a live run's times with a recorded session's: different frame, on
 The browser checks need the viewer, :8000, a current service on :8010 (or pass another port as the last argument),
 Google Chrome and Node 22+.
 
-Last results (2026-11-30, M4): full Python 649 passed, 2 skipped, 1 expected failure (PAGP 386 passed, 1 skipped);
+Last results (2026-11-30, M1): full Python 649 passed, 2 skipped, 1 expected failure (PAGP 386 passed, 1 skipped);
 vitest 201 passed; production build passes (`bench/results/pagp_tests/20261130-004031/`). Headless Chrome with real
 services: stage 1 19/19, stage 2 18/18; **stage 3 did not complete** (9 behaviour checks passed, then the script found
 no backend checkbox right after reopening the panel; probably the script not waiting for `/status`, not confirmed, not

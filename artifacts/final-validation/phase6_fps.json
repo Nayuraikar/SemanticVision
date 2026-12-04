@@ -1,0 +1,10 @@
+{
+ "road|realistic=true": 56.0,
+ "industrial|realistic=true": 35.2,
+ "railway|realistic=true": 23.9,
+ "hospital|realistic=true": 8.6,
+ "road|realistic=false": 54.8,
+ "industrial|realistic=false": 33.8,
+ "railway|realistic=false": 17.6,
+ "hospital|realistic=false": 9.1
+}

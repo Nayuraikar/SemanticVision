@@ -105,6 +105,7 @@ class Stabiliser:
         self.cues = CueHysteresis(c.cue_hold)
         self.buffer = DoubleBuffer()
         self.t = None
+        self.hold: dict = {}           # id -> hold flag at the last step
         self.version = 0
         self.age = 0
         self.sol: dict = {}            # id -> (offset, original at solve time), ONLY entries the last solve changed
@@ -146,13 +147,16 @@ class Stabiliser:
         ids = [o.id for o in snap.objects]
         orig = {o.id: (np.array(o.albedo_rgb, float), np.array(o.emissive_rgb, float)) for o in snap.objects}
         first = self.sol_ov is None
+        held = {o.id for o in snap.objects if o.hold}
+        hold_changed = any(self.hold.get(o.id, o.hold) != o.hold for o in snap.objects)
+        self.hold = {o.id: o.hold for o in snap.objects}
 
         # 1. decide whether to re-solve
         if c.event_driven:
             if analyse_fn is not None:
                 self.an = analyse_fn(snap)
             _, new_pairs = self.pairs.update(self.an.ratios, f)
-            triggers = self.det.detect(snap, new_pairs)
+            triggers = self.det.detect(snap, new_pairs) + (["hold_change"] if hold_changed else [])
             solve = bool(triggers) or first or (c.max_age and self.age >= c.max_age)
         else:
             solve, new_pairs = True, ()
@@ -174,7 +178,7 @@ class Stabiliser:
             self.age += 1
         if not c.event_driven:
             _, new_pairs = self.pairs.update(self.an.ratios, f)
-            triggers = self.det.detect(snap, new_pairs)
+            triggers = self.det.detect(snap, new_pairs) + (["hold_change"] if hold_changed else [])
         active_pairs = {k for k, st in self.pairs.state.items() if st[0]}
 
         # 2. hysteresis gate: only entries in an active confusing pair carry the correction
@@ -188,10 +192,13 @@ class Stabiliser:
         zero = (np.zeros(3), np.zeros(3))
         target = {}                                 # id -> correction offset; absent = follow the current original
         for i in ids:
+            if i in held:                           # "do not change": no target, so no EMA or slew: authored at once
+                self.corr.pop(i, None)
+                continue
             s = self.sol.get(i)
-            held = self.corr.get(i) if c.hysteresis else None
-            if held is not None and not _same(held[1], orig[i]):
-                held = None                         # solved for a colour the object no longer has
+            kept = self.corr.get(i) if c.hysteresis else None
+            if kept is not None and not _same(kept[1], orig[i]):
+                kept = None                         # solved for a colour the object no longer has
                 del self.corr[i]
             if not gate(i):
                 self.corr.pop(i, None)
@@ -204,8 +211,8 @@ class Stabiliser:
                     self.corr[i] = s
                     target[i] = s[0]
                     continue
-            if held is not None:                    # solver does not act now (pair vanished / inside the band): hold
-                target[i] = held[0]
+            if kept is not None:                    # solver does not act now (pair vanished / inside the band): hold
+                target[i] = kept[0]
             elif s is not None:
                 target[i] = s[0]
 
@@ -271,7 +278,7 @@ class Stabiliser:
             if front.version == self.version:       # this frame's own palette
                 shown[i] = (np.array(front.albedo[i]), np.array(front.emissive[i]))
             else:                                   # older palette: only its corrections carry over
-                shown[i] = _apply(orig[i], front.offsets[i]) if i in front.offsets else orig[i]
+                shown[i] = _apply(orig[i], front.offsets[i]) if i in front.offsets and i not in held else orig[i]
         po = [PaletteOverride(id=i, albedo=tuple(float(x) for x in a), emissive=tuple(float(x) for x in e))
               for i, (a, e) in shown.items()]
         base = self.sol_ov
@@ -284,7 +291,7 @@ class Stabiliser:
                            entering=list(base.diagnostics.entering) if solve else [])
         keep = set(ids)
         out = Overrides(frame=f, palette_overrides=po,
-                        cues=[k for i, k in (front.cues.items() if front else []) if i in keep],
+                        cues=[k for i, k in (front.cues.items() if front else []) if i in keep and i not in held],
                         confusion_pairs=[p for p in base.confusion_pairs if p.ids[0] in keep and p.ids[1] in keep],
                         diagnostics=diag)
         return StepResult(out, list(triggers), bool(solve), clamped, rejected, front, shown)

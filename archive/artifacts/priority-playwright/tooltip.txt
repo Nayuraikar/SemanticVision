@@ -1,0 +1,6 @@
+P 0.585
+A activity relevance 1.00 (primary; role status_indicator)
+T time to contact 0.50 (neutral)
+S state change 0.84 (1.2 s ago)
+V CVD risk 0.25
+F safety floor 0.00 (none) · formula without floor 0.585

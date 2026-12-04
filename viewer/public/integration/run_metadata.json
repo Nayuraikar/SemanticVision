@@ -1,0 +1,41 @@
+{
+ "started": "2026-12-01T21:26:27",
+ "hardware": {
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "vram_gb": 14.6,
+  "cc": 7.5,
+  "cpu_count": 4
+ },
+ "internet": true,
+ "frozen_hash": "e1f1b4e34139710c1fb0e1a47e0c75752bc0c53b205e504e401b30684738c4e0",
+ "cfg": {
+  "seed": 42,
+  "emb_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "nmax": 64,
+  "label_min_sim": 0.45,
+  "unknown_fuse_min": 0.35,
+  "max_frac_group": 0.35,
+  "structure_frac": 0.6,
+  "clip_max_objects": 48,
+  "render_px": 640,
+  "max_render_tris": 120000,
+  "glb_limit": 8,
+  "use_public_weak_labels": false
+ },
+ "degraded": [
+  "visual recognition disabled (AttributeError: 'BaseModelOutputWithPooling' object has no attribute 'norm'); labels rely on names, geometry and context only"
+ ],
+ "text_embedder": {
+  "kind": "minilm",
+  "source": "sentence-transformers/all-MiniLM-L6-v2",
+  "dim": 384
+ },
+ "visual_recognizer": {
+  "enabled": true,
+  "model": "openai/clip-vit-base-patch32",
+  "licence": "MIT (OpenAI CLIP weights)"
+ },
+ "finished": "2026-12-01T21:44:30"
+}

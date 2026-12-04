@@ -1,0 +1,132 @@
+{
+ "pagp_page": {
+  "route": "pagp",
+  "chars": 4459,
+  "head": "Menu | PAGP study | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings |  | PARALLEL AND GPU PROGRAMMING STUDY |  | PAGP: one colour-difference kernel, five ways to run it |  | Standalone benchmark module \u00b7 measured results only \u00b7 not connected to the live colour-correction solver |  | Benchmark session | ",
+  "new_errors": {
+   "console": [],
+   "net": [
+    "http://localhost:8000/profiles net::ERR_ABORTED",
+    "http://localhost:5173/library-glb/supermarket.glb net::ERR_ABORTED"
+   ],
+   "http": [],
+   "page": []
+  },
+  "no_data_message": false,
+  "svgs_or_canvases": {
+   "svg": 0,
+   "canvas": 1,
+   "rows": 0
+  },
+  "data_json": {
+   "status": 200,
+   "type": "application/json"
+  }
+ },
+ "integration_page": {
+  "route": "integration",
+  "chars": 6116,
+  "head": "Menu | Integration test asset | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | Integration test asset: test_industrial_cell |  | Not the viewer's Industrial plant. A separate exported scene (34 nodes). Labels, activities and relationships below are an offline SceneAct inference snapshot e",
+  "new_errors": {
+   "console": [],
+   "net": [
+    "http://localhost:5173/pagp/data.json net::ERR_ABORTED"
+   ],
+   "http": [],
+   "page": []
+  },
+  "offline_label": true
+ },
+ "study_results_empty": {
+  "route": "study/results",
+  "chars": 484,
+  "head": "Menu | Human evaluation | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | Study results (this device only) |  | Data never leaves this browser unless you export it. Self-reported CVD categories are not clinically verified. Pilot data is labelled and is not a formal result. The 90% figure i",
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  },
+  "empty_testid": 1
+ },
+ "study_walk": {
+  "pilot_default_checked": true,
+  "reached_practice_intro": true,
+  "trials": [
+   {
+    "prompt": "Which of the marked objects is a pedestrian?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked lights is showing GREEN?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the two marked objects is the traffic signal (the other is a bark)?",
+    "options": 2,
+    "answer": "skip"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   },
+   {
+    "prompt": "Which of the marked objects warns of danger?",
+    "options": 4,
+    "answer": "option1/conf3"
+   }
+  ],
+  "main_answered": 4
+ },
+ "study_results_after": {
+  "route": "study/results",
+  "chars": 1853,
+  "head": "Menu | Human evaluation | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | Study results (this device only) |  | Data never leaves this browser unless you export it. Self-reported CVD categories are not clinically verified. Pilot data is labelled and is not a formal result. The 90% figure i",
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  },
+  "participants_text": [
+   "Participants: 1 \u00b7 Completed trials: 4 \u00b7 back to study"
+  ],
+  "csv_download": "participants.csv",
+  "csv_head": "code,group,category,simulatedArm,correctionKind,correctionSeverity,conditionOrder,pilot,startedAt,completedAt,bankHash,seed\nSCRIPTPILOT01,cvd,protan,false,protan,1,\"[\"\"uncorrected\"\",\"\"corrected\"\"]\",true,1796220892759,,cb021b38,2161428911\n",
+  "after_delete": "Menu | Human evaluation | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | Study results (this device only) |  | Data never leaves this browser unless you export it. Self-reported CVD categor"
+ },
+ "welcome_menu": {
+  "route": "welcome",
+  "chars": 2282,
+  "head": "Menu | Scene library | Observer profile:38ca4a6bae3e \u00b7 protan 1.00 | Back to menu | Settings | \u2713 | Observer | 2 | Scene library | 3 | Original | 4 | What was identified | 5 | Activities | 6 | Experience | Choose a scene | Road | stand-in scene | A signalised junction with crossings, moving cars and pedestrians. | Cross the road | Walk along t",
+  "new_errors": {
+   "console": [],
+   "net": [],
+   "http": [],
+   "page": []
+  }
+ },
+ "_errors": {
+  "console": [],
+  "net": [
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:8000/profiles net::ERR_ABORTED",
+   "http://localhost:5173/library-glb/supermarket.glb net::ERR_ABORTED",
+   "http://localhost:5173/pagp/data.json net::ERR_ABORTED"
+  ],
+  "http": [],
+  "page": []
+ }
+}

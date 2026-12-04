@@ -1,0 +1,80 @@
+{
+ "counts": {
+  "parse": 1,
+  "geometry": 2,
+  "recognise": 1,
+  "sceneact": 3,
+  "priority": 5,
+  "correction": 8
+ },
+ "log": [
+  {
+   "event": "initial analysis",
+   "sec": 6.63
+  },
+  {
+   "event": "activity -> stop a machine in an emergency",
+   "sec": 0.692,
+   "reparsed": false,
+   "activity": "stop a machine in an emergency",
+   "profile": "deuteranomaly@0.6",
+   "confusable_after": 3,
+   "cue_pairs": 3
+  },
+  {
+   "event": "profile change",
+   "sec": 6.339,
+   "reparsed": false,
+   "activity": "stop a machine in an emergency",
+   "profile": "protanopia@1.0",
+   "confusable_after": 2,
+   "cue_pairs": 2
+  },
+  {
+   "event": "animation 0 t=2.0",
+   "sec": 6.393,
+   "reparsed": false,
+   "activity": "stop a machine in an emergency",
+   "profile": "protanopia@1.0",
+   "confusable_after": 2,
+   "cue_pairs": 2
+  },
+  {
+   "event": "hazard n22:Forklift=warning (simulation: moving vehicle)",
+   "sec": 6.296,
+   "reparsed": false,
+   "activity": "stop a machine in an emergency",
+   "profile": "protanopia@1.0",
+   "confusable_after": 2,
+   "cue_pairs": 2
+  },
+  {
+   "event": "material state lamp_amber",
+   "sec": 0.284,
+   "reparsed": false,
+   "activity": "stop a machine in an emergency",
+   "profile": "protanopia@1.0",
+   "confusable_after": 1,
+   "cue_pairs": 1
+  },
+  {
+   "event": "activity -> inspect the robot cell",
+   "sec": 0.229,
+   "reparsed": false,
+   "activity": "inspect the robot cell",
+   "profile": "protanopia@1.0",
+   "confusable_after": 0,
+   "cue_pairs": 0
+  },
+  {
+   "event": "profile change",
+   "sec": 0.303,
+   "reparsed": false,
+   "activity": "inspect the robot cell",
+   "profile": "deuteranomaly@0.6",
+   "confusable_after": 2,
+   "cue_pairs": 2
+  }
+ ],
+ "issues": []
+}

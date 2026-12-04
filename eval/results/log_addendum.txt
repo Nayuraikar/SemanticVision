@@ -1,0 +1,53 @@
+model                                   M1     M2
+cond                 test                        
+C0_none              illum_cool_D75  0.116  0.213
+                     illum_dim0.6    0.003  0.051
+                     illum_nominal   0.012  0.199
+                     illum_warm_A    0.086  0.242
+C2_standard_v2       illum_cool_D75  0.205  0.300
+                     illum_dim0.6    0.093  0.146
+                     illum_nominal   0.111  0.299
+                     illum_warm_A    0.142  0.299
+C3_enhanced          illum_cool_D75  0.236  0.338
+                     illum_dim0.6    0.124  0.158
+                     illum_nominal   0.162  0.331
+                     illum_warm_A    0.163  0.309
+A7_flat_supplied_priority illum_cool_D75  0.638  0.693
+                     illum_dim0.6    0.506  0.547
+                     illum_nominal   0.596  0.652
+                     illum_warm_A    0.510  0.558
+                     rms_ratio        grad_ratio        michelson_ratio       
+                          mean    std       mean    std            mean    std
+cond                                                                          
+C0_none                  1.000  0.000      1.000  0.000           1.000  0.000
+C2_standard_v2           1.002  0.014      1.001  0.041           1.029  0.080
+C3_enhanced              1.015  0.058      1.020  0.062           1.031  0.080
+A7_flat_supplied_priority     1.027  0.115      1.101  0.185           1.028  0.064
+                      robust  sep_m  tier1_changed
+cond                                              
+A7_flat_supplied_priority   0.591  0.624          0.714
+             session    workload    size        config  samples   median_us  speedup       ms
+77   20261202-043634  day150_all  medium           seq       45    88000.46     1.00    88.00
+81   20261202-043634  day150_all  medium  omp10-guided       45    18149.46     4.85    18.15
+82   20261202-043634  day150_all  medium         metal       45     7915.79    11.12     7.92
+88   20261202-043634   syn_large   large           seq       15  1104235.79     1.00  1104.24
+92   20261202-043634   syn_large   large  omp10-guided       15   244657.67     4.51   244.66
+93   20261202-043634   syn_large   large         metal       15   113450.83     9.73   113.45
+171  20261202-043634     fog_all  medium           seq       45    83097.42     1.00    83.10
+175  20261202-043634     fog_all  medium  omp10-guided       45    20847.12     3.99    20.85
+176  20261202-043634     fog_all  medium         metal       45    21305.71     3.90    21.31
+195  20261202-043634   night_all   large           seq       15   943379.92     1.00   943.38
+199  20261202-043634   night_all   large  omp10-guided       15   204799.67     4.61   204.80
+200  20261202-043634   night_all   large         metal       15    79824.92    11.82    79.82
+77   20261203-002429  day150_all  medium           seq       45    54302.12     1.00    54.30
+81   20261203-002429  day150_all  medium  omp10-guided       45    10852.17     5.00    10.85
+82   20261203-002429  day150_all  medium         metal       45     6862.71     7.91     6.86
+88   20261203-002429   syn_large   large           seq       15   683660.17     1.00   683.66
+92   20261203-002429   syn_large   large  omp10-guided       15   127586.67     5.36   127.59
+93   20261203-002429   syn_large   large         metal       15    66627.12    10.26    66.63
+171  20261203-002429     fog_all  medium           seq       45    50877.71     1.00    50.88
+175  20261203-002429     fog_all  medium  omp10-guided       45    10230.00     4.97    10.23
+176  20261203-002429     fog_all  medium         metal       45    18395.33     2.77    18.40
+195  20261203-002429   night_all   large           seq       15   579783.04     1.00   579.78
+199  20261203-002429   night_all   large  omp10-guided       15   114330.88     5.07   114.33
+200  20261203-002429   night_all   large         metal       15    56034.83    10.35    56.03

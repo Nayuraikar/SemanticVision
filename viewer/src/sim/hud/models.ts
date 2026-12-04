@@ -80,6 +80,12 @@ export function posteriorOf(
     if (s?.mean == null) { missing.push(label); continue; }
     rows.push({ label, mean: s.mean, lo: s.lo ?? null, hi: s.hi ?? null, max: Math.max(max, s.hi ?? s.mean) });
   }
+  if ((summary as { source?: string } | null)?.source === "manual") {
+    return {
+      type: prof.kind, model: prof.model, rows: rows.map((r) => ({ ...r, lo: null, hi: null })), probs: [], trials: 0,
+      width: null, notes: ["Values entered by hand: no test was taken, so there are no uncertainty ranges."],
+    };
+  }
   if (!rows.length) {
     rows.push(...point("severity", prof.severity, 1));
     notes.push("Profile detail is unavailable: only the point type and severity are shown, without uncertainty.");

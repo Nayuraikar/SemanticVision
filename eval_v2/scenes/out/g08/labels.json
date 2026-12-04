@@ -1,0 +1,115 @@
+{
+ "floor_main": {
+  "class": "ground",
+  "role": "surface_path"
+ },
+ "barrier_1a": {
+  "class": "barrier",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "barrier_1b": {
+  "class": "barrier",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "cone_2a": {
+  "class": "cone",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "cone_2b": {
+  "class": "cone",
+  "role": "hazard",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "excavator_3a": {
+  "class": "excavator",
+  "role": "agent"
+ },
+ "excavator_3b": {
+  "class": "excavator",
+  "role": "agent"
+ },
+ "site_container_4a": {
+  "class": "site container",
+  "role": "structure_decor"
+ },
+ "site_container_4b": {
+  "class": "site container",
+  "role": "structure_decor"
+ },
+ "tree_5a": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "tree_5b": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "signal_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_0_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "sign_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_1_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_2_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "alarm_3": {
+  "class": "alarm",
+  "role": "interactive",
+  "task_tags": [
+   "hazard"
+  ]
+ }
+}

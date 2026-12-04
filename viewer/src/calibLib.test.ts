@@ -29,3 +29,25 @@ describe("calibration helpers", () => {
     expect([certainty(0.2), certainty(0.3), certainty(0.9)]).toEqual(["high", "moderate", "low"]);
   });
 });
+
+import { caveats } from "./calibLib";
+describe("caveats", () => {
+  const base = { dominant: "deutan", params: {} as never };
+  it("flags typical vision, protan/deutan ambiguity and strong-severity underestimate", () => {
+    expect(caveats({ ...base, type_probs: { normal: 0.3, deutan: 0.6, protan: 0.1, tritan: 0 }, effective_severity: [0.05, 0.2, 0] }).length).toBe(1);
+    expect(caveats({ ...base, type_probs: { normal: 0, deutan: 0.6, protan: 0.4, tritan: 0 }, effective_severity: [0.2, 0.5, 0] }).length).toBe(1);
+    expect(caveats({ ...base, type_probs: { normal: 0, deutan: 0.95, protan: 0.05, tritan: 0 }, effective_severity: [0, 0.8, 0] }).length).toBe(1);
+    expect(caveats({ ...base, type_probs: { normal: 0, deutan: 0.95, protan: 0.05, tritan: 0 }, effective_severity: [0, 0.5, 0] })).toEqual([]);
+  });
+});
+
+import { refine } from "./calibLib";
+describe("refine (inverse mapping, held-out checked)", () => {
+  it("says no deficiency for a near-zero estimate with some normal probability", () => {
+    expect(refine({ type_probs: { normal: 0.24, protan: 0.06, deutan: 0.1, tritan: 0.6 }, effective_severity: [0.06, 0.09, 0.21] }).noDeficiency).toBe(true);
+  });
+  it("raises a strong estimate and lists two close types", () => {
+    const r = refine({ type_probs: { normal: 0, protan: 0.45, deutan: 0.5, tritan: 0.05 }, effective_severity: [0.5, 0.55, 0] });
+    expect(r.noDeficiency).toBe(false); expect(r.severity).toBeCloseTo(0.114 + 1.038 * 0.55, 6); expect(r.types).toEqual(["deutan", "protan"]);
+  });
+});

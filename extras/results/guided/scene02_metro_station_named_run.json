@@ -1,0 +1,58 @@
+{
+ "file": "scene02_metro_station_named.glb",
+ "status": "ok",
+ "step": "re-upload",
+ "analysis_s": 209.0,
+ "analysis_state": "done",
+ "analysis_text": "Scene analysis finished: unknown 68% before analysis, 40% now.",
+ "analysis_stages": "reading 0.01 s\nparsing 0.05 s\npreparing 0.02 s\ncache lookup 0.50 s\nAI model 12.56 s\nclassifying 195.31 s\ntotal 208.45 s",
+ "offered": [
+  "read_indicators",
+  "operate_things",
+  "move_through",
+  "avoid_moving_things"
+ ],
+ "applicability_failure": null,
+ "guided_stages": "activity matching 8.05 s\ntotal 8.05 s",
+ "unknown_rate": "Unknown rate: 40%",
+ "legend": "object (unrecognised) 198 | light 65 | floor 51 | sign 44 | car 42 | door 22 | pipe 20 | indicator 17 | furniture 16 | wall 12 | screen 9",
+ "chips": [
+  "Read indicators",
+  "Operate things",
+  "Move through the space",
+  "Avoid moving things",
+  "Free explore"
+ ],
+ "activity": "Read indicators",
+ "tagged": 12,
+ "tooltip": "estimated priority 0.110\nrole weight (wayfinding) 0.80\ntime to contact 0.70 (proximity, 1.3 s walk)\nrecent state change 1.00 (none seen)\nCVD risk 0.20",
+ "objects_sent": 419,
+ "tags_added": 0,
+ "tags_only": true,
+ "payload_mentions_llm": false,
+ "critical": {
+  "changed": 22,
+  "before": 6056,
+  "after": 6012,
+  "ms": 4437.9000000003725
+ },
+ "whole": {
+  "changed": 22,
+  "before": 7934,
+  "after": 7890
+ },
+ "llm_state": "ok",
+ "llm_text": "AI-suggested scene type: transportation_station",
+ "chips_with_llm": [
+  "Read indicators",
+  "Operate things",
+  "Move through the space",
+  "Train InspectionAI-suggested",
+  "Signage NavigationAI-suggested",
+  "Free explore"
+ ],
+ "reupload_s": 0.7,
+ "reupload_cached": "true",
+ "reupload_stages": "reading 0.02 s\nparsing 0.02 s\npreparing 0.01 s\ncache lookup 0.06 s\ntotal 0.11 s",
+ "page_errors": []
+}

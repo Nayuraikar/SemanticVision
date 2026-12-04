@@ -1,0 +1,25 @@
+.st-page { max-width: 760px; }
+.st-card { padding: var(--sv-s4, 24px); line-height: 1.5; }
+.st-row { display: flex; flex-direction: column; gap: 4px; margin: 12px 0; }
+.st-row input, .st-row select { padding: 6px 8px; font: inherit; }
+.st-check { display: flex; gap: 8px; align-items: center; margin: 10px 0; }
+.st-note, .st-nav { color: var(--sv-text-dim, #aab); font-size: 0.9em; }
+.st-researcher { margin: 16px 0; padding: 8px 12px; border: 1px dashed var(--sv-border, #556); border-radius: 8px; }
+.st-run { display: flex; flex-direction: column; gap: 8px; height: calc(100vh - var(--sv-bar-h, 56px) - 16px); padding: 8px 12px; box-sizing: border-box; color: #eef0f6; }
+.st-top { display: flex; justify-content: space-between; align-items: center; }
+.st-stage { flex: 1 1 auto; min-height: 320px; }
+.st-panel { min-height: 96px; padding: 8px 4px; }
+.st-prompt { margin: 0 0 8px; font-size: 1.15em; font-weight: 600; }
+.st-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.st-marker { position: absolute; transform: translate(-50%, calc(-140% - var(--lift, 0px))); width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff;
+  background: #111; color: #fff; font: 700 15px/1 system-ui, sans-serif; cursor: pointer; box-shadow: 0 0 0 2px #000; z-index: 3; }
+.st-marker::before { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; margin-left: -1px; height: var(--lift, 0px); background: #fff; }
+.st-marker::after { content: ""; position: absolute; left: 50%; top: calc(100% + var(--lift, 0px)); width: 0; height: 0; margin-left: -5px; border: 5px solid transparent; border-top-color: #fff; }
+.st-marker:hover, .st-marker:focus-visible { outline: 3px solid #ffd400; }
+.st-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: #fff; }
+.st-dash table { border-collapse: collapse; margin: 8px 0 16px; }
+.st-dash th, .st-dash td { padding: 4px 10px; border-bottom: 1px solid var(--sv-border, #445); text-align: left; }
+.st-dash .pilot { color: #ffb84d; font-weight: 700; }
+/* the live screen scopes this to .lv; the study stage is not inside it */
+.st-stage .lv-cue { position: absolute; box-sizing: border-box; font: 600 11px/14px system-ui, sans-serif; text-align: center; white-space: nowrap;
+  color: #fff; background: rgba(0,0,0,0.78); border: 1px solid #fff; border-radius: 3px; pointer-events: none; }

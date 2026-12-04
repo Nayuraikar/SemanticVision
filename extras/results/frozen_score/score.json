@@ -1,0 +1,1423 @@
+{
+ "mapping_sha256": "6f884f71a21ffbab0d36d79453a0e5aba2191fa76a8400382022018258d920b7",
+ "scenes": {
+  "scene11_restaurant_kitchen": {
+   "meshes": 493,
+   "role_correct": 156,
+   "role_covered": 298,
+   "role_accuracy": 0.523,
+   "role_coverage": 0.604,
+   "role_accuracy_all": 0.316,
+   "classed": 15,
+   "class_share": 0.03,
+   "class_correct": 0,
+   "class_accuracy": 0.0,
+   "majority_role": "interactive",
+   "majority_correct": 107,
+   "majority_accuracy": 0.217,
+   "per_role": {
+    "agent": {
+     "truth": 32,
+     "predicted": 9,
+     "tp": 4,
+     "missed": 28,
+     "false_positive": 5,
+     "precision": 0.444,
+     "recall": 0.125,
+     "missed_as": {
+      "structure_decor": 4,
+      "(none)": 24
+     },
+     "false_from": {
+      "interactive": 5
+     }
+    },
+    "hazard": {
+     "truth": 55,
+     "predicted": 0,
+     "tp": 0,
+     "missed": 55,
+     "false_positive": 0,
+     "precision": null,
+     "recall": 0.0,
+     "missed_as": {
+      "(none)": 35,
+      "neutral": 16,
+      "structure_decor": 2,
+      "wayfinding": 2
+     },
+     "false_from": {}
+    },
+    "interactive": {
+     "truth": 107,
+     "predicted": 48,
+     "tp": 28,
+     "missed": 79,
+     "false_positive": 20,
+     "precision": 0.583,
+     "recall": 0.262,
+     "missed_as": {
+      "structure_decor": 19,
+      "neutral": 15,
+      "(none)": 40,
+      "agent": 5
+     },
+     "false_from": {
+      "status_indicator": 8,
+      "neutral": 12
+     }
+    },
+    "neutral": {
+     "truth": 104,
+     "predicted": 83,
+     "tp": 16,
+     "missed": 88,
+     "false_positive": 67,
+     "precision": 0.193,
+     "recall": 0.154,
+     "missed_as": {
+      "(none)": 71,
+      "interactive": 12,
+      "structure_decor": 5
+     },
+     "false_from": {
+      "interactive": 15,
+      "hazard": 16,
+      "status_indicator": 36
+     }
+    },
+    "status_indicator": {
+     "truth": 87,
+     "predicted": 30,
+     "tp": 21,
+     "missed": 66,
+     "false_positive": 9,
+     "precision": 0.7,
+     "recall": 0.241,
+     "missed_as": {
+      "(none)": 18,
+      "interactive": 8,
+      "neutral": 36,
+      "wayfinding": 4
+     },
+     "false_from": {
+      "structure_decor": 9
+     }
+    },
+    "structure_decor": {
+     "truth": 100,
+     "predicted": 119,
+     "tp": 84,
+     "missed": 16,
+     "false_positive": 35,
+     "precision": 0.706,
+     "recall": 0.84,
+     "missed_as": {
+      "status_indicator": 9,
+      "(none)": 7
+     },
+     "false_from": {
+      "surface_path": 5,
+      "interactive": 19,
+      "hazard": 2,
+      "neutral": 5,
+      "agent": 4
+     }
+    },
+    "surface_path": {
+     "truth": 5,
+     "predicted": 0,
+     "tp": 0,
+     "missed": 5,
+     "false_positive": 0,
+     "precision": null,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 5
+     },
+     "false_from": {}
+    },
+    "wayfinding": {
+     "truth": 3,
+     "predicted": 9,
+     "tp": 3,
+     "missed": 0,
+     "false_positive": 6,
+     "precision": 0.333,
+     "recall": 1.0,
+     "missed_as": {},
+     "false_from": {
+      "status_indicator": 4,
+      "hazard": 2
+     }
+    }
+   },
+   "truth_class_lamp": {
+    "truth": 17,
+    "as_status_indicator": 17,
+    "class_lamp_predicted": 0,
+    "missed_as": {}
+   },
+   "sources": {
+    "clip": {
+     "meshes": 31,
+     "with_role": 4,
+     "correct": 3,
+     "accuracy": 0.75
+    },
+    "cluster-copy": {
+     "meshes": 179,
+     "with_role": 11,
+     "correct": 8,
+     "accuracy": 0.727
+    },
+    "cue:10": {
+     "meshes": 7,
+     "with_role": 7,
+     "correct": 3,
+     "accuracy": 0.429
+    },
+    "cue:11": {
+     "meshes": 83,
+     "with_role": 83,
+     "correct": 16,
+     "accuracy": 0.193
+    },
+    "cue:12": {
+     "meshes": 25,
+     "with_role": 25,
+     "correct": 0,
+     "accuracy": 0.0
+    },
+    "cue:13": {
+     "meshes": 37,
+     "with_role": 37,
+     "correct": 35,
+     "accuracy": 0.946
+    },
+    "cue:2": {
+     "meshes": 5,
+     "with_role": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "cue:3": {
+     "meshes": 9,
+     "with_role": 9,
+     "correct": 4,
+     "accuracy": 0.444
+    },
+    "cue:4": {
+     "meshes": 17,
+     "with_role": 17,
+     "correct": 17,
+     "accuracy": 1.0
+    },
+    "cue:5": {
+     "meshes": 2,
+     "with_role": 2,
+     "correct": 0,
+     "accuracy": 0.0
+    },
+    "cue:6": {
+     "meshes": 13,
+     "with_role": 13,
+     "correct": 4,
+     "accuracy": 0.308
+    },
+    "cue:7": {
+     "meshes": 15,
+     "with_role": 15,
+     "correct": 15,
+     "accuracy": 1.0
+    },
+    "cue:8": {
+     "meshes": 42,
+     "with_role": 42,
+     "correct": 34,
+     "accuracy": 0.81
+    },
+    "cue:9": {
+     "meshes": 28,
+     "with_role": 28,
+     "correct": 12,
+     "accuracy": 0.429
+    }
+   },
+   "confusions": [
+    [
+     "status_indicator",
+     "neutral",
+     36
+    ],
+    [
+     "interactive",
+     "structure_decor",
+     19
+    ],
+    [
+     "hazard",
+     "neutral",
+     16
+    ],
+    [
+     "interactive",
+     "neutral",
+     15
+    ],
+    [
+     "neutral",
+     "interactive",
+     12
+    ],
+    [
+     "structure_decor",
+     "status_indicator",
+     9
+    ],
+    [
+     "status_indicator",
+     "interactive",
+     8
+    ],
+    [
+     "surface_path",
+     "structure_decor",
+     5
+    ],
+    [
+     "neutral",
+     "structure_decor",
+     5
+    ],
+    [
+     "interactive",
+     "agent",
+     5
+    ],
+    [
+     "status_indicator",
+     "wayfinding",
+     4
+    ],
+    [
+     "agent",
+     "structure_decor",
+     4
+    ],
+    [
+     "hazard",
+     "structure_decor",
+     2
+    ],
+    [
+     "hazard",
+     "wayfinding",
+     2
+    ]
+   ],
+   "coded": {
+    "truth_sets": 9,
+    "truth_members": 126,
+    "members_found": 126,
+    "marked": 181,
+    "marked_in_a_truth_set": 126,
+    "detected_sets": 16,
+    "matching": 11,
+    "exact": 5,
+    "truth_sets_touched": 9
+   },
+   "representatives": {
+    "copies_of_right_reps": 8,
+    "copies_of_wrong_reps": 171,
+    "inherited_error": 171,
+    "inherited_unknown": 168,
+    "inherited_wrong_role": 3,
+    "reps_single": 4,
+    "reps_with_copies": 27,
+    "right_reps_with_copies": 3,
+    "wrong_copies_of_right_reps": 0,
+    "wrong_reps_single": 4,
+    "wrong_reps_single_unknown": 4,
+    "wrong_reps_with_copies": 24,
+    "wrong_reps_with_copies_unknown": 23,
+    "wrong_reps_with_copies_wrong_role": 1
+   },
+   "seconds": 23.6,
+   "failure": null
+  },
+  "scene12_warehouse": {
+   "meshes": 497,
+   "role_correct": 231,
+   "role_covered": 408,
+   "role_accuracy": 0.566,
+   "role_coverage": 0.821,
+   "role_accuracy_all": 0.465,
+   "classed": 80,
+   "class_share": 0.161,
+   "class_correct": 0,
+   "class_accuracy": 0.0,
+   "majority_role": "structure_decor",
+   "majority_correct": 171,
+   "majority_accuracy": 0.344,
+   "per_role": {
+    "agent": {
+     "truth": 41,
+     "predicted": 14,
+     "tp": 13,
+     "missed": 28,
+     "false_positive": 1,
+     "precision": 0.929,
+     "recall": 0.317,
+     "missed_as": {
+      "structure_decor": 8,
+      "(none)": 13,
+      "status_indicator": 7
+     },
+     "false_from": {
+      "interactive": 1
+     }
+    },
+    "hazard": {
+     "truth": 35,
+     "predicted": 0,
+     "tp": 0,
+     "missed": 35,
+     "false_positive": 0,
+     "precision": null,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 20,
+      "neutral": 12,
+      "wayfinding": 2,
+      "status_indicator": 1
+     },
+     "false_from": {}
+    },
+    "interactive": {
+     "truth": 32,
+     "predicted": 0,
+     "tp": 0,
+     "missed": 32,
+     "false_positive": 0,
+     "precision": null,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 13,
+      "agent": 1,
+      "status_indicator": 16,
+      "(none)": 2
+     },
+     "false_from": {}
+    },
+    "neutral": {
+     "truth": 109,
+     "predicted": 12,
+     "tp": 0,
+     "missed": 109,
+     "false_positive": 12,
+     "precision": 0.0,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 49,
+      "(none)": 49,
+      "status_indicator": 6,
+      "surface_path": 5
+     },
+     "false_from": {
+      "hazard": 12
+     }
+    },
+    "status_indicator": {
+     "truth": 66,
+     "predicted": 111,
+     "tp": 61,
+     "missed": 5,
+     "false_positive": 50,
+     "precision": 0.55,
+     "recall": 0.924,
+     "missed_as": {
+      "(none)": 5
+     },
+     "false_from": {
+      "structure_decor": 20,
+      "neutral": 6,
+      "interactive": 16,
+      "hazard": 1,
+      "agent": 7
+     }
+    },
+    "structure_decor": {
+     "truth": 171,
+     "predicted": 252,
+     "tp": 146,
+     "missed": 25,
+     "false_positive": 106,
+     "precision": 0.579,
+     "recall": 0.854,
+     "missed_as": {
+      "status_indicator": 20,
+      "(none)": 4,
+      "surface_path": 1
+     },
+     "false_from": {
+      "surface_path": 16,
+      "hazard": 20,
+      "neutral": 49,
+      "interactive": 13,
+      "agent": 8
+     }
+    },
+    "surface_path": {
+     "truth": 16,
+     "predicted": 6,
+     "tp": 0,
+     "missed": 16,
+     "false_positive": 6,
+     "precision": 0.0,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 16
+     },
+     "false_from": {
+      "structure_decor": 1,
+      "neutral": 5
+     }
+    },
+    "wayfinding": {
+     "truth": 27,
+     "predicted": 13,
+     "tp": 11,
+     "missed": 16,
+     "false_positive": 2,
+     "precision": 0.846,
+     "recall": 0.407,
+     "missed_as": {
+      "(none)": 16
+     },
+     "false_from": {
+      "hazard": 2
+     }
+    }
+   },
+   "truth_class_lamp": {
+    "truth": 16,
+    "as_status_indicator": 16,
+    "class_lamp_predicted": 0,
+    "missed_as": {}
+   },
+   "sources": {
+    "clip": {
+     "meshes": 23,
+     "with_role": 10,
+     "correct": 2,
+     "accuracy": 0.2
+    },
+    "cluster-copy": {
+     "meshes": 146,
+     "with_role": 70,
+     "correct": 41,
+     "accuracy": 0.586
+    },
+    "cue:1": {
+     "meshes": 6,
+     "with_role": 6,
+     "correct": 0,
+     "accuracy": 0.0
+    },
+    "cue:10": {
+     "meshes": 13,
+     "with_role": 13,
+     "correct": 11,
+     "accuracy": 0.846
+    },
+    "cue:11": {
+     "meshes": 12,
+     "with_role": 12,
+     "correct": 0,
+     "accuracy": 0.0
+    },
+    "cue:12": {
+     "meshes": 79,
+     "with_role": 79,
+     "correct": 6,
+     "accuracy": 0.076
+    },
+    "cue:13": {
+     "meshes": 45,
+     "with_role": 45,
+     "correct": 36,
+     "accuracy": 0.8
+    },
+    "cue:3": {
+     "meshes": 14,
+     "with_role": 14,
+     "correct": 13,
+     "accuracy": 0.929
+    },
+    "cue:4": {
+     "meshes": 16,
+     "with_role": 16,
+     "correct": 15,
+     "accuracy": 0.938
+    },
+    "cue:6": {
+     "meshes": 15,
+     "with_role": 15,
+     "correct": 3,
+     "accuracy": 0.2
+    },
+    "cue:7": {
+     "meshes": 54,
+     "with_role": 54,
+     "correct": 54,
+     "accuracy": 1.0
+    },
+    "cue:8": {
+     "meshes": 74,
+     "with_role": 74,
+     "correct": 50,
+     "accuracy": 0.676
+    }
+   },
+   "confusions": [
+    [
+     "neutral",
+     "structure_decor",
+     49
+    ],
+    [
+     "structure_decor",
+     "status_indicator",
+     20
+    ],
+    [
+     "hazard",
+     "structure_decor",
+     20
+    ],
+    [
+     "surface_path",
+     "structure_decor",
+     16
+    ],
+    [
+     "interactive",
+     "status_indicator",
+     16
+    ],
+    [
+     "interactive",
+     "structure_decor",
+     13
+    ],
+    [
+     "hazard",
+     "neutral",
+     12
+    ],
+    [
+     "agent",
+     "structure_decor",
+     8
+    ],
+    [
+     "agent",
+     "status_indicator",
+     7
+    ],
+    [
+     "neutral",
+     "status_indicator",
+     6
+    ],
+    [
+     "neutral",
+     "surface_path",
+     5
+    ],
+    [
+     "hazard",
+     "wayfinding",
+     2
+    ],
+    [
+     "interactive",
+     "agent",
+     1
+    ],
+    [
+     "structure_decor",
+     "surface_path",
+     1
+    ],
+    [
+     "hazard",
+     "status_indicator",
+     1
+    ]
+   ],
+   "coded": {
+    "truth_sets": 11,
+    "truth_members": 132,
+    "members_found": 112,
+    "marked": 199,
+    "marked_in_a_truth_set": 112,
+    "detected_sets": 16,
+    "matching": 11,
+    "exact": 9,
+    "truth_sets_touched": 10
+   },
+   "representatives": {
+    "copies_of_right_reps": 41,
+    "copies_of_wrong_reps": 105,
+    "inherited_error": 105,
+    "inherited_unknown": 76,
+    "inherited_wrong_role": 29,
+    "reps_single": 4,
+    "reps_with_copies": 19,
+    "right_reps_with_copies": 2,
+    "wrong_copies_of_right_reps": 0,
+    "wrong_reps_single": 4,
+    "wrong_reps_single_unknown": 4,
+    "wrong_reps_with_copies": 17,
+    "wrong_reps_with_copies_unknown": 9,
+    "wrong_reps_with_copies_wrong_role": 8
+   },
+   "seconds": 18.6,
+   "failure": null
+  },
+  "scene13_greenhouse_farm": {
+   "meshes": 487,
+   "role_correct": 184,
+   "role_covered": 472,
+   "role_accuracy": 0.39,
+   "role_coverage": 0.969,
+   "role_accuracy_all": 0.378,
+   "classed": 184,
+   "class_share": 0.378,
+   "class_correct": 0,
+   "class_accuracy": 0.0,
+   "majority_role": "neutral",
+   "majority_correct": 228,
+   "majority_accuracy": 0.468,
+   "per_role": {
+    "agent": {
+     "truth": 32,
+     "predicted": 3,
+     "tp": 3,
+     "missed": 29,
+     "false_positive": 0,
+     "precision": 1.0,
+     "recall": 0.094,
+     "missed_as": {
+      "status_indicator": 23,
+      "structure_decor": 4,
+      "(none)": 2
+     },
+     "false_from": {}
+    },
+    "hazard": {
+     "truth": 15,
+     "predicted": 0,
+     "tp": 0,
+     "missed": 15,
+     "false_positive": 0,
+     "precision": null,
+     "recall": 0.0,
+     "missed_as": {
+      "structure_decor": 9,
+      "(none)": 3,
+      "status_indicator": 2,
+      "wayfinding": 1
+     },
+     "false_from": {}
+    },
+    "interactive": {
+     "truth": 21,
+     "predicted": 44,
+     "tp": 0,
+     "missed": 21,
+     "false_positive": 44,
+     "precision": 0.0,
+     "recall": 0.0,
+     "missed_as": {
+      "status_indicator": 16,
+      "(none)": 1,
+      "structure_decor": 4
+     },
+     "false_from": {
+      "neutral": 40,
+      "status_indicator": 4
+     }
+    },
+    "neutral": {
+     "truth": 228,
+     "predicted": 52,
+     "tp": 36,
+     "missed": 192,
+     "false_positive": 16,
+     "precision": 0.692,
+     "recall": 0.158,
+     "missed_as": {
+      "status_indicator": 136,
+      "interactive": 40,
+      "structure_decor": 16
+     },
+     "false_from": {
+      "status_indicator": 16
+     }
+    },
+    "status_indicator": {
+     "truth": 38,
+     "predicted": 211,
+     "tp": 18,
+     "missed": 20,
+     "false_positive": 193,
+     "precision": 0.085,
+     "recall": 0.474,
+     "missed_as": {
+      "neutral": 16,
+      "interactive": 4
+     },
+     "false_from": {
+      "neutral": 136,
+      "structure_decor": 16,
+      "interactive": 16,
+      "hazard": 2,
+      "agent": 23
+     }
+    },
+    "structure_decor": {
+     "truth": 148,
+     "predicted": 157,
+     "tp": 123,
+     "missed": 25,
+     "false_positive": 34,
+     "precision": 0.783,
+     "recall": 0.831,
+     "missed_as": {
+      "(none)": 9,
+      "status_indicator": 16
+     },
+     "false_from": {
+      "surface_path": 1,
+      "neutral": 16,
+      "hazard": 9,
+      "interactive": 4,
+      "agent": 4
+     }
+    },
+    "surface_path": {
+     "truth": 2,
+     "predicted": 1,
+     "tp": 1,
+     "missed": 1,
+     "false_positive": 0,
+     "precision": 1.0,
+     "recall": 0.5,
+     "missed_as": {
+      "structure_decor": 1
+     },
+     "false_from": {}
+    },
+    "wayfinding": {
+     "truth": 3,
+     "predicted": 4,
+     "tp": 3,
+     "missed": 0,
+     "false_positive": 1,
+     "precision": 0.75,
+     "recall": 1.0,
+     "missed_as": {},
+     "false_from": {
+      "hazard": 1
+     }
+    }
+   },
+   "truth_class_lamp": {
+    "truth": 13,
+    "as_status_indicator": 13,
+    "class_lamp_predicted": 0,
+    "missed_as": {}
+   },
+   "sources": {
+    "clip": {
+     "meshes": 34,
+     "with_role": 27,
+     "correct": 1,
+     "accuracy": 0.037
+    },
+    "cluster-copy": {
+     "meshes": 165,
+     "with_role": 157,
+     "correct": 3,
+     "accuracy": 0.019
+    },
+    "cue:1": {
+     "meshes": 1,
+     "with_role": 1,
+     "correct": 1,
+     "accuracy": 1.0
+    },
+    "cue:10": {
+     "meshes": 4,
+     "with_role": 4,
+     "correct": 3,
+     "accuracy": 0.75
+    },
+    "cue:11": {
+     "meshes": 52,
+     "with_role": 52,
+     "correct": 36,
+     "accuracy": 0.692
+    },
+    "cue:12": {
+     "meshes": 26,
+     "with_role": 26,
+     "correct": 8,
+     "accuracy": 0.308
+    },
+    "cue:13": {
+     "meshes": 10,
+     "with_role": 10,
+     "correct": 8,
+     "accuracy": 0.8
+    },
+    "cue:3": {
+     "meshes": 3,
+     "with_role": 3,
+     "correct": 3,
+     "accuracy": 1.0
+    },
+    "cue:4": {
+     "meshes": 13,
+     "with_role": 13,
+     "correct": 12,
+     "accuracy": 0.923
+    },
+    "cue:6": {
+     "meshes": 14,
+     "with_role": 14,
+     "correct": 2,
+     "accuracy": 0.143
+    },
+    "cue:7": {
+     "meshes": 35,
+     "with_role": 35,
+     "correct": 35,
+     "accuracy": 1.0
+    },
+    "cue:8": {
+     "meshes": 86,
+     "with_role": 86,
+     "correct": 72,
+     "accuracy": 0.837
+    },
+    "cue:9": {
+     "meshes": 44,
+     "with_role": 44,
+     "correct": 0,
+     "accuracy": 0.0
+    }
+   },
+   "confusions": [
+    [
+     "neutral",
+     "status_indicator",
+     136
+    ],
+    [
+     "neutral",
+     "interactive",
+     40
+    ],
+    [
+     "agent",
+     "status_indicator",
+     23
+    ],
+    [
+     "status_indicator",
+     "neutral",
+     16
+    ],
+    [
+     "structure_decor",
+     "status_indicator",
+     16
+    ],
+    [
+     "neutral",
+     "structure_decor",
+     16
+    ],
+    [
+     "interactive",
+     "status_indicator",
+     16
+    ],
+    [
+     "hazard",
+     "structure_decor",
+     9
+    ],
+    [
+     "status_indicator",
+     "interactive",
+     4
+    ],
+    [
+     "interactive",
+     "structure_decor",
+     4
+    ],
+    [
+     "agent",
+     "structure_decor",
+     4
+    ],
+    [
+     "hazard",
+     "status_indicator",
+     2
+    ],
+    [
+     "surface_path",
+     "structure_decor",
+     1
+    ],
+    [
+     "hazard",
+     "wayfinding",
+     1
+    ]
+   ],
+   "coded": {
+    "truth_sets": 8,
+    "truth_members": 141,
+    "members_found": 139,
+    "marked": 209,
+    "marked_in_a_truth_set": 139,
+    "detected_sets": 14,
+    "matching": 11,
+    "exact": 5,
+    "truth_sets_touched": 8
+   },
+   "representatives": {
+    "copies_of_right_reps": 3,
+    "copies_of_wrong_reps": 162,
+    "inherited_error": 162,
+    "inherited_unknown": 8,
+    "inherited_wrong_role": 154,
+    "reps_single": 13,
+    "reps_with_copies": 21,
+    "right_reps_with_copies": 1,
+    "wrong_copies_of_right_reps": 0,
+    "wrong_reps_single": 13,
+    "wrong_reps_single_unknown": 5,
+    "wrong_reps_single_wrong_role": 8,
+    "wrong_reps_with_copies": 20,
+    "wrong_reps_with_copies_unknown": 2,
+    "wrong_reps_with_copies_wrong_role": 18
+   },
+   "seconds": 26.9,
+   "failure": null
+  }
+ },
+ "pooled": {
+  "meshes": 1477,
+  "role_correct": 571,
+  "role_covered": 1178,
+  "role_accuracy": 0.485,
+  "role_coverage": 0.798,
+  "role_accuracy_all": 0.387,
+  "classed": 279,
+  "class_share": 0.189,
+  "class_correct": 0,
+  "class_accuracy": 0.0,
+  "majority_role": "neutral",
+  "majority_correct": 441,
+  "majority_accuracy": 0.299,
+  "per_role": {
+   "agent": {
+    "truth": 105,
+    "predicted": 26,
+    "tp": 20,
+    "missed": 85,
+    "false_positive": 6,
+    "precision": 0.769,
+    "recall": 0.19,
+    "missed_as": {
+     "structure_decor": 16,
+     "(none)": 39,
+     "status_indicator": 30
+    },
+    "false_from": {
+     "interactive": 6
+    }
+   },
+   "hazard": {
+    "truth": 105,
+    "predicted": 0,
+    "tp": 0,
+    "missed": 105,
+    "false_positive": 0,
+    "precision": null,
+    "recall": 0.0,
+    "missed_as": {
+     "(none)": 38,
+     "neutral": 28,
+     "structure_decor": 31,
+     "wayfinding": 5,
+     "status_indicator": 3
+    },
+    "false_from": {}
+   },
+   "interactive": {
+    "truth": 160,
+    "predicted": 92,
+    "tp": 28,
+    "missed": 132,
+    "false_positive": 64,
+    "precision": 0.304,
+    "recall": 0.175,
+    "missed_as": {
+     "structure_decor": 36,
+     "neutral": 15,
+     "(none)": 43,
+     "agent": 6,
+     "status_indicator": 32
+    },
+    "false_from": {
+     "status_indicator": 12,
+     "neutral": 52
+    }
+   },
+   "neutral": {
+    "truth": 441,
+    "predicted": 147,
+    "tp": 52,
+    "missed": 389,
+    "false_positive": 95,
+    "precision": 0.354,
+    "recall": 0.118,
+    "missed_as": {
+     "(none)": 120,
+     "interactive": 52,
+     "structure_decor": 70,
+     "status_indicator": 142,
+     "surface_path": 5
+    },
+    "false_from": {
+     "interactive": 15,
+     "hazard": 28,
+     "status_indicator": 52
+    }
+   },
+   "status_indicator": {
+    "truth": 191,
+    "predicted": 352,
+    "tp": 100,
+    "missed": 91,
+    "false_positive": 252,
+    "precision": 0.284,
+    "recall": 0.524,
+    "missed_as": {
+     "(none)": 23,
+     "interactive": 12,
+     "neutral": 52,
+     "wayfinding": 4
+    },
+    "false_from": {
+     "structure_decor": 45,
+     "neutral": 142,
+     "interactive": 32,
+     "hazard": 3,
+     "agent": 30
+    }
+   },
+   "structure_decor": {
+    "truth": 419,
+    "predicted": 528,
+    "tp": 353,
+    "missed": 66,
+    "false_positive": 175,
+    "precision": 0.669,
+    "recall": 0.842,
+    "missed_as": {
+     "status_indicator": 45,
+     "(none)": 20,
+     "surface_path": 1
+    },
+    "false_from": {
+     "surface_path": 22,
+     "interactive": 36,
+     "hazard": 31,
+     "neutral": 70,
+     "agent": 16
+    }
+   },
+   "surface_path": {
+    "truth": 23,
+    "predicted": 7,
+    "tp": 1,
+    "missed": 22,
+    "false_positive": 6,
+    "precision": 0.143,
+    "recall": 0.043,
+    "missed_as": {
+     "structure_decor": 22
+    },
+    "false_from": {
+     "structure_decor": 1,
+     "neutral": 5
+    }
+   },
+   "wayfinding": {
+    "truth": 33,
+    "predicted": 26,
+    "tp": 17,
+    "missed": 16,
+    "false_positive": 9,
+    "precision": 0.654,
+    "recall": 0.515,
+    "missed_as": {
+     "(none)": 16
+    },
+    "false_from": {
+     "status_indicator": 4,
+     "hazard": 5
+    }
+   }
+  },
+  "truth_class_lamp": {
+   "truth": 46,
+   "as_status_indicator": 46,
+   "class_lamp_predicted": 0,
+   "missed_as": {}
+  },
+  "sources": {
+   "clip": {
+    "meshes": 88,
+    "with_role": 41,
+    "correct": 6,
+    "accuracy": 0.146
+   },
+   "cluster-copy": {
+    "meshes": 490,
+    "with_role": 238,
+    "correct": 52,
+    "accuracy": 0.218
+   },
+   "cue:1": {
+    "meshes": 7,
+    "with_role": 7,
+    "correct": 1,
+    "accuracy": 0.143
+   },
+   "cue:10": {
+    "meshes": 24,
+    "with_role": 24,
+    "correct": 17,
+    "accuracy": 0.708
+   },
+   "cue:11": {
+    "meshes": 147,
+    "with_role": 147,
+    "correct": 52,
+    "accuracy": 0.354
+   },
+   "cue:12": {
+    "meshes": 130,
+    "with_role": 130,
+    "correct": 14,
+    "accuracy": 0.108
+   },
+   "cue:13": {
+    "meshes": 92,
+    "with_role": 92,
+    "correct": 79,
+    "accuracy": 0.859
+   },
+   "cue:2": {
+    "meshes": 5,
+    "with_role": 5,
+    "correct": 5,
+    "accuracy": 1.0
+   },
+   "cue:3": {
+    "meshes": 26,
+    "with_role": 26,
+    "correct": 20,
+    "accuracy": 0.769
+   },
+   "cue:4": {
+    "meshes": 46,
+    "with_role": 46,
+    "correct": 44,
+    "accuracy": 0.957
+   },
+   "cue:5": {
+    "meshes": 2,
+    "with_role": 2,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "cue:6": {
+    "meshes": 42,
+    "with_role": 42,
+    "correct": 9,
+    "accuracy": 0.214
+   },
+   "cue:7": {
+    "meshes": 104,
+    "with_role": 104,
+    "correct": 104,
+    "accuracy": 1.0
+   },
+   "cue:8": {
+    "meshes": 202,
+    "with_role": 202,
+    "correct": 156,
+    "accuracy": 0.772
+   },
+   "cue:9": {
+    "meshes": 72,
+    "with_role": 72,
+    "correct": 12,
+    "accuracy": 0.167
+   }
+  },
+  "confusions": [
+   [
+    "neutral",
+    "status_indicator",
+    142
+   ],
+   [
+    "neutral",
+    "structure_decor",
+    70
+   ],
+   [
+    "status_indicator",
+    "neutral",
+    52
+   ],
+   [
+    "neutral",
+    "interactive",
+    52
+   ],
+   [
+    "structure_decor",
+    "status_indicator",
+    45
+   ],
+   [
+    "interactive",
+    "structure_decor",
+    36
+   ],
+   [
+    "interactive",
+    "status_indicator",
+    32
+   ],
+   [
+    "hazard",
+    "structure_decor",
+    31
+   ],
+   [
+    "agent",
+    "status_indicator",
+    30
+   ],
+   [
+    "hazard",
+    "neutral",
+    28
+   ],
+   [
+    "surface_path",
+    "structure_decor",
+    22
+   ],
+   [
+    "agent",
+    "structure_decor",
+    16
+   ],
+   [
+    "interactive",
+    "neutral",
+    15
+   ],
+   [
+    "status_indicator",
+    "interactive",
+    12
+   ],
+   [
+    "interactive",
+    "agent",
+    6
+   ],
+   [
+    "hazard",
+    "wayfinding",
+    5
+   ],
+   [
+    "neutral",
+    "surface_path",
+    5
+   ],
+   [
+    "status_indicator",
+    "wayfinding",
+    4
+   ],
+   [
+    "hazard",
+    "status_indicator",
+    3
+   ],
+   [
+    "structure_decor",
+    "surface_path",
+    1
+   ]
+  ],
+  "coded": {
+   "truth_sets": 28,
+   "truth_members": 399,
+   "members_found": 377,
+   "marked": 589,
+   "marked_in_a_truth_set": 377,
+   "detected_sets": 46,
+   "matching": 33,
+   "exact": 19,
+   "truth_sets_touched": 27
+  },
+  "representatives": {
+   "copies_of_right_reps": 52,
+   "copies_of_wrong_reps": 438,
+   "inherited_error": 438,
+   "inherited_unknown": 252,
+   "inherited_wrong_role": 186,
+   "reps_single": 21,
+   "reps_with_copies": 67,
+   "right_reps_with_copies": 6,
+   "wrong_copies_of_right_reps": 0,
+   "wrong_reps_single": 21,
+   "wrong_reps_single_unknown": 13,
+   "wrong_reps_single_wrong_role": 8,
+   "wrong_reps_with_copies": 61,
+   "wrong_reps_with_copies_unknown": 34,
+   "wrong_reps_with_copies_wrong_role": 27
+  }
+ }
+}

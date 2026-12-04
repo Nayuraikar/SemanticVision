@@ -1,0 +1,552 @@
+{
+ "a": {
+  "road": {
+   "report": "112 identified 0 uncertain 0 unknown 46 animated",
+   "activity": "cross_road",
+   "boxes": 12,
+   "key_pairs": 10,
+   "by_colour": 0,
+   "path": "new",
+   "hidden": [
+    "Hidden: Park a vehicle (this scene lacks parking boundaries or bays)."
+   ]
+  },
+  "industrial": {
+   "report": "428 identified 8 uncertain 0 unknown 134 animated",
+   "activity": "monitor",
+   "boxes": 9,
+   "key_pairs": 10,
+   "by_colour": 1,
+   "path": "new",
+   "hidden": [
+    "Hidden: Emergency response (this scene lacks emergency stop or exit indicators)."
+   ]
+  },
+  "airport": {
+   "report": "179 identified 81 uncertain 0 unknown 76 animated",
+   "activity": "find_gate",
+   "boxes": 8,
+   "key_pairs": 1,
+   "by_colour": 0,
+   "path": "new",
+   "hidden": []
+  }
+ },
+ "b": {
+  "road": {
+   "offered": [
+    "Cross the road",
+    "Walk along the pavement",
+    "Drive a car",
+    "Free explore"
+   ],
+   "hidden": [
+    "Hidden: Park a vehicle (this scene lacks parking boundaries or bays)."
+   ]
+  },
+  "airport": {
+   "offered": [
+    "Find departure gate",
+    "Collect baggage",
+    "Navigate terminal",
+    "Board a flight",
+    "Free explore"
+   ],
+   "hidden": []
+  },
+  "supermarket": {
+   "offered": [
+    "Find a product",
+    "Compare products",
+    "Shop for items",
+    "Checkout",
+    "Free explore"
+   ],
+   "hidden": []
+  },
+  "industrial": {
+   "offered": [
+    "Monitor machinery",
+    "Operate equipment",
+    "Inspect a fault",
+    "Free explore"
+   ],
+   "hidden": [
+    "Hidden: Emergency response (this scene lacks emergency stop or exit indicators)."
+   ]
+  },
+  "railway": {
+   "offered": [
+    "Find a platform",
+    "Board a train",
+    "Navigate the station",
+    "Wait for a train",
+    "Free explore"
+   ],
+   "hidden": []
+  },
+  "hospital": {
+   "offered": [
+    "Find a department",
+    "Find equipment",
+    "Navigate to exit",
+    "Inspect equipment",
+    "Free explore"
+   ],
+   "hidden": []
+  }
+ },
+ "c": {
+  "camera_moved_m": 7.66,
+  "panel_edge_correlation_12_13_control": [
+   0.762,
+   0.977,
+   0.26
+  ]
+ },
+ "g": {
+  "object": "veh10_ind_r",
+  "frames": [
+   {
+    "time": 11.47,
+    "rect": {
+     "x": 228,
+     "y": 298,
+     "w": 33,
+     "h": 6
+    }
+   },
+   {
+    "time": 12.02,
+    "rect": {
+     "x": 147,
+     "y": 304,
+     "w": 29,
+     "h": 9
+    }
+   },
+   {
+    "time": 12.52,
+    "rect": {
+     "x": 21,
+     "y": 314,
+     "w": 12,
+     "h": 15
+    },
+    "panel_edge_correlation": [
+     0.768,
+     0.992,
+     0.244
+    ]
+   }
+  ]
+ },
+ "d": {
+  "cross_road": {
+   "control": "walk",
+   "top": [
+    "veh13",
+    "veh13_ind_r",
+    "veh16",
+    "veh17_ind",
+    "veh16_ind"
+   ],
+   "tags": [
+    "veh13:hazard",
+    "veh13_ind_r:signal",
+    "veh16:hazard",
+    "veh17_ind:signal",
+    "veh16_ind:signal"
+   ]
+  },
+  "walk_pavement": {
+   "control": "walk",
+   "top": [
+    "veh9",
+    "veh9_brake",
+    "veh9_ind_r",
+    "veh15_ind",
+    "veh15"
+   ],
+   "tags": [
+    "veh9:hazard",
+    "veh9_brake:signal",
+    "veh9_ind_r:signal",
+    "veh15_ind:signal",
+    "veh15:hazard"
+   ]
+  },
+  "drive_car": {
+   "control": "drive",
+   "top": [
+    "veh22",
+    "veh20",
+    "veh22_ind",
+    "veh18_ind_r",
+    "veh18"
+   ],
+   "tags": [
+    "veh22:hazard",
+    "veh20:hazard",
+    "veh22_ind:signal",
+    "veh18_ind_r:signal",
+    "veh18:hazard"
+   ]
+  }
+ },
+ "e": {
+  "moved_m": 6.14,
+  "heading_change_rad": -1.89,
+  "speed_before_space": -2.04,
+  "speed_after_space": -0.0
+ },
+ "h": {
+  "lamp": "annunciator_panel_1_lamp_1_red",
+  "normal_warning_critical": [
+   {
+    "priority": 0.49755761644368707,
+    "health": "normal",
+    "safety": 0,
+    "rank": 96
+   },
+   {
+    "priority": 0.6,
+    "health": "warning",
+    "safety": 0.6,
+    "rank": 1
+   },
+   {
+    "priority": 0.8,
+    "health": "critical",
+    "safety": 0.8,
+    "rank": 1
+   }
+  ],
+  "seen_within_sim_s": [
+   0.18,
+   0.35
+  ]
+ },
+ "f": {
+  "lamp": "lamp annunciator_panel_1_lamp_1_red | set to normal (simulated) | state now: normal \u00b7 role status indicator | Close",
+  "control": "valve valve_1_body_red | switched on | state now: green \u00b7 role interactive | Close",
+  "control_id": "valve_1_body_red"
+ },
+ "f_items": {
+  "airport": {
+   "id": "baggage_suitcase_1_red",
+   "result": "suitcase baggage_suitcase_1_red | selected: its box follows it | state now: off \u00b7 role structure decor | Close",
+   "counter": "suitcase selected: baggage_suitcase_1_red"
+  },
+  "supermarket": {
+   "id": "pack_cereal_strawberry_red_gondola_1_west_l1_01",
+   "result": "cereal pack_cereal_strawberry_red_gondola_1_west_l1_01 | collected (1 items in cart) | state now: off \u00b7 role structure decor | Close",
+   "counter": "1 items in cart"
+  }
+ },
+ "i_road_lamps": {
+  "red": "sig_S_red",
+  "green": "sig_E_green",
+  "typical": 78.3,
+  "before": 34.6,
+  "after": 36.2,
+  "names": [
+   "RED",
+   "GREEN"
+  ]
+ },
+ "i_road": {
+  "lamp_pairs": [
+   {
+    "pair": "BROWN / RED",
+    "ids": [
+     "veh10_ind",
+     "sig_N_red"
+    ],
+    "lamps": true,
+    "before": 4.1,
+    "after": 5.6,
+    "target": 25,
+    "outcome": "cue"
+   },
+   {
+    "pair": "BROWN / RED",
+    "ids": [
+     "veh12_ind_r",
+     "sig_N_red"
+    ],
+    "lamps": true,
+    "before": 6.7,
+    "after": 5.1,
+    "target": 25,
+    "outcome": "cue"
+   },
+   {
+    "pair": "RED / GREEN",
+    "ids": [
+     "sig_N_red",
+     "sig_N_green"
+    ],
+    "lamps": true,
+    "before": 8.0,
+    "after": 17.5,
+    "target": 25,
+    "outcome": "cue"
+   },
+   {
+    "pair": "BROWN / GREEN",
+    "ids": [
+     "veh12_ind_r",
+     "sig_N_green"
+    ],
+    "lamps": true,
+    "before": 9.3,
+    "after": 15.2,
+    "target": 25,
+    "outcome": "cue"
+   },
+   {
+    "pair": "RED / BROWN",
+    "ids": [
+     "sig_N_red",
+     "sig_N_amber"
+    ],
+    "lamps": true,
+    "before": 4.4,
+    "after": 1.8,
+    "target": 25,
+    "outcome": "cue"
+   },
+   {
+    "pair": "GREEN / BROWN",
+    "ids": [
+     "sig_N_green",
+     "sig_N_amber"
+    ],
+    "lamps": true,
+    "before": 9.7,
+    "after": 16.6,
+    "target": 25,
+    "outcome": "cue"
+   }
+  ],
+  "by_colour": 0,
+  "of": 10,
+  "cues": [
+   "BROWN",
+   "GREEN",
+   "RED"
+  ],
+  "reply": {
+   "n": 17,
+   "ms": 499.30000000447035,
+   "mode": "whole",
+   "activity": "cross_road",
+   "path": "new",
+   "objects": 90,
+   "held": 0,
+   "rejected": 0,
+   "separated": 0,
+   "status": "iteration cap",
+   "colours": 45,
+   "dropped": 0,
+   "shiftMean": 5.079321403808064,
+   "shiftMax": 16.72979026178467
+  }
+ },
+ "i_railway_lamps": {
+  "red": "train_line1_west_car1_door_lamp",
+  "green": "escalator_south_up_top_lamp",
+  "typical": 78.0,
+  "before": 28.9,
+  "after": 28.9,
+  "names": [
+   "RED",
+   "GREEN"
+  ]
+ },
+ "i_railway": {
+  "lamp_pairs": [
+   {
+    "pair": "GREEN / AMBER",
+    "ids": [
+     "fare_gate_north_lane3_lamp",
+     "arrival_board_east_north_row2_status_lamp"
+    ],
+    "lamps": true,
+    "before": 9.9,
+    "after": 9.9,
+    "target": 25,
+    "outcome": "cue"
+   }
+  ],
+  "by_colour": 1,
+  "of": 10,
+  "cues": [
+   "GREEN",
+   "PINK"
+  ],
+  "reply": {
+   "n": 5,
+   "ms": 1561.6000000014901,
+   "mode": "whole",
+   "activity": "find_platform",
+   "path": "new",
+   "objects": 440,
+   "held": 0,
+   "rejected": 0,
+   "separated": 0,
+   "status": "update cap",
+   "colours": 60,
+   "dropped": 25,
+   "shiftMean": 2.443041283928478,
+   "shiftMax": 15.03439338968529
+  }
+ },
+ "i_car": {
+  "cloth_vs_car": {
+   "typical": 53.5,
+   "before": 1.6,
+   "after": 13.3,
+   "names": [
+    "GREEN",
+    "RED"
+   ]
+  },
+  "upload_report": "Analysis report: 2 identified \u00b7 1 uncertain \u00b7 0 unknown \u00b7 0 animated",
+  "pairs": [
+   {
+    "pair": "RED / GREEN",
+    "ids": [
+     "Fabric",
+     "ToyCar"
+    ],
+    "lamps": false,
+    "before": 1.6,
+    "after": 13.3,
+    "pass": true,
+    "why": ""
+   }
+  ],
+  "passed": 1,
+  "of": 1,
+  "reply": {
+   "n": 1,
+   "ms": 29.100000001490116,
+   "mode": "whole",
+   "activity": "move_through",
+   "objects": 3,
+   "held": 0,
+   "rejected": 1,
+   "separated": 0
+  }
+ },
+ "controls": {
+  "drag_look_yaw_rad": 0.6,
+  "held_panel2_vs_3_mean_abs": 0.0,
+  "control_panel1_vs_2_mean_abs": 6.572,
+  "strength_0_pairs": 93,
+  "strength_0_max_abs_after_minus_before": 0.0,
+  "split_line_at": 0.3,
+  "cabin_camera_to_car_m": 0.0
+ },
+ "shots": {
+  "supermarket": {
+   "path": "new",
+   "mode": "whole",
+   "reply": {
+    "n": 11,
+    "ms": 439.29999999701977,
+    "mode": "whole",
+    "activity": "find_product",
+    "path": "new",
+    "objects": 378,
+    "held": 0,
+    "rejected": 0,
+    "separated": 0,
+    "status": "converged",
+    "colours": 44,
+    "dropped": 0,
+    "shiftMean": 2.3038111575824343,
+    "shiftMax": 10.265683788397627
+   },
+   "counts": {
+    "alreadyClear": 457,
+    "colour": 3,
+    "cue": 3,
+    "unresolved": 4
+   },
+   "key": 10,
+   "worsened_on_screen": 8,
+   "cues": 3,
+   "cues_omitted": 1,
+   "frames_per_s_headless": 40.4,
+   "textured_note": []
+  },
+  "road": {
+   "path": "new",
+   "mode": "whole",
+   "reply": {
+    "n": 32,
+    "ms": 196.30000000447035,
+    "mode": "whole",
+    "activity": "cross_road",
+    "path": "new",
+    "objects": 91,
+    "held": 0,
+    "rejected": 0,
+    "separated": 0,
+    "status": "update cap",
+    "colours": 41,
+    "dropped": 0,
+    "shiftMean": 4.230270894956637,
+    "shiftMax": 19.743567289829542
+   },
+   "counts": {
+    "alreadyClear": 226,
+    "colour": 0,
+    "cue": 9,
+    "unresolved": 1
+   },
+   "key": 10,
+   "worsened_on_screen": 0,
+   "cues": 7,
+   "cues_omitted": 0,
+   "frames_per_s_headless": 60.0,
+   "textured_note": []
+  },
+  "industrial": {
+   "path": "new",
+   "mode": "whole",
+   "reply": {
+    "n": 14,
+    "ms": 364.69999999552965,
+    "mode": "whole",
+    "activity": "monitor",
+    "path": "new",
+    "objects": 318,
+    "held": 0,
+    "rejected": 0,
+    "separated": 0,
+    "status": "converged",
+    "colours": 59,
+    "dropped": 0,
+    "shiftMean": 2.136004978127269,
+    "shiftMax": 9.373792256803696
+   },
+   "counts": {
+    "alreadyClear": 739,
+    "colour": 0,
+    "cue": 9,
+    "unresolved": 1
+   },
+   "key": 10,
+   "worsened_on_screen": 10,
+   "cues": 6,
+   "cues_omitted": 4,
+   "frames_per_s_headless": 45.0,
+   "textured_note": []
+  }
+ },
+ "error_i": "the red cloth and the green car did not move apart: {'typical': 53.5, 'before': 1.6, 'after': 1.6, 'names': ['GREEN', 'RED']}"
+}

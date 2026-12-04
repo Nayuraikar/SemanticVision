@@ -15,6 +15,11 @@ export function backdropMode(route: Route | null): BackdropMode {
     case "scenes": return "picker";
     case "sim": return "sim";
     case "calibrate":
+    case "explore":
+    case "guided":
+    case "eval-labeller":
+    case "study":
+    case "integration":
     case "pagp": return "off";
     default: return "hero";
   }

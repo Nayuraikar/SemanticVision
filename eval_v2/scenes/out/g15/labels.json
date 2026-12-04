@@ -1,0 +1,145 @@
+{
+ "floor_main": {
+  "class": "floor",
+  "role": "surface_path"
+ },
+ "wall_back": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "wall_left": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "desk_1a": {
+  "class": "desk",
+  "role": "structure_decor"
+ },
+ "desk_1b": {
+  "class": "desk",
+  "role": "structure_decor"
+ },
+ "cabinet_2a": {
+  "class": "cabinet",
+  "role": "structure_decor"
+ },
+ "cabinet_2b": {
+  "class": "cabinet",
+  "role": "structure_decor"
+ },
+ "chair_3a": {
+  "class": "chair",
+  "role": "interactive"
+ },
+ "chair_3b": {
+  "class": "chair",
+  "role": "interactive"
+ },
+ "rack_4a": {
+  "class": "rack",
+  "role": "structure_decor"
+ },
+ "rack_4b": {
+  "class": "rack",
+  "role": "structure_decor"
+ },
+ "console_5a": {
+  "class": "console",
+  "role": "interactive"
+ },
+ "console_5b": {
+  "class": "console",
+  "role": "interactive"
+ },
+ "status_lamp_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "status_lamp_0_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_0_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_0_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_1_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "status_lamp_1_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_1_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_1_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_2_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "indicator_2_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_2_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_2_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "alarm_3": {
+  "class": "alarm",
+  "role": "interactive",
+  "task_tags": [
+   "hazard"
+  ]
+ }
+}

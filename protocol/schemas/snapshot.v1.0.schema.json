@@ -491,6 +491,12 @@
           "title": "Task Tags",
           "type": "array"
         },
+        "hold": {
+          "default": false,
+          "description": "do not change: returned with its authored colours and no cue; still seen by the solver",
+          "title": "Hold",
+          "type": "boolean"
+        },
         "lit_color": {
           "anyOf": [
             {

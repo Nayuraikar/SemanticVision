@@ -1,0 +1,236 @@
+
+ RUN  v2.1.9 /Users/nayana/Downloads/SemanticVision/viewer
+
+pair | observer | priorities | before -> after (target) | max shift | outcome | convergence
+red/green | protan 0.5 | high | 32.8 -> 32.8 (25.0) | 0.0 | already clear | converged
+red/green | protan 0.5 | low | 32.8 -> 32.8 (25.0) | 0.0 | already clear | converged
+red/green | protan 0.5 | mixed-held | 32.8 -> 32.8 (25.0) | 0.0 | already clear | converged
+red/green | protan 1 | high | 19.1 -> 25.0 (25.0) | 6.5 | separated by colour | converged
+red/green | protan 1 | low | 19.1 -> 19.1 (25.0) | 0.0 | needs cue | converged
+red/green | protan 1 | mixed-held | 19.1 -> 25.0 (25.0) | 5.5 | separated by colour | converged
+red/green | deutan 0.5 | high | 24.2 -> 25.0 (25.0) | 2.3 | separated by colour | converged
+red/green | deutan 0.5 | low | 24.2 -> 24.2 (25.0) | 0.0 | needs cue | converged
+red/green | deutan 0.5 | mixed-held | 24.2 -> 25.1 (25.0) | 1.9 | separated by colour | converged
+red/green | deutan 1 | high | 2.5 -> 24.7 (25.0) | 12.6 | needs cue | converged
+red/green | deutan 1 | low | 2.5 -> 2.5 (25.0) | 0.0 | needs cue | converged
+red/green | deutan 1 | mixed-held | 2.5 -> 12.9 (25.0) | 9.7 | needs cue | converged
+red/green | tritan 0.5 | high | 65.0 -> 65.0 (25.0) | 0.0 | already clear | converged
+red/green | tritan 0.5 | low | 65.0 -> 65.0 (25.0) | 0.0 | already clear | converged
+red/green | tritan 0.5 | mixed-held | 65.0 -> 65.0 (25.0) | 0.0 | already clear | converged
+red/green | tritan 1 | high | 62.3 -> 62.3 (25.0) | 0.0 | already clear | converged
+red/green | tritan 1 | low | 62.3 -> 62.3 (25.0) | 0.0 | already clear | converged
+red/green | tritan 1 | mixed-held | 62.3 -> 62.3 (25.0) | 0.0 | already clear | converged
+orange/green | protan 0.5 | high | 14.9 -> 24.9 (25.0) | 10.2 | needs cue | converged
+orange/green | protan 0.5 | low | 14.9 -> 14.9 (25.0) | 0.0 | needs cue | converged
+orange/green | protan 0.5 | mixed-held | 14.9 -> 16.2 (25.0) | 3.9 | needs cue | converged
+orange/green | protan 1 | high | 2.3 -> 21.8 (25.0) | 12.7 | needs cue | converged
+orange/green | protan 1 | low | 2.3 -> 2.3 (25.0) | 0.0 | needs cue | converged
+orange/green | protan 1 | mixed-held | 2.3 -> 9.9 (25.0) | 7.7 | needs cue | converged
+orange/green | deutan 0.5 | high | 14.5 -> 24.3 (25.0) | 9.2 | needs cue | converged
+orange/green | deutan 0.5 | low | 14.5 -> 14.5 (25.0) | 0.0 | needs cue | converged
+orange/green | deutan 0.5 | mixed-held | 14.5 -> 18.6 (25.0) | 6.4 | needs cue | converged
+orange/green | deutan 1 | high | 7.9 -> 24.4 (25.0) | 11.2 | needs cue | converged
+orange/green | deutan 1 | low | 7.9 -> 7.9 (25.0) | 0.0 | needs cue | converged
+orange/green | deutan 1 | mixed-held | 7.9 -> 16.1 (25.0) | 8.3 | needs cue | converged
+orange/green | tritan 0.5 | high | 43.6 -> 43.6 (25.0) | 0.0 | already clear | converged
+orange/green | tritan 0.5 | low | 43.6 -> 43.6 (25.0) | 0.0 | already clear | converged
+orange/green | tritan 0.5 | mixed-held | 43.6 -> 43.6 (25.0) | 0.0 | already clear | converged
+orange/green | tritan 1 | high | 47.7 -> 47.7 (25.0) | 0.0 | already clear | converged
+orange/green | tritan 1 | low | 47.7 -> 47.7 (25.0) | 0.0 | already clear | converged
+orange/green | tritan 1 | mixed-held | 47.7 -> 47.7 (25.0) | 0.0 | already clear | converged
+brown/green | protan 0.5 | high | 11.8 -> 24.8 (25.0) | 9.3 | needs cue | converged
+brown/green | protan 0.5 | low | 11.8 -> 11.8 (25.0) | 0.0 | needs cue | converged
+brown/green | protan 0.5 | mixed-held | 11.8 -> 15.4 (25.0) | 5.7 | needs cue | converged
+brown/green | protan 1 | high | 6.2 -> 25.0 (25.0) | 9.7 | needs cue | converged
+brown/green | protan 1 | low | 6.2 -> 6.2 (25.0) | 0.0 | needs cue | converged
+brown/green | protan 1 | mixed-held | 6.2 -> 14.8 (25.0) | 8.4 | needs cue | converged
+brown/green | deutan 0.5 | high | 10.1 -> 25.0 (25.0) | 10.6 | separated by colour | converged
+brown/green | deutan 0.5 | low | 10.1 -> 10.1 (25.0) | 0.0 | needs cue | converged
+brown/green | deutan 0.5 | mixed-held | 10.1 -> 12.4 (25.0) | 4.4 | needs cue | converged
+brown/green | deutan 1 | high | 2.5 -> 24.3 (25.0) | 12.3 | needs cue | converged
+brown/green | deutan 1 | low | 2.5 -> 2.5 (25.0) | 0.0 | needs cue | converged
+brown/green | deutan 1 | mixed-held | 2.5 -> 10.9 (25.0) | 8.4 | needs cue | converged
+brown/green | tritan 0.5 | high | 33.0 -> 33.0 (25.0) | 0.0 | already clear | converged
+brown/green | tritan 0.5 | low | 33.0 -> 33.0 (25.0) | 0.0 | already clear | converged
+brown/green | tritan 0.5 | mixed-held | 33.0 -> 33.0 (25.0) | 0.0 | already clear | converged
+brown/green | tritan 1 | high | 39.3 -> 39.3 (25.0) | 0.0 | already clear | converged
+brown/green | tritan 1 | low | 39.3 -> 39.3 (25.0) | 0.0 | already clear | converged
+brown/green | tritan 1 | mixed-held | 39.3 -> 39.3 (25.0) | 0.0 | already clear | converged
+pink/grey | protan 0.5 | high | 15.4 -> 24.1 (23.9) | 8.3 | separated by colour | converged
+pink/grey | protan 0.5 | low | 15.4 -> 15.4 (23.9) | 0.0 | needs cue | converged
+pink/grey | protan 0.5 | mixed-held | 15.4 -> 22.6 (23.9) | 8.1 | needs cue | converged
+pink/grey | protan 1 | high | 7.4 -> 23.8 (23.9) | 11.3 | needs cue | converged
+pink/grey | protan 1 | low | 7.4 -> 7.4 (23.9) | 0.0 | needs cue | converged
+pink/grey | protan 1 | mixed-held | 7.4 -> 15.3 (23.9) | 7.5 | needs cue | converged
+pink/grey | deutan 0.5 | high | 13.3 -> 23.9 (23.9) | 7.3 | needs cue | converged
+pink/grey | deutan 0.5 | low | 13.3 -> 13.3 (23.9) | 0.0 | needs cue | converged
+pink/grey | deutan 0.5 | mixed-held | 13.3 -> 16.8 (23.9) | 6.0 | needs cue | converged
+pink/grey | deutan 1 | high | 4.2 -> 24.0 (23.9) | 9.0 | separated by colour | converged
+pink/grey | deutan 1 | low | 4.2 -> 4.2 (23.9) | 0.0 | needs cue | converged
+pink/grey | deutan 1 | mixed-held | 4.2 -> 14.5 (23.9) | 9.5 | needs cue | converged
+pink/grey | tritan 0.5 | high | 23.8 -> 24.2 (23.9) | 1.1 | separated by colour | converged
+pink/grey | tritan 0.5 | low | 23.8 -> 23.8 (23.9) | 0.0 | needs cue | converged
+pink/grey | tritan 0.5 | mixed-held | 23.8 -> 23.8 (23.9) | 0.0 | needs cue | converged
+pink/grey | tritan 1 | high | 24.7 -> 24.7 (23.9) | 0.0 | already clear | converged
+pink/grey | tritan 1 | low | 24.7 -> 24.7 (23.9) | 0.0 | already clear | converged
+pink/grey | tritan 1 | mixed-held | 24.7 -> 24.7 (23.9) | 0.0 | already clear | converged
+blue/purple | protan 0.5 | high | 6.1 -> 13.5 (13.5) | 5.3 | needs cue | converged
+blue/purple | protan 0.5 | low | 6.1 -> 6.1 (13.5) | 0.0 | needs cue | converged
+blue/purple | protan 0.5 | mixed-held | 6.1 -> 13.3 (13.5) | 7.7 | needs cue | converged
+blue/purple | protan 1 | high | 2.2 -> 13.6 (13.5) | 6.5 | separated by colour | converged
+blue/purple | protan 1 | low | 2.2 -> 2.2 (13.5) | 0.0 | needs cue | converged
+blue/purple | protan 1 | mixed-held | 2.2 -> 11.1 (13.5) | 8.5 | needs cue | converged
+blue/purple | deutan 0.5 | high | 5.2 -> 13.5 (13.5) | 6.0 | separated by colour | converged
+blue/purple | deutan 0.5 | low | 5.2 -> 5.2 (13.5) | 0.0 | needs cue | converged
+blue/purple | deutan 0.5 | mixed-held | 5.2 -> 13.5 (13.5) | 8.0 | needs cue | converged
+blue/purple | deutan 1 | high | 4.1 -> 13.4 (13.5) | 6.1 | needs cue | converged
+blue/purple | deutan 1 | low | 4.1 -> 4.1 (13.5) | 0.0 | needs cue | converged
+blue/purple | deutan 1 | mixed-held | 4.1 -> 10.3 (13.5) | 7.5 | needs cue | converged
+blue/purple | tritan 0.5 | high | 18.9 -> 18.9 (13.5) | 0.0 | already clear | converged
+blue/purple | tritan 0.5 | low | 18.9 -> 18.9 (13.5) | 0.0 | already clear | converged
+blue/purple | tritan 0.5 | mixed-held | 18.9 -> 18.9 (13.5) | 0.0 | already clear | converged
+blue/purple | tritan 1 | high | 33.5 -> 33.5 (13.5) | 0.0 | already clear | converged
+blue/purple | tritan 1 | low | 33.5 -> 33.5 (13.5) | 0.0 | already clear | converged
+blue/purple | tritan 1 | mixed-held | 33.5 -> 33.5 (13.5) | 0.0 | already clear | converged
+yellow/green | protan 0.5 | high | 9.5 -> 19.2 (19.1) | 7.5 | separated by colour | converged
+yellow/green | protan 0.5 | low | 9.5 -> 9.5 (19.1) | 0.0 | needs cue | converged
+yellow/green | protan 0.5 | mixed-held | 9.5 -> 15.9 (19.1) | 7.4 | needs cue | converged
+yellow/green | protan 1 | high | 5.6 -> 19.1 (19.1) | 7.6 | separated by colour | converged
+yellow/green | protan 1 | low | 5.6 -> 5.6 (19.1) | 0.0 | needs cue | converged
+yellow/green | protan 1 | mixed-held | 5.6 -> 14.6 (19.1) | 8.6 | needs cue | converged
+yellow/green | deutan 0.5 | high | 10.7 -> 19.4 (19.1) | 7.5 | separated by colour | converged
+yellow/green | deutan 0.5 | low | 10.7 -> 10.7 (19.1) | 0.0 | needs cue | converged
+yellow/green | deutan 0.5 | mixed-held | 10.7 -> 17.4 (19.1) | 7.4 | needs cue | converged
+yellow/green | deutan 1 | high | 9.4 -> 19.1 (19.1) | 7.5 | separated by colour | converged
+yellow/green | deutan 1 | low | 9.4 -> 9.4 (19.1) | 0.0 | needs cue | converged
+yellow/green | deutan 1 | mixed-held | 9.4 -> 17.5 (19.1) | 8.2 | needs cue | converged
+yellow/green | tritan 0.5 | high | 21.4 -> 21.4 (19.1) | 0.0 | already clear | converged
+yellow/green | tritan 0.5 | low | 21.4 -> 21.4 (19.1) | 0.0 | already clear | converged
+yellow/green | tritan 0.5 | mixed-held | 21.4 -> 21.4 (19.1) | 0.0 | already clear | converged
+yellow/green | tritan 1 | high | 37.6 -> 37.6 (19.1) | 0.0 | already clear | converged
+yellow/green | tritan 1 | low | 37.6 -> 37.6 (19.1) | 0.0 | already clear | converged
+yellow/green | tritan 1 | mixed-held | 37.6 -> 37.6 (19.1) | 0.0 | already clear | converged
+blue/green (tritan) | protan 0.5 | high | 32.9 -> 32.9 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | protan 0.5 | low | 32.9 -> 32.9 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | protan 0.5 | mixed-held | 32.9 -> 32.9 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | protan 1 | high | 33.3 -> 33.3 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | protan 1 | low | 33.3 -> 33.3 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | protan 1 | mixed-held | 33.3 -> 33.3 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 0.5 | high | 30.1 -> 30.1 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 0.5 | low | 30.1 -> 30.1 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 0.5 | mixed-held | 30.1 -> 30.1 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 1 | high | 27.2 -> 27.2 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 1 | low | 27.2 -> 27.2 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | deutan 1 | mixed-held | 27.2 -> 27.2 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | tritan 0.5 | high | 28.5 -> 28.5 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | tritan 0.5 | low | 28.5 -> 28.5 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | tritan 0.5 | mixed-held | 28.5 -> 28.5 (25.0) | 0.0 | already clear | converged
+blue/green (tritan) | tritan 1 | high | 10.4 -> 25.1 (25.0) | 8.4 | separated by colour | converged
+blue/green (tritan) | tritan 1 | low | 10.4 -> 10.4 (25.0) | 0.0 | needs cue | converged
+blue/green (tritan) | tritan 1 | mixed-held | 10.4 -> 15.8 (25.0) | 7.0 | needs cue | converged
+yellow/pink (tritan) | protan 0.5 | high | 31.2 -> 31.2 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | protan 0.5 | low | 31.2 -> 31.2 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | protan 0.5 | mixed-held | 31.2 -> 31.2 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | protan 1 | high | 26.1 -> 26.1 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | protan 1 | low | 26.1 -> 26.1 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | protan 1 | mixed-held | 26.1 -> 26.1 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | deutan 0.5 | high | 25.9 -> 25.9 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | deutan 0.5 | low | 25.9 -> 25.9 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | deutan 0.5 | mixed-held | 25.9 -> 25.9 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | deutan 1 | high | 19.5 -> 25.1 (25.0) | 6.4 | separated by colour | converged
+yellow/pink (tritan) | deutan 1 | low | 19.5 -> 19.5 (25.0) | 0.0 | needs cue | converged
+yellow/pink (tritan) | deutan 1 | mixed-held | 19.5 -> 24.8 (25.0) | 5.2 | needs cue | converged
+yellow/pink (tritan) | tritan 0.5 | high | 31.7 -> 31.7 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | tritan 0.5 | low | 31.7 -> 31.7 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | tritan 0.5 | mixed-held | 31.7 -> 31.7 (25.0) | 0.0 | already clear | converged
+yellow/pink (tritan) | tritan 1 | high | 12.1 -> 25.2 (25.0) | 7.5 | separated by colour | converged
+yellow/pink (tritan) | tritan 1 | low | 12.1 -> 12.1 (25.0) | 0.0 | needs cue | converged
+yellow/pink (tritan) | tritan 1 | mixed-held | 12.1 -> 19.6 (25.0) | 8.2 | needs cue | converged
+red/green dark | protan 0.5 | high | 25.4 -> 25.4 (25.0) | 0.0 | already clear | converged
+red/green dark | protan 0.5 | low | 25.4 -> 25.4 (25.0) | 0.0 | already clear | converged
+red/green dark | protan 0.5 | mixed-held | 25.4 -> 25.4 (25.0) | 0.0 | already clear | converged
+red/green dark | protan 1 | high | 12.6 -> 24.8 (25.0) | 7.2 | needs cue | converged
+red/green dark | protan 1 | low | 12.6 -> 12.6 (25.0) | 0.0 | needs cue | converged
+red/green dark | protan 1 | mixed-held | 12.6 -> 20.3 (25.0) | 7.5 | needs cue | converged
+red/green dark | deutan 0.5 | high | 18.9 -> 25.0 (25.0) | 8.3 | needs cue | converged
+red/green dark | deutan 0.5 | low | 18.9 -> 18.9 (25.0) | 0.0 | needs cue | converged
+red/green dark | deutan 0.5 | mixed-held | 18.9 -> 20.6 (25.0) | 3.7 | needs cue | converged
+red/green dark | deutan 1 | high | 2.1 -> 24.5 (25.0) | 11.6 | needs cue | converged
+red/green dark | deutan 1 | low | 2.1 -> 2.1 (25.0) | 0.0 | needs cue | converged
+red/green dark | deutan 1 | mixed-held | 2.1 -> 11.3 (25.0) | 8.9 | needs cue | converged
+red/green dark | tritan 0.5 | high | 49.9 -> 49.9 (25.0) | 0.0 | already clear | converged
+red/green dark | tritan 0.5 | low | 49.9 -> 49.9 (25.0) | 0.0 | already clear | converged
+red/green dark | tritan 0.5 | mixed-held | 49.9 -> 49.9 (25.0) | 0.0 | already clear | converged
+red/green dark | tritan 1 | high | 48.4 -> 48.4 (25.0) | 0.0 | already clear | converged
+red/green dark | tritan 1 | low | 48.4 -> 48.4 (25.0) | 0.0 | already clear | converged
+red/green dark | tritan 1 | mixed-held | 48.4 -> 48.4 (25.0) | 0.0 | already clear | converged
+blue/purple light | protan 0.5 | high | 6.6 -> 16.3 (16.3) | 8.5 | needs cue | converged
+blue/purple light | protan 0.5 | low | 6.6 -> 7.4 (16.3) | 0.7 | needs cue | converged
+blue/purple light | protan 0.5 | mixed-held | 6.6 -> 13.7 (16.3) | 8.0 | needs cue | converged
+blue/purple light | protan 1 | high | 2.3 -> 16.4 (16.3) | 9.0 | separated by colour | converged
+blue/purple light | protan 1 | low | 2.3 -> 2.3 (16.3) | 0.0 | needs cue | converged
+blue/purple light | protan 1 | mixed-held | 2.3 -> 9.9 (16.3) | 7.5 | needs cue | converged
+blue/purple light | deutan 0.5 | high | 7.1 -> 16.3 (16.3) | 8.5 | separated by colour | converged
+blue/purple light | deutan 0.5 | low | 7.1 -> 8.0 (16.3) | 0.7 | needs cue | converged
+blue/purple light | deutan 0.5 | mixed-held | 7.1 -> 14.9 (16.3) | 8.2 | needs cue | converged
+blue/purple light | deutan 1 | high | 2.9 -> 16.3 (16.3) | 9.5 | separated by colour | converged
+blue/purple light | deutan 1 | low | 2.9 -> 3.9 (16.3) | 0.7 | needs cue | converged
+blue/purple light | deutan 1 | mixed-held | 2.9 -> 10.1 (16.3) | 7.6 | needs cue | converged
+blue/purple light | tritan 0.5 | high | 19.5 -> 19.5 (16.3) | 0.0 | already clear | converged
+blue/purple light | tritan 0.5 | low | 19.5 -> 19.5 (16.3) | 0.0 | already clear | converged
+blue/purple light | tritan 0.5 | mixed-held | 19.5 -> 19.5 (16.3) | 0.0 | already clear | converged
+blue/purple light | tritan 1 | high | 32.0 -> 32.0 (16.3) | 0.0 | already clear | converged
+blue/purple light | tritan 1 | low | 32.0 -> 32.0 (16.3) | 0.0 | already clear | converged
+blue/purple light | tritan 1 | mixed-held | 32.0 -> 32.0 (16.3) | 0.0 | already clear | converged
+control black/white | protan 0.5 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | protan 0.5 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | protan 0.5 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | protan 1 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | protan 1 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | protan 1 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 0.5 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 0.5 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 0.5 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 1 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 1 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | deutan 1 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 0.5 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 0.5 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 0.5 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 1 | high | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 1 | low | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control black/white | tritan 1 | mixed-held | 84.1 -> 84.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 0.5 | high | 88.2 -> 88.2 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 0.5 | low | 88.2 -> 88.2 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 0.5 | mixed-held | 88.2 -> 88.2 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 1 | high | 85.8 -> 85.8 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 1 | low | 85.8 -> 85.8 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | protan 1 | mixed-held | 85.8 -> 85.8 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 0.5 | high | 90.4 -> 90.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 0.5 | low | 90.4 -> 90.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 0.5 | mixed-held | 90.4 -> 90.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 1 | high | 90.1 -> 90.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 1 | low | 90.1 -> 90.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | deutan 1 | mixed-held | 90.1 -> 90.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 0.5 | high | 84.4 -> 84.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 0.5 | low | 84.4 -> 84.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 0.5 | mixed-held | 84.4 -> 84.4 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 1 | high | 78.1 -> 78.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 1 | low | 78.1 -> 78.1 (25.0) | 0.0 | already clear | converged
+control navy/light yellow | tritan 1 | mixed-held | 78.1 -> 78.1 (25.0) | 0.0 | already clear | converged
+observer | cases | already clear | needed correction | separated by colour
+protan 0.5 | 36 | 18 | 18 | 2 (11%)
+protan 1 | 36 | 12 | 24 | 5 (21%)
+deutan 0.5 | 36 | 12 | 24 | 6 (25%)
+deutan 1 | 36 | 9 | 27 | 4 (15%)
+tritan 0.5 | 36 | 33 | 3 | 1 (33%)
+tritan 1 | 36 | 30 | 6 | 2 (33%)
+cases 216; clear pairs worsened 0; not converged 0
+ ✓ src/live/paletteCorrector.test.ts (11 tests) 2292ms
+   ✓ palette rules > protects every clear pair of a crowded palette, and at object level 2183ms
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  23:50:40
+   Duration  2.78s (transform 72ms, setup 0ms, collect 79ms, tests 2.29s, environment 0ms, prepare 68ms)
+

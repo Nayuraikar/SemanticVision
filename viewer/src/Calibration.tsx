@@ -1,6 +1,6 @@
 import { useState } from "react";
 import {
-  API, AXIS_LABEL, TYPE_LABEL, bgCss, cellText, certainty, cssColor, fmt, mapGrid, patchPx, range, sliderLabel,
+  API, AXIS_LABEL, refine, TYPE_LABEL, bgCss, caveats, cellText, certainty, cssColor, fmt, mapGrid, patchPx, range, sliderLabel,
   type Progress, type Stimulus, type Summary,
 } from "./calibLib";
 
@@ -121,6 +121,13 @@ function SummaryView({ s, pid }: { s: Summary; pid: string }) {
     <div>
       <h3>Your profile</h3>
       <p>{NOTE} Profile id <code>profile:{pid}</code> can be used as the observer in the viewer. Based on {s.n_trials} trials; confidence {certainty(s.width)} (uncertainty {fmt(s.width)}).</p>
+      {caveats(s).length > 0 && <ul className="sv-note" data-testid="calib-caveats">{caveats(s).map((c) => <li key={c}>{c}</li>)}</ul>}
+      {(() => {
+        const r = refine(s);
+        return r.noDeficiency
+          ? <p data-testid="calib-refined"><strong>No colour-vision deficiency detected.</strong> The test cannot prove typical vision, but nothing here separates you from it.</p>
+          : <p data-testid="calib-refined"><strong>Most likely: {r.types.map((k) => TYPE_LABEL[k]).join(" or ")}{r.types.length > 1 ? " (too close to separate)" : ""}.</strong> Bias-corrected strength about {fmt(r.severity)} (the raw estimate below tends to be low).</p>;
+      })()}
       <h4>Colour-vision type and strength</h4>
       <ul>
         {(["protan", "deutan", "tritan"] as const).map((k, i) => (

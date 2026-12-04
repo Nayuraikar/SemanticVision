@@ -2,6 +2,8 @@
 (training/scoring only, never read at runtime)."""
 from __future__ import annotations
 import base64
+import copy
+import functools
 import hashlib
 from collections import OrderedDict
 import json
@@ -70,7 +72,7 @@ def signature(snap: Snapshot, extra: str = "") -> str:
         h.update(repr((o.id, o.cls, o.state, [round(x, 3) for x in o.albedo_rgb], [round(x, 3) for x in o.emissive_rgb],
                        round(o.bbox.x, 2), round(o.bbox.y, 2), round(o.bbox.w, 2), round(o.bbox.h, 2),
                        tuple(o.task_tags), o.normal and [round(x, 2) for x in o.normal],
-                       o.shadow_vis and round(o.shadow_vis, 2))).encode())
+                       o.shadow_vis and round(o.shadow_vis, 2)) + (("hold",) if o.hold else ())).encode())
     return h.hexdigest()
 
 
@@ -94,14 +96,16 @@ def pair_ratios(scene: Scene, observers: list[Observer]) -> Analysis:
 def solve(snap: Snapshot, obs: Observer, table: dict[str, Observer], cfg_extra: dict | None = None,
           posterior: list[Observer] | None = None, risk: str = "point", scene_kw: dict | None = None,
           info: dict | None = None, alloc: Allocator | None = None, importance=None,
-          entering: dict | None = None) -> Overrides:
+          entering: dict | None = None, base=None) -> Overrides:
     """posterior + risk in (cvar, worst): optimise the risk measure over the posterior observers; the reported
-    confusion pairs stay under `obs` (the posterior mean). info (out-param): 'analysis' -> stabiliser Analysis."""
+    confusion pairs stay under `obs` (the posterior mean). info (out-param): 'analysis' -> stabiliser Analysis.
+    base: optional () -> Scene.from_snapshot(snap, **scene_kw), shared within a request."""
     t0 = time.perf_counter()
     lat: dict[str, float] = {}
     if not snap.objects:
         return Overrides(frame=snap.frame, diagnostics=Diagnostics(stage_latency_ms={"total": 0.0}, solver_tier="none"))
-    scene = Scene.from_snapshot(snap, **(scene_kw or {}))
+    # a shallow copy: importance and adjacency are replaced below, and the shared scene must keep its own
+    scene = copy.copy(base()) if base else Scene.from_snapshot(snap, **(scene_kw or {}))
     if alloc is not None:
         if importance is not None:
             scene.importance = np.asarray(importance, float)
@@ -128,6 +132,8 @@ def solve(snap: Snapshot, obs: Observer, table: dict[str, Observer], cfg_extra: 
     cues = []
     for gidx, (typ, var) in sol.cues.items():
         for k in np.flatnonzero(scene.groups == gidx):
+            if snap.objects[k].hold:
+                continue
             cues.append(Cue(id=scene.ids[k], type=typ, parameters={"variant": var, **CUE_PARAMS[typ](var)}))
     t3 = time.perf_counter(); lat["pairs_cues"] = (t3 - t2) * 1e3
     alb, em = scene.to_overrides(sol.colors)       # lit colours back to albedo / emission (never scaled by irradiance)
@@ -189,7 +195,8 @@ class Corrector:
             raise KeyError(snap.observer_id)
         return obs
 
-    def analyse(self, snap: Snapshot, observer: Observer | None = None, posterior: list[Observer] | None = None) -> Analysis:
+    def analyse(self, snap: Snapshot, observer: Observer | None = None, posterior: list[Observer] | None = None,
+                base=None) -> Analysis:
         """Cheap monitor (no solve): pair ratios on the original colours under the solver's observers."""
         obs = self._obs(snap, observer)
         if not snap.objects:
@@ -197,12 +204,13 @@ class Corrector:
         if self.allocator is not None:
             self._track(snap)
         sobs = posterior if posterior and self.robust != "point" else solver_observers(obs, self.table)
-        return pair_ratios(Scene.from_snapshot(snap, **self.scene_kw), sobs)
+        return pair_ratios(base() if base else Scene.from_snapshot(snap, **self.scene_kw), sobs)
 
     def __call__(self, snap: Snapshot, observer: Observer | None = None, posterior: list[Observer] | None = None) -> Overrides:
         return self.run(snap, observer, posterior)[0]
 
-    def run(self, snap: Snapshot, observer: Observer | None = None, posterior: list[Observer] | None = None):
+    def run(self, snap: Snapshot, observer: Observer | None = None, posterior: list[Observer] | None = None,
+            base=None):
         """-> (Overrides, Analysis). observer: explicit (e.g. profile posterior mean); else looked up by
         snap.observer_id in the fixed pool. posterior: M posterior-sample observers, used when robust is cvar|worst."""
         obs = self._obs(snap, observer)
@@ -219,7 +227,8 @@ class Corrector:
                 stage_latency_ms=lat, solver_tier="cached", fallback_flags=d.fallback_flags)}), hit[2]
         info: dict = {}
         imp, ent = self._track(snap) if self.allocator is not None and snap.objects else (None, None)
-        ov = solve(snap, obs, self.table, self.cfg_extra, posterior, risk, self.scene_kw, info, self.allocator, imp, ent)
+        ov = solve(snap, obs, self.table, self.cfg_extra, posterior, risk, self.scene_kw, info, self.allocator, imp, ent,
+                   base)
         self.solves += 1
         an = info.get("analysis") or Analysis()
         self.cache[sig] = (snap.frame, ov, an)
@@ -331,11 +340,15 @@ def create_app(gt_dir: Path | str | None = None, resolve_every: int = 0, profile
             corrector._obs(snap, obs)                      # KeyError -> 404 before a session is created
             sid, st, lock = stab_sessions.get(snap.session_id)
             with lock:
-                res = st.step(snap, lambda s: corrector.run(s, obs, post), lambda s: corrector.analyse(s, obs, post))
+                # the stabiliser passes `snap` itself to both; the scene is built on first use, at most once
+                base = functools.cache(lambda: Scene.from_snapshot(snap))
+                shared = lambda s: base if s is snap and not corrector.scene_kw else None
+                res = st.step(snap, lambda s: corrector.run(s, obs, post, base=shared(s)),
+                              lambda s: corrector.analyse(s, obs, post, base=shared(s)))
             out = res.overrides
             if lamp_gate:     # after the stabiliser: judge exactly what will be shown, for this observer, every request
                 t0 = time.perf_counter()
-                out, _ = gate_lamps(snap, out, corrector._obs(snap, obs))
+                out, _ = gate_lamps(snap, out, corrector._obs(snap, obs), base)
                 out.diagnostics.stage_latency_ms = {**out.diagnostics.stage_latency_ms,
                                                     "gate": (time.perf_counter() - t0) * 1e3}
             out.diagnostics.session_id = sid
