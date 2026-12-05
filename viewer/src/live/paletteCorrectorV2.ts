@@ -1,5 +1,5 @@
 // The constrained palette correction of docs/CORRECTION_V2.md B, C, D and I. Pure: no scene, no renderer.
-import { deltaLab, gamutRgb, linearToLab, linearToOklab, machado, type Observer, type Rgb, type Triple } from "./colour";
+import { clamp01, deltaLab, gamutRgb, linearToLab, linearToOklab, machado, srgbDecode, srgbEncode, type Observer, type Rgb, type Triple } from "./colour";
 import { colourName } from "./colourName";
 import { cueSpec, distinctCues } from "./cuesV2";
 import { secondSimulator } from "./secondSim";
@@ -139,7 +139,12 @@ export function hueApart(a: number, b: number) {
   return d > 180 ? 360 - d : d;
 }
 const lch = ([L, a, b]: Triple): Triple => [L, Math.hypot(a, b), (Math.atan2(b, a) * 180) / Math.PI];
-export const isSafetyColour = (e: Pick<Entry, "lamp" | "rgb">) => e.lamp && SAFETY.has(colourName(e.rgb));
+// a lamp is emissive: what colourName reads as BROWN (dim, orange-to-amber hue) is a dim amber lamp, and keeps the hue lock
+export const isSafetyColour = (e: Pick<Entry, "lamp" | "rgb">) => { if (!e.lamp) return false; const n = colourName(e.rgb); return SAFETY.has(n) || n === "BROWN"; };
+/** the hue lock on the colour as it is stored: its Oklab hue within HUE_LIMIT + HUE_TOLERANCE of `hue0` (or hueless) */
+export const huePermitted = (hue0: number, rgb: Rgb) => { const [, c, h] = lch(linearToOklab(quantised(rgb))); return c < HUELESS || hueApart(h, hue0) <= HUE_LIMIT + HUE_TOLERANCE; };
+/** the colour as it is stored: 8-bit sRGB per channel */
+export const quantised = (rgb: Rgb): Rgb => rgb.map((v) => srgbDecode(Math.round(clamp01(srgbEncode(clamp01(v))) * 255) / 255)) as Rgb;
 const range = (step: number, limit: number) => {
   const n = Math.round(limit / step);
   return Array.from({ length: 2 * n + 1 }, (_, k) => (k - n) * step);
@@ -173,8 +178,8 @@ export function solvePalette(
     s.shift = deltaLab(lab0[i], s.lab);
     if (s.shift > shiftLimit(lab0[i], s.lab) + EPS) return false;
     if (!safety[i]) return true;
-    const [, c, h] = lch(s.x);
-    return c < HUELESS || hueApart(h, lch0[i][2]) <= HUE_LIMIT + HUE_TOLERANCE;
+    // the hue of the colour as stored (8-bit), not of the real-valued candidate: quantising a saturated dark channel moves the hue
+    return huePermitted(lch0[i][2], s.rgb);
   };
   let states = originals.slice();
 
@@ -533,4 +538,81 @@ export function worsenedPairs(
     }
   }
   return out;
+}
+
+/** The entry that made object `id`'s CURRENT colour, to take back. Identity first: the entry that lists `id` as a member is the only candidate
+ *  when there is one. If that entry has no correction (shift 0) or is already taken back there is nothing to take back for this object: -1,
+ *  never another object's entry that merely looks similar. Only an object no entry lists (it appeared, or changed state, since the solve; the solve
+ *  gave it the colour of the matching entry) falls back to colour: the NEAREST usable entry of the same lamp / hold / meaning class within
+ *  CLUSTER_DE, none if none. -1: unresolved object or nothing usable. */
+export function rollbackEntryOf(
+  id: string, objects: readonly ObjectV2[], entries: readonly Entry[], shifts: readonly { shift: number }[], reverted: ReadonlySet<string>,
+): number {
+  const own = entries.findIndex((e) => e.members.some((m) => m.id === id));
+  if (own >= 0) return !reverted.has(entries[own].key) && shifts[own].shift > 0 ? own : -1;
+  const o = objects.find((x) => x.id === id);
+  if (!o) return -1;
+  const lab = linearToLab(o.rgb);
+  let best = -1, bestDe = Infinity;
+  entries.forEach((e, n) => {
+    if (reverted.has(e.key) || !(shifts[n].shift > 0) || e.lamp !== o.lamp || e.held !== o.held || meaningOf(e) !== meaningOf(o)) return;
+    const d = deltaLab(linearToLab(e.rgb), lab);
+    if (d <= CLUSTER_DE && d < bestDe) { best = n; bestDe = d; }
+  });
+  return best;
+}
+
+export type PairIds = readonly [string, string];
+/** a rollback being verified: the pairs it was meant to repair, and how many attempts have been made */
+export interface RollbackState {
+  pairs: PairIds[]; attempt: number;
+  /** B1 guard (engine): the objects whose violation started this hold, and when the current phase began (sim seconds) */
+  ids?: string[]; since?: number;
+  /** keys of the entries this hold took back (B1 guard: put back for the probe) */
+  taken?: string[];
+  /** the temporary hold (engine): objects kept at their restored (original) colours while the pairs are verified */
+  held?: ReadonlyMap<string, readonly [number, number, number]>;
+  /** holding: the hold is applied; probing: released once, the next check must stay clean; rejected: the candidate is refused for good */
+  phase?: "holding" | "probing" | "rejected";
+}
+export type RollbackStage = "none" | "damaged" | "members" | "reject";
+export interface RollbackPlan {
+  /** indices of the entries to take back together */
+  take: number[]; state: RollbackState | null; stage: RollbackStage;
+  /** a verified pair is still worsened and there is nothing left to take back */
+  unrepaired: PairIds[];
+}
+const samePair = (a: PairIds, b: PairIds) => (a[0] === b[0] && a[1] === b[1]) || (a[0] === b[1] && a[1] === b[0]);
+
+/** Rollback of the rendered protection (docs/AUDIT_PHASE0.md, Phase 2). The entry to take back is the one that produced the
+ *  CURRENT colour of each DAMAGED member of a worsened pair (`damaged`: the member's own rendered colour moved), not the entry
+ *  with the largest shift. All entries are collected over all pairs and de-duplicated, so a shared entry is reverted once.
+ *  `prior`: the state of the last rollback. Its pairs are re-checked: any still worsened escalates, first to both members'
+ *  entries, then to rejecting the whole candidate (every recoloured entry), so an incompletely repaired rollback is never accepted. */
+export function planRollback(
+  worst: readonly PairIds[], objects: readonly ObjectV2[], entries: readonly Entry[], shifts: readonly { shift: number }[],
+  reverted: ReadonlySet<string>, damaged: (id: string) => boolean, prior: RollbackState | null = null,
+): RollbackPlan {
+  const entryOf = (id: string) => rollbackEntryOf(id, objects, entries, shifts, reverted);
+  const collect = (pairs: readonly PairIds[], pick: (id: string) => boolean) => {
+    const out = new Set<number>();
+    for (const pair of pairs) {
+      let members = pair.filter(pick);
+      if (!members.length) members = [...pair]; // no member can be told apart as damaged: take back both
+      for (const id of members) { const k = entryOf(id); if (k >= 0) out.add(k); }
+    }
+    return [...out];
+  };
+  if (prior) {
+    const remaining = worst.filter((p) => prior.pairs.some((q) => samePair(p, q)));
+    if (remaining.length) {
+      const attempt = prior.attempt + 1;
+      const take = attempt === 1 ? collect(remaining, () => true) : entries.flatMap((e, n) => (!reverted.has(e.key) && shifts[n].shift > 0 ? [n] : []));
+      return { take, state: take.length ? { pairs: remaining.map((p) => [p[0], p[1]] as PairIds), attempt } : null, stage: attempt === 1 ? "members" : "reject",
+        unrepaired: take.length ? [] : remaining.map((p) => [p[0], p[1]] as PairIds) };
+    }
+  }
+  if (!worst.length) return { take: [], state: null, stage: "none", unrepaired: [] };
+  const take = collect(worst, damaged);
+  return { take, state: take.length ? { pairs: worst.map((p) => [p[0], p[1]] as PairIds), attempt: 0 } : null, stage: take.length ? "damaged" : "none", unrepaired: [] };
 }

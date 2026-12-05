@@ -9,7 +9,8 @@ import {
   type Box, type Correction, type Entry, type HardObjectPair, type ObjectV2, type Previous, type View,
 } from "./paletteCorrectorV2";
 
-export type CorrectionVariant = "standard" | "enhanced";
+/** "b1": experimental, the port of the offline B1 solver (paletteCorrectorB1.ts); not the default */
+export type CorrectionVariant = "standard" | "enhanced" | "b1";
 export const ENH_DL = 0.25, ENH_HUE = 90, ENH_RANGE = 0.3, ENH_STEP = 0.02, ENH_GREY_CHROMA = 0.08, ENH_HUELESS = 0.02;
 export const ENH_MAX_PAIRS = 80, ENH_SWEEPS = 6, ENH_MIN_GAIN = 0.5;
 const EPS = 1e-6;

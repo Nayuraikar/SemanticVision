@@ -6,21 +6,24 @@ import { correctObjects, type ObjectCorrection, type PaletteObject, type Previou
 import { evaluateV2, type EvaluateInput, type EvaluationV2 } from "./evaluateV2";
 import { correctObjectsEnhanced, type CorrectionEnh, type CorrectionVariant } from "./paletteCorrectorEnhanced";
 import { correctObjectsV2, type Correction, type HardObjectPair, type ObjectV2, type Previous as PreviousV2, type View } from "./paletteCorrectorV2";
+import { correctObjectsB1, type B1Levels, type CorrectionB1 } from "./paletteCorrectorB1";
 
 export type Job =
   | { kind: "correct"; objects: PaletteObject[]; observer: Observer; previous: Previous[] }
   | { kind: "evaluate"; objects: PaletteObject[]; shown: Map<string, Rgb>; observer: Observer }
-  | { kind: "correct2"; objects: ObjectV2[]; observer: Observer; view: View; previous: PreviousV2[]; reverted: Set<string>; hard?: HardObjectPair[]; variant?: CorrectionVariant }
+  | { kind: "correct2"; objects: ObjectV2[]; observer: Observer; view: View; previous: PreviousV2[]; reverted: Set<string>; hard?: HardObjectPair[]; variant?: CorrectionVariant; /** B1: the last rendered id buffer, for its pair rule */ levels?: B1Levels | null }
   | ({ kind: "evaluate2" } & EvaluateInput);
 export type Result<J extends Job> = J extends { kind: "correct" } ? ObjectCorrection : J extends { kind: "evaluate" } ? Evaluation
-  : J extends { kind: "correct2" } ? CorrectionEnh : EvaluationV2;
+  : J extends { kind: "correct2" } ? CorrectionB1 : EvaluationV2;
 
 export function runJob<J extends Job>(job: J): Result<J> {
   const j: Job = job;
   switch (j.kind) {
     case "correct": return correctObjects(j.objects, j.observer, j.previous) as Result<J>;
     case "evaluate": return evaluatePairs(j.objects, j.shown, j.observer) as Result<J>;
-    case "correct2": return (j.variant === "enhanced" ? correctObjectsEnhanced : correctObjectsV2)(j.objects, j.observer, j.view, j.previous, j.reverted, j.hard) as Result<J>;
+    case "correct2":
+      if (j.variant === "b1") return correctObjectsB1(j.objects, j.observer, j.view, j.levels ?? null) as Result<J>;
+      return (j.variant === "enhanced" ? correctObjectsEnhanced : correctObjectsV2)(j.objects, j.observer, j.view, j.previous, j.reverted, j.hard) as Result<J>;
     case "evaluate2": return evaluateV2(j) as Result<J>;
   }
 }

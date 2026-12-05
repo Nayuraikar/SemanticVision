@@ -9,6 +9,13 @@ import { ALL_MANIFESTS, type SceneManifest } from "./index";
 export const DEMO_SCENES: readonly string[] = ["road", "industrial", "railway", "hospital"];
 /** the dev switch (devTools.ts) shows every registered scene: airport, supermarket and the three awaiting a model */
 export const visibleCards = (dev: boolean): readonly SceneManifest[] => (dev ? ALL_MANIFESTS : ALL_MANIFESTS.filter((m) => DEMO_SCENES.includes(m.id)));
+/** TEMPORARY (Phase 3F validation): the original curated cards (Road, Industrial, Railway, Hospital; more with the dev switch) are all shown, as before. Only the
+ *  EXAMPLE folders are thinned: the generated gNN scenes, `test` and the template are hidden (City street and any scene of your own stay). Nothing is deleted
+ *  (registry, examples/, eval splits untouched); set HIDDEN_EXAMPLES to null to show every example again. */
+export const HIDDEN_CURATED: readonly string[] = [];
+export const HIDDEN_EXAMPLES: RegExp | null = /^(gen_g\d+|test|_template)$/;
+export const focusCards = (cards: readonly SceneManifest[]) => cards.filter((m) => !HIDDEN_CURATED.includes(m.id));
+export const focusExamples = <T extends { slug: string }>(all: readonly T[]) => (HIDDEN_EXAMPLES ? all.filter((e) => !HIDDEN_EXAMPLES.test(e.slug)) : all);
 import { FICTIONAL_NOTE } from "./pending";
 import { discover, type Discovery } from "./match";
 import { exampleList, exampleTitle, needsAttention, openExample, type ExampleInfo, type ExampleReport } from "./examples";
@@ -46,11 +53,12 @@ function ExampleReportPanel({ report, onContinue }: { report: ExampleReport; onC
 }
 
 export function Library() {
-  const CARDS = visibleCards(devTools());
+  const CARDS = focusCards(visibleCards(devTools()));
   const [opening, setOpening] = useState<{ id: string; stage: OpenStage } | null>(null);
   const [error, setError] = useState("");
   const [status, setStatus] = useState<SceneStatus>({});
-  const [examples, setExamples] = useState<ExampleInfo[]>([]);
+  const [allExamples, setExamples] = useState<ExampleInfo[]>([]);
+  const examples = focusExamples(allExamples);
   const [exampleReport, setExampleReport] = useState<ExampleReport | null>(null);
   const [found, setFound] = useState<Record<string, Discovery | string>>({});
   useEffect(() => { let live = true; exampleList().then((e) => { if (live) setExamples(e); }); return () => { live = false; }; }, []);

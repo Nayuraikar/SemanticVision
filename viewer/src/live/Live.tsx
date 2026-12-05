@@ -57,7 +57,7 @@ const sourceOf = (m: ObserverLike): ProfileSource => {
 };
 const why = (e: unknown) => (e instanceof Error ? e.message : String(e));
 const NOTHING: Report = { ranked: [], tags: [], busy: false, error: "", reply: null, pairs: null, changed: 0, textured: 0, cuesOmitted: 0,
-  coverage: null, rollbacks: [], retry: { retried: 0, recovered: 0 }, noCorrection: false };
+  coverage: null, rollbacks: [], retry: { retried: 0, recovered: 0 }, noCorrection: false, tier1Lock: false, tier1: null };
 const OUTCOME: Record<Row["outcome"], string> = { colour: "PASS", cue: "cue", unresolved: "unresolved", "model-dependent": "model-dependent", clear: "already clear" };
 const PATH_NAMES: Record<CorrectionPath, string> = { v2: "v2 constrained (default)", new: "v1 palette corrector", old: "Server + lamp step (oldest)" };
 
@@ -133,7 +133,7 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
   const mode = prefs.correct ?? defaultMode(model?.severity ?? 0, scene.meshes.size);
   const settings = useRef<Settings>(null!);
   if (activity) {
-    settings.current = { step, activity, observerId, uniforms, correct: mode, path: activePath(prefs.correctionPath), variant: prefs.correctionVariant, observer, strength, held, view, split, only,
+    settings.current = { step, activity, observerId, uniforms, correct: mode, path: activePath(prefs.correctionPath), variant: prefs.correctionVariant, lockTier1: prefs.lockTier1, observer, strength, held, view, split, only,
       colourOf: (id) => (certainty(labels[id]) === "unknown" ? UNKNOWN_COLOUR : colours.get(nounOf(labels[id])) ?? UNKNOWN_COLOUR) };
   }
   const performanceMode = useRef(prefs.performance);
@@ -436,11 +436,13 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
             </fieldset>
             <fieldset className="lv-row" data-testid="correct-variant" title="Enhanced: signals and signs keep their colour; other objects are recoloured so you can tell them apart.">
               <legend>Correction</legend>
-              {(["standard", "enhanced"] as const).map((k) => (
-                <label key={k} title="Enhanced: signals and signs keep their colour; other objects are recoloured so you can tell them apart."><input type="radio" name="lv-variant"
-                  checked={prefs.correctionVariant === k} onChange={() => prefs.set({ correctionVariant: k })} /> {k === "standard" ? "Standard" : "Enhanced"}</label>
+              {(["standard", "enhanced", ...(devTools() ? ["b1" as const] : [])] as const).map((k) => (
+                <label key={k} title={k === "b1" ? "Experimental (dev): the offline B1 solver, one shot; Tier-1 colours are kept exactly." : "Enhanced: signals and signs keep their colour; other objects are recoloured so you can tell them apart."}><input type="radio" name="lv-variant"
+                  checked={prefs.correctionVariant === k} onChange={() => prefs.set({ correctionVariant: k })} /> {k === "standard" ? "Standard" : k === "enhanced" ? "Enhanced" : "B1 (experimental)"}</label>
               ))}
             </fieldset>
+            {devTools() && prefs.correctionVariant === "enhanced" && <label className="lv-row" data-testid="lock-tier1" title="Experimental: Tier-1 objects (lamps, signs, signals) keep their authored colour exactly">
+              <input type="checkbox" checked={prefs.lockTier1} onChange={(e) => prefs.set({ lockTier1: e.target.checked })} /> Lock Tier-1 colours (experimental)</label>}
             {devTools() && <fieldset className="lv-row" data-testid="correct-path"><legend>Correction path (dev)</legend>
               {(["v2", "new", "old"] as const).map((k) => (
                 <label key={k}><input type="radio" name="lv-path" checked={prefs.correctionPath === k}

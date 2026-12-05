@@ -51,6 +51,11 @@ export function createCorrectionCache() {
     /** an object as it is now needs no correction */
     leave(id: string, m: SVMesh) { const c = originalColors(m), key = `${id}|${stateKey(c.albedo, c.emissive)}`; if (!known.has(key)) known.set(key, null); },
     clear() { known.clear(); },
+    /** a rollback: these objects show their authored colours from the next frame, with no fade back through the damaged colour */
+    restore(ids: Iterable<string>) { for (const id of ids) shown.delete(id); },
+    /** an object that is not in the current snapshot (out of view) and must show its authored colour whenever it is next drawn: the entry that
+     *  `absorb` would have written for it, written now (a rejected candidate must not reappear when the object comes into view) */
+    settle(id: string, m: SVMesh) { const c = originalColors(m); known.set(`${id}|${stateKey(c.albedo, c.emissive)}`, null); },
     /** what to draw now, `strength` 0..1 of the way from the authored colours */
     frame(meshes: ReadonlyMap<string, SVMesh>, strength: number, dt: number): Frame {
       const step = Math.max(0, dt);

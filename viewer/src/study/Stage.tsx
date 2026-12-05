@@ -40,7 +40,7 @@ export interface StageProps {
 export const READY_AFTER_S = 3.2, READY_TIMEOUT_S = 25, READY_MIN_FRAMES = 4;
 const STEP_DT = 1 / 30;
 const NOTHING: Report = { ranked: [], tags: [], busy: false, error: "", reply: null, pairs: null, changed: 0, textured: 0, cuesOmitted: 0,
-  coverage: null, rollbacks: [], retry: { retried: 0, recovered: 0 }, noCorrection: false };
+  coverage: null, rollbacks: [], retry: { retried: 0, recovered: 0 }, noCorrection: false, tier1Lock: false, tier1: null };
 
 /** markers closer than a badge are lifted on a stem, so none covers another's click target and every pin still points at its object */
 export const BADGE_PX = 34;

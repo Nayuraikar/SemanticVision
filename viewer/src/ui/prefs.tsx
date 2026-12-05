@@ -25,8 +25,10 @@ export interface Prefs {
   correct: CorrectMode | null;
   /** which correction the live screen runs; the default is the one docs/CORRECTION.md's A/B rule chose */
   correctionPath: CorrectionPath;
-  /** v2 palette corrector: Standard (v2) or Enhanced (two-tier, live/paletteCorrectorEnhanced.ts); default Enhanced */
+  /** v2 palette corrector: Standard (v2) or Enhanced (two-tier, live/paletteCorrectorEnhanced.ts); default Standard (Enhanced fails Tier-1 preservation, docs/AUDIT_PHASE0.md) */
   correctionVariant: CorrectionVariant;
+  /** EXPERIMENTAL (docs/AUDIT_PHASE0.md Phase 2): Enhanced keeps every Tier-1 object at its authored colour; default off, Enhanced otherwise unchanged */
+  lockTier1: boolean;
   /** local Ollama naming of objects the rules cannot name; model name only, never images */
   ollamaModel: string;
   /** guided comparison view; simStrength 0..1 scales the colour-blind simulation on screen only */
@@ -34,7 +36,7 @@ export interface Prefs {
   /** guided screen: ask a local Ollama for extra activities. Off by default. */
   llmEnabled: boolean; llmModel: string;
 }
-export const DEFAULT_PREFS: Prefs = { theme: "dark", reduceMotion: false, performance: false, realistic: true, lampAssist: true, lampRing: false, originalGeometry: false, viewMode: 2, highlight: false, scope: "critical", correct: null, correctionPath: "v2", correctionVariant: "enhanced", ollamaModel: "qwen2.5:3b",
+export const DEFAULT_PREFS: Prefs = { theme: "dark", reduceMotion: false, performance: false, realistic: true, lampAssist: true, lampRing: false, originalGeometry: false, viewMode: 2, highlight: false, scope: "critical", correct: null, correctionPath: "v2", correctionVariant: "standard", lockTier1: false, ollamaModel: "qwen2.5:3b",
   compareView: "divider", highlightStyle: "box", simStrength: 1,
   llmEnabled: false, llmModel: "qwen2.5:3b" };
 
@@ -52,7 +54,8 @@ export function loadPrefs(): Prefs {
         || (p.v === 2 && (p.correct === "top" || p.correct === "whole")) ? p.correct : null,
       // before v 4 the v1 default "new" was written whether or not it had been chosen
       correctionPath: p.correctionPath === "old" ? "old" : p.v >= 4 && p.correctionPath === "new" ? "new" : "v2",
-      correctionVariant: p.correctionVariant === "standard" ? "standard" : "enhanced",
+      correctionVariant: p.correctionVariant === "enhanced" ? "enhanced" : p.correctionVariant === "b1" ? "b1" : "standard",
+      lockTier1: p.lockTier1 === true,
       ollamaModel: typeof p.ollamaModel === "string" && p.ollamaModel.trim() ? p.ollamaModel : DEFAULT_PREFS.ollamaModel,
       compareView: p.compareView === "three" ? "three" : "divider",
       highlightStyle: p.highlightStyle === "dot" || p.highlightStyle === "off" ? p.highlightStyle : "box",

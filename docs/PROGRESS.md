@@ -509,3 +509,62 @@ Gap dashboard - traffic, paired by seed [95% CI], Holm p. Primary min dE00 and s
 - verdicts: T1,T2,T3,T4,T5,T6,T9,T10 held; T8 partly; T7 failed (relationship preservation lower).
 - known gaps: illuminant re-render, LOSO CV, supplied01, shipped-settings run, citations unverified.
 - servers stopped; 20 pytest pass.
+
+
+## Phase 0: audit (docs/AUDIT_PHASE0.md)
+- Done: static audit; located rollback (engine.ts:306), hue lock (paletteCorrectorV2.ts:172), BROWN (colourName.ts:11), default (prefs.tsx:37).
+- API: none changed; no source edits.
+- Gaps: no baseline tests run (no .venv, no node_modules, colour-science missing); evaluation numbers not reproduced.
+- Next: env setup, then Phase 1 bug fixes + regression tests.
+## Phase 1: correctness bugs
+- Done: multi-pair rollback (engine.ts protect, offendingEntries), hue lock on 8-bit stored colour (huePermitted), dim amber LAMP kept in safety lock (isSafetyColour), default variant standard (prefs.tsx). Tests: viewer/src/live/phase1.test.ts (9).
+- API: offendingEntries(bads,objects,entries,shifts,reverted)->number[]; huePermitted(hue0,rgb); quantised(rgb).
+- Baseline before: vitest src/live 112 pass/5 skip, eval_v2 pytest 8 pass/1 skip. After: vitest live+ui+activities 165 pass/5 skip.
+- Gaps: 16.7 deg lamp drift NOT reproduced via solver (8-bit hues of the reported pair do differ 16.7; cause may be gamut/lighting); no engine-level two-pair rollback test (pure helper only); saved prefs with enhanced stay enhanced; docs/paper still say v2.1; tsc has pre-existing error look.test.ts:9.
+## Phase 2: Tier-1 protection (audit + lock helpers; NOT wired into engine, decision pending)
+- Done: live/tier1.ts auditTier1 (material level exact vs rendered level, rendered changes classed material|bleed|mask like diagnose_h2/classify.py) and lockTier1 (drops Tier-1 overrides). Tests: tier1.test.ts 13 pass.
+- API: auditTier1(objects,applied,rendered|null)->{materialChanged,measured,renderedChanged,exact}; lockTier1(overrides,objects).
+- Finding: on the toy scene, Enhanced/v2 change 1-3 Tier-1 materials at every kind x severity (by design: paletteCorrectorEnhanced.ts:1-3, test "Tier 1 equals v2"). Standard has no tier concept, so it also changes them (H2 diagnosis: 249/549 also changed by Standard). Eval RESULTS_FULL: Standard tier1_share .31 vs Enhanced .39 (VAL), but R_all .25 vs .30.
+- Gaps: lock not wired to engine/prefs (contradicts documented Tier-1=v2 design and would leave lamps to cues); rendered audit not hooked to readRendered; large-surface bleed fix = classification only, no measurement change (eval metrics frozen).
+## Phase 2 verification (experimental Tier-1 lock; report docs/PHASE2_DECISION_REPORT.md)
+(Historical status: The Phase 2 and Phase 2b findings below describe intermediate states. Their rollback failure and transient-damage issues were addressed in Phase 2c. See “Phase 2 final” for the final implementation status and verification results.)
+- Done: lockTier1 pref (default off, Enhanced only), engine wiring + audit on readback, SV_COMPARE harness + CSV extras/results/tier1_lock/, engine-level tests.
+- API: Settings.lockTier1; Report.tier1Lock/tier1; engine.tier1; SV_COMPARE=<dir> vitest src/live/tier1Lock.test.ts.
+- Results: lock 0/24 Tier-1 material+rendered changes vs 12.6 unlocked (9 cells, stub renderer); colour/unresolved ~unchanged; lamp min dE00 18.1 -> 14.5. 1 test FAILS on purpose (multi-pair rollback leaves a damaged member recoloured).
+- Gaps: locked real-WebGL run missing (pane hidden); one scene; rollback unreachable with moving traffic.
+## Phase 2b: multi-pair rollback fix (no Phase 3)
+- Done: planRollback replaces offendingEntries (paletteCorrectorV2.ts): entry of each DAMAGED member (own rendered colour moved) resolved to the entry that made its current colour, de-duplicated across all worsened pairs, reverted together; engine keeps a RollbackState and re-checks those pairs: still worsened -> both members, then reject the candidate; unrepairable pairs are reported (Report.error). protect() now also runs during an update-capped solve for pairs under verification.
+- API: planRollback(worst,objects,entries,shifts,reverted,damaged,prior)->{take,state,stage,unrepaired}; RollbackState.
+- Tests: phase1.test.ts 15 (unit: larger-shift!=damaged, shared entry, one entry many pairs, no damage, escalation to reject/unrepaired); tier1Lock.test.ts engine: final state passes, no-damage passes, immediate-state assertion STILL FAILS. vitest 188 pass/6 skip/1 fail; eval_v2 8 pass/1 skip; tsc only look.test.ts.
+- Gaps: after a rollback the forced hard-pair re-solve re-applies the victim colour within seconds, so the immediate state is transient damage until the verified escalation (final state is repaired).
+## Phase 2c: rollback hold (no Phase 3)
+- Done: root cause of the transient = (a) the forced hard-pair re-solve is non-continuing, so v2Path starts with an empty `reverted` and clears it, re-applying taken entries; (b) the cache faded rolled-back objects back over 0.3 s through the damaged colour. Fix: RollbackState.held (id -> restored original colour) + phase holding/probing/rejected; guarded() strips held ids from every override (solve, extend, rollback) so no solve output can re-apply them; cache.restore(ids) snaps rolled-back objects to authored colours. Solver state untouched (hard pairs, previous2, update cap unchanged).
+- Release: verify pairs clean on a check with no solve pending and not capped -> probe (hold off, solver colours back) -> next clean check releases; probe fails -> planRollback escalation (members, reject). Bounded: a rollback that adds no new held object, or stage reject, or unrepairable -> phase rejected: no further rollback until scene/observer change; error kept ("Correction rejected: ...").
+- API: engine.rollbackHold -> {phase,attempt,held,pairs}|null; cache.restore(ids); RollbackState {pairs,attempt,held?,phase?}.
+- Tests/gaps: tier1Lock.test.ts strict immediate assertion now PASSES (unchanged); +5 hold tests (persistent damage: held never drawn, 7 solves during hold, 6+ unrelated objects still corrected, rejection at 4 rollbacks, none after; transient: holding->probing->released, corrections return). Stub renderer, road scene, paused traffic only.
+## Phase 2 final (approved; docs check, no code change)
+- Final run after 2c: vitest live+ui+activities 195 pass/6 skip/0 fail (22 files, 1 skipped); eval_v2 pytest 8 pass/1 skip; tsc only pre-existing look.test.ts(9,71).
+- Defaults verified: prefs lockTier1 false, correctionVariant "standard"; lockOn() requires enhanced+v2. Rollback/hold changes are in the shared v2 path (Standard and Enhanced).
+- Verification: rollback, hold and lock comparison = SOFTWARE stand-in, road, paused traffic for rollback; real WebGL = unlocked Enhanced only, no rollback observed. CSV pre-dates 2b/2c (not re-run).
+- Gaps: rollback/hold rarely reached with moving traffic; rejected phase sticky until base/owner change, visible only as Report.error; see docs/PHASE2_DECISION_REPORT.md "Outstanding limitations".
+## Phase 3: B1 integrated as experimental variant (report docs/PHASE3_B1_REPORT.md)
+- Done: paletteCorrectorB1.ts = port of eval_v2/methods/b1.py + common.Prob + constraints.py (colour-science constants), validateB1 (restore+report, never relax), pairsFromIds (pairs_near) / pairsFromBoxes, correctObjectsB1 -> app Correction; variant "b1" in jobs/engine/prefs/Live (dev-only radio); lockOn always for B1; no hard pairs for B1. b1_parity.py writes fixtures/b1 from the UNMODIFIED reference; b1Metrics.ts = metrics2 + M2/M3. Offline captures absent: parity on generated DEV scenes + edge cases, not captured views.
+- API: runB1(objects,pairs,observer,params)->{colours,problem,components}; validateB1(...)->{colours,rejected,unresolved,worsened,objective,...}; correctObjectsB1(objects,observer,view,levels)->CorrectionB1; engine.b1, engine.lastCheck; SV_B1EVAL=<dir> vitest src/live/b1Eval.test.ts.
+- Results: parity 18/18 (colours <1e-6, objective <1e-6, sets identical; Machado exact on grid, colour-science extrapolates off-grid; argmax tie eps 1e-9). Stand-in eval (9 cells, paused): R_all none 0 / Std .549 / Enh .739 / B1 solver .862 / B1 applied .624; Tier-1 B1 0 vs ~12; Kendall B1 .28-.33 lowest; SSIM n/a.
+- Gaps: Phase 2 rendered protection (v2 never-worse floor over all measured pairs) rolls back B1 (10 rollbacks/cell, rejected 7/9) -> decision needed; real WebGL not run; tritan weak (untuned); stuck-path rejection leaves pairs worse; one scene, software render.
+## Phase 3D: B1 protection policy + rollback fixes (report docs/PHASE3D_PROTECTION_POLICY_REPORT.md)
+- Done: variant-specific protection (b1: no never-worse rule; Tier-1 lock/audit, invalid-colour drop, render-integrity (INTEGRITY_DE 6, untuned), bounded hold/probe/refuse); Standard/Enhanced unchanged. Fixed: rejection restores EVERY candidate object (refuse/restoreNow/cache.settle); rollbackEntryOf = own entry by id, never a similar one.
+- API: b1Protection.ts {predictedAfter, renderIntegrity, tier1Violations, b1Violations}; paletteCorrectorV2.rollbackEntryOf(id,objects,entries,shifts,reverted)->index|-1; correction cache settle(id,mesh); engine.protection {rejections,restored,violations{tier1,integrity,invalid},phase}.
+- Results: vitest live+ui+activities 269 pass/7 skip/0 fail (was 253), eval_v2 pytest 8/1 skip, tsc only look.test.ts. Stand-in eval (b1_app_eval_phase3d.csv, pre-fix CSV kept): B1 applied R_all 0.624 -> 0.862 = solver, rollbacks 10 -> 0, rejections 7/9 -> 0, Tier-1 0; Standard .549/Enhanced .739 unchanged.
+- Gaps: integrity threshold unvalidated under real WebGL lighting; B1 may leave 13 pairs/cell less separated (policy, reported); scope/observer change clears the hold; offline captures absent; SSIM n/a.
+## Phase 3E: real-WebGL validation of B1 (report docs/PHASE3E_WEBGL_VALIDATION_REPORT.md)
+- Done: in-page harness (webglEval.ts, webglStress.ts, imageMetrics.ts + parity test, scripts/webgl_collect.mjs, webgl_phase3e_summary.py); 8 complete triples (road, city_street, test, g09; none/Standard/Enhanced/B1) + 12 stress runs on real WebGL; B1 untouched, INTEGRITY_DE stays 6.
+- Results: B1 colours reach materials exactly (<=0.003), Tier-1 0 material/rendered changes (Standard/Enhanced change Tier-1); injected faults detected and recovered; BUT integrity error up to 13 dE on correct glossy objects -> B1 refused in 5/8 cells, active at end in 2/8; rendered R_all mean Std 0.000/Enh 0.145/B1 0.115, SSIM .997/.993/.999.
+- API: window.__h (dev only) openScene/setVariant/runCell/runMatrix/stress*; CSVs in extras/results/webgl_phase3e (Phase 3/3D CSVs untouched). Tests: vitest live+ui+activities 274 pass/7 skip, eval_v2 8/1 skip, tsc only look.test.ts.
+- Gaps: INTEGRITY_DE unreliable (diffuse model vs gloss; fix needs eligibility/model change, DEV-only calibration); no GLB scenes/TEST split/offline captures; antialias off; one run per cell; Phase 3 NOT complete.
+
+## Phase 3F: integrity guard code audit (report docs/PHASE3F_CODE_AUDIT_REPORT.md; no new WebGL)
+- Done: code/safety audit; root cause of 3E false positives = multiplicative point predictor `before*shown/original` vs albedo-independent specular (error ~ S*(ratio-1), worst for dark channels: glass 0.008, cone blue 0.01, bush 0.014); colour space/id/mask/AA ruled out by code. Fixed: non-finite measurement now fails closed; uncertain cases get verdict+reason. INTEGRITY_DE=6 unchanged.
+- API: b1Protection.integrityAudit(objects,shown,rendered,eligible)->{id,verdict:safe|failure|uncertain,reason?,de?,pixels?}[]; renderIntegrity unchanged signature; engine.integrityVerdicts (read-only). Tests: integrityAudit.test.ts +6; b1Protection/rollbackEntry/b1Engine/paletteCorrectorB1/tier1 rerun pass; tsc only look.test.ts.
+- Gaps: root cause unconfirmed by measurement (needs per-object before/after dump, console snippet in report); bracket-interval predictor proposed, not implemented; no DEV calibration/VAL validation/manual results; hold can release on no-evidence checks.
+- Phase 3F update: real Road captures (DEV, user browser) confirmed the cause (rendered = albedo*D + S). INTEGRITY test now against a physical bracket (b1Protection.bracketAfter; same 6 dE, no new parameter): Road Enhanced 17 objects: false positives 2 -> 0, wrong-colour detection 14/17 unchanged, unapplied-override detection lost (9/17 -> 0, safe fallback). Tests 286 pass/7 skip, pytest 8/1, tsc only look.test.ts. Open: VAL capture (City street), live B1 re-check after change, n small. Not complete.

@@ -145,6 +145,20 @@ describe("correction cache", () => {
     expect(cache.frame(meshes, 1, 0.1).dirty).toBe(false);
     expect(stateKey([0, 0, 0], [0, 0, 0])).toBe(stateKey([0.001, 0, 0], [0, 0, 0]));
   });
+  it("a rollback (restore) shows the authored colour on the next frame, without fading back through the corrected colour", () => {
+    const m = mesh(), meshes = new Map([["l", m]]), cache = createCorrectionCache();
+    setEmissive(m, [1, 0, 0]);
+    cache.absorb(sent([1, 0, 0]), reply([0.2, 0, 0]), true);
+    for (let i = 0; i < 60; i++) cache.frame(meshes, 1, 0.05);
+    cache.absorb(sent([1, 0, 0]), { palette_overrides: [] } as unknown as Overrides, false);
+    // without restore: still drawn (fading) on the next frame
+    expect(cache.frame(meshes, 1, 0.05).overrides.palette_overrides).toHaveLength(1);
+    cache.absorb(sent([1, 0, 0]), reply([0.2, 0, 0]), false);
+    for (let i = 0; i < 60; i++) cache.frame(meshes, 1, 0.05);
+    cache.absorb(sent([1, 0, 0]), { palette_overrides: [] } as unknown as Overrides, false);
+    cache.restore(["l"]);
+    expect(cache.frame(meshes, 1, 0.05).overrides.palette_overrides).toHaveLength(0);
+  });
 });
 
 describe("road stand-in", () => {
