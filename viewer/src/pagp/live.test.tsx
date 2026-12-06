@@ -9,6 +9,7 @@ vi.mock("../panels", () => ({
 }));
 vi.mock("../stats", () => ({
   Stats: class {
+    startFrame() {}
     begin() {} end() {}
     snapshot() { return { fps: 0, frameMs: 0, gpuMs: null, heapMB: 0, calls: 0, triangles: 0, geometries: 0, textures: 0 }; }
   },
@@ -427,6 +428,9 @@ describe("PAGP panel in the simulation screen", () => {
     render(<Root />);
     await openPanel();
     await within(panel()).findByRole("button", { name: "Run on current frame" });
+    expect(panel().textContent).toContain("All backends supported by this native build are listed above and selected by default.");
+    expect((within(panel()).getByRole("checkbox", { name: /OpenMP \(SMP\)/ }) as HTMLInputElement).checked).toBe(true);
+    expect(panel().textContent).toContain("Rayon is not implemented here.");
     fireEvent.click(within(panel()).getByRole("button", { name: "Wider panel" }));
     const box = () => within(panel()).getByRole("checkbox", { name: /OpenMP/ }) as HTMLInputElement;
     fireEvent.click(box());

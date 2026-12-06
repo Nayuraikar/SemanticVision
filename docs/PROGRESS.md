@@ -647,3 +647,34 @@ Gap dashboard - traffic, paired by seed [95% CI], Holm p. Primary min dE00 and s
 - API: code/{build_results,analysis_sens,analysis_objects,analysis_ablation,ablate_final,timing,make_figures,make_tables,qualitative}.py; stats_lib.{boot_ci,signflip_p,holm,paired}; run from final_eval_ieee with .venv python, OMP_NUM_THREADS=1.
 - Result: B1-Enhanced R_HO +0.600 [0.567,0.636] 6/6 scenes p=0.031 (prespecified, n=6 min p); random scores 0.845 (separation alone not discriminative); B1 Kendall .425 vs Enhanced .624; tritan not better than random under S_BRE; no ablation survives Holm at n=6.
 - Gaps: B3 non-reproducible; Kuhn/M&O full texts unread; port != shipped Enhanced; timing not idle; ablation/timing runs >5 min (D-E3/E4); simulated observers, one generator.
+## Phase: Live metrics in Settings
+- Done: moved live metrics into the newer Settings drawer for simulation routes; removed the added accuracy/CPU readouts from the older Diagnostics drawer.
+- API: livePerformance store publishes frame stats, solver stage latency, and held-out pair feasibility to TopBar's LivePerformance section.
+- Checks: 27 targeted Vitest tests pass; viewer type-check/build pass; browser verified metrics refresh live in Settings.
+- Gaps: pair accuracy is model-based and held-out-only, not human accuracy; browser exposes no system-wide CPU percentage.
+## Phase: PAGP live metrics restoration
+- Done: completed the existing simulation diagnostics with live pair feasibility accuracy and measured main-thread frame work.
+- API: Stats.startFrame()/end(now) -> StatsSnapshot.mainThreadMs; pairAccuracy(pairs, observerSplit) -> percent for held-out observers or null; FPS, frame time, heap, GPU and renderer counts remain.
+- Wiring: App frame loop records each visible frame; diagnostics refresh on the existing 250 ms HUD cadence.
+- Checks: 11 targeted Vitest tests pass; viewer type-check/build pass; browser run verified FPS, latency, held-out pair accuracy, main-thread work and heap values refresh live.
+- Gaps: pair accuracy is withheld unless the observer is held out and remains a model-based feasibility measure, not human accuracy; browser system-wide CPU percentage is not exposed; main-thread work includes synchronous WebGL submission; JS heap is unavailable in unsupported browsers.
+## Phase: PAGP backend comparison visibility
+- Done: Explore PAGP lists all supported backends, selects available backends by default, and labels OpenMP as SMP.
+- API: unchanged; /status supplies available backend IDs and /run returns per-backend timing, speedup and correctness.
+- Checks: one targeted PAGP backend-selection Vitest passed.
+- Gaps: Rayon is not implemented; Metal availability depends on the native build and hardware.
+## Phase: PAGP launch integration
+- Done: scripts/start.sh now starts the live PAGP service alongside the correction API and Vite, with a port-conflict check.
+- API: unchanged; PAGP service builds the native kernel at startup and exposes /status, /describe, /run on :8010.
+- Checks: bash -n scripts/start.sh passed; /status confirmed seq, neon, omp, metal and hybrid are built and available.
+- Gaps: Rayon is not implemented; native backend availability depends on compiler and hardware.
+## Phase: PAGP embedded theme
+- Done: embedded PAGP surfaces, controls, tables and chart labels use viewer theme colors; standalone report remains light.
+- API: unchanged.
+- Checks: targeted PAGP panel test passed; viewer type-check/build passed.
+- Gaps: no new functional gaps; browser visual check unavailable in this run.
+## Phase: Explore PAGP contrast
+- Done: applied viewer-theme surfaces and readable text to the Explore drawer (`#lv-pagp`), not only the simulation drawer.
+- API: unchanged; CSS only.
+- Checks: viewer build passed.
+- Gaps: screenshot re-check unavailable; refresh Explore to see the HMR/style update.

@@ -29,6 +29,8 @@ export interface ViewerState {
 export type { LiveFrame };
 export interface LivePanelProps {
   view: ViewerState; frame: LiveFrame | null; gate: SolverGate;
+  /** the owning viewer will pause and hand off its next solver frame when a run starts */
+  captureOnStart?: boolean;
   /** calibration summary for "profile:<id>" observers; null for presets */
   profileFor(observerId: string): Promise<unknown>;
 }
@@ -225,7 +227,7 @@ function RunCard({ run, view, latest }: { run: SessionRun; view: ViewerState; la
   );
 }
 
-export function LivePanel({ view, frame, gate, profileFor }: LivePanelProps) {
+export function LivePanel({ view, frame, gate, profileFor, captureOnStart = false }: LivePanelProps) {
   const { status, error: serviceError, lost } = useService();
   const runs = useSyncExternalStore(sessionRuns.subscribe, sessionRuns.get);
   const [described, setDescribed] = useState<Described | null>(null);
@@ -277,7 +279,7 @@ export function LivePanel({ view, frame, gate, profileFor }: LivePanelProps) {
     onError: (e) => { if (e instanceof Unreachable) lost(); },
   });
 
-  const ready = !!status && status.available.length > 0 && fresh.kind === "fresh";
+  const ready = !!status && status.available.length > 0 && (captureOnStart || fresh.kind === "fresh");
   return (
     <div className="pg-embed" data-wide={wide} ref={root}>
       <button className="pg-filter" aria-pressed={wide} onClick={() => setWide(!wide)}>Wider panel</button>
@@ -307,6 +309,7 @@ export function LivePanel({ view, frame, gate, profileFor }: LivePanelProps) {
                 );
               })}
             </fieldset>
+            <p className="pg-small">All backends supported by this native build are listed above and selected by default. OpenMP is the SMP CPU backend; Rayon is not implemented here.</p>
             <button className="sv-btn sv-btn-primary pg-run-button" disabled={!ready || running} onClick={run} title="Pauses the simulation while it runs">
               {running ? "Run in progress…" : "Run on current frame"}
             </button>

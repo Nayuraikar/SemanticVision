@@ -10,6 +10,7 @@ import { CUES, Help } from "./Help";
 import { Inspector } from "./Inspector";
 import { OverlayDrawer } from "./OverlayDrawer";
 import { ModeBar, ModeOptions, PaneLabels, WipeDivider } from "./ViewControls";
+import { pairAccuracy } from "../../ui/livePerformance";
 
 afterEach(cleanup);
 
@@ -93,5 +94,11 @@ describe("panels", () => {
     expect([...container.querySelectorAll(".sv-bar-track > span")].map((s) => (s as HTMLElement).style.width))
       .toEqual(["100%", "100%", "50%"]);
     expect(container.textContent).not.toMatch(/placeholder/i);
+  });
+  it("reports feasibility accuracy only when there are measured pairs", () => {
+    const pairs = [{ feasible: true }, { feasible: false }, { feasible: true }];
+    expect(pairAccuracy(pairs, "train")).toBeNull();
+    expect(pairAccuracy([], "heldout")).toBeNull();
+    expect(pairAccuracy(pairs, "heldout")).toBeCloseTo(66.67, 1);
   });
 });

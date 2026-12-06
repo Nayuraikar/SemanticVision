@@ -10,6 +10,7 @@ import { EXIT_MS, ScreenTransition } from "./ScreenTransition";
 import { Shell, backdropMode } from "./Shell";
 import { ShellContext } from "./shellContext";
 import { breadcrumb, menuPath } from "./TopBar";
+import { livePerformance } from "./livePerformance";
 
 let store: Map<string, string>;
 beforeEach(() => {
@@ -19,7 +20,7 @@ beforeEach(() => {
   });
   location.hash = "";
 });
-afterEach(() => { cleanup(); vi.useRealTimers(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); livePerformance.publish(null); vi.useRealTimers(); vi.unstubAllGlobals(); });
 
 const reducedMotionOs = () => vi.stubGlobal("matchMedia", () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
 
@@ -71,6 +72,39 @@ describe("prefs and shell", () => {
     expect(saved).toEqual([...Object.keys(DEFAULT_PREFS), "v"].sort());
     fireEvent.keyDown(window, { key: "Escape" });
     expect(toggle.getAttribute("aria-expanded")).toBe("false");
+  });
+
+  it("shows live simulation metrics in the Settings drawer", () => {
+    livePerformance.publish({
+      stats: { fps: 58.2, frameMs: 17.2, mainThreadMs: 2.4, heapMB: 80, calls: 10, triangles: 20, geometries: 3, textures: 4, gpuMs: 1.1 },
+      latency: { total: 14.5, solve: 11 },
+      observerSplit: "heldout",
+      pairAccuracy: 75,
+    });
+    render(<PrefsProvider><Shell route={{ name: "sim", sceneId: "toy" }}>x</Shell></PrefsProvider>);
+    fireEvent.click(screen.getByText("Settings", { selector: "button" }));
+
+    const text = screen.getByTestId("live-performance").textContent ?? "";
+    expect(text).toContain("58.2");
+    expect(text).toContain("14.5 ms");
+    expect(text).toContain("75.0%");
+    expect(text).toContain("2.4 ms");
+    expect(text).toContain("80.0 MB");
+    expect(text).toContain("10 / 20");
+  });
+
+  it("shows live performance metrics for the newer Explore route", () => {
+    livePerformance.publish({
+      stats: { fps: 58.2, frameMs: 17.2, mainThreadMs: 2.4, heapMB: 80, calls: 10, triangles: 20, geometries: 3, textures: 4, gpuMs: 1.1 },
+      latency: { total: 14.5 },
+      observerSplit: "heldout",
+      pairAccuracy: 75,
+    });
+    render(<PrefsProvider><Shell route={{ name: "explore" }}>x</Shell></PrefsProvider>);
+    fireEvent.click(screen.getByText("Settings", { selector: "button" }));
+
+    expect(screen.getByTestId("live-performance").textContent).toContain("58.2");
+    expect(screen.getByTestId("live-performance").textContent).toContain("75.0%");
   });
 
   it("uses the gradient fallback without WebGL", () => {

@@ -1,11 +1,48 @@
 // Persistent top bar (breadcrumb, screen controls, back pill) and the settings drawer.
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { getScene } from "../../../adapters/threejs/scenes/registry";
 import { go, type Route } from "../appState";
 import { usePrefs } from "./prefs";
 import { Switch } from "./Switch";
 import { CORRECT_NAMES, type CorrectMode } from "../activities/tiers";
 import { ObserverBadge } from "./ObserverBadge";
+import { livePerformance } from "./livePerformance";
+import type { StatsSnapshot } from "../stats";
+
+function LivePerformance() {
+  const metrics = useSyncExternalStore(livePerformance.subscribe, livePerformance.getSnapshot);
+  const stats: StatsSnapshot | null = metrics?.stats ?? null;
+  const stages = Object.entries(metrics?.latency ?? {});
+  const ms = (value: number | null | undefined) => value == null ? "n/a" : `${value.toFixed(1)} ms`;
+  return (
+    <section aria-label="Live performance metrics" data-testid="live-performance">
+      <h4>Live performance</h4>
+      {!metrics ? <p className="sv-note">Waiting for live simulation metrics.</p> : (
+        <>
+          <dl className="sv-facts">
+            <dt>FPS</dt><dd>{stats ? stats.fps.toFixed(1) : "n/a"}</dd>
+            <dt>Frame time</dt><dd>{ms(stats?.frameMs)}</dd>
+            <dt>Correction latency</dt><dd>{ms(metrics.latency.total)}</dd>
+            <dt>Held-out pair accuracy</dt>
+            <dd title="Model-based pair feasibility, not human accuracy.">
+              {metrics.observerSplit !== "heldout" ? "held-out observer required"
+                : metrics.pairAccuracy == null ? "n/a"
+                  : `${metrics.pairAccuracy.toFixed(1)}%`}
+            </dd>
+            <dt title="Measured time in this frame callback on the main thread, including synchronous WebGL submission; not system-wide CPU utilization.">
+              Main-thread CPU
+            </dt><dd>{ms(stats?.mainThreadMs)}</dd>
+            <dt>GPU time</dt><dd>{stats?.gpuMs == null ? "n/a" : ms(stats.gpuMs)}</dd>
+            <dt>JS heap</dt><dd>{stats?.heapMB == null ? "n/a" : `${stats.heapMB.toFixed(1)} MB`}</dd>
+            <dt>Draw calls / triangles</dt><dd>{stats ? `${stats.calls} / ${stats.triangles}` : "n/a"}</dd>
+            <dt>Geometries / textures</dt><dd>{stats ? `${stats.geometries} / ${stats.textures}` : "n/a"}</dd>
+          </dl>
+          {stages.length > 0 && <p className="sv-note">Stages: {stages.map(([name, value]) => `${name} ${ms(value)}`).join(" · ")}</p>}
+        </>
+      )}
+    </section>
+  );
+}
 
 export function breadcrumb(route: Route | null): string[] {
   if (!route) return ["Menu"];
@@ -57,6 +94,7 @@ export function TopBar({ route, barSlot }: Props) {
         <Switch label="Lamp assist (red/amber/green)" checked={prefs.lampAssist} onChange={(v) => prefs.set({ lampAssist: v })} />
         <Switch label="Lamp assist: ring pattern" checked={prefs.lampRing} onChange={(v) => prefs.set({ lampRing: v })} />
         <Switch label="Performance mode" checked={prefs.performance} onChange={(v) => prefs.set({ performance: v })} />
+        {(route?.name === "sim" || route?.name === "explore") && open && <LivePerformance />}
         <h4>Activity correction</h4>
         <fieldset className="sv-modes">
           <legend>Correct:</legend>

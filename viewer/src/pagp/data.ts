@@ -9,7 +9,7 @@ export interface BackendInfo { id: BackendId; label: string; color: string; shor
 export const BACKENDS: BackendInfo[] = [
   { id: "seq", label: "Sequential C++", color: "#8a8794", short: "The reference: one core, one value at a time.", how: "Defines the correct answer. Every other backend is checked against it." },
   { id: "neon", label: "ARM NEON", color: "#f47230", short: "SIMD: two double-precision values per instruction on one core.", how: "Arithmetic, branches and square roots are vectorised; cbrt, hypot, atan2, sin, cos, exp and pow stay scalar library calls." },
-  { id: "omp", label: "OpenMP", color: "#257de0", short: "Multicore: the loops are split across CPU threads.", how: "Two parallel loops (colours, then pairs). Each iteration writes only its own output slot." },
+  { id: "omp", label: "OpenMP (SMP)", color: "#257de0", short: "Multicore SMP: the loops are split across CPU threads.", how: "Two parallel loops (colours, then pairs). Each iteration writes only its own output slot." },
   { id: "metal", label: "Metal GPU", color: "#00b894", short: "GPU compute: one GPU thread per colour, then per pair.", how: "Double-float arithmetic (two 32-bit floats per number). Numerically sensitive pairs are recomputed on the CPU in double." },
   { id: "hybrid", label: "Hybrid CPU + GPU", color: "#6a4ce2", short: "Candidates are split between the CPU and the GPU, which run at the same time.", how: "The CPU part uses an unchanged CPU backend; the two result slices are joined in order." },
 ];

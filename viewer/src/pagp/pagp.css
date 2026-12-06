@@ -1,6 +1,6 @@
 /* PAGP dashboard: the project's light theme (tokens.css values), on every visit to #/pagp whatever the app theme. */
 /* the panel inside the simulation screen is light too, without changing the rest of the app */
-:root:has(.pagp), #sv-pagp {
+:root:has(.pagp) {
   --sv-bg: #f3eee8;
   --sv-bg-grad: radial-gradient(120% 90% at 70% 10%, #ffd8b0 0%, #eadfe6 45%, #f3eee8 100%);
   --sv-text: #1d1a22;
@@ -173,7 +173,7 @@
 }
 
 /* ---------- the panel inside the simulation screen ---------- */
-#sv-pagp { width: min(440px, calc(100% - 24px)); background: #fbf9f7; color: var(--sv-text); }
+#sv-pagp { width: min(440px, calc(100% - 24px)); background: var(--sv-glass-strong); color: var(--sv-text); }
 #sv-pagp:has(.pg-embed[data-wide="true"]) { width: min(900px, calc(100% - 24px)); }
 .pg-embed { font-size: 13px; line-height: 1.45; }
 .pg-embed > section { border-top: 1px solid var(--sv-border); margin-top: var(--sv-s4); padding-top: var(--sv-s3); }
@@ -211,3 +211,49 @@
 .pg-hold button { background: #fff; color: #3b2a00; border: 1px solid #3b2a00; }
 .sv-pill > span.pg-badge { text-transform: none; letter-spacing: 0; margin-left: 2px; font-size: 11px; border-radius: var(--sv-pill); padding: 0 6px; background: #d9f2e4; color: #0d4a2b; }
 .sv-pill > span.pg-badge[data-outcome="failed"] { background: #fbdede; color: #7a1015; }
+
+/* Embedded PAGP follows the viewer theme; the standalone report above stays light. */
+:is(#sv-pagp, #lv-pagp) .pg-embed :is(.pg-controls, .pg-toggles, .pg-run, .pg-part, .pg-figure, .pg-box, .pg-native) {
+  background: var(--sv-solid);
+}
+:is(#sv-pagp, #lv-pagp) .pg-embed select { color: var(--sv-text); background: var(--sv-solid); border-color: var(--sv-border); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-callout { background: var(--sv-hover); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-callout-warn,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-conditions.pg-provisional {
+  background: color-mix(in srgb, #e0a100 14%, var(--sv-solid));
+  border-color: color-mix(in srgb, #e0a100 50%, var(--sv-border));
+}
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-table th { background: var(--sv-hover); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-table tr[data-selected="true"] td { background: color-mix(in srgb, var(--sv-accent) 16%, var(--sv-solid)); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-run[data-current="false"] { background: var(--sv-hover); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-tag { background: var(--sv-solid); color: var(--sv-text); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-tag-live { background: color-mix(in srgb, #00b894 20%, var(--sv-solid)); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-tag-measured { background: color-mix(in srgb, var(--sv-accent) 18%, var(--sv-solid)); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-tag-recorded { background: var(--sv-hover); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-fail,
+:is(#sv-pagp, #lv-pagp) .pg-embed p.pg-fail,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-table tr[data-failed="true"] td {
+  background: color-mix(in srgb, var(--sv-danger) 16%, var(--sv-solid));
+  border-color: color-mix(in srgb, var(--sv-danger) 55%, var(--sv-border));
+  color: var(--sv-danger);
+}
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-stale-note {
+  background: color-mix(in srgb, #e0a100 18%, var(--sv-solid));
+  color: var(--sv-text);
+}
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-grid { stroke: var(--sv-border); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-reference,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-tick,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-sub { stroke: var(--sv-text-dim); fill: var(--sv-text-dim); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-whisker { stroke: var(--sv-text); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-p95 { fill: var(--sv-solid); stroke: var(--sv-text); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-dot { stroke: var(--sv-solid); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-axis { fill: var(--sv-text-dim); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-label,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-value { fill: var(--sv-text); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-row:hover .pg-hit,
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-row:focus .pg-hit { fill: var(--sv-hover); }
+:is(#sv-pagp, #lv-pagp) .pg-embed .pg-pipeline li[data-where="GPU"] { background: color-mix(in srgb, #00b894 12%, var(--sv-solid)); }
+:is(#sv-pagp, #lv-pagp) .pg-status,
+:is(#sv-pagp, #lv-pagp) .pg-hold { background: var(--sv-glass-strong); color: var(--sv-text); border-color: var(--sv-border); }
+:is(#sv-pagp, #lv-pagp) .pg-hold button { background: var(--sv-solid); color: var(--sv-text); border-color: var(--sv-border); }

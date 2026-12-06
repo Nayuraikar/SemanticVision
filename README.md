@@ -22,19 +22,22 @@ Accessibility research tool, not a diagnostic tool.
     pip install -r requirements.txt
     cd viewer && npm install && cd ..
 
-## Run the app (two terminals, from the repo root)
+## Run the app (from the repo root)
 
-One command (correction server on :8000 plus viewer on :5173):
+One command starts the correction server (:8000), live PAGP service (:8010), and viewer (:5173):
 
     scripts/start.sh
 
-Or two terminals. Terminal 1 (**not** `core.server:app`: it cannot save typed observers):
+Or start three terminals. Terminal 1 (**not** `core.server:app`: it cannot save typed observers):
 
     source .venv/bin/activate
     uvicorn extras.profile_app:app --port 8000
 
 Terminal 2:
 
+    .venv/bin/python -m bench.pagp_live --port 8010
+
+Terminal 3:
     cd viewer && npm run dev
 
 Open the URL Vite prints (http://localhost:5173).
@@ -43,17 +46,19 @@ correction paths) are hidden by default. One switch turns them all on: open the 
 (remembered; `?dev=0` turns it off) or start the viewer with `VITE_DEV_TOOLS=1`. See `viewer/src/devTools.ts`.
 Flow: Welcome -> calibrate or pick a preset observer -> pick a scene -> four-panel view (A original, B simulated CVD, C corrected as seen, D corrected without simulation).
 
-## PAGP performance study (optional)
+## PAGP performance study
 
 A parallel-computing study of the colour-difference kernel (sequential C++, ARM NEON, OpenMP, Metal, hybrid). The
 correction solver does not use this kernel. The viewer's **PAGP** panel runs it on copies of live frames through a
-separate local service. With the correction server from Terminal 1 running:
+separate local service, started automatically by `scripts/start.sh`. The native kernel builds when the service starts;
+its status reports exactly which backends are available on this machine. To start the service separately:
 
     make -C native                                # build the kernel
-    .venv/bin/python -m bench.pagp_report demo    # export saved results, start the PAGP service (:8010) and the viewer
+    .venv/bin/python -m bench.pagp_live --port 8010
 
-If the viewer is already running, start only `.venv/bin/python -m bench.pagp_live`. Open a scene and press **PAGP**
-(or the P key). Benchmark results are git-ignored, so a fresh clone shows no recorded numbers until you run the
+In `#/sim`, open **PAGP**; in
+`#/explore`, proceed to **Experience** and open **PAGP live performance** (or press P). Benchmark results are
+git-ignored, so a fresh clone shows no recorded numbers until you run the
 benchmarks. Steps, isolation rules and limitations: `docs/PAGP_DEMO.md`; kernel and benchmarks: `native/README.md`.
 
 ## Tests

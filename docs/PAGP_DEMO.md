@@ -1,14 +1,17 @@
 # PAGP demonstration guide
 
-## Launch (two terminals, from the repository root)
+## Launch
 
-    .venv/bin/uvicorn extras.profile_app:app --port 8000     # correction server (the app itself)
-    .venv/bin/python -m bench.pagp_report demo        # PAGP live service (:8010) + viewer (:5173)
+From the repository root, run `scripts/start.sh`. It starts the correction server (:8000), builds and starts the
+PAGP live service (:8010), and starts the viewer (:5173). To start PAGP separately when the other two are already
+running:
 
-Open <http://localhost:5173>, enter a scene and press **PAGP** (top right, or the P key). If the viewer is already
-running, start only `.venv/bin/python -m bench.pagp_live` and, after new benchmarks,
-`.venv/bin/python -m bench.pagp_report export`. The demo command runs `native.verify` first only if no saved
-verification exists. The report page `#/pagp` still exists (welcome page button) and needs neither server.
+    .venv/bin/python -m bench.pagp_live --port 8010
+
+Open <http://localhost:5173>. In `#/sim`, press **PAGP** (top right); in `#/explore`, go to **Experience** and open
+**PAGP live performance**. Press P to toggle the panel in either view. The service reports the native backends
+available on this machine; unavailable hardware/compiler backends cannot be selected. To refresh saved benchmarks,
+run `.venv/bin/python -m bench.pagp_report export`. The report page `#/pagp` still exists and needs neither server.
 
 ## The PAGP panel inside the simulation screen
 | Part | Label | Source |

@@ -8,7 +8,7 @@ History and per-phase API notes: `docs/PROGRESS.md`. Setup and running the app: 
 |---|---|---|
 | State | **FROZEN**: no further gate, solver or shader tuning | kernel stages 1 to 3, study page, live panel and its fix stages 1 to 3, isolation fix done |
 | Code | `core/`, `calibration/`, `learning/`, `protocol/`, `adapters/`, viewer simulation | `native/`, `bench/pagp_*.py`, `viewer/src/pagp/` |
-| Run | solver server + viewer | also `bench.pagp_live` (or `bench.pagp_report demo`): **PAGP** button in a scene |
+| Run | `scripts/start.sh` starts solver server + viewer | also starts `bench.pagp_live`; **PAGP** button in a scene |
 | Connection | does not call PAGP | gets copies of viewer frames in its own process; calls unmodified Python colour code and solver to build and check workloads |
 
 ## Latest checks (2026-11-30, M4 MacBook Air)

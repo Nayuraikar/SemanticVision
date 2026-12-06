@@ -1,8 +1,9 @@
 // #/explore: steps 3 to 6 on one canvas and one simulation, so no step or activity ever reloads the scene.
 // Original -> What was identified -> Activities -> Experience (Original | As I see it | Corrected).
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { PROFILE_PREFIX, go, useAppState } from "../appState";
 import { activePath, devTools } from "../devTools";
+import type { Snapshot } from "../../../adapters/threejs";
 import { setRealistic } from "./realistic";
 import { setLook } from "./look";
 import type * as THREE from "three";
@@ -35,6 +36,14 @@ import { Overlay, type OverlayHandle } from "./Overlay";
 import { SYMBOL } from "./colourName";
 import { defaultMode } from "./correctionMode";
 import { createRunner } from "./jobs";
+import { fetchProfileSummary } from "../sim/hud/models";
+import { Drawer } from "../sim/hud/Drawer";
+import { LivePanel, type ViewerState } from "../pagp/LivePanel";
+import { pagpGate, runner as pagpRunner } from "../pagp/runner";
+import { newFrameId, type LiveFrame } from "../pagp/frames";
+import type { ObserverInfo } from "../pagp/liveClient";
+import { livePerformance, pairAccuracy } from "../ui/livePerformance";
+import { Stats } from "../stats";
 import type { Row } from "./evaluateV2";
 import { GLYPH } from "./cuesV2";
 import { headlineV2, profileOf, type ProfileSource } from "./paletteCorrectorV2";
@@ -60,6 +69,8 @@ const NOTHING: Report = { ranked: [], tags: [], busy: false, error: "", reply: n
   coverage: null, rollbacks: [], retry: { retried: 0, recovered: 0 }, noCorrection: false, tier1Lock: false, tier1: null };
 const OUTCOME: Record<Row["outcome"], string> = { colour: "PASS", cue: "cue", unresolved: "unresolved", "model-dependent": "model-dependent", clear: "already clear" };
 const PATH_NAMES: Record<CorrectionPath, string> = { v2: "v2 constrained (default)", new: "v1 palette corrector", old: "Server + lamp step (oldest)" };
+const profileForPagp = (id: string): Promise<unknown> =>
+  id.startsWith(PROFILE_PREFIX) ? fetchProfileSummary(id) : Promise.resolve(null);
 
 function PairTable({ rows }: { rows: readonly Row[] }) {
   return (
@@ -97,6 +108,8 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
   const [only, setOnly] = useState<string | null>(null);
   const [used, setUsed] = useState<Interaction | "none" | null>(null);
   const [report, setReport] = useState<Report>(NOTHING);
+  const [pagpOpen, setPagpOpen] = useState(false);
+  const [pagpFrame, setPagpFrame] = useState<LiveFrame | null>(null);
   const [model, setModel] = useState<ObserverLike | null | undefined>(undefined);
   const [failure, setFailure] = useState("");
   const [, setTick] = useState(0);
@@ -105,6 +118,16 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
   const renderer = useRef<ThreePanels | null>(null);
   const engine = useRef<Engine | null>(null);
   const drag = useRef<{ x: number; y: number; moved: boolean } | null>(null);
+  const pagpOpenRef = useRef(false);
+  pagpOpenRef.current = pagpOpen;
+  const metricsRef = useRef({ report, model });
+  metricsRef.current = { report, model };
+  const pagpPaused = useSyncExternalStore(pagpGate.subscribe, () => pagpGate.frozen);
+  const sceneId = scene.library?.id ?? (scene.hash || "uploaded");
+  const sceneTitle = manifest?.title ?? "Your scene";
+  const environment = `${scene.library?.id ?? "uploaded"}:${prefs.realistic ? "realistic" : "standard"}:${prefs.originalGeometry ? "original" : "props"}`;
+  const pagpMeta = useRef({ sceneId, sceneTitle, environment });
+  pagpMeta.current = { sceneId, sceneTitle, environment };
 
   useEffect(() => {
     const made = new Simulation(scene, labels, manifest);
@@ -167,14 +190,29 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
     renderer.current = r;
     if (r.renderer) applyLook(sim, r.renderer);
     r.setObserver(model ?? null);
-    const run = createEngine(sim, r, () => settings.current, setReport, createRunner());
+    const run = createEngine(sim, r, () => settings.current, setReport, createRunner(), {
+      solverGate: pagpGate,
+      wantsPagpFrame: () => pagpRunner.wantsFrame,
+      onSnapshot: (snapshot) => {
+        if (!pagpOpenRef.current && !pagpRunner.wantsFrame) return;
+        const meta = pagpMeta.current;
+        const frame: LiveFrame = {
+          id: newFrameId(), snapshot: structuredClone(snapshot), sceneId: meta.sceneId, environment: meta.environment,
+          playMode: true, step: Math.round(sim.time * 60), sceneObjects: snapshot.objects?.length ?? 0, at: Date.now(),
+        };
+        pagpRunner.offer(frame);
+        setPagpFrame(frame);
+      },
+    });
     engine.current = run;
-    let raf = 0, last: number | undefined, size = "", frames = 0, nextTick = 0, saved = false;
+    const stats = r.renderer ? new Stats(r.renderer) : null;
+    let raf = 0, last: number | undefined, size = "", frames = 0, nextTick = 0, nextMetrics = 0, saved = false;
     const loop = (ms: number) => {
       try {
         const fixed = devTools() ? (globalThis as { __svDt?: number }).__svDt : undefined; // scripts/f_*.py: fixed step, so the clock does not depend on wall time
-        const dt = last === undefined ? 0 : fixed ?? Math.min(0.1, (ms - last) / 1000);
+        const dt = last === undefined || pagpGate.frozen ? 0 : fixed ?? Math.min(0.1, (ms - last) / 1000);
         last = ms;
+        stats?.startFrame();
         const w = canvas.clientWidth || 900, h = canvas.clientHeight || 600;
         const ratio = cappedPixelRatio(globalThis.devicePixelRatio, performanceMode.current);
         if (`${w}x${h}@${ratio}` !== size) { size = `${w}x${h}@${ratio}`; r.resize(w, h, ratio); }
@@ -204,6 +242,18 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
           path: settings.current.path, mode: settings.current.correct, observer: settings.current.observer, observerId: settings.current.observerId, cvd: r.cvd ? { mode: r.cvd.mode, kind: r.cvd.kind, severity: r.cvd.severity, blend: r.cvd.blend, M: r.cvd.M } : null, strength: settings.current.strength, rendered: run.measuredColours, labels: sim.labels,
           tags: run.tags, reply: run.reply, pairs: run.pairs, coverage: run.coverage, rollbacks: run.rollbacks.length, retry: run.retry, nearest: sim.nearest(), collected: sim.collected.length,
         } });
+        stats?.end(ms);
+        if (stats && ms >= nextMetrics) {
+          nextMetrics = ms + 500;
+          const current = metricsRef.current;
+          const observerSplit = settings.current.observerId.startsWith("he-") ? "heldout" : null;
+          livePerformance.publish({
+            stats: stats.snapshot(),
+            latency: current.report.reply ? { total: current.report.reply.ms, solve: current.report.reply.ms } : {},
+            observerSplit,
+            pairAccuracy: pairAccuracy(current.report.pairs?.rows.map((row) => ({ feasible: row.outcome === "colour" })) ?? [], observerSplit),
+          });
+        }
       } catch (e) { console.error("[live] render failed", e); setFailure(`Scene failed to render: ${why(e)}`); return; }
       raf = requestAnimationFrame(loop);
     };
@@ -216,6 +266,7 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
       if (typing(el)) return;
       const k = e.key.toLowerCase();
       if (k === "escape") { setSelected(null); return; }
+      if (k === "p") { setPagpOpen((open) => !open); return; }
       if (k === "c") { setHeld(true); return; }
       if (k === "e") { if (!e.repeat && sim.mode !== "orbit") { setUsed(sim.interact() ?? "none"); } return; }
       if (el?.tagName === "INPUT" && k.startsWith("arrow")) return; // sliders and radios keep their arrows
@@ -234,6 +285,7 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
       removeEventListener("keydown", down); removeEventListener("keyup", up); removeEventListener("blur", blur); removeEventListener("mousemove", locked);
       canvas.removeEventListener("wheel", wheel); canvas.removeEventListener("webglcontextlost", lost);
       run.dispose(); engine.current = null;
+      livePerformance.publish(null);
       r.dispose(); renderer.current = null;
     };
   }, [sim, ready]);
@@ -277,7 +329,15 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
   };
   const near = experience && sim.mode !== "orbit" ? sim.nearest() : null;
   const evaluation = report.pairs;
-  const title = manifest?.title ?? "Your scene";
+  const title = sceneTitle;
+  const observerInfo: ObserverInfo | null = model ? {
+    id: observerId, split: observerId.startsWith("he-") ? "heldout" : "unknown",
+    model: model.model, kind: model.kind, severity: model.severity,
+  } : null;
+  const pagpView: ViewerState = {
+    sceneId, sceneTitle, playMode: true, step: Math.round(sim.time * 60), playing: !pagpPaused && !sim.worldPaused,
+    environment, environmentKind: scene.library ? "environment" : "fixed", observerId, observer: observerInfo, pausedByPagp: pagpPaused,
+  };
 
   const chips = (
     <section>
@@ -326,6 +386,7 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
   );
 
   return (
+    <>
     <div className="lv" data-testid="live" data-step={step}>
       <div className="lv-head"><Stepper current={STEP_OFFSET + STEPS.indexOf(step)} reachable={STEP_OFFSET + furthest} onGo={(i) => {
         if (i === 0) { startFlow(); go("#/observer"); } else if (i === 1) go(scene.library ? "#/scenes" : "#/upload-scene");
@@ -428,6 +489,9 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
             Capture mouse for mouse look (Esc frees it)</button></section>}
           <section data-testid="correction">
             <h3>Correction</h3>
+            <button className="sv-pill" data-testid="open-pagp" aria-controls="lv-pagp" onClick={() => setPagpOpen(true)}>
+              PAGP live performance
+            </button>
             <fieldset className="lv-row" data-testid="correct-mode"><legend>Correct{prefs.correct === null ? " (automatic)" : ""}</legend>
               {(Object.keys(CORRECT_NAMES) as CorrectMode[]).map((k) => (
                 <label key={k}><input type="radio" name="lv-correct" checked={mode === k} onChange={() => prefs.set({ correct: k })} /> {CORRECT_NAMES[k]}</label>
@@ -504,6 +568,11 @@ export function Live({ scene, labels, observerId }: { scene: UploadedScene; labe
         {(step === "identified" || experience) && labelList}
       </aside>
     </div>
+    <Drawer id="lv-pagp" title="PAGP performance" open={pagpOpen} onClose={() => setPagpOpen(false)}>
+      <LivePanel gate={pagpGate} frame={pagpFrame} profileFor={profileForPagp} view={pagpView}
+        captureOnStart={experience && !!observer} />
+    </Drawer>
+    </>
   );
 }
 

@@ -34,6 +34,7 @@ import { Diagnostics, solveInfo, type SolveInfo } from "./sim/hud/Diagnostics";
 import { Help } from "./sim/hud/Help";
 import { fetchProfileSummary, inspect, posteriorOf } from "./sim/hud/models";
 import { usePrefs } from "./ui/prefs";
+import { livePerformance, pairAccuracy } from "./ui/livePerformance";
 import { ThreePanels } from "./panels";
 import { DEFAULT_FLAGS, drawOverlays, perObjectDe, type OverlayFlags } from "./overlays";
 import { Stats, type StatsSnapshot } from "./stats";
@@ -111,6 +112,14 @@ export function App({ sceneId }: { sceneId: string }) {
   const [stats, setStats] = useState<StatsSnapshot | null>(null);
   const [summary, setSummary] = useState<{ id: string; data: Partial<Summary> | null; error: string } | null>(null);
   const [status, setStatus] = useState("idle");
+  const observerSplit = presets.find((p) => p.id === obsId)?.split ?? (obsId.startsWith("he-") ? "heldout" : null);
+  useEffect(() => {
+    livePerformance.publish({
+      stats, latency: solve?.latency ?? {}, observerSplit,
+      pairAccuracy: pairAccuracy(ov?.confusion_pairs ?? [], observerSplit),
+    });
+  }, [stats, solve, ov, observerSplit]);
+  useEffect(() => () => livePerformance.publish(null), []);
   const [env, setEnvState] = useState<EnvName>(trafficScene.ENV);
   const [lighting, setLightingState] = useState<DashLighting>(dashboardScene.ENV);
   const prefs = usePrefs();
@@ -559,6 +568,7 @@ export function App({ sceneId }: { sceneId: string }) {
     };
     const loop = (ms: number) => {
       if (!visible) { lastMs = undefined; raf = requestAnimationFrame(loop); return; } // no GPU work or solves while off-screen
+      stat.startFrame();
       const t = ms / 1000;
       const dt = lastMs === undefined ? 0 : Math.min(0.1, (ms - lastMs) / 1000);
       lastMs = ms;

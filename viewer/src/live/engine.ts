@@ -42,6 +42,7 @@ import { priorityInputs } from "./inputs";
 import { rankLive, tagsFor, type Ranked, type Tagged } from "./priority";
 import type { Simulation } from "./simulation";
 import { classBoxes, priorityBoxes, certainty, projectBox, worldBoxOf, type Step } from "./state";
+import type { SolverGate } from "../pagp/gate";
 
 const CORRECT_TIMEOUT_MS = 90_000, RANK_S = 0.25, RISK_S = 1.5, ASK_S = 1.5, PAIR_S = 0.8, GAP = 6;
 /** a readback this soon after a solve may still be blending */
@@ -88,6 +89,12 @@ export interface Report {
 }
 export interface Rollback { time: number; pair: [string, string]; reverted: string; objects: number }
 
+export interface EngineHooks {
+  solverGate?: SolverGate;
+  wantsPagpFrame?: () => boolean;
+  onSnapshot?: (snapshot: Snapshot) => void;
+}
+
 export function layoutPanes(s: Pick<Settings, "step" | "view" | "split">, w: number, h: number): { tiles: Tile[]; panes: PaneRect[] } {
   const all = { x: 0, y: 0, w, h };
   if (s.step !== "experience") return { tiles: [{ pane: "B", view: all, clip: all, sim: 0 }], panes: [{ ...all, name: "Original" }] };
@@ -108,6 +115,7 @@ export function createEngine(
   sim: Simulation, renderer: Pick<ThreePanels, "render" | "setOverrides"> & Partial<Pick<ThreePanels, "readLevels">>, settings: () => Settings,
   report: (r: Report) => void,
   runner: Runner = directRunner(),
+  hooks: EngineHooks = {},
 ) {
   const cache = createCorrectionCache();
   const root = sim.scene.root, box = new THREE.Box3(), centre = new THREE.Vector3();
@@ -130,6 +138,7 @@ export function createEngine(
   const reverted = new Set<string>(), rollbacks: Rollback[] = [];
   const hardPairs = new Map<string, HardObjectPair>(), pending: { key: string; a: string; b: string; solved: boolean }[] = [];
   const retry = { retried: 0, recovered: 0 };
+  const { solverGate, wantsPagpFrame, onSnapshot } = hooks;
   /** the last rollback, until its pairs are seen repaired (planRollback) */
   let verify: RollbackState | null = null;
   /** protection events since the correction was last cleared: candidates refused, objects put back to their authored colour, B1 guard violations by reason */
@@ -279,16 +288,17 @@ export function createEngine(
     reply = null; pairs = null; cues = []; changed = 0; textured = 0; coverage = null; cuesOmitted = 0; error = ""; measured = null; tier1 = null;
   };
 
-  const ask = (s: Settings) => {
-    if (inFlight || !s.uniforms || !s.observer || rankedFor !== s.activity.id) return;
+  const ask = (s: Settings, captureForPagp = false) => {
+    if (inFlight || solverGate?.holding || !s.uniforms || !s.observer || rankedFor !== s.activity.id) return;
     const nextBase = `${s.activity.id}|${s.correct}|${s.observerId}|${s.path}|${s.variant}|${lockOn(s)}`;
     const wanted = tags.map((t) => `${t.id}:${t.tag}`);
     const newTags = wanted.filter((t) => !askedTags.has(t)).length;
     const unsolved = seenNow().filter((id) => !cache.solved(id, sim.scene.meshes.get(id)!));
     // old path: only another activity or setting, a meaningfully different tag set, or an object in a state not solved before
-    if (s.path === "old" && nextBase === asked && newTags <= TAG_SLACK && !unsolved.length) return;
+    if (!captureForPagp && s.path === "old" && nextBase === asked && newTags <= TAG_SLACK && !unsolved.length) return;
     if (nextBase !== base) { session = `live-${Math.random().toString(36).slice(2)}`; verify = null; }
     const request: CorrectRequest = correctRequest(sim.scene, labelsNow(), sim.camera, s.observerId, tags, session, s.correct);
+    onSnapshot?.(request.sent as Snapshot);
     const priority = priorityOfId();
     const fresh = s.path === "v2" ? objectsOf(request.sent as Snapshot, priority, labelsNow()) : [];
     const mark = s.path === "new" ? signature(request, priority, s.observer) : s.path === "v2" ? signature2(fresh, s.observer) : "";
@@ -309,6 +319,7 @@ export function createEngine(
     const began = performance.now();
     const call = s.path === "old" ? oldPath(request) : s.path === "v2" ? v2Path(request, fresh, s.observer, again && !force && nextBase === asked && mark === solvedSignature) : newPath(request, priority, s.observer);
     inFlight = call;
+    solverGate?.solveStarted();
     call.promise.then((done) => {
       if (noCorrection) return;
       const now = settings();
@@ -331,7 +342,7 @@ export function createEngine(
       if (gone || noCorrection || why === "request cancelled") return;
       asked = "";
       error = `Correction failed: ${why}. The last result is kept.`;
-    }).finally(() => { inFlight = null; busy = false; });
+    }).finally(() => { inFlight = null; busy = false; solverGate?.solveEnded(); });
   };
 
   /** the corrected picture's own colours per object, read back right after it was drawn */
@@ -626,7 +637,11 @@ export function createEngine(
       if (stateChanged || t >= nextRank || rankedFor !== s.activity.id) { nextRank = t + RANK_S; rank(s); }
       // a lamp changed state: correct for it at the next frame
       if (stateChanged && s.path !== "old") { const now = lampStates(); if (now !== lampKey) { lampKey = now; nextAsk = Math.min(nextAsk, t); } }
-      if (s.step === "experience" && !noCorrection && t >= nextAsk) { nextAsk = t + ASK_S; ask(s); }
+      const needsPagpFrame = s.step === "experience" && !noCorrection && (wantsPagpFrame?.() ?? false);
+      if (s.step === "experience" && !noCorrection && (t >= nextAsk || needsPagpFrame)) {
+        if (t >= nextAsk) nextAsk = t + ASK_S;
+        ask(s, needsPagpFrame);
+      }
       // the activity changed: ask at once, not at the next tick
       if (s.step === "experience" && !asked.startsWith(`${s.activity.id}|`)) nextAsk = Math.min(nextAsk, t);
       const next = cache.frame(sim.scene.meshes, s.strength, dt);
