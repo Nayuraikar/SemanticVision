@@ -1,0 +1,614 @@
+{
+ "floor_main": {
+  "class": "floor",
+  "role": "surface_path"
+ },
+ "wall_back": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "wall_left": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "bed_1a": {
+  "class": "bed",
+  "role": "interactive"
+ },
+ "bed_1b": {
+  "class": "bed",
+  "role": "interactive"
+ },
+ "iv_bag_2a": {
+  "class": "iv bag",
+  "role": "interactive"
+ },
+ "iv_bag_2b": {
+  "class": "iv bag",
+  "role": "interactive"
+ },
+ "bin_3a": {
+  "class": "bin",
+  "role": "interactive"
+ },
+ "bin_3b": {
+  "class": "bin",
+  "role": "interactive"
+ },
+ "ball_4a": {
+  "class": "ball",
+  "role": "interactive"
+ },
+ "ball_4b": {
+  "class": "ball",
+  "role": "interactive"
+ },
+ "cushion_5a": {
+  "class": "cushion",
+  "role": "interactive"
+ },
+ "cushion_5b": {
+  "class": "cushion",
+  "role": "interactive"
+ },
+ "cabinet_6a": {
+  "class": "cabinet",
+  "role": "interactive"
+ },
+ "cabinet_6b": {
+  "class": "cabinet",
+  "role": "interactive"
+ },
+ "clutter_0": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_1": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_2": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_3": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_4": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_5": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_6": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_7": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_8": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_9": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "clutter_10": {
+  "class": "debris",
+  "role": "interactive"
+ },
+ "occluder_0": {
+  "class": "column",
+  "role": "structure_decor"
+ },
+ "occluder_1": {
+  "class": "screen",
+  "role": "structure_decor"
+ },
+ "occluder_2": {
+  "class": "column",
+  "role": "structure_decor"
+ },
+ "signal_0_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "signal_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_0_lamp": {
+  "class": "light",
+  "role": "status_indicator",
+  "family": "signal",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "signal_1_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_1_lamp": {
+  "class": "light",
+  "role": "status_indicator",
+  "family": "signal",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "signal_2_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_2_lamp": {
+  "class": "light",
+  "role": "status_indicator",
+  "family": "signal",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "legend_signal_red": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "signal",
+  "state": "red",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_signal_amber": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "signal",
+  "state": "amber",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_signal_green": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "signal",
+  "state": "green",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "led_panel": {
+  "class": "panel",
+  "role": "structure_decor"
+ },
+ "led_0": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "family": "led",
+  "state": "standby",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "led_1": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "family": "led",
+  "state": "ok",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "led_2": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "family": "led",
+  "state": "fault",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "led_3": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "family": "led",
+  "state": "fault",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "legend_led_fault": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "led",
+  "state": "fault",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_led_ok": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "led",
+  "state": "ok",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_led_standby": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "led",
+  "state": "standby",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "map_board": {
+  "class": "board",
+  "role": "structure_decor"
+ },
+ "map_region_0": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "water",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "map_region_1": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "forest",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "map_region_2": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "urban",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "map_region_3": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "desert",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "map_region_4": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "forest",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "map_region_5": {
+  "class": "map region",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "urban",
+  "task_tags": [
+   "map"
+  ]
+ },
+ "legend_region_water": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "water",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_region_forest": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "forest",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_region_urban": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "urban",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_region_desert": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "region",
+  "state": "desert",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "sign_0_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_0_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "green",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_1_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_1_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "white",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "sign_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_2_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "white",
+  "task_tags": [
+   "sign"
+  ]
+ },
+ "legend_sign_blue": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "blue",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_sign_white": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "white",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_sign_green": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "green",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_sign_red": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "sign",
+  "state": "red",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "cable_0": {
+  "class": "cable",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "red",
+  "task_tags": [
+   "wire"
+  ]
+ },
+ "cable_1": {
+  "class": "cable",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "blue",
+  "task_tags": [
+   "wire"
+  ]
+ },
+ "cable_2": {
+  "class": "cable",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "green",
+  "task_tags": [
+   "wire"
+  ]
+ },
+ "cable_3": {
+  "class": "cable",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "yellow",
+  "task_tags": [
+   "wire"
+  ]
+ },
+ "cable_4": {
+  "class": "cable",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "red",
+  "task_tags": [
+   "wire"
+  ]
+ },
+ "legend_cable_red": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "red",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_cable_blue": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "blue",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_cable_green": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "green",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_cable_yellow": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "cable",
+  "state": "yellow",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "fruit_tray": {
+  "class": "tray",
+  "role": "structure_decor"
+ },
+ "fruit_table": {
+  "class": "table",
+  "role": "structure_decor"
+ },
+ "fruit_0": {
+  "class": "fruit",
+  "role": "interactive",
+  "family": "fruit",
+  "state": "unripe",
+  "task_tags": [
+   "ripeness"
+  ]
+ },
+ "fruit_1": {
+  "class": "fruit",
+  "role": "interactive",
+  "family": "fruit",
+  "state": "unripe",
+  "task_tags": [
+   "ripeness"
+  ]
+ },
+ "fruit_2": {
+  "class": "fruit",
+  "role": "interactive",
+  "family": "fruit",
+  "state": "overripe",
+  "task_tags": [
+   "ripeness"
+  ]
+ },
+ "fruit_3": {
+  "class": "fruit",
+  "role": "interactive",
+  "family": "fruit",
+  "state": "unripe",
+  "task_tags": [
+   "ripeness"
+  ]
+ },
+ "fruit_4": {
+  "class": "fruit",
+  "role": "interactive",
+  "family": "fruit",
+  "state": "ripe",
+  "task_tags": [
+   "ripeness"
+  ]
+ },
+ "legend_fruit_ripe": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "fruit",
+  "state": "ripe",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_fruit_unripe": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "fruit",
+  "state": "unripe",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ },
+ "legend_fruit_overripe": {
+  "class": "legend swatch",
+  "role": "wayfinding",
+  "family": "fruit",
+  "state": "overripe",
+  "legend": true,
+  "task_tags": [
+   "legend"
+  ]
+ }
+}

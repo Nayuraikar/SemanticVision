@@ -1,0 +1,7 @@
+fault,n,detected,detection_rate,n_clean,false_alarms,false_alarm_rate
+flipped,100,100,1.0,100,0,0.0
+shifted,100,54,0.54,100,0,0.0
+swapped_ids,100,100,1.0,100,0,0.0
+missing_mask,100,100,1.0,100,0,0.0
+duplicate_ids,100,100,1.0,100,0,0.0
+wrong_visibility,100,100,1.0,100,0,0.0

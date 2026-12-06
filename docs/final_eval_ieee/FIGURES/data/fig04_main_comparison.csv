@@ -1,0 +1,19 @@
+method,family,stratum,severity,metric,n_scenes,n_cells,mean,sd,median,ci_lo,ci_hi,source,panel
+identity,P,PD,all,R_HO,6.0,216.0,0.1693765691008338,0.027809362782304798,0.1742492886334798,0.1472125964313464,0.1873715478648077,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+random,P,PD,all,R_HO,6.0,216.0,0.845413926452852,0.01846615046359259,0.8499004542928692,0.8310637493255957,0.8569382337363458,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+kuhn08,P,PD,all,R_HO,6.0,216.0,0.2697725238820368,0.19410649394188975,0.19383707437301134,0.13976436861830238,0.42226346360019756,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+mo10,P,PD,all,R_HO,6.0,216.0,0.3913549121337792,0.13518840981711805,0.4426534238131245,0.28383561607460817,0.48162031787171533,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+error_shift,P,PD,all,R_HO,6.0,216.0,0.32113083312970797,0.07717220027550509,0.3043810779712267,0.26988611195518375,0.37775083845829033,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+standard,P,PD,all,R_HO,6.0,216.0,0.2820693935304144,0.03783004543752263,0.27938958112058604,0.254208908564505,0.3083401626629718,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+enhanced,P,PD,all,R_HO,6.0,216.0,0.3516776401092993,0.046337526916158535,0.3497052672547706,0.31808860919439913,0.3852666710241996,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+b1,P,PD,all,R_HO,6.0,216.0,0.9513249099333514,0.017716960753674658,0.9485707673127048,0.9390638340541054,0.9647890536756134,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+b6,P,PD,all,R_HO,6.0,216.0,0.9693662651111804,0.02741428089268831,0.9771618602380019,0.9466737604524628,0.9841602091153283,"rendered-pixel object medians (rescored D27 loader), simulated observers",PD R_HO
+identity,P,TRI,all,R_S_BRE,6.0,108.0,0.380733378040992,0.029093738467661414,0.37728430112008543,0.3609810058092222,0.40203166316675126,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+random,P,TRI,all,R_S_BRE,6.0,108.0,0.8769473110375082,0.017443574814569037,0.8699504220894353,0.8655687909552457,0.890769808103292,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+kuhn08,P,TRI,all,R_S_BRE,6.0,108.0,0.40237189028823916,0.09739689811643382,0.4129970338303672,0.33101124537345766,0.47168954379781686,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+mo10,P,TRI,all,R_S_BRE,6.0,108.0,0.5419123124764306,0.13032056060358663,0.5468707644694487,0.45002060007018985,0.6389252350692409,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+error_shift,,,,,,,,,,,,,TRI R_S_BRE
+standard,P,TRI,all,R_S_BRE,6.0,108.0,0.518655862945976,0.08344272123417498,0.5193463760897972,0.45868936491449985,0.5786216763351696,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+enhanced,P,TRI,all,R_S_BRE,6.0,108.0,0.5541342417360386,0.05506589255796031,0.5630290189113718,0.5104819935426997,0.5888917127540446,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+b1,P,TRI,all,R_S_BRE,6.0,108.0,0.8824727728286043,0.062113995167995026,0.8998074354982251,0.8349950472596243,0.923990924505004,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE
+b6,P,TRI,all,R_S_BRE,6.0,108.0,0.800846398651126,0.058415939619180485,0.8143479750097398,0.7567495626673905,0.8403232577473726,"rendered-pixel object medians (rescored D27 loader), simulated observers",TRI R_S_BRE

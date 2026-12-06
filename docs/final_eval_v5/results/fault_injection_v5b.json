@@ -1,0 +1,6062 @@
+{
+ "seed": 20261206,
+ "n_clean": 100,
+ "false_alarm_rate": 0.0,
+ "false_alarms": 0,
+ "per_fault": {
+  "flipped": {
+   "n": 100,
+   "detected": 100,
+   "detection_rate": 1.0
+  },
+  "shifted": {
+   "n": 100,
+   "detected": 54,
+   "detection_rate": 0.54
+  },
+  "swapped_ids": {
+   "n": 100,
+   "detected": 100,
+   "detection_rate": 1.0
+  },
+  "missing_mask": {
+   "n": 100,
+   "detected": 100,
+   "detection_rate": 1.0
+  },
+  "duplicate_ids": {
+   "n": 100,
+   "detected": 100,
+   "detection_rate": 1.0
+  },
+  "wrong_visibility": {
+   "n": 100,
+   "detected": 100,
+   "detection_rate": 1.0
+  }
+ },
+ "params": {
+  "min_area": 200,
+  "chroma_tol": 0.25,
+  "d_tol_frac": 0.0,
+  "depth_eps": 0.02,
+  "a_tie": 0.97,
+  "agree_min": 0.85,
+  "vis_area": 400,
+  "vis_missing_frac": 0.1,
+  "stride": 4,
+  "a_margin": 1.0
+ },
+ "camera": {
+  "rs": 1.0,
+  "fov": null,
+  "elev": 0.349
+ },
+ "detail": {
+  "flipped": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "a:flipped_fits_better_or_inconclusive",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {}
+   }
+  ],
+  "shifted": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": -8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": 8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "dx": 8,
+     "dy": 0
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": false,
+    "reasons": [],
+    "info": {
+     "dx": 0,
+     "dy": -8
+    }
+   }
+  ],
+  "swapped_ids": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "forklift_5a",
+     "b": "exit_sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "forklift_5b",
+     "b": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing",
+     "b": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3a",
+     "b": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "fridge_2b",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_left",
+     "b": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3a",
+     "b": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:van_2a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2a",
+     "b": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "tray_5b",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3a",
+     "b": "car_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "shelf_3a",
+     "b": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "traffic_light_0_housing",
+     "b": "barrier_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "kiosk_5a",
+     "b": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left",
+     "b": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing",
+     "b": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "shelf_3b",
+     "b": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "forklift_5b",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "shelf_3b",
+     "b": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4a",
+     "b": "sign_1_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "crate_1b",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_post",
+     "b": "crate_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:car_1b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "car_1b",
+     "b": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "barrel_4b",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left",
+     "b": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_2_plate",
+     "b": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_0_housing",
+     "b": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_left",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_2_plate",
+     "b": "van_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "fridge_2b",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrel_4b",
+     "b": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:kiosk_5b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3b",
+     "b": "kiosk_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrel_4a",
+     "b": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "forklift_5a",
+     "b": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2b",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "crate_1b",
+     "b": "forklift_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3a",
+     "b": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrel_4a",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_left",
+     "b": "forklift_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "crate_1a",
+     "b": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "barrel_4b",
+     "b": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing",
+     "b": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing",
+     "b": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3b",
+     "b": "car_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4a",
+     "b": "kiosk_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "counter_1b",
+     "b": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "tray_5a",
+     "b": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "fridge_2b",
+     "b": "indicator_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_1_post",
+     "b": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "fridge_2b",
+     "b": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "forklift_5a",
+     "b": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "fridge_2a",
+     "b": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_1_post",
+     "b": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "indicator_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_0_housing",
+     "b": "vegetable_crate_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "indicator_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "tray_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1a",
+     "b": "indicator_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2b",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "vegetable_crate_3b",
+     "b": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "forklift_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "van_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4a",
+     "b": "barrier_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "pallet_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_back",
+     "b": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4a",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1a",
+     "b": "indicator_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1b",
+     "b": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane",
+     "b": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_plate",
+     "b": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:car_1a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "car_1a",
+     "b": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "pallet_2b",
+     "b": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "kiosk_5a",
+     "b": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "indicator_1_housing",
+     "b": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_1_plate",
+     "b": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2b",
+     "b": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2a",
+     "b": "kiosk_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main",
+     "b": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2b",
+     "b": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "crate_1a",
+     "b": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2b",
+     "b": "sign_2_plate"
+    }
+   }
+  ],
+  "missing_mask": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:mask_missing_or_empty"
+    ],
+    "info": {}
+   }
+  ],
+  "duplicate_ids": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:kiosk_5b"
+    ],
+    "info": {
+     "a": "car_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:bin_4b"
+    ],
+    "info": {
+     "a": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrier_3a"
+    ],
+    "info": {
+     "a": "van_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:fridge_2b"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "tray_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:shelf_3b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "forklift_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrier_3b"
+    ],
+    "info": {
+     "a": "van_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:counter_1b"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:traffic_light_0_housing",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:tray_5b"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "a": "crate_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "crate_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:car_1a"
+    ],
+    "info": {
+     "a": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:exit_sign_2_plate"
+    ],
+    "info": {
+     "a": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:exit_sign_2_post"
+    ],
+    "info": {
+     "a": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:kiosk_5a"
+    ],
+    "info": {
+     "a": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:shelf_3b"
+    ],
+    "info": {
+     "a": "forklift_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:bin_4b"
+    ],
+    "info": {
+     "a": "kiosk_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:fridge_2b"
+    ],
+    "info": {
+     "a": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:bin_4b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_1_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:counter_1a"
+    ],
+    "info": {
+     "a": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4a"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:bin_4b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:pallet_2a"
+    ],
+    "info": {
+     "a": "pallet_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:forklift_5a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:crate_1a"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:pallet_2a"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:sign_1_plate"
+    ],
+    "info": {
+     "a": "van_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "a": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:shelf_3b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrier_3b"
+    ],
+    "info": {
+     "a": "car_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:car_1b"
+    ],
+    "info": {
+     "a": "car_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:vegetable_crate_3b"
+    ],
+    "info": {
+     "a": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:sign_1_plate",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "a": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:vegetable_crate_3b"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_0_housing"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:traffic_light_0_housing"
+    ],
+    "info": {
+     "a": "sign_1_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_0_housing"
+    ],
+    "info": {
+     "a": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:fridge_2b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "tray_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_0_housing",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "vegetable_crate_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:van_2b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "van_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "vegetable_crate_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:shelf_3a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrier_3b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:sign_1_post"
+    ],
+    "info": {
+     "a": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "pallet_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:counter_1b"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:floor_main",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:kiosk_5a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "car_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "vegetable_crate_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:fridge_2a"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "a": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_0_housing"
+    ],
+    "info": {
+     "a": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "a": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:van_2a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "kiosk_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:fridge_2b"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_left",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "vegetable_crate_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "a": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:bin_4a",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "sign_1_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:wall_back",
+     "d:raycast_mismatch",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "a": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:traffic_light_0_housing",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "a": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:car_1b",
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "a": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "a": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:barrier_3a"
+    ],
+    "info": {
+     "a": "car_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:exit_sign_2_plate"
+    ],
+    "info": {
+     "a": "pallet_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:duplicate_names;registry_mismatch;visible_objects_absent_from_mask:car_1b"
+    ],
+    "info": {
+     "a": "ground_plane"
+    }
+   }
+  ],
+  "wrong_visibility": [
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:pallet_2a"
+    ],
+    "info": {
+     "erased": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:fridge_2a"
+    ],
+    "info": {
+     "erased": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:shelf_3a"
+    ],
+    "info": {
+     "erased": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "vegetable_crate_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "pot_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:traffic_light_0_housing"
+    ],
+    "info": {
+     "erased": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:forklift_5a"
+    ],
+    "info": {
+     "erased": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "sign_1_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_1_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrier_3b"
+    ],
+    "info": {
+     "erased": "barrier_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left"
+    ],
+    "info": {
+     "erased": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "exit_sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "erased": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4a"
+    ],
+    "info": {
+     "erased": "barrel_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:bin_4b"
+    ],
+    "info": {
+     "erased": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:status_lamp_0_housing"
+    ],
+    "info": {
+     "erased": "status_lamp_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "erased": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "erased": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:bin_4a"
+    ],
+    "info": {
+     "erased": "bin_4a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:counter_1b"
+    ],
+    "info": {
+     "erased": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "erased": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:exit_sign_2_plate"
+    ],
+    "info": {
+     "erased": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "erased": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:van_2a"
+    ],
+    "info": {
+     "erased": "van_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:shelf_3a"
+    ],
+    "info": {
+     "erased": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:floor_main"
+    ],
+    "info": {
+     "erased": "floor_main"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:exit_sign_2_plate"
+    ],
+    "info": {
+     "erased": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan1.0/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "shelf_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:exit_sign_2_plate"
+    ],
+    "info": {
+     "erased": "exit_sign_2_plate"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:car_1a"
+    ],
+    "info": {
+     "erased": "car_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrel_4b"
+    ],
+    "info": {
+     "erased": "barrel_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:shelf_3b"
+    ],
+    "info": {
+     "erased": "shelf_3b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:kiosk_5b"
+    ],
+    "info": {
+     "erased": "kiosk_5b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:fridge_2b"
+    ],
+    "info": {
+     "erased": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "pot_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.7/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/protan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:forklift_5a"
+    ],
+    "info": {
+     "erased": "forklift_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/enhanced/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "erased": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "erased": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "pot_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "pot_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "exit_sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.7/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_left",
+     "e:low_dense_agreement"
+    ],
+    "info": {
+     "erased": "wall_left"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:ground_plane"
+    ],
+    "info": {
+     "erased": "ground_plane"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_1_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "sign_1_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan1.0/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:counter_1b"
+    ],
+    "info": {
+     "erased": "counter_1b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "pallet_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.7/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "exit_sign_2_post"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam60",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "fire_extinguisher_2"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:bin_4b"
+    ],
+    "info": {
+     "erased": "bin_4b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.7/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:traffic_light_0_housing"
+    ],
+    "info": {
+     "erased": "traffic_light_0_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:fridge_2b"
+    ],
+    "info": {
+     "erased": "fridge_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.7/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "tray_5a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "erased": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_1_lamp_green"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.4/standard/cam240",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:barrier_3a"
+    ],
+    "info": {
+     "erased": "barrier_3a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:counter_1a"
+    ],
+    "info": {
+     "erased": "counter_1a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan1.0/enhanced/cam300",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:indicator_1_housing"
+    ],
+    "info": {
+     "erased": "indicator_1_housing"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan0.4/standard/cam300",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "status_lamp_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/standard/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/tritan0.4/standard/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:fridge_2a"
+    ],
+    "info": {
+     "erased": "fridge_2a"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/tritan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_red"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/tritan1.0/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:wall_back"
+    ],
+    "info": {
+     "erased": "wall_back"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan0.4/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:van_2b"
+    ],
+    "info": {
+     "erased": "van_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g32/protan0.4/enhanced/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "indicator_0_lamp_amber"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/protan0.7/enhanced/cam180",
+    "detected": true,
+    "reasons": [
+     "c:visible_objects_absent_from_mask:van_2b"
+    ],
+    "info": {
+     "erased": "van_2b"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g31/deutan1.0/standard/cam120",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "alarm_1"
+    }
+   },
+   {
+    "src": "docs/final_eval_v3/v3_3/data/captures/g33/deutan1.0/enhanced/cam0",
+    "detected": true,
+    "reasons": [
+     "d:raycast_mismatch"
+    ],
+    "info": {
+     "painted": "traffic_light_0_lamp_green"
+    }
+   }
+  ]
+ }
+}

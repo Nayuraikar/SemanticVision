@@ -1,0 +1,90 @@
+{
+ "scene": "s02",
+ "kind": "protan",
+ "sev": 0.4,
+ "variant": "standard",
+ "passed": true,
+ "reports": [
+  {
+   "checks": {
+    "c": {
+     "passed": true
+    },
+    "a": {
+     "passed": true,
+     "stored": 0.07457614892786563,
+     "flipped": 0.06254372288836427,
+     "tie_break": "raycast",
+     "agree_stored": 0.9916,
+     "agree_flipped": 0.1188
+    },
+    "d": {
+     "passed": true,
+     "n": 65
+    },
+    "e": {
+     "passed": true,
+     "agree": 0.9916,
+     "min": 0.85
+    }
+   },
+   "reasons": [],
+   "pass": true,
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s02/protan0.4/standard/cam0",
+   "flip_applied": true,
+   "variant": "v5b_no_check_b"
+  },
+  {
+   "checks": {
+    "a": {
+     "passed": true,
+     "stored": 0.06915796551308398,
+     "flipped": 0.0818819880604824
+    },
+    "c": {
+     "passed": true
+    },
+    "d": {
+     "passed": true,
+     "n": 53
+    },
+    "e": {
+     "passed": true,
+     "agree": 0.9998,
+     "min": 0.85
+    }
+   },
+   "reasons": [],
+   "pass": true,
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s02/protan0.4/standard/cam1",
+   "flip_applied": true,
+   "variant": "v5b_no_check_b"
+  },
+  {
+   "checks": {
+    "a": {
+     "passed": true,
+     "stored": 0.032433117693437805,
+     "flipped": 0.0913872255785167
+    },
+    "c": {
+     "passed": true
+    },
+    "d": {
+     "passed": true,
+     "n": 18
+    },
+    "e": {
+     "passed": true,
+     "agree": 0.9999,
+     "min": 0.85
+    }
+   },
+   "reasons": [],
+   "pass": true,
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s02/protan0.4/standard/cam2",
+   "flip_applied": true,
+   "variant": "v5b_no_check_b"
+  }
+ ]
+}

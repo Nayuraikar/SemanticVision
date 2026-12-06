@@ -1,0 +1,30 @@
+{
+ "scene": "s01",
+ "kind": "protan",
+ "sev": 1.0,
+ "variant": "enhanced",
+ "passed": false,
+ "reports": [
+  {
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s01/protan1/enhanced/cam0",
+   "pass": false,
+   "reasons": [
+    "missing_capture"
+   ]
+  },
+  {
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s01/protan1/enhanced/cam1",
+   "pass": false,
+   "reasons": [
+    "missing_capture"
+   ]
+  },
+  {
+   "capture": "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/data/captures/s01/protan1/enhanced/cam2",
+   "pass": false,
+   "reasons": [
+    "missing_capture"
+   ]
+  }
+ ]
+}

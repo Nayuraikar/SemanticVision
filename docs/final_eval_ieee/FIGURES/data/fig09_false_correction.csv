@@ -1,0 +1,25 @@
+method,stratum,severity,metric,n_scenes,n_cells_or_objects,mean,sd,median,ci_lo,ci_hi,source
+random,PD,1.0,FCR2,6,72,0.974562389771,0.0130947747344,0.97816468254,0.964078483245,0.982605820106,object-level median colours from rendered captures; B3 excluded
+kuhn08,PD,1.0,FCR2,6,72,0.664125881834,0.112102804733,0.678472222222,0.580621693122,0.743132716049,object-level median colours from rendered captures; B3 excluded
+mo10,PD,1.0,FCR2,6,72,0.646930114638,0.0790321068958,0.640773809524,0.59263117284,0.703153935185,object-level median colours from rendered captures; B3 excluded
+error_shift,PD,1.0,FCR2,6,72,0.811954365079,0.129199910231,0.777678571429,0.724636243386,0.912020502646,object-level median colours from rendered captures; B3 excluded
+standard,PD,1.0,FCR2,6,72,0.100187389771,0.0516090785786,0.079332010582,0.0667242614638,0.142063492063,object-level median colours from rendered captures; B3 excluded
+enhanced,PD,1.0,FCR2,6,72,0.22380952381,0.0771099440742,0.196693121693,0.175275573192,0.282930996473,object-level median colours from rendered captures; B3 excluded
+b1,PD,1.0,FCR2,6,72,0.0,0.0,0.0,0.0,0.0,object-level median colours from rendered captures; B3 excluded
+b6,PD,1.0,FCR2,6,72,0.0,0.0,0.0,0.0,0.0,object-level median colours from rendered captures; B3 excluded
+random,PD,1.0,FCR5,6,72,0.872505511464,0.0335326655966,0.870233134921,0.848734567901,0.896799410273,object-level median colours from rendered captures; B3 excluded
+kuhn08,PD,1.0,FCR5,6,72,0.404282407407,0.152369409087,0.375099206349,0.298462301587,0.516892774471,object-level median colours from rendered captures; B3 excluded
+mo10,PD,1.0,FCR5,6,72,0.466435185185,0.120777414784,0.469973544974,0.377447089947,0.554508377425,object-level median colours from rendered captures; B3 excluded
+error_shift,PD,1.0,FCR5,6,72,0.547497795414,0.120787648629,0.514467592593,0.465575396825,0.640939153439,object-level median colours from rendered captures; B3 excluded
+standard,PD,1.0,FCR5,6,72,0.070772707231,0.0467364863789,0.0779431216931,0.0355048500882,0.103659611993,object-level median colours from rendered captures; B3 excluded
+enhanced,PD,1.0,FCR5,6,72,0.169786155203,0.0814569786247,0.141021825397,0.119979056437,0.235416666667,object-level median colours from rendered captures; B3 excluded
+b1,PD,1.0,FCR5,6,72,0.0,0.0,0.0,0.0,0.0,object-level median colours from rendered captures; B3 excluded
+b6,PD,1.0,FCR5,6,72,0.0,0.0,0.0,0.0,0.0,object-level median colours from rendered captures; B3 excluded
+random,PD,1.0,selectivity,6,72,0.766634050992,0.0577094469417,0.761712830528,0.7264686272,0.809163280912,object-level median colours from rendered captures; B3 excluded
+kuhn08,PD,1.0,selectivity,6,72,0.770338421808,0.0950804383879,0.760615939642,0.702904863231,0.841564495329,object-level median colours from rendered captures; B3 excluded
+mo10,PD,1.0,selectivity,6,72,0.764631799845,0.0774035261782,0.77064246909,0.704550557994,0.818694982833,object-level median colours from rendered captures; B3 excluded
+error_shift,PD,1.0,selectivity,6,72,0.709041447033,0.0756479150801,0.721495892634,0.647663418349,0.758673818228,object-level median colours from rendered captures; B3 excluded
+standard,PD,1.0,selectivity,6,72,0.739726017037,0.174218859607,0.795635550535,0.601816962339,0.853441390448,object-level median colours from rendered captures; B3 excluded
+enhanced,PD,1.0,selectivity,6,72,0.789823658255,0.102683559303,0.833443888523,0.712400404378,0.860286171826,object-level median colours from rendered captures; B3 excluded
+b1,PD,1.0,selectivity,6,72,1.0,0.0,1.0,1.0,1.0,object-level median colours from rendered captures; B3 excluded
+b6,PD,1.0,selectivity,6,72,1.0,4.96506830649e-17,1.0,1.0,1.0,object-level median colours from rendered captures; B3 excluded

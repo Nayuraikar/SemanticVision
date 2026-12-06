@@ -1,0 +1,46 @@
+{
+ "run_id": "v5b_fault_injection",
+ "utc": "2026-12-06T14:24:46Z",
+ "prereg": {
+  "path": "docs/final_eval_v5/PREREG_V5_ADDENDUM.md",
+  "sha256": "c18b8c0467e823a197bc03350979ad07375ef087f4640502f63186cea0ed7848"
+ },
+ "code": {
+  "docs/final_eval_v5/harness/maskval_v5b.py": "b6e88677496edc656c030687da6c27b51efaa9223c651c4d39be05ef08e344ef",
+  "docs/final_eval_v5/harness/faultinj_v5b.py": "30531dc3ec8a521357387e201c58bff3e4baa9eaa393d5ea15760588dd268ec9",
+  "docs/final_eval_v5/harness/faultinj.py": "0acee9d9823b2ce68e87a051621bc2ec1ef49a480135bb21ff276f8cac83276e",
+  "docs/final_eval_v5/harness/maskval.py": "beb77846f4cbafbf1a4c0a624ee39fe1ec4ac36205352dc497d70b1421b8c62f"
+ },
+ "seeds": [
+  20261206
+ ],
+ "config": {
+  "scenes": [
+   "g31",
+   "g32",
+   "g33"
+  ],
+  "n_per_fault": 100,
+  "n_clean": 100,
+  "variant": "v5b_no_check_b"
+ },
+ "hardware": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "python": "3.12.6",
+  "numpy": "2.5.5",
+  "cpu_brand": "Apple M1",
+  "mem_bytes": "8589934592"
+ },
+ "load_average": {
+  "m1": 2.95703125,
+  "m5": 2.4033203125,
+  "m15": 2.60107421875
+ },
+ "csvs": {
+  "docs/final_eval_v5/results/fault_injection_v5b.csv": "7c1ef8feb890db8cbdc8dfc897ee82e04f867333de7e53d840104929911ae934"
+ },
+ "status": "complete"
+}

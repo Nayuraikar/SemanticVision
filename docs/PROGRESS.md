@@ -621,3 +621,29 @@ Gap dashboard - traffic, paired by seed [95% CI], Holm p. Primary min dE00 and s
 - Figures: pre-fix plots marked OLD in 14_figure_index.md; new plots in paper/figures/*rescored*.
 - Gaps: Brettel full-text question unresolved; rescored plots of R3 matrix, tritan, N1, per-scene, LOSO, weak scaling MISSING; narrative numbers outside tables not all in master table.
 - No git run; only paper/ and docs/PROGRESS.md written; paper/ about 9.7 MB.
+## V5 harness (docs/final_eval_v5/harness; results/ ; new code only, nothing frozen touched)
+- Done: mask validator (maskval.py, per-capture pass/fail JSON, gate require_valid), fault injection (faultinj.py, 6 types x100 + 100 clean, held-out g31-g33, v3_3 flip audit), provenance table (provenance.py, sources/ fetched + daltonlens 0.1.5 reference), registry writer/checker (registry.py), 23 pytest tests (test_harness.py).
+- API: maskval.validate_capture(dir, glb, flip_ids)->{pass,checks,reasons}; require_valid(report, dir); faultinj.run/flip_audit; registry.write_run(dir,id,prereg,code,seeds,config,csvs,status), check_markdown(md,dir); camera derived from viewer source (fitFov 45, SAFE_ASPECT 1.45, r=0.65 diag), not fitted.
+- Results: results/fault_injection.json, v3_3_flip_audit.json, provenance.{json,md}; clean FAR 0/100; shift k=8 px detected only 86/100.
+- Gaps: Vienot tritan coefficients NOT reproduced by reference algorithm; Vienot eq.2 scale constants UNVERIFIED; primary papers (Brettel, Vienot) not fetched; S&S-based M2 disagrees with daltonlens S&S Brettel (cause open); (d) uses fixed camera model, other scenes/cameras untested; chroma_tol 0.25 chosen after viewing g28-g30.
+## V5 (docs/final_eval_v5) STOPPED at load gate, 2026-12-06 20:05 (no V5 result)
+- Done: PREREG_V5 (sha e4cc30dd...) + code hashes frozen, 8 scenes s01-s08 generated (seed0 20270200), code/{loadgate,capture_v5,valcap_v5,run_v5,drive_v5,analysis_v5}.py + test_v5.py, D34 validator variant harness/maskval_v5b.py (check b dropped for lit scenes; FAR 0/100, flipped/swapped/missing/dup/wrong-vis 100/100, shifted 54/100), registry/v5b_fault_injection.json.
+- API: drive_v5.py capture|score|tritan-capture|tritan-score [--scenes --kinds --sevs]; run_v5.job5 refuses unvalidated captures; analysis_v5.main(tag, tritag) (B6 vs 5 comparators, Holm 5, scene-cluster CR1, LOSO, tritan S_BRE exploratory).
+- Gaps: load never < 1.5 for 10 min (D35), 0 captures validated, 0 scored, no V5_RESULTS.md / reproduce_v5.sh; primary claim UNTESTED.
+- Left running: vite :5173, profile_app :8000, symlinks examples/v5rich_s01..s08 (remove at the end).
+- V5 update 2026-12-06 22:10: STOPPED by user during capture (14/64 validated, s01 complete, s02 partial); nothing scored or analysed; V5 NOT USED FOR CLAIMS; D36 path fix and D37 stop in DEVIATIONS.md; see docs/final_eval_v5/STOPPED.md. Servers stopped, v5rich symlinks removed.
+## V5 quick analysis (docs/final_eval_v5/quick, EXPLORATORY-RESCORED, no captures; plan sha 195c1b18...)
+- Done: QUICK_PLAN (frozen first), quick_analysis.py, make_results.py, QUICK_RESULTS.md + q1-q4 CSVs from v33 rows/v33_analysis only; nothing frozen touched.
+- API: python quick_analysis.py; python make_results.py (run from quick/, .venv python).
+- Result: negative controls NOT AVAILABLE (Tier-1 proxy only); B1 beats Kuhn08 at matched Kendall (PD), not M&O10; tritan cross-simulator transfer fails; B6 ~ B1 held-out PD, worse in tritan.
+- Gaps: 6 scenes; B3/B6/random matched-budget untestable; B1-init ablation absent; AM2/AM3 held-out not clean; no tests (analysis scripts only).
+## V5 quick2 (docs/final_eval_v5/quick2, EXPLORATORY-RESCORED, no captures/runs; plan sha ec41aac4...)
+- Done: QUICK2_PLAN frozen first, quick2.py, QUICK2_RESULTS.md + fcr_*/cvc_* CSVs from v3_3 captures g28-g33 (Standard/Enhanced medD vs medA, D27 flip fix).
+- API: python quick2.py (cwd quick2/, .venv python); FCR thr 2.0 (5.0 sensitivity), scene-cluster bootstrap seed 20270301.
+- Result: FCR identity 0, Standard 0.136, Enhanced 0.212 (thr 2.0); CVC minus identity +1.35 / +2.38 dE.
+- Gaps: FCR/CVC NOT AVAILABLE for random, hue rotation, Kuhn08, M&O10, error-shift, B1, B3, B6 (per-object colours never stored); no tests; render-vs-recolour effects inseparable.
+## IEEE evaluation (docs/final_eval_ieee, frozen_config.json sha in config/; EXPLORATORY except 1 prespecified contrast)
+- Done: protocol freeze, rescored v3.3 main eval (6 scenes) + v3.2 replication, object-level FCR/CVC/CAM16 (g28-g33 sev 1.0, B3 excluded), B1 real-code ablation (36 jobs) + Enhanced-port ablation, sensitivity, timing, 18 figures, 10 tables, 13 deliverable docs, 9 pytest pass.
+- API: code/{build_results,analysis_sens,analysis_objects,analysis_ablation,ablate_final,timing,make_figures,make_tables,qualitative}.py; stats_lib.{boot_ci,signflip_p,holm,paired}; run from final_eval_ieee with .venv python, OMP_NUM_THREADS=1.
+- Result: B1-Enhanced R_HO +0.600 [0.567,0.636] 6/6 scenes p=0.031 (prespecified, n=6 min p); random scores 0.845 (separation alone not discriminative); B1 Kendall .425 vs Enhanced .624; tritan not better than random under S_BRE; no ablation survives Holm at n=6.
+- Gaps: B3 non-reproducible; Kuhn/M&O full texts unread; port != shipped Enhanced; timing not idle; ablation/timing runs >5 min (D-E3/E4); simulated observers, one generator.

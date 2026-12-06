@@ -1,0 +1,11 @@
+/Users/nayana/Downloads/SemanticVision/.venv/lib/python3.12/site-packages/colour/utilities/verbose.py:340: ColourUsageWarning: "Machado et al. (2009)" simulation of tritanomaly is based on the shift paradigm as an approximation to the actual phenomenon and restrain the model from trying to model tritanopia.
+The pre-generated matrices are using a shift value in domain [5, 59] contrary to the domain [0, 20] used for protanomaly and deuteranomaly simulation.
+  warn(*args, **kwargs)
+s01 plaza day 91 objects 42 tier1 6 pairs
+s02 market dusk 89 objects 42 tier1 6 pairs
+s03 lab indoor_warm 90 objects 42 tier1 6 pairs
+s04 control_hall mixed_colour 91 objects 42 tier1 6 pairs
+s05 depot day 88 objects 42 tier1 6 pairs
+s06 clinic dusk 90 objects 42 tier1 6 pairs
+s07 plaza indoor_warm 87 objects 42 tier1 6 pairs
+s08 market mixed_colour 90 objects 42 tier1 6 pairs

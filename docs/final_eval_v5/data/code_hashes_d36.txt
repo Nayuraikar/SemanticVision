@@ -1,0 +1,2 @@
+8dedb4ead16e8cdf879fe4876a102e844dfbc67c186369dfa2e504b5dd66f64f  code/valcap_v5.py   # D34 version (path bug)
+7cc2e7c03b72ca896f9ca63c13f2c33394fc0ba5c1d8aadea56baf0049907b9a  code/valcap_v5.py   # D36 version (capture dir name fix only)

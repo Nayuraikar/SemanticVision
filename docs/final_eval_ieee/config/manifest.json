@@ -1,0 +1,59 @@
+{
+ "rows": {
+  "v33_rescored": {
+   "files": 54,
+   "sha256": "5ba82f37b565fd75824756eaf1180f8595f504c7f7c27f20a84fbf2a6c92f7dc"
+  },
+  "v32_rescored": {
+   "files": 36,
+   "sha256": "7add0873f261d03846e1d6ac21454196c8e024053f8d4386e63f21ef1e6377b9"
+  },
+  "v3_rescored": {
+   "files": 36,
+   "sha256": "5f8f50d0c536f26572051db7f4f45d7ec484f1d967caaee3ae267c829486ca64"
+  }
+ },
+ "captures": {
+  "g28": {
+   "files": 540,
+   "sha256": "07bc92e8d6c9950edfd6ded548d415ac750904f457d7242739727ab852f87a95"
+  },
+  "g29": {
+   "files": 540,
+   "sha256": "f048da9761e450ac0ab4995e19f211d0ee44b9118170917ed2e8ad237aa1cd25"
+  },
+  "g30": {
+   "files": 540,
+   "sha256": "2ef1ef7e7ccbb3bd0cc340ac121d69b9c8581c604fda696a5dc9e03eedff7db0"
+  },
+  "g31": {
+   "files": 540,
+   "sha256": "a47a67145f63f80e2f9befe998e987dcd2b50ae540996faff0a1db7960397110"
+  },
+  "g32": {
+   "files": 540,
+   "sha256": "2ed37f11716ac9cf6a5654cf9f7ae24c700b3a481336eef6d9ae9b0acdf4895c"
+  },
+  "g33": {
+   "files": 540,
+   "sha256": "825ba3fe167e12c88b0551e282dcfd94cea85375643e22a17e77f100eaaf138b"
+  }
+ },
+ "code": {
+  "eval_v2/results/best_params.json": "ae0ad8736ada06241bc6e53ef3816d14118b5c3b8cffb6ed2b71aeab2ac07a31",
+  "eval_v2/methods/b1.py": "08c41fe278e0d4b1831f5a49320671c5ad5aaba8f8fcbad737ac9e9d760ebbdc",
+  "eval_v2/methods/b6.py": "523e896259ed094701b9d2f4412be22d91bf281004f6a93e3dd9b6c28a2d062b",
+  "eval_v2/methods/common.py": "e0d5a94ee4300cf4b99a1857af67b48c14c68d8f65632a591ff24fd0ccd6f4d3",
+  "eval_v2/constraints.py": "167f381f33e3117279cb8873679d862346cfed55455d743e5b7155af52fc00d8",
+  "eval_v2/metrics2.py": "b14ecd4a508b90c7f74ffacccaddcc77e21a4b308983e97ab96d7a4780eb5262",
+  "eval_v2/run_eval.py": "a7f5708103566681b581a6e4576588d955197a70c3da34fd9456d0d0044b7359",
+  "eval_v2/ablate_port.py": "03f146a61269c99c7f32c7ee9fa1bc8ec840707bf093e01bc5ce3b7d52d7c8c7",
+  "eval_v2/ablate.py": "d408040e67afab1875e116bbb394a05c586a3ff5384eeb918eb5323da11a3644",
+  "docs/final_eval_v3/code/baselines_v3.py": "6a6353a5aa5b425d0dccaafd4bad8eb28040854ad24067ea5be03490ae6c55ea",
+  "docs/final_eval_v3/code/sims_v3.py": "a8b2bedbe498b768c22cba731b4b386bc45095816c84099718f7137a498b1277",
+  "docs/final_eval_v3/v3_3/code/run_v33.py": "b23b5b12499d8d3ecb4eda82528c9fd4d8e605aa53823a2b8a027138f7c029fe",
+  "docs/final_eval_v4/code/fliploader.py": "7685b633954c57e96245725a8674ec1eac43f3732945f14b5370976200ee0080",
+  "docs/final_eval_v3/v3_3/PREREG_V3_3.md": "70eb2d3154505825cd3a5d6cb3d59ce9bb3f84972a07c7fb6e6bf1460a430493",
+  "docs/final_eval_v5/quick3/quick3.py": "32134530547e2a1d8bbf98ca9d5ca10b66c81014e103fec84311b0b438507aa0"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "IEEE-EVAL-1", "frozen_before": "any analysis output of this evaluation was produced; v3.3/v3.2 results were seen in earlier sessions (disclosed)",
+ "families": {
+  "P_primary": {"scenes": ["g28","g29","g30","g31","g32","g33"], "rows": "docs/final_eval_v4/data/rescored/v33/rows", "role": "held-out test family (generated after all tuning; D27-corrected loader)", "kinds": ["protan","deutan","tritan"], "severities": [0.4,0.7,1.0]},
+  "R_replication": {"scenes": ["g22","g23","g24","g25","g26","g27"], "rows": "docs/final_eval_v4/data/rescored/v32/rows", "role": "EXPLORATORY replication (results seen in earlier sessions, thresholds partly derived from it)", "severities": [0.4,1.0]},
+  "D_development": {"scenes": ["g16..g21", "eval_v2 DEV/VAL"], "role": "development only; never scored as evidence here (B1/B6 parameters were tuned on eval_v2 DEV, M1, misaligned masks D27)"}
+ },
+ "unit_of_inference": "scene (n=6 per family); cells (camera x kind x severity) are clustered within scene; pixels/objects are never independent samples",
+ "strata": {"PD": "protan+deutan, held-out simulators S_BRE,S_VIE (R_HO = mean of the two)", "TRI": "tritan, S_BRE and M2 reported separately, never pooled with PD", "INMODEL": "M1 (Machado) = optimiser's own model for B1/B6, reported but flagged in-model"},
+ "cell_inclusion": "n_pairs > 0 (movable confusable pairs, PAIR_TYP 10, T_MAIN 12 dE2000) for R-based metrics; FCR/CVC cells need >=1 negative / >=2 cameras",
+ "methods": {
+  "identity": "C0", "random": "C6s31001..C6s31010 (mean over 10 seeds per cell)", "kuhn08": "KUHN08 (reproduced palette-level core)", "mo10": "MO10 (reproduced, image level, partial)",
+  "error_shift": "DALT_ER (approximation, matrix not from paper)", "standard": "C2 (shipped, captured from app)", "enhanced": "C3 (shipped, captured from app)", "b1": "B1 (frozen best_params, lam=26.13176462604729)", "b6": "B6 (B1 init + L-BFGS-B)",
+  "excluded": {"B3": "CMA-ES; not reproducible even self-vs-self (cma seed 0 -> time based), see docs/final_eval_v5/quick3/QUICK3_RESULTS.md; stored rows kept as single-draw, never used in tests",
+               "HUEROT": "no frozen implementation in v3.3 pipeline (X1 = legacy approximation from memory, EXPLORATORY, reported only as X1)",
+               "SMV": "not implemented or validated; not a contribution",
+               "Rasche05/Huang07/2018+": "not reproducible with available text/code (docs/final_eval_v3/v3_2/R7_BASELINES.md)"}
+ },
+ "metrics": {
+  "R_s": "share of movable confusable pairs with simulated dE2000 >= 12 (rendered-pixel object medians, simulator s)", "min_s/mean_s": "min/mean simulated dE2000 over those pairs",
+  "gain_s": "R_s(method) - R_s(identity), per cell", "R_cc": "(R-R_rand)/(1-R_rand), ratio of group means", "kendall_sub/F/de_orig_all": "relationship preservation / SSIM / mean dE2000 original vs recoloured over visible objects",
+  "tier1_changed/tier1_share/viol_nat/viol_cap": "from stored rows (t1mode exact for object-level methods, de1 for image-level methods C2,C3,DALT_ER,MO10)",
+  "FCR": "share of negative-control objects (visible, not in any confusable pair) with dE2000(medA,medD)>2.0 (sensitivity 5.0); object-level, g28-g33, severity 1.0 only",
+  "selectivity": "sum dE2000 over confusable objects / sum over all visible objects (cells with zero movement excluded)",
+  "CVC": "per object visible in >=2 cameras: mean pairwise dE2000 of medD across cameras (semantic/cross-view colour consistency); coverage reported",
+  "CAM16": "object-level only: CAM16-UCS delta E' and dE2000 of simulated confusable-object pairs (P*: all visible pairs, typ dE2000>=10, simulated dE2000(medA)<12 under the simulator), after minus before; core.perception.color.cam16ucs_distance, D65 white, L_A=20 cd/m2, Y_b=20, average surround; no threshold (no validated CAM16 tau)",
+  "runtime": "wall-clock of method call, single process, M1/8GB; dedicated timing run, 3 repeats, median"
+ },
+ "hyperparameters": "all methods use repository-frozen parameters (eval_v2/results/best_params.json; no tuning in this evaluation)",
+ "seeds": {"random_recolour": [31001,31002,31003,31004,31005,31006,31007,31008,31009,31010], "MO10_and_X6": 20261231, "bootstrap": 20270601, "permutation": 20270602, "ablation_random_select": 20270603},
+ "statistics": {
+  "aggregation": "per-scene mean over cells in stratum (equal weight per cell), then across scenes",
+  "ci": "scene-cluster percentile bootstrap, 10000 resamples, seed 20270601, 95%",
+  "paired_test": "exact two-sided sign-flip permutation test on the n scene differences (n=6: 64 sign patterns, minimum attainable p = 0.03125; n=12 pooled: 0.00049)",
+  "effect_size": "mean paired difference and Hedges-corrected dz = mean(d)/sd(d) * J; plus k/n scenes with positive difference",
+  "multiplicity": "Holm within each named family; with n=6 scenes Holm can reach p<=0.05 only for a family of size 1: families of size >=2 are reported as power-limited, no significance claim is made from them",
+  "single_prespecified_confirmatory_contrast": "B1 vs Enhanced (C3) on R_HO, PD stratum, severities pooled per scene; everything else is secondary/exploratory",
+  "pooled_replication": "EXPLORATORY: v3.3 + v3.2 scenes pooled (n=12) on shared methods and severities {0.4,1.0}; scene family reported as covariate in a side-by-side table"
+ },
+ "ablation_design": {
+  "B1_real_implementation": ["full","lam0 (no displacement cost)","no_tier1 (Tier-1 objects made movable; scored with true Tier-1)","no_nat (naturalness classes ignored in repair)","no_semantic (no_tier1+no_nat)","order_area (area priority instead of degree)","random_select (no perceptual optimisation: random constraint-feasible candidate, seed 20270603)","coarse_grid (nL=nH=3)","no_cboost (cboost=1)","single_pass","cap12","cap30","DL x0.5","DL x2","HUE 45","HUE 180","severity_misspecified_0.7","wrong_observer (kind swapped)"],
+  "Enhanced_port": ["A0_port_full","no_priority","no_tier1_lock","no_naturalness","no_visible_filter","limits_x0.25","limits_x0.5","limits_x2","limits_x4","lightcap_0.1","lightcap_0.4","threshold_6","threshold_8","threshold_16","threshold_20","strength_25","strength_50","strength_75","fixed_severity_0.5"],
+  "scope": "g28-g33, severities 0.4 and 1.0 (B1: protan, deutan, tritan; port: protan, deutan, sev 1.0 only) after runtime cut (CLAUDE.md 5-minute rule); no variant added or changed after seeing results",
+  "not_ablatable_in_this_evaluation": "time-to-contact, state-change/event triggers, object-role classifier, CVD-risk weighting: implemented only in engine-free core/ (stabiliser, importance, allocator) or not at all; not exercised by static captured-scene evaluation. Existing engine-free results are reported separately (different protocol, not pooled)."
+ },
+ "sensitivity_axes": ["severity (0.4,0.7,1.0)","simulator (M1,M2,M3,S_BRE,S_VIE,S_MAC)","correction budget (B1 lam sweep 0..16x, DL, HUE)","correction strength (port strength)","scoring threshold T (R_M2_T6..T20)","n visible objects (terciles)","scene complexity (n_pairs terciles)","camera (6 views)","scene theme (6 themes)"],
+ "deviations_rule": "any change after first result is logged in DEVIATIONS_IEEE.md with date and reason"
+}

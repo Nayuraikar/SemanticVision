@@ -1,0 +1,296 @@
+{
+ "rows": [
+  {
+   "constant": "Machado 2009 matrices, Protanomaly, severities 0..1 step 0.1 (core/perception/_machado_table.py)",
+   "our_value": "max |ours - page| over 11x9 entries = 0.00e+00",
+   "source": "Machado, Oliveira, Fernandes, IEEE TVCG 15(6) 2009 (Vis 2009); matrices table on the authors' page www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html",
+   "verified": "yes",
+   "evidence": "authors' page fetched (sources/machado_cvd_page.html), tables parsed programmatically, 33 matrices compared; paper PDF not fetched"
+  },
+  {
+   "constant": "Machado 2009 matrices, Deuteranomaly, severities 0..1 step 0.1 (core/perception/_machado_table.py)",
+   "our_value": "max |ours - page| over 11x9 entries = 0.00e+00",
+   "source": "Machado, Oliveira, Fernandes, IEEE TVCG 15(6) 2009 (Vis 2009); matrices table on the authors' page www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html",
+   "verified": "yes",
+   "evidence": "authors' page fetched (sources/machado_cvd_page.html), tables parsed programmatically, 33 matrices compared; paper PDF not fetched"
+  },
+  {
+   "constant": "Machado 2009 matrices, Tritanomaly, severities 0..1 step 0.1 (core/perception/_machado_table.py)",
+   "our_value": "max |ours - page| over 11x9 entries = 0.00e+00",
+   "source": "Machado, Oliveira, Fernandes, IEEE TVCG 15(6) 2009 (Vis 2009); matrices table on the authors' page www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html",
+   "verified": "yes",
+   "evidence": "authors' page fetched (sources/machado_cvd_page.html), tables parsed programmatically, 33 matrices compared; paper PDF not fetched"
+  },
+  {
+   "constant": "Machado matrices Protanomaly vs colour-science matrix_cvd_Machado2009 (used by eval/observers.m1_apply, sims_v3.s_mac)",
+   "our_value": "max diff 0.00e+00",
+   "source": "colour-science (installed library; reference implementation of the same table)",
+   "verified": "yes",
+   "evidence": "reference implementation output (colour.blindness.matrix_cvd_Machado2009), 0.0..1.0 step 0.1"
+  },
+  {
+   "constant": "Machado matrices Deuteranomaly vs colour-science matrix_cvd_Machado2009 (used by eval/observers.m1_apply, sims_v3.s_mac)",
+   "our_value": "max diff 0.00e+00",
+   "source": "colour-science (installed library; reference implementation of the same table)",
+   "verified": "yes",
+   "evidence": "reference implementation output (colour.blindness.matrix_cvd_Machado2009), 0.0..1.0 step 0.1"
+  },
+  {
+   "constant": "Machado matrices Tritanomaly vs colour-science matrix_cvd_Machado2009 (used by eval/observers.m1_apply, sims_v3.s_mac)",
+   "our_value": "max diff 0.00e+00",
+   "source": "colour-science (installed library; reference implementation of the same table)",
+   "verified": "yes",
+   "evidence": "reference implementation output (colour.blindness.matrix_cvd_Machado2009), 0.0..1.0 step 0.1"
+  },
+  {
+   "constant": "Vienot RGB->LMS matrix [[17.8824,43.5161,4.11935],[3.45565,27.1554,3.86714],[0.0299566,0.184309,1.46709]] (core/perception/cvd.py VIENOT_RGB2LMS; eval_v2/observers2 V99_RGB2LMS; sims_v3 V_RGB2LMS)",
+   "our_value": "max diff vs daltonlens comment block 0.0e+00",
+   "source": "Vienot, Brettel, Mollon 1999, Color Res Appl 24(4), eq. 4 (as reproduced in daltonlens convert.py comments, attributed to Fidaner 2005 and Vienot 1999)",
+   "verified": "yes (matches reference-implementation text; paper not fetched)",
+   "evidence": "sources/daltonlens_convert.py.txt, LMSModel_sRGB_SmithPokorny75 comment"
+  },
+  {
+   "constant": "Vienot dichromat projection coefficients, protan: [2.02344, -2.52581] (cvd.py VIENOT_COEF)",
+   "our_value": "max diff vs plane-normal derivation 4.1e-06",
+   "source": "Vienot 1999 eq. 5 (protan, deutan); tritan is not in the paper (daltonlens: 'not accurate for tritanopia')",
+   "verified": "yes (re-derived with reference algorithm; printed paper values not fetched)",
+   "evidence": "algorithm = Simulator_Vienot1999 in sources/daltonlens_simulate.py.txt (n = cross(LMS(yellow),LMS(blue)); tritan: red x cyan), evaluated on our RGB->LMS"
+  },
+  {
+   "constant": "Vienot dichromat projection coefficients, deutan: [0.494207, 1.24827] (cvd.py VIENOT_COEF)",
+   "our_value": "max diff vs plane-normal derivation 1.8e-06",
+   "source": "Vienot 1999 eq. 5 (protan, deutan); tritan is not in the paper (daltonlens: 'not accurate for tritanopia')",
+   "verified": "yes (re-derived with reference algorithm; printed paper values not fetched)",
+   "evidence": "algorithm = Simulator_Vienot1999 in sources/daltonlens_simulate.py.txt (n = cross(LMS(yellow),LMS(blue)); tritan: red x cyan), evaluated on our RGB->LMS"
+  },
+  {
+   "constant": "Vienot dichromat projection coefficients, tritan: [-0.395913, 0.801109] (cvd.py VIENOT_COEF)",
+   "our_value": "max diff vs plane-normal derivation 7.3e-01",
+   "source": "Vienot 1999 eq. 5 (protan, deutan); tritan is not in the paper (daltonlens: 'not accurate for tritanopia')",
+   "verified": "NO",
+   "evidence": "algorithm = Simulator_Vienot1999 in sources/daltonlens_simulate.py.txt (n = cross(LMS(yellow),LMS(blue)); tritan: red x cyan), evaluated on our RGB->LMS"
+  },
+  {
+   "constant": "Vienot gamut-domain reduction eq. 2 constants (0.992052, 0.003974) protan; (0.957237, 0.0213814) deutan (sims_v3.V_SCALE)",
+   "our_value": "as coded",
+   "source": "Vienot 1999 eq. 2",
+   "verified": "UNVERIFIED",
+   "evidence": "no fetched source contains these constants (0 hits); not derivable from fetched text; they were typed from memory"
+  },
+  {
+   "constant": "Brettel anchor wavelengths 475/575 nm (protan, deutan) and 485/660 nm (tritan) (core/perception/cvd.py _ANCHORS; eval/observers.py M2; sims_v3 _ANCH)",
+   "our_value": "475, 575, 485, 660",
+   "source": "Brettel, Vienot, Mollon 1997 JOSA A 14(10), Sec. 3 (anchors)",
+   "verified": "yes (wavelengths appear in reference implementation; paper text not fetched)",
+   "evidence": "sources/daltonlens_simulate.py.txt docstring (475, 575, 485, 660 nm) and xyz anchors; wavelength identity only, not the paper's own LMS values"
+  },
+  {
+   "constant": "M2 = Brettel-style projection in Stockman-Sharpe 2-deg cone space, LMS from least-squares fit to CIE 1931 CMFs (eval/observers.py _cones/_m2_full; relabelled M3 in eval_v2 observers2)",
+   "our_value": "no printed constants; anchors from S&S table at 475/575/485/660 nm",
+   "source": "Brettel 1997 algorithm + Stockman & Sharpe 2000 fundamentals (colour-science data)",
+   "verified": "UNVERIFIED (as the paper's model); numerical agreement with reference implementation reported in cross_check",
+   "evidence": "reference-implementation output only: see cross_check rows vs daltonlens Brettel1997/StockmanSharpe2000 (different anchor XYZs and LMS fit, so equality is not expected)"
+  },
+  {
+   "constant": "M2 in eval_v2/observers2.py = Vienot-style dichromat projection ('constants from memory' per its own docstring)",
+   "our_value": "uses V99_RGB2LMS and V99 rows above",
+   "source": "Vienot 1999",
+   "verified": "yes for protan/deutan constants via rows above; tritan row: NOT in paper",
+   "evidence": "see Vienot rows; tritan plane is a Vienot-style approximation (reference implementation warns inaccurate)"
+  }
+ ],
+ "cross_check": [
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "protan",
+   "mean_abs_lin": 0.01805336027445748,
+   "p95": 0.05642641490976902,
+   "frac_within_0_02": 0.6591796875
+  },
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "deutan",
+   "mean_abs_lin": 0.011455353470266138,
+   "p95": 0.03479332802066963,
+   "frac_within_0_02": 0.7925618489583334
+  },
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "tritan",
+   "mean_abs_lin": 0.005991491609929639,
+   "p95": 0.0170047138069213,
+   "frac_within_0_02": 0.977294921875
+  },
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "protan",
+   "mean_abs_lin": 0.07092593430028221,
+   "p95": 0.22101000878674731,
+   "frac_within_0_02": 0.3445638020833333
+  },
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "deutan",
+   "mean_abs_lin": 0.28957111200832264,
+   "p95": 0.7225139173115689,
+   "frac_within_0_02": 0.080078125
+  },
+  {
+   "ours": "core brettel (cvd.py)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "tritan",
+   "mean_abs_lin": 0.38900308929500604,
+   "p95": 0.8790947818503985,
+   "frac_within_0_02": 0.050374348958333336
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "protan",
+   "mean_abs_lin": 0.007406038679232181,
+   "p95": 0.02815564332728772,
+   "frac_within_0_02": 0.9287923177083334
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "deutan",
+   "mean_abs_lin": 0.007482065208176421,
+   "p95": 0.024245811211507786,
+   "frac_within_0_02": 0.9222005208333334
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "tritan",
+   "mean_abs_lin": 0.012290674988698088,
+   "p95": 0.051504272673624674,
+   "frac_within_0_02": 0.862060546875
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "protan",
+   "mean_abs_lin": 0.09041910011249654,
+   "p95": 0.2831487404299921,
+   "frac_within_0_02": 0.259765625
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "deutan",
+   "mean_abs_lin": 0.3011870448336805,
+   "p95": 0.7559285459806899,
+   "frac_within_0_02": 0.07576497395833333
+  },
+  {
+   "ours": "S_BRE (sims_v3)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "tritan",
+   "mean_abs_lin": 0.38912438045050396,
+   "p95": 0.8747949577795963,
+   "frac_within_0_02": 0.043212890625
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "protan",
+   "mean_abs_lin": 0.006367188102797274,
+   "p95": 0.02414480131448825,
+   "frac_within_0_02": 0.9375
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "deutan",
+   "mean_abs_lin": 0.006740050822378046,
+   "p95": 0.021138603296842123,
+   "frac_within_0_02": 0.94384765625
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/SmithPokorny75",
+   "kind": "tritan",
+   "mean_abs_lin": 0.030367742054724544,
+   "p95": 0.14372139142458934,
+   "frac_within_0_02": 0.6207682291666666
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "protan",
+   "mean_abs_lin": 0.09031193440886236,
+   "p95": 0.27729830572618663,
+   "frac_within_0_02": 0.2586263020833333
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "deutan",
+   "mean_abs_lin": 0.3011816481905743,
+   "p95": 0.7522183264351324,
+   "frac_within_0_02": 0.07576497395833333
+  },
+  {
+   "ours": "M2 (eval/observers.m2_apply)",
+   "reference": "daltonlens Brettel1997/StockmanSharpe2000",
+   "kind": "tritan",
+   "mean_abs_lin": 0.3951842217253181,
+   "p95": 0.8931400877024019,
+   "frac_within_0_02": 0.041097005208333336
+  },
+  {
+   "ours": "core vienot (cvd.py)",
+   "reference": "daltonlens Vienot1999/SmithPokorny75",
+   "kind": "protan",
+   "mean_abs_lin": 0.0029471597961590024,
+   "p95": 0.006721839623099997,
+   "frac_within_0_02": 1.0
+  },
+  {
+   "ours": "core vienot (cvd.py)",
+   "reference": "daltonlens Vienot1999/SmithPokorny75",
+   "kind": "deutan",
+   "mean_abs_lin": 0.0029472124074563645,
+   "p95": 0.006535985323542651,
+   "frac_within_0_02": 1.0
+  },
+  {
+   "ours": "core vienot (cvd.py)",
+   "reference": "daltonlens Vienot1999/SmithPokorny75",
+   "kind": "tritan",
+   "mean_abs_lin": 0.1990581171498028,
+   "p95": 0.5030670049391296,
+   "frac_within_0_02": 0.055745442708333336
+  },
+  {
+   "ours": "S_VIE (sims_v3)",
+   "reference": "daltonlens Vienot1999/SmithPokorny75",
+   "kind": "protan",
+   "mean_abs_lin": 0.0034073670054788016,
+   "p95": 0.006551649570812998,
+   "frac_within_0_02": 1.0
+  },
+  {
+   "ours": "S_VIE (sims_v3)",
+   "reference": "daltonlens Vienot1999/SmithPokorny75",
+   "kind": "deutan",
+   "mean_abs_lin": 0.008638880999570275,
+   "p95": 0.018576828097566205,
+   "frac_within_0_02": 0.977294921875
+  }
+ ],
+ "sources": {
+  "colour_machado2009.py.txt": "025595ea63c3cdb868fe65a5fdfa5a75ff5b781f25157191028fc05c4ad70fd2",
+  "daltonlens_convert.py.txt": "4f09d0366b11650d7545a9ef59c32c9f26272fab0da1f2ae3a08e201014fd8f2",
+  "daltonlens_simulate.py.txt": "3c68a13dc92fb03a6205e249e5c85ffe18aecbbc783602151a911d08fc1ef4fe",
+  "libDaltonLens.c": "6503e903876280e66e3fbaae983c0f647da502d1c555ac200e32cb04e2905999",
+  "machado_cvd_page.html": "379c549025f91ac05a611631114ff8202fa2d802bc29e15f79479c7985373346"
+ },
+ "seed": 20261206
+}

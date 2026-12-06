@@ -1,0 +1,9 @@
+# DEVIATIONS_IEEE
+- E-D1: quick3.py raised KeyError('kendall_sub') on cells with <3 pair objects (g31); a copy `code/quick3_nanfix.py` stores NaN instead. No other change. g28-g30 pickles came from the unmodified collector (g28) / first run (g29,g30, completed before the crash).
+- E-D2: first collection launch oversubscribed BLAS threads (load 60) and an orphaned worker pool from a killed launch had to be terminated; reruns used OMP/VECLIB threads=1. Results are deterministic, no data was mixed (files are written atomically per job at the end).
+- E-D3: ablation (B1) took ~8 min and the timing run ~9 min wall, above the 5-minute guideline; scope was already reduced (sev 0.4/1.0), not cut further.
+- E-D4: timing was NOT on an idle machine (load average 4.7 before, other user processes running): runtimes are upper-bound indications.
+- E-D5: the Enhanced-port ablation reference is the eval-side port `A0_port_full`, whose R_HO (0.619) differs from the shipped corrector C3 (0.369). Conclusions apply to the port only. C2/C3 rows in that run carry legacy metrics only (no held-out R), so they are NaN in ABLATION_RESULTS.csv.
+- E-D6: CAM16 uses L_A=20, Y_b=20 (frozen). core.perception.color.xyz_to_cam16ucs defaults to Y_b=0.2 on a 0-100 white scale (n=0.002), which looks like a latent unit bug in the core defaults; not changed (core frozen), not used.
+- E-D7: BASELINE reference strings in docs/final_eval_v3 (04_methodology/baselines.md) name "Kuhn, Taubin, Nehab" and "Vis. Comput. 2010"; the pages read this session give Kuhn, Oliveira, Fernandes, IEEE TVCG 14(6) 2008 and Machado & Oliveira, CGF 29(3)/EuroVis 2010. Corrected in this evaluation's tables; old docs untouched.
+- E-D8: object-level pair set (CAM16 analysis) = all visible pairs with typical dE>=10 and simulated dE<12; differs from the adjacency-based pair set of the pixel-median metrics.

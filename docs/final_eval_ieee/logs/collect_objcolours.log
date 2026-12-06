@@ -1,0 +1,27 @@
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g29_tritan1.pkl', 'ok 6 cams') 53
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g30_tritan1.pkl', 'ok 6 cams') 57
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g30_protan1.pkl', 'ok 6 cams') 61
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g29_protan1.pkl', 'ok 6 cams') 61
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g29_deutan1.pkl', 'ok 6 cams') 64
+('/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/data/objcolours/g30_deutan1.pkl', 'ok 6 cams') 66
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v5/quick3/quick3.py", line 40, in collect
+    s=RE.score(view,D,img,obs3,None,cond,0.0,False,t1mode=t1); cell["score"][cond]={k:float(s[k]) for k in ("R_M2","R_M3","kendall_sub")}
+                                                                                            ~^^^
+KeyError: 'kendall_sub'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/nayana/Downloads/SemanticVision/docs/final_eval_ieee/code/collect_objcolours.py", line 12, in <module>
+    for r in p.imap_unordered(quick3.collect, jobs): print(r, round(time.time() - t), flush=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/pool.py", line 873, in next
+    raise value
+KeyError: 'kendall_sub'

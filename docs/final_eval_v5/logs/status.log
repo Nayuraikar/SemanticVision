@@ -1,0 +1,21 @@
+19:38:38 s01 protan0.4 enhanced attempt 0 capture_ok=True valid=False 46s b:colour_mismatch
+20:42:42 s01 protan0.4 enhanced attempt 0 capture_ok=True valid=True 2s 
+20:43:40 s01 protan0.4 standard attempt 0 capture_ok=True valid=True 26s 
+20:45:56 s01 protan1.0 enhanced attempt 0 capture_ok=True valid=False 36s missing_capture
+20:48:40 s01 protan1.0 enhanced attempt 1 capture_ok=True valid=False 34s missing_capture
+20:51:59 STATUS capture | done 2/64 | failed 0 | load 2.13
+20:52:05 s01 protan1.0 enhanced attempt 2 capture_ok=True valid=False 34s missing_capture
+20:52:05 FAILED (listed, scene incomplete): s01 protan1.0 enhanced: missing_capture
+21:45:13 s01 protan1.0 enhanced attempt 0 capture_ok=True valid=True 1s 
+21:45:57 s01 protan1.0 standard attempt 0 capture_ok=True valid=True 33s 
+21:48:18 s01 deutan0.4 enhanced attempt 0 capture_ok=True valid=True 29s 
+21:51:26 s01 deutan0.4 standard attempt 0 capture_ok=True valid=True 27s 
+21:53:06 s01 deutan1.0 enhanced attempt 0 capture_ok=True valid=True 39s 
+21:54:58 s01 deutan1.0 standard attempt 0 capture_ok=True valid=True 41s 
+21:57:31 s02 protan0.4 enhanced attempt 0 capture_ok=True valid=True 49s 
+21:59:48 s02 protan0.4 standard attempt 0 capture_ok=True valid=True 45s 
+22:00:01 STATUS capture | done 10/64 | failed 0 | load 1.99
+22:02:26 s02 protan1.0 enhanced attempt 0 capture_ok=True valid=True 35s 
+22:04:00 s02 protan1.0 standard attempt 0 capture_ok=True valid=True 31s 
+22:07:49 s02 deutan0.4 enhanced attempt 0 capture_ok=True valid=True 36s 
+22:09:42 s02 deutan0.4 standard attempt 0 capture_ok=True valid=True 40s 
