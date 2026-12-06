@@ -1,0 +1,1716 @@
+uniform|n50|f0.1 benefit                85.5087 [69.8261, 101.1913] n=12
+uniform|n50|f0.1 frac_lp                0.2435 [0.1991, 0.2880] n=12
+uniform|n50|f0.1 per_ms                 18.9263 [16.9045, 20.9480] n=12
+uniform|n50|f0.1 overhead_ms            0.0058 [0.0056, 0.0060] n=12
+uniform|n50|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.1 spent_ms               4.4955 [3.8452, 5.1458] n=12
+uniform|n50|f0.1 items_done             50.0000 [50.0000, 50.0000] n=12
+round_robin|n50|f0.1 benefit                100.4317 [81.2234, 119.6399] n=12
+round_robin|n50|f0.1 frac_lp                0.2877 [0.2319, 0.3434] n=12
+round_robin|n50|f0.1 per_ms                 0.1189 [0.0922, 0.1456] n=12
+round_robin|n50|f0.1 overhead_ms            0.0353 [0.0343, 0.0363] n=12
+round_robin|n50|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n50|f0.1 spent_ms               859.3491 [787.3854, 931.3129] n=12
+round_robin|n50|f0.1 items_done             16.3333 [13.4112, 19.2554] n=12
+greedy|n50|f0.1 benefit                303.6825 [282.4114, 324.9536] n=12
+greedy|n50|f0.1 frac_lp                0.8640 [0.8417, 0.8864] n=12
+greedy|n50|f0.1 per_ms                 0.3893 [0.3373, 0.4414] n=12
+greedy|n50|f0.1 overhead_ms            0.0749 [0.0684, 0.0815] n=12
+greedy|n50|f0.1 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+greedy|n50|f0.1 spent_ms               801.8956 [716.2093, 887.5819] n=12
+greedy|n50|f0.1 items_done             45.4167 [43.5307, 47.3026] n=12
+   dp|n50|f0.1 benefit                299.4407 [276.2617, 322.6198] n=12
+   dp|n50|f0.1 frac_lp                0.8512 [0.8261, 0.8763] n=12
+   dp|n50|f0.1 per_ms                 0.3956 [0.3574, 0.4337] n=12
+   dp|n50|f0.1 overhead_ms            0.7968 [0.7737, 0.8198] n=12
+   dp|n50|f0.1 overhead_frac          0.0008 [0.0007, 0.0008] n=12
+   dp|n50|f0.1 spent_ms               767.1500 [696.2512, 838.0487] n=12
+   dp|n50|f0.1 items_done             42.2500 [40.7385, 43.7615] n=12
+lagrangian|n50|f0.1 benefit                303.5706 [282.5265, 324.6146] n=12
+lagrangian|n50|f0.1 frac_lp                0.8636 [0.8446, 0.8827] n=12
+lagrangian|n50|f0.1 per_ms                 0.3871 [0.3509, 0.4234] n=12
+lagrangian|n50|f0.1 overhead_ms            0.4229 [0.4076, 0.4381] n=12
+lagrangian|n50|f0.1 overhead_frac          0.0004 [0.0004, 0.0004] n=12
+lagrangian|n50|f0.1 spent_ms               795.1721 [722.8497, 867.4945] n=12
+lagrangian|n50|f0.1 items_done             43.5000 [42.1053, 44.8947] n=12
+  bnb|n50|f0.1 benefit                304.6824 [282.6238, 326.7410] n=12
+  bnb|n50|f0.1 frac_lp                0.8665 [0.8455, 0.8874] n=12
+  bnb|n50|f0.1 per_ms                 0.3870 [0.3512, 0.4227] n=12
+  bnb|n50|f0.1 overhead_ms            31.1753 [5.9718, 56.3787] n=12
+  bnb|n50|f0.1 overhead_frac          0.0310 [0.0062, 0.0558] n=12
+  bnb|n50|f0.1 spent_ms               797.4642 [726.5865, 868.3420] n=12
+  bnb|n50|f0.1 items_done             43.6667 [42.1993, 45.1340] n=12
+oracle|n50|f0.1 benefit                349.9222 [331.8198, 368.0246] n=12
+oracle|n50|f0.1 frac_lp                0.9972 [0.9960, 0.9985] n=12
+oracle|n50|f0.1 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.1 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.1 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.1 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.25 benefit                326.0288 [307.3448, 344.7129] n=12
+uniform|n50|f0.25 frac_lp                0.8319 [0.8113, 0.8525] n=12
+uniform|n50|f0.25 per_ms                 0.2387 [0.2160, 0.2614] n=12
+uniform|n50|f0.25 overhead_ms            0.0053 [0.0045, 0.0062] n=12
+uniform|n50|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.25 spent_ms               1386.8991 [1270.1929, 1503.6053] n=12
+uniform|n50|f0.25 items_done             50.0000 [50.0000, 50.0000] n=12
+round_robin|n50|f0.25 benefit                137.2394 [121.1996, 153.2793] n=12
+round_robin|n50|f0.25 frac_lp                0.3517 [0.3096, 0.3938] n=12
+round_robin|n50|f0.25 per_ms                 0.0613 [0.0543, 0.0683] n=12
+round_robin|n50|f0.25 overhead_ms            0.0330 [0.0316, 0.0344] n=12
+round_robin|n50|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n50|f0.25 spent_ms               2255.0637 [2086.2708, 2423.8566] n=12
+round_robin|n50|f0.25 items_done             22.3333 [20.4112, 24.2554] n=12
+greedy|n50|f0.25 benefit                319.7195 [301.8621, 337.5770] n=12
+greedy|n50|f0.25 frac_lp                0.8165 [0.7887, 0.8443] n=12
+greedy|n50|f0.25 per_ms                 0.3169 [0.2560, 0.3778] n=12
+greedy|n50|f0.25 overhead_ms            0.0676 [0.0664, 0.0688] n=12
+greedy|n50|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n50|f0.25 spent_ms               1066.9265 [925.0278, 1208.8253] n=12
+greedy|n50|f0.25 items_done             50.0000 [50.0000, 50.0000] n=12
+  dp|n50|f0.25 benefit                336.3422 [317.6134, 355.0711] n=12
+  dp|n50|f0.25 frac_lp                0.8586 [0.8338, 0.8834] n=12
+  dp|n50|f0.25 per_ms                 0.1522 [0.1393, 0.1652] n=12
+  dp|n50|f0.25 overhead_ms            0.7654 [0.7523, 0.7785] n=12
+  dp|n50|f0.25 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+  dp|n50|f0.25 spent_ms               2237.1509 [2064.9677, 2409.3340] n=12
+  dp|n50|f0.25 items_done             49.8333 [49.4665, 50.2002] n=12
+lagrangian|n50|f0.25 benefit                335.4912 [316.2961, 354.6862] n=12
+lagrangian|n50|f0.25 frac_lp                0.8564 [0.8300, 0.8828] n=12
+lagrangian|n50|f0.25 per_ms                 0.1467 [0.1346, 0.1589] n=12
+lagrangian|n50|f0.25 overhead_ms            0.2290 [0.1054, 0.3525] n=12
+lagrangian|n50|f0.25 overhead_frac          0.0001 [0.0000, 0.0001] n=12
+lagrangian|n50|f0.25 spent_ms               2308.8618 [2156.5525, 2461.1710] n=12
+lagrangian|n50|f0.25 items_done             49.6667 [49.2528, 50.0805] n=12
+ bnb|n50|f0.25 benefit                335.6776 [316.4661, 354.8892] n=12
+ bnb|n50|f0.25 frac_lp                0.8568 [0.8304, 0.8833] n=12
+ bnb|n50|f0.25 per_ms                 0.1468 [0.1346, 0.1589] n=12
+ bnb|n50|f0.25 overhead_ms            1.4477 [0.7646, 2.1308] n=12
+ bnb|n50|f0.25 overhead_frac          0.0006 [0.0003, 0.0008] n=12
+ bnb|n50|f0.25 spent_ms               2309.9159 [2157.4375, 2462.3943] n=12
+ bnb|n50|f0.25 items_done             49.6667 [49.2528, 50.0805] n=12
+oracle|n50|f0.25 benefit                391.2654 [374.6855, 407.8453] n=12
+oracle|n50|f0.25 frac_lp                0.9994 [0.9990, 0.9998] n=12
+oracle|n50|f0.25 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.25 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.25 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.25 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.5 benefit                313.0840 [304.8320, 321.3360] n=12
+uniform|n50|f0.5 frac_lp                0.7874 [0.7561, 0.8187] n=12
+uniform|n50|f0.5 per_ms                 0.0675 [0.0633, 0.0716] n=12
+uniform|n50|f0.5 overhead_ms            0.0034 [0.0033, 0.0035] n=12
+uniform|n50|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.5 spent_ms               4664.5693 [4474.0448, 4855.0939] n=12
+uniform|n50|f0.5 items_done             50.0000 [50.0000, 50.0000] n=12
+round_robin|n50|f0.5 benefit                184.7370 [167.4096, 202.0643] n=12
+round_robin|n50|f0.5 frac_lp                0.4643 [0.4202, 0.5084] n=12
+round_robin|n50|f0.5 per_ms                 0.0407 [0.0380, 0.0434] n=12
+round_robin|n50|f0.5 overhead_ms            0.0299 [0.0294, 0.0304] n=12
+round_robin|n50|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n50|f0.5 spent_ms               4525.9444 [4288.5620, 4763.3269] n=12
+round_robin|n50|f0.5 items_done             30.4167 [27.8686, 32.9648] n=12
+greedy|n50|f0.5 benefit                319.7195 [301.8621, 337.5770] n=12
+greedy|n50|f0.5 frac_lp                0.8017 [0.7709, 0.8325] n=12
+greedy|n50|f0.5 per_ms                 0.3169 [0.2560, 0.3778] n=12
+greedy|n50|f0.5 overhead_ms            0.0659 [0.0639, 0.0679] n=12
+greedy|n50|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n50|f0.5 spent_ms               1066.9265 [925.0278, 1208.8253] n=12
+greedy|n50|f0.5 items_done             50.0000 [50.0000, 50.0000] n=12
+   dp|n50|f0.5 benefit                335.1842 [317.9646, 352.4037] n=12
+   dp|n50|f0.5 frac_lp                0.8401 [0.8186, 0.8616] n=12
+   dp|n50|f0.5 per_ms                 0.1321 [0.1152, 0.1491] n=12
+   dp|n50|f0.5 overhead_ms            0.7604 [0.7478, 0.7729] n=12
+   dp|n50|f0.5 overhead_frac          0.0001 [0.0001, 0.0002] n=12
+   dp|n50|f0.5 spent_ms               2619.3872 [2312.2838, 2926.4906] n=12
+   dp|n50|f0.5 items_done             50.0000 [50.0000, 50.0000] n=12
+lagrangian|n50|f0.5 benefit                335.1842 [317.9646, 352.4037] n=12
+lagrangian|n50|f0.5 frac_lp                0.8401 [0.8186, 0.8616] n=12
+lagrangian|n50|f0.5 per_ms                 0.1321 [0.1152, 0.1491] n=12
+lagrangian|n50|f0.5 overhead_ms            0.0083 [0.0082, 0.0084] n=12
+lagrangian|n50|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+lagrangian|n50|f0.5 spent_ms               2619.3872 [2312.2838, 2926.4906] n=12
+lagrangian|n50|f0.5 items_done             50.0000 [50.0000, 50.0000] n=12
+  bnb|n50|f0.5 benefit                335.1842 [317.9646, 352.4037] n=12
+  bnb|n50|f0.5 frac_lp                0.8401 [0.8186, 0.8616] n=12
+  bnb|n50|f0.5 per_ms                 0.1321 [0.1152, 0.1491] n=12
+  bnb|n50|f0.5 overhead_ms            0.2668 [0.2628, 0.2707] n=12
+  bnb|n50|f0.5 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+  bnb|n50|f0.5 spent_ms               2619.3872 [2312.2838, 2926.4906] n=12
+  bnb|n50|f0.5 items_done             50.0000 [50.0000, 50.0000] n=12
+oracle|n50|f0.5 benefit                398.8177 [382.4746, 415.1608] n=12
+oracle|n50|f0.5 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n50|f0.5 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.5 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.5 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n50|f0.5 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n50|t33 benefit                85.5087 [69.8261, 101.1913] n=12
+uniform|n50|t33 frac_lp                0.5110 [0.4388, 0.5831] n=12
+uniform|n50|t33 per_ms                 18.9263 [16.9045, 20.9480] n=12
+uniform|n50|t33 overhead_ms            0.0044 [0.0043, 0.0045] n=12
+uniform|n50|t33 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+uniform|n50|t33 spent_ms               4.4955 [3.8452, 5.1458] n=12
+uniform|n50|t33 items_done             50.0000 [50.0000, 50.0000] n=12
+round_robin|n50|t33 benefit                72.9858 [50.4986, 95.4729] n=12
+round_robin|n50|t33 frac_lp                0.4326 [0.3025, 0.5627] n=12
+round_robin|n50|t33 per_ms                 5.4483 [2.2348, 8.6617] n=12
+round_robin|n50|t33 overhead_ms            0.0341 [0.0331, 0.0351] n=12
+round_robin|n50|t33 overhead_frac          0.0010 [0.0010, 0.0011] n=12
+round_robin|n50|t33 spent_ms               18.6650 [12.4248, 24.9051] n=12
+round_robin|n50|t33 items_done             12.4167 [8.7471, 16.0862] n=12
+greedy|n50|t33 benefit                116.4743 [99.1241, 133.8245] n=12
+greedy|n50|t33 frac_lp                0.6966 [0.6262, 0.7671] n=12
+greedy|n50|t33 per_ms                 9.5067 [6.4650, 12.5484] n=12
+greedy|n50|t33 overhead_ms            0.0661 [0.0652, 0.0670] n=12
+greedy|n50|t33 overhead_frac          0.0020 [0.0020, 0.0020] n=12
+greedy|n50|t33 spent_ms               15.0540 [10.0440, 20.0640] n=12
+greedy|n50|t33 items_done             16.3333 [14.2290, 18.4377] n=12
+    dp|n50|t33 benefit                118.4790 [104.6983, 132.2597] n=12
+    dp|n50|t33 frac_lp                0.7147 [0.6639, 0.7655] n=12
+    dp|n50|t33 per_ms                 8.8418 [6.1396, 11.5441] n=12
+    dp|n50|t33 overhead_ms            0.2582 [0.2463, 0.2701] n=12
+    dp|n50|t33 overhead_frac          0.0078 [0.0075, 0.0082] n=12
+    dp|n50|t33 spent_ms               16.1687 [11.2903, 21.0472] n=12
+    dp|n50|t33 items_done             16.2500 [14.4301, 18.0699] n=12
+lagrangian|n50|t33 benefit                116.2350 [98.9241, 133.5458] n=12
+lagrangian|n50|t33 frac_lp                0.6953 [0.6248, 0.7658] n=12
+lagrangian|n50|t33 per_ms                 8.6904 [5.9726, 11.4081] n=12
+lagrangian|n50|t33 overhead_ms            0.4287 [0.4223, 0.4352] n=12
+lagrangian|n50|t33 overhead_frac          0.0130 [0.0128, 0.0132] n=12
+lagrangian|n50|t33 spent_ms               15.9767 [11.0797, 20.8737] n=12
+lagrangian|n50|t33 items_done             16.3333 [14.2290, 18.4377] n=12
+oracle|n50|t33 benefit                162.9561 [143.1768, 182.7353] n=12
+oracle|n50|t33 frac_lp                0.9767 [0.9683, 0.9851] n=12
+oracle|n50|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t33 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t33 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n50|t100 benefit                85.5087 [69.8261, 101.1913] n=12
+uniform|n50|t100 frac_lp                0.3839 [0.3199, 0.4478] n=12
+uniform|n50|t100 per_ms                 18.9263 [16.9045, 20.9480] n=12
+uniform|n50|t100 overhead_ms            0.0041 [0.0041, 0.0042] n=12
+uniform|n50|t100 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n50|t100 spent_ms               4.4955 [3.8452, 5.1458] n=12
+uniform|n50|t100 items_done             50.0000 [50.0000, 50.0000] n=12
+round_robin|n50|t100 benefit                68.0192 [38.9022, 97.1363] n=12
+round_robin|n50|t100 frac_lp                0.3117 [0.1843, 0.4392] n=12
+round_robin|n50|t100 per_ms                 5.2238 [1.5664, 8.8812] n=12
+round_robin|n50|t100 overhead_ms            0.0334 [0.0323, 0.0345] n=12
+round_robin|n50|t100 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+round_robin|n50|t100 spent_ms               23.8345 [8.1961, 39.4730] n=12
+round_robin|n50|t100 items_done             11.0000 [6.6064, 15.3936] n=12
+greedy|n50|t100 benefit                147.3302 [128.3786, 166.2817] n=12
+greedy|n50|t100 frac_lp                0.6591 [0.6223, 0.6960] n=12
+greedy|n50|t100 per_ms                 2.9773 [1.9745, 3.9801] n=12
+greedy|n50|t100 overhead_ms            0.0665 [0.0636, 0.0694] n=12
+greedy|n50|t100 overhead_frac          0.0007 [0.0006, 0.0007] n=12
+greedy|n50|t100 spent_ms               56.0475 [46.3346, 65.7604] n=12
+greedy|n50|t100 items_done             19.8333 [17.7203, 21.9464] n=12
+   dp|n50|t100 benefit                148.7614 [128.2429, 169.2799] n=12
+   dp|n50|t100 frac_lp                0.6651 [0.6127, 0.7176] n=12
+   dp|n50|t100 per_ms                 2.8090 [1.8866, 3.7314] n=12
+   dp|n50|t100 overhead_ms            0.5377 [0.5239, 0.5514] n=12
+   dp|n50|t100 overhead_frac          0.0054 [0.0052, 0.0055] n=12
+   dp|n50|t100 spent_ms               58.6978 [50.1604, 67.2352] n=12
+   dp|n50|t100 items_done             19.9167 [17.7928, 22.0406] n=12
+lagrangian|n50|t100 benefit                148.8197 [129.5374, 168.1020] n=12
+lagrangian|n50|t100 frac_lp                0.6663 [0.6222, 0.7104] n=12
+lagrangian|n50|t100 per_ms                 2.9680 [1.9640, 3.9719] n=12
+lagrangian|n50|t100 overhead_ms            0.4219 [0.4153, 0.4286] n=12
+lagrangian|n50|t100 overhead_frac          0.0042 [0.0042, 0.0043] n=12
+lagrangian|n50|t100 spent_ms               56.8058 [47.0130, 66.5985] n=12
+lagrangian|n50|t100 items_done             19.8333 [17.7203, 21.9464] n=12
+oracle|n50|t100 benefit                219.8291 [198.5834, 241.0748] n=12
+oracle|n50|t100 frac_lp                0.9887 [0.9822, 0.9953] n=12
+oracle|n50|t100 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t100 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t100 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t100 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n50|t100 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.1 benefit                329.8790 [313.1447, 346.6133] n=12
+uniform|n200|f0.1 frac_lp                0.2514 [0.2359, 0.2669] n=12
+uniform|n200|f0.1 per_ms                 18.1042 [17.5568, 18.6516] n=12
+uniform|n200|f0.1 overhead_ms            0.0048 [0.0048, 0.0049] n=12
+uniform|n200|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.1 spent_ms               18.2374 [17.3372, 19.1375] n=12
+uniform|n200|f0.1 items_done             200.0000 [200.0000, 200.0000] n=12
+round_robin|n200|f0.1 benefit                231.7624 [200.9515, 262.5732] n=12
+round_robin|n200|f0.1 frac_lp                0.1764 [0.1523, 0.2004] n=12
+round_robin|n200|f0.1 per_ms                 0.0601 [0.0508, 0.0695] n=12
+round_robin|n200|f0.1 overhead_ms            0.1247 [0.1201, 0.1293] n=12
+round_robin|n200|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n200|f0.1 spent_ms               3914.5613 [3657.0624, 4172.0601] n=12
+round_robin|n200|f0.1 items_done             40.7500 [36.3553, 45.1447] n=12
+greedy|n200|f0.1 benefit                1151.4999 [1112.8987, 1190.1012] n=12
+greedy|n200|f0.1 frac_lp                0.8755 [0.8652, 0.8858] n=12
+greedy|n200|f0.1 per_ms                 0.3116 [0.2819, 0.3414] n=12
+greedy|n200|f0.1 overhead_ms            0.2511 [0.2487, 0.2535] n=12
+greedy|n200|f0.1 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+greedy|n200|f0.1 spent_ms               3752.6386 [3468.7768, 4036.5004] n=12
+greedy|n200|f0.1 items_done             186.0833 [183.2103, 188.9564] n=12
+  dp|n200|f0.1 benefit                1049.6525 [1006.0996, 1093.2055] n=12
+  dp|n200|f0.1 frac_lp                0.7975 [0.7886, 0.8064] n=12
+  dp|n200|f0.1 per_ms                 0.4146 [0.3699, 0.4593] n=12
+  dp|n200|f0.1 overhead_ms            3.0369 [2.9887, 3.0850] n=12
+  dp|n200|f0.1 overhead_frac          0.0007 [0.0007, 0.0007] n=12
+  dp|n200|f0.1 spent_ms               2581.6054 [2364.2271, 2798.9836] n=12
+  dp|n200|f0.1 items_done             156.6667 [154.4271, 158.9062] n=12
+lagrangian|n200|f0.1 benefit                1155.5128 [1110.1702, 1200.8553] n=12
+lagrangian|n200|f0.1 frac_lp                0.8781 [0.8708, 0.8853] n=12
+lagrangian|n200|f0.1 per_ms                 0.3243 [0.2923, 0.3563] n=12
+lagrangian|n200|f0.1 overhead_ms            1.2230 [1.2068, 1.2391] n=12
+lagrangian|n200|f0.1 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+lagrangian|n200|f0.1 spent_ms               3619.4674 [3347.6877, 3891.2471] n=12
+lagrangian|n200|f0.1 items_done             180.2500 [177.6216, 182.8784] n=12
+oracle|n200|f0.1 benefit                1315.4719 [1264.7223, 1366.2215] n=12
+oracle|n200|f0.1 frac_lp                0.9996 [0.9995, 0.9997] n=12
+oracle|n200|f0.1 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.1 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.1 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.1 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.25 benefit                1216.4914 [1165.5391, 1267.4437] n=12
+uniform|n200|f0.25 frac_lp                0.8315 [0.8185, 0.8445] n=12
+uniform|n200|f0.25 per_ms                 0.1951 [0.1823, 0.2079] n=12
+uniform|n200|f0.25 overhead_ms            0.0044 [0.0037, 0.0052] n=12
+uniform|n200|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.25 spent_ms               6266.8172 [5990.0604, 6543.5739] n=12
+uniform|n200|f0.25 items_done             200.0000 [200.0000, 200.0000] n=12
+round_robin|n200|f0.25 benefit                344.7305 [299.4286, 390.0324] n=12
+round_robin|n200|f0.25 frac_lp                0.2353 [0.2073, 0.2634] n=12
+round_robin|n200|f0.25 per_ms                 0.0354 [0.0303, 0.0404] n=12
+round_robin|n200|f0.25 overhead_ms            0.1172 [0.1151, 0.1194] n=12
+round_robin|n200|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n200|f0.25 spent_ms               9806.8679 [9310.0681, 10303.6677] n=12
+round_robin|n200|f0.25 items_done             60.5833 [52.5125, 68.6542] n=12
+greedy|n200|f0.25 benefit                1191.5466 [1149.3988, 1233.6944] n=12
+greedy|n200|f0.25 frac_lp                0.8149 [0.8027, 0.8270] n=12
+greedy|n200|f0.25 per_ms                 0.2583 [0.2356, 0.2810] n=12
+greedy|n200|f0.25 overhead_ms            0.2509 [0.2463, 0.2555] n=12
+greedy|n200|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n200|f0.25 spent_ms               4664.2695 [4378.7472, 4949.7917] n=12
+greedy|n200|f0.25 items_done             200.0000 [200.0000, 200.0000] n=12
+ dp|n200|f0.25 benefit                1242.7862 [1189.8847, 1295.6878] n=12
+ dp|n200|f0.25 frac_lp                0.8493 [0.8373, 0.8614] n=12
+ dp|n200|f0.25 per_ms                 0.1540 [0.1409, 0.1672] n=12
+ dp|n200|f0.25 overhead_ms            3.0005 [2.9563, 3.0447] n=12
+ dp|n200|f0.25 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+ dp|n200|f0.25 spent_ms               8158.6623 [7606.7179, 8710.6067] n=12
+ dp|n200|f0.25 items_done             200.0000 [200.0000, 200.0000] n=12
+lagrangian|n200|f0.25 benefit                1240.1100 [1187.9137, 1292.3063] n=12
+lagrangian|n200|f0.25 frac_lp                0.8475 [0.8363, 0.8588] n=12
+lagrangian|n200|f0.25 per_ms                 0.1189 [0.1111, 0.1267] n=12
+lagrangian|n200|f0.25 overhead_ms            0.8562 [0.5330, 1.1794] n=12
+lagrangian|n200|f0.25 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+lagrangian|n200|f0.25 spent_ms               10482.6651 [10010.4247, 10954.9054] n=12
+lagrangian|n200|f0.25 items_done             199.3333 [198.6515, 200.0151] n=12
+oracle|n200|f0.25 benefit                1462.1355 [1414.9493, 1509.3217] n=12
+oracle|n200|f0.25 frac_lp                0.9999 [0.9999, 1.0000] n=12
+oracle|n200|f0.25 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.25 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.25 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.25 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.5 benefit                1199.3657 [1164.5347, 1234.1968] n=12
+uniform|n200|f0.5 frac_lp                0.8090 [0.7930, 0.8250] n=12
+uniform|n200|f0.5 per_ms                 0.0613 [0.0589, 0.0636] n=12
+uniform|n200|f0.5 overhead_ms            0.0034 [0.0030, 0.0037] n=12
+uniform|n200|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n200|f0.5 spent_ms               19612.0487 [19095.5403, 20128.5571] n=12
+uniform|n200|f0.5 items_done             200.0000 [200.0000, 200.0000] n=12
+round_robin|n200|f0.5 benefit                608.9435 [570.5496, 647.3375] n=12
+round_robin|n200|f0.5 frac_lp                0.4104 [0.3886, 0.4322] n=12
+round_robin|n200|f0.5 per_ms                 0.0309 [0.0280, 0.0338] n=12
+round_robin|n200|f0.5 overhead_ms            0.1118 [0.1098, 0.1139] n=12
+round_robin|n200|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n200|f0.5 spent_ms               19886.9524 [18747.2494, 21026.6554] n=12
+round_robin|n200|f0.5 items_done             108.5000 [103.0512, 113.9488] n=12
+greedy|n200|f0.5 benefit                1191.5466 [1149.3988, 1233.6944] n=12
+greedy|n200|f0.5 frac_lp                0.8032 [0.7903, 0.8160] n=12
+greedy|n200|f0.5 per_ms                 0.2583 [0.2356, 0.2810] n=12
+greedy|n200|f0.5 overhead_ms            0.2515 [0.2439, 0.2591] n=12
+greedy|n200|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n200|f0.5 spent_ms               4664.2695 [4378.7472, 4949.7917] n=12
+greedy|n200|f0.5 items_done             200.0000 [200.0000, 200.0000] n=12
+  dp|n200|f0.5 benefit                1240.5342 [1188.6183, 1292.4502] n=12
+  dp|n200|f0.5 frac_lp                0.8357 [0.8236, 0.8477] n=12
+  dp|n200|f0.5 per_ms                 0.1091 [0.1014, 0.1168] n=12
+  dp|n200|f0.5 overhead_ms            3.0272 [2.9558, 3.0986] n=12
+  dp|n200|f0.5 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+  dp|n200|f0.5 spent_ms               11438.9209 [10885.1270, 11992.7147] n=12
+  dp|n200|f0.5 items_done             200.0000 [200.0000, 200.0000] n=12
+lagrangian|n200|f0.5 benefit                1240.5342 [1188.6183, 1292.4502] n=12
+lagrangian|n200|f0.5 frac_lp                0.8357 [0.8236, 0.8477] n=12
+lagrangian|n200|f0.5 per_ms                 0.1091 [0.1014, 0.1168] n=12
+lagrangian|n200|f0.5 overhead_ms            0.0139 [0.0134, 0.0144] n=12
+lagrangian|n200|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+lagrangian|n200|f0.5 spent_ms               11438.9209 [10885.1270, 11992.7147] n=12
+lagrangian|n200|f0.5 items_done             200.0000 [200.0000, 200.0000] n=12
+oracle|n200|f0.5 benefit                1483.4302 [1438.1602, 1528.7001] n=12
+oracle|n200|f0.5 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n200|f0.5 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.5 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.5 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n200|f0.5 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n200|t33 benefit                329.8790 [313.1447, 346.6133] n=12
+uniform|n200|t33 frac_lp                0.7407 [0.7182, 0.7631] n=12
+uniform|n200|t33 per_ms                 18.1042 [17.5568, 18.6516] n=12
+uniform|n200|t33 overhead_ms            0.0046 [0.0042, 0.0049] n=12
+uniform|n200|t33 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+uniform|n200|t33 spent_ms               18.2374 [17.3372, 19.1375] n=12
+uniform|n200|t33 items_done             200.0000 [200.0000, 200.0000] n=12
+round_robin|n200|t33 benefit                104.9809 [65.1048, 144.8570] n=12
+round_robin|n200|t33 frac_lp                0.2391 [0.1442, 0.3340] n=12
+round_robin|n200|t33 per_ms                 7.9514 [3.7788, 12.1240] n=12
+round_robin|n200|t33 overhead_ms            0.1267 [0.1224, 0.1311] n=12
+round_robin|n200|t33 overhead_frac          0.0038 [0.0037, 0.0040] n=12
+round_robin|n200|t33 spent_ms               18.4895 [12.5817, 24.3973] n=12
+round_robin|n200|t33 items_done             18.5833 [11.1566, 26.0101] n=12
+greedy|n200|t33 benefit                344.7074 [328.5507, 360.8642] n=12
+greedy|n200|t33 frac_lp                0.7746 [0.7466, 0.8026] n=12
+greedy|n200|t33 per_ms                 15.6298 [14.2677, 16.9919] n=12
+greedy|n200|t33 overhead_ms            0.2616 [0.2542, 0.2691] n=12
+greedy|n200|t33 overhead_frac          0.0079 [0.0077, 0.0082] n=12
+greedy|n200|t33 spent_ms               22.4714 [20.1147, 24.8281] n=12
+greedy|n200|t33 items_done             60.5000 [57.5633, 63.4367] n=12
+   dp|n200|t33 benefit                349.5560 [332.6151, 366.4970] n=12
+   dp|n200|t33 frac_lp                0.7855 [0.7560, 0.8150] n=12
+   dp|n200|t33 per_ms                 15.7416 [14.3462, 17.1369] n=12
+   dp|n200|t33 overhead_ms            0.9793 [0.9462, 1.0123] n=12
+   dp|n200|t33 overhead_frac          0.0297 [0.0287, 0.0307] n=12
+   dp|n200|t33 spent_ms               22.5850 [20.4440, 24.7261] n=12
+   dp|n200|t33 items_done             60.1667 [57.3664, 62.9669] n=12
+lagrangian|n200|t33 benefit                344.7074 [328.5507, 360.8642] n=12
+lagrangian|n200|t33 frac_lp                0.7746 [0.7466, 0.8026] n=12
+lagrangian|n200|t33 per_ms                 15.6298 [14.2677, 16.9919] n=12
+lagrangian|n200|t33 overhead_ms            1.3678 [1.2910, 1.4445] n=12
+lagrangian|n200|t33 overhead_frac          0.0414 [0.0391, 0.0438] n=12
+lagrangian|n200|t33 spent_ms               22.4714 [20.1147, 24.8281] n=12
+lagrangian|n200|t33 items_done             60.5000 [57.5633, 63.4367] n=12
+oracle|n200|t33 benefit                444.1924 [417.5484, 470.8364] n=12
+oracle|n200|t33 frac_lp                0.9951 [0.9928, 0.9974] n=12
+oracle|n200|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t33 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t33 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n200|t100 benefit                329.8790 [313.1447, 346.6133] n=12
+uniform|n200|t100 frac_lp                0.5683 [0.5428, 0.5938] n=12
+uniform|n200|t100 per_ms                 18.1042 [17.5568, 18.6516] n=12
+uniform|n200|t100 overhead_ms            0.0062 [0.0026, 0.0098] n=12
+uniform|n200|t100 overhead_frac          0.0001 [0.0000, 0.0001] n=12
+uniform|n200|t100 spent_ms               18.2374 [17.3372, 19.1375] n=12
+uniform|n200|t100 items_done             200.0000 [200.0000, 200.0000] n=12
+round_robin|n200|t100 benefit                128.4109 [90.4546, 166.3671] n=12
+round_robin|n200|t100 frac_lp                0.2205 [0.1551, 0.2859] n=12
+round_robin|n200|t100 per_ms                 5.8182 [2.5219, 9.1145] n=12
+round_robin|n200|t100 overhead_ms            0.1267 [0.1241, 0.1292] n=12
+round_robin|n200|t100 overhead_frac          0.0013 [0.0012, 0.0013] n=12
+round_robin|n200|t100 spent_ms               43.2426 [24.3448, 62.1405] n=12
+round_robin|n200|t100 items_done             23.0833 [16.1684, 29.9983] n=12
+greedy|n200|t100 benefit                415.7760 [392.1773, 439.3746] n=12
+greedy|n200|t100 frac_lp                0.7153 [0.6883, 0.7423] n=12
+greedy|n200|t100 per_ms                 7.1146 [5.9554, 8.2739] n=12
+greedy|n200|t100 overhead_ms            0.2591 [0.2520, 0.2662] n=12
+greedy|n200|t100 overhead_frac          0.0026 [0.0025, 0.0027] n=12
+greedy|n200|t100 spent_ms               61.3131 [52.9828, 69.6433] n=12
+greedy|n200|t100 items_done             65.3333 [62.3738, 68.2929] n=12
+  dp|n200|t100 benefit                401.7690 [382.2236, 421.3145] n=12
+  dp|n200|t100 frac_lp                0.6922 [0.6623, 0.7222] n=12
+  dp|n200|t100 per_ms                 6.9406 [5.9676, 7.9135] n=12
+  dp|n200|t100 overhead_ms            2.1118 [2.0533, 2.1703] n=12
+  dp|n200|t100 overhead_frac          0.0211 [0.0205, 0.0217] n=12
+  dp|n200|t100 spent_ms               60.1357 [52.6218, 67.6496] n=12
+  dp|n200|t100 items_done             64.4167 [61.5693, 67.2640] n=12
+lagrangian|n200|t100 benefit                415.7760 [392.1773, 439.3746] n=12
+lagrangian|n200|t100 frac_lp                0.7153 [0.6883, 0.7423] n=12
+lagrangian|n200|t100 per_ms                 7.1146 [5.9554, 8.2739] n=12
+lagrangian|n200|t100 overhead_ms            1.3394 [1.3064, 1.3724] n=12
+lagrangian|n200|t100 overhead_frac          0.0134 [0.0131, 0.0137] n=12
+lagrangian|n200|t100 spent_ms               61.3131 [52.9828, 69.6433] n=12
+lagrangian|n200|t100 items_done             65.3333 [62.3738, 68.2929] n=12
+oracle|n200|t100 benefit                578.6856 [547.6033, 609.7680] n=12
+oracle|n200|t100 frac_lp                0.9944 [0.9923, 0.9965] n=12
+oracle|n200|t100 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t100 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t100 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t100 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n200|t100 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.1 benefit                1685.4816 [1637.6487, 1733.3145] n=12
+uniform|n1000|f0.1 frac_lp                0.2540 [0.2462, 0.2618] n=12
+uniform|n1000|f0.1 per_ms                 18.4502 [18.1262, 18.7742] n=12
+uniform|n1000|f0.1 overhead_ms            0.0096 [0.0055, 0.0136] n=12
+uniform|n1000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.1 spent_ms               91.4168 [88.3997, 94.4340] n=12
+uniform|n1000|f0.1 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+round_robin|n1000|f0.1 benefit                654.4687 [607.8325, 701.1050] n=12
+round_robin|n1000|f0.1 frac_lp                0.0986 [0.0915, 0.1057] n=12
+round_robin|n1000|f0.1 per_ms                 0.0332 [0.0306, 0.0358] n=12
+round_robin|n1000|f0.1 overhead_ms            0.6162 [0.5994, 0.6331] n=12
+round_robin|n1000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n1000|f0.1 spent_ms               19755.6971 [19323.7330, 20187.6612] n=12
+round_robin|n1000|f0.1 items_done             117.2500 [109.0409, 125.4591] n=12
+greedy|n1000|f0.1 benefit                5786.0717 [5732.7092, 5839.4342] n=12
+greedy|n1000|f0.1 frac_lp                0.8717 [0.8651, 0.8783] n=12
+greedy|n1000|f0.1 per_ms                 0.3139 [0.3034, 0.3245] n=12
+greedy|n1000|f0.1 overhead_ms            1.3468 [1.3138, 1.3799] n=12
+greedy|n1000|f0.1 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+greedy|n1000|f0.1 spent_ms               18467.7663 [17972.9775, 18962.5552] n=12
+greedy|n1000|f0.1 items_done             928.0000 [917.3959, 938.6041] n=12
+ dp|n1000|f0.1 benefit                5318.5550 [5266.2437, 5370.8663] n=12
+ dp|n1000|f0.1 frac_lp                0.8013 [0.7954, 0.8071] n=12
+ dp|n1000|f0.1 per_ms                 0.4146 [0.3986, 0.4307] n=12
+ dp|n1000|f0.1 overhead_ms            27.0259 [26.3705, 27.6813] n=12
+ dp|n1000|f0.1 overhead_frac          0.0013 [0.0012, 0.0013] n=12
+ dp|n1000|f0.1 spent_ms               12860.4319 [12469.1613, 13251.7026] n=12
+ dp|n1000|f0.1 items_done             779.0833 [769.3359, 788.8307] n=12
+lagrangian|n1000|f0.1 benefit                5867.7368 [5820.2492, 5915.2245] n=12
+lagrangian|n1000|f0.1 frac_lp                0.8840 [0.8802, 0.8878] n=12
+lagrangian|n1000|f0.1 per_ms                 0.3234 [0.3128, 0.3340] n=12
+lagrangian|n1000|f0.1 overhead_ms            5.8166 [5.5879, 6.0453] n=12
+lagrangian|n1000|f0.1 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+lagrangian|n1000|f0.1 spent_ms               18181.0815 [17672.5971, 18689.5658] n=12
+lagrangian|n1000|f0.1 items_done             898.1667 [888.1578, 908.1755] n=12
+oracle|n1000|f0.1 benefit                6637.4392 [6589.1730, 6685.7054] n=12
+oracle|n1000|f0.1 frac_lp                1.0000 [0.9999, 1.0000] n=12
+oracle|n1000|f0.1 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.1 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.1 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.1 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.25 benefit                6162.9847 [6087.0325, 6238.9369] n=12
+uniform|n1000|f0.25 frac_lp                0.8327 [0.8273, 0.8382] n=12
+uniform|n1000|f0.25 per_ms                 0.1989 [0.1936, 0.2042] n=12
+uniform|n1000|f0.25 overhead_ms            0.0081 [0.0059, 0.0103] n=12
+uniform|n1000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.25 spent_ms               31011.7863 [30488.6804, 31534.8923] n=12
+uniform|n1000|f0.25 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+round_robin|n1000|f0.25 benefit                1424.9018 [1365.7330, 1484.0706] n=12
+round_robin|n1000|f0.25 frac_lp                0.1926 [0.1845, 0.2006] n=12
+round_robin|n1000|f0.25 per_ms                 0.0295 [0.0283, 0.0308] n=12
+round_robin|n1000|f0.25 overhead_ms            0.5915 [0.5749, 0.6081] n=12
+round_robin|n1000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n1000|f0.25 spent_ms               48264.6189 [47320.3374, 49208.9004] n=12
+round_robin|n1000|f0.25 items_done             248.3333 [238.9627, 257.7040] n=12
+greedy|n1000|f0.25 benefit                5987.8795 [5933.7764, 6041.9827] n=12
+greedy|n1000|f0.25 frac_lp                0.8091 [0.8035, 0.8148] n=12
+greedy|n1000|f0.25 per_ms                 0.2583 [0.2514, 0.2652] n=12
+greedy|n1000|f0.25 overhead_ms            1.3462 [1.3043, 1.3881] n=12
+greedy|n1000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n1000|f0.25 spent_ms               23211.1619 [22671.8968, 23750.4271] n=12
+greedy|n1000|f0.25 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+dp|n1000|f0.25 benefit                6276.1484 [6206.0331, 6346.2636] n=12
+dp|n1000|f0.25 frac_lp                0.8480 [0.8434, 0.8526] n=12
+dp|n1000|f0.25 per_ms                 0.1593 [0.1528, 0.1658] n=12
+dp|n1000|f0.25 overhead_ms            26.7942 [26.0131, 27.5754] n=12
+dp|n1000|f0.25 overhead_frac          0.0005 [0.0005, 0.0005] n=12
+dp|n1000|f0.25 spent_ms               39513.7736 [38139.9897, 40887.5574] n=12
+dp|n1000|f0.25 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+lagrangian|n1000|f0.25 benefit                6275.5772 [6198.2054, 6352.9490] n=12
+lagrangian|n1000|f0.25 frac_lp                0.8479 [0.8421, 0.8537] n=12
+lagrangian|n1000|f0.25 per_ms                 0.1188 [0.1161, 0.1215] n=12
+lagrangian|n1000|f0.25 overhead_ms            4.8990 [3.9131, 5.8848] n=12
+lagrangian|n1000|f0.25 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+lagrangian|n1000|f0.25 spent_ms               52855.7982 [52107.1399, 53604.4565] n=12
+lagrangian|n1000|f0.25 items_done             997.8333 [996.1021, 999.5646] n=12
+oracle|n1000|f0.25 benefit                7400.4092 [7349.9058, 7450.9126] n=12
+oracle|n1000|f0.25 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n1000|f0.25 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.25 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.25 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.25 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.5 benefit                5977.2841 [5930.6339, 6023.9344] n=12
+uniform|n1000|f0.5 frac_lp                0.7955 [0.7901, 0.8010] n=12
+uniform|n1000|f0.5 per_ms                 0.0615 [0.0605, 0.0624] n=12
+uniform|n1000|f0.5 overhead_ms            0.0057 [0.0046, 0.0069] n=12
+uniform|n1000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|f0.5 spent_ms               97296.2007 [96184.3491, 98408.0523] n=12
+uniform|n1000|f0.5 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+round_robin|n1000|f0.5 benefit                2703.0990 [2645.1942, 2761.0037] n=12
+round_robin|n1000|f0.5 frac_lp                0.3597 [0.3526, 0.3669] n=12
+round_robin|n1000|f0.5 per_ms                 0.0277 [0.0268, 0.0287] n=12
+round_robin|n1000|f0.5 overhead_ms            0.5627 [0.5466, 0.5789] n=12
+round_robin|n1000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n1000|f0.5 spent_ms               97617.6852 [95522.0846, 99713.2858] n=12
+round_robin|n1000|f0.5 items_done             478.5833 [471.6472, 485.5195] n=12
+greedy|n1000|f0.5 benefit                5987.8795 [5933.7764, 6041.9827] n=12
+greedy|n1000|f0.5 frac_lp                0.7969 [0.7913, 0.8025] n=12
+greedy|n1000|f0.5 per_ms                 0.2583 [0.2514, 0.2652] n=12
+greedy|n1000|f0.5 overhead_ms            1.3569 [1.3025, 1.4113] n=12
+greedy|n1000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n1000|f0.5 spent_ms               23211.1619 [22671.8968, 23750.4271] n=12
+greedy|n1000|f0.5 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+ dp|n1000|f0.5 benefit                6278.3128 [6202.6049, 6354.0207] n=12
+ dp|n1000|f0.5 frac_lp                0.8355 [0.8304, 0.8406] n=12
+ dp|n1000|f0.5 per_ms                 0.1113 [0.1080, 0.1146] n=12
+ dp|n1000|f0.5 overhead_ms            26.8798 [26.1058, 27.6538] n=12
+ dp|n1000|f0.5 overhead_frac          0.0003 [0.0002, 0.0003] n=12
+ dp|n1000|f0.5 spent_ms               56489.8794 [55149.3510, 57830.4079] n=12
+ dp|n1000|f0.5 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+lagrangian|n1000|f0.5 benefit                6278.3128 [6202.6049, 6354.0207] n=12
+lagrangian|n1000|f0.5 frac_lp                0.8355 [0.8304, 0.8406] n=12
+lagrangian|n1000|f0.5 per_ms                 0.1113 [0.1080, 0.1146] n=12
+lagrangian|n1000|f0.5 overhead_ms            0.0780 [0.0547, 0.1012] n=12
+lagrangian|n1000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+lagrangian|n1000|f0.5 spent_ms               56489.8794 [55149.3510, 57830.4079] n=12
+lagrangian|n1000|f0.5 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+oracle|n1000|f0.5 benefit                7514.0940 [7456.0837, 7572.1044] n=12
+oracle|n1000|f0.5 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n1000|f0.5 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.5 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.5 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|f0.5 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t33 benefit                0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t33 frac_lp                0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t33 overhead_ms            0.0094 [0.0065, 0.0122] n=12
+uniform|n1000|t33 overhead_frac          0.0003 [0.0002, 0.0004] n=12
+uniform|n1000|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+round_robin|n1000|t33 benefit                75.3003 [23.2371, 127.3635] n=12
+round_robin|n1000|t33 frac_lp                0.0813 [0.0260, 0.1367] n=12
+round_robin|n1000|t33 per_ms                 5.7836 [1.8950, 9.6722] n=12
+round_robin|n1000|t33 overhead_ms            0.6298 [0.6138, 0.6458] n=12
+round_robin|n1000|t33 overhead_frac          0.0191 [0.0186, 0.0196] n=12
+round_robin|n1000|t33 spent_ms               15.1950 [9.7465, 20.6435] n=12
+round_robin|n1000|t33 items_done             12.6667 [3.8073, 21.5260] n=12
+greedy|n1000|t33 benefit                839.5408 [817.0216, 862.0599] n=12
+greedy|n1000|t33 frac_lp                0.9076 [0.8984, 0.9168] n=12
+greedy|n1000|t33 per_ms                 25.8188 [25.1413, 26.4962] n=12
+greedy|n1000|t33 overhead_ms            1.4044 [1.3572, 1.4516] n=12
+greedy|n1000|t33 overhead_frac          0.0426 [0.0411, 0.0440] n=12
+greedy|n1000|t33 spent_ms               32.5157 [32.4595, 32.5719] n=12
+greedy|n1000|t33 items_done             106.0833 [105.8999, 106.2667] n=12
+  dp|n1000|t33 benefit                826.9067 [804.6428, 849.1707] n=12
+  dp|n1000|t33 frac_lp                0.8939 [0.8847, 0.9032] n=12
+  dp|n1000|t33 per_ms                 25.9405 [25.2420, 26.6389] n=12
+  dp|n1000|t33 overhead_ms            8.0954 [7.7706, 8.4202] n=12
+  dp|n1000|t33 overhead_frac          0.2453 [0.2355, 0.2552] n=12
+  dp|n1000|t33 spent_ms               31.8771 [31.8771, 31.8771] n=12
+  dp|n1000|t33 items_done             104.0000 [104.0000, 104.0000] n=12
+lagrangian|n1000|t33 benefit                839.5408 [817.0216, 862.0599] n=12
+lagrangian|n1000|t33 frac_lp                0.9076 [0.8984, 0.9168] n=12
+lagrangian|n1000|t33 per_ms                 25.8188 [25.1413, 26.4962] n=12
+lagrangian|n1000|t33 overhead_ms            6.4306 [6.2366, 6.6246] n=12
+lagrangian|n1000|t33 overhead_frac          0.1949 [0.1890, 0.2007] n=12
+lagrangian|n1000|t33 spent_ms               32.5157 [32.4595, 32.5719] n=12
+lagrangian|n1000|t33 items_done             106.0833 [105.8999, 106.2667] n=12
+oracle|n1000|t33 benefit                921.8803 [899.6177, 944.1429] n=12
+oracle|n1000|t33 frac_lp                0.9967 [0.9957, 0.9976] n=12
+oracle|n1000|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t33 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t33 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n1000|t100 benefit                1685.4816 [1637.6487, 1733.3145] n=12
+uniform|n1000|t100 frac_lp                0.9102 [0.8942, 0.9261] n=12
+uniform|n1000|t100 per_ms                 18.4502 [18.1262, 18.7742] n=12
+uniform|n1000|t100 overhead_ms            0.0077 [0.0057, 0.0098] n=12
+uniform|n1000|t100 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+uniform|n1000|t100 spent_ms               91.4168 [88.3997, 94.4340] n=12
+uniform|n1000|t100 items_done             1000.0000 [1000.0000, 1000.0000] n=12
+round_robin|n1000|t100 benefit                115.0494 [75.5458, 154.5531] n=12
+round_robin|n1000|t100 frac_lp                0.0623 [0.0409, 0.0837] n=12
+round_robin|n1000|t100 per_ms                 6.4182 [1.9807, 10.8557] n=12
+round_robin|n1000|t100 overhead_ms            0.6266 [0.6124, 0.6408] n=12
+round_robin|n1000|t100 overhead_frac          0.0063 [0.0061, 0.0064] n=12
+round_robin|n1000|t100 spent_ms               39.0446 [23.5228, 54.5665] n=12
+round_robin|n1000|t100 items_done             19.4167 [12.7503, 26.0830] n=12
+greedy|n1000|t100 benefit                1693.2744 [1651.0697, 1735.4790] n=12
+greedy|n1000|t100 frac_lp                0.9145 [0.9014, 0.9275] n=12
+greedy|n1000|t100 per_ms                 18.2295 [17.9422, 18.5167] n=12
+greedy|n1000|t100 overhead_ms            1.3730 [1.3331, 1.4130] n=12
+greedy|n1000|t100 overhead_frac          0.0137 [0.0133, 0.0141] n=12
+greedy|n1000|t100 spent_ms               92.8869 [91.0920, 94.6819] n=12
+greedy|n1000|t100 items_done             298.5833 [288.9992, 308.1675] n=12
+ dp|n1000|t100 benefit                1646.1278 [1613.2125, 1679.0431] n=12
+ dp|n1000|t100 frac_lp                0.8891 [0.8795, 0.8987] n=12
+ dp|n1000|t100 per_ms                 18.9610 [18.6410, 19.2809] n=12
+ dp|n1000|t100 overhead_ms            17.7945 [17.3735, 18.2156] n=12
+ dp|n1000|t100 overhead_frac          0.1779 [0.1737, 0.1822] n=12
+ dp|n1000|t100 spent_ms               86.8192 [85.8085, 87.8298] n=12
+ dp|n1000|t100 items_done             283.2500 [279.9527, 286.5473] n=12
+lagrangian|n1000|t100 benefit                1693.8894 [1652.1619, 1735.6169] n=12
+lagrangian|n1000|t100 frac_lp                0.9148 [0.9020, 0.9276] n=12
+lagrangian|n1000|t100 per_ms                 18.1965 [17.8889, 18.5041] n=12
+lagrangian|n1000|t100 overhead_ms            6.4602 [6.1430, 6.7773] n=12
+lagrangian|n1000|t100 overhead_frac          0.0646 [0.0614, 0.0678] n=12
+lagrangian|n1000|t100 spent_ms               93.0902 [91.3958, 94.7845] n=12
+lagrangian|n1000|t100 items_done             298.5833 [288.9992, 308.1675] n=12
+oracle|n1000|t100 benefit                1850.2390 [1815.3636, 1885.1145] n=12
+oracle|n1000|t100 frac_lp                0.9993 [0.9991, 0.9995] n=12
+oracle|n1000|t100 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t100 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t100 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t100 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n1000|t100 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.1 benefit                8551.1024 [8379.3323, 8722.8724] n=12
+uniform|n5000|f0.1 frac_lp                0.2531 [0.2489, 0.2574] n=12
+uniform|n5000|f0.1 per_ms                 18.5708 [18.4633, 18.6784] n=12
+uniform|n5000|f0.1 overhead_ms            0.0223 [0.0180, 0.0266] n=12
+uniform|n5000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.1 spent_ms               460.4557 [451.6678, 469.2435] n=12
+uniform|n5000|f0.1 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+round_robin|n5000|f0.1 benefit                2763.5594 [2686.1313, 2840.9874] n=12
+round_robin|n5000|f0.1 frac_lp                0.0818 [0.0794, 0.0842] n=12
+round_robin|n5000|f0.1 per_ms                 0.0285 [0.0276, 0.0294] n=12
+round_robin|n5000|f0.1 overhead_ms            3.1100 [3.0427, 3.1774] n=12
+round_robin|n5000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n5000|f0.1 spent_ms               96951.4720 [95920.1272, 97982.8169] n=12
+round_robin|n5000|f0.1 items_done             479.3333 [470.3915, 488.2751] n=12
+greedy|n5000|f0.1 benefit                29322.8708 [29124.9367, 29520.8049] n=12
+greedy|n5000|f0.1 frac_lp                0.8681 [0.8651, 0.8710] n=12
+greedy|n5000|f0.1 per_ms                 0.3236 [0.3195, 0.3276] n=12
+greedy|n5000|f0.1 overhead_ms            6.9119 [6.7391, 7.0848] n=12
+greedy|n5000|f0.1 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+greedy|n5000|f0.1 spent_ms               90658.5374 [89278.1509, 92038.9239] n=12
+greedy|n5000|f0.1 items_done             4640.0833 [4618.0827, 4662.0839] n=12
+ dp|n5000|f0.1 benefit                23630.5281 [23390.5023, 23870.5540] n=12
+ dp|n5000|f0.1 frac_lp                0.6995 [0.6963, 0.7027] n=12
+ dp|n5000|f0.1 per_ms                 0.4942 [0.4839, 0.5044] n=12
+ dp|n5000|f0.1 overhead_ms            216.5737 [205.9350, 227.2123] n=12
+ dp|n5000|f0.1 overhead_frac          0.0020 [0.0019, 0.0021] n=12
+ dp|n5000|f0.1 spent_ms               47853.7905 [47000.8264, 48706.7547] n=12
+ dp|n5000|f0.1 items_done             3181.0833 [3167.5495, 3194.6172] n=12
+lagrangian|n5000|f0.1 benefit                29917.6658 [29665.2618, 30170.0697] n=12
+lagrangian|n5000|f0.1 frac_lp                0.8857 [0.8833, 0.8880] n=12
+lagrangian|n5000|f0.1 per_ms                 0.3384 [0.3342, 0.3425] n=12
+lagrangian|n5000|f0.1 overhead_ms            30.1841 [28.9760, 31.3922] n=12
+lagrangian|n5000|f0.1 overhead_frac          0.0003 [0.0003, 0.0003] n=12
+lagrangian|n5000|f0.1 spent_ms               88443.6541 [87172.6762, 89714.6319] n=12
+lagrangian|n5000|f0.1 items_done             4487.8333 [4467.6340, 4508.0327] n=12
+oracle|n5000|f0.1 benefit                33779.6980 [33540.7604, 34018.6355] n=12
+oracle|n5000|f0.1 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n5000|f0.1 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.1 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.1 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.1 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.1 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.25 benefit                31323.7711 [31104.2301, 31543.3121] n=12
+uniform|n5000|f0.25 frac_lp                0.8345 [0.8318, 0.8371] n=12
+uniform|n5000|f0.25 per_ms                 0.2059 [0.2043, 0.2074] n=12
+uniform|n5000|f0.25 overhead_ms            0.0187 [0.0166, 0.0209] n=12
+uniform|n5000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.25 spent_ms               152166.4870 [150463.3810, 153869.5931] n=12
+uniform|n5000|f0.25 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+round_robin|n5000|f0.25 benefit                6677.1137 [6593.5400, 6760.6873] n=12
+round_robin|n5000|f0.25 frac_lp                0.1779 [0.1756, 0.1802] n=12
+round_robin|n5000|f0.25 per_ms                 0.0277 [0.0272, 0.0282] n=12
+round_robin|n5000|f0.25 overhead_ms            2.9823 [2.9095, 3.0551] n=12
+round_robin|n5000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n5000|f0.25 spent_ms               240884.4760 [238640.4345, 243128.5175] n=12
+round_robin|n5000|f0.25 items_done             1167.2500 [1157.1452, 1177.3548] n=12
+greedy|n5000|f0.25 benefit                30337.3094 [30193.1640, 30481.4548] n=12
+greedy|n5000|f0.25 frac_lp                0.8082 [0.8053, 0.8111] n=12
+greedy|n5000|f0.25 per_ms                 0.2691 [0.2657, 0.2726] n=12
+greedy|n5000|f0.25 overhead_ms            6.9395 [6.7024, 7.1766] n=12
+greedy|n5000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n5000|f0.25 spent_ms               112764.1230 [111361.5907, 114166.6554] n=12
+greedy|n5000|f0.25 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+dp|n5000|f0.25 benefit                28168.4205 [27944.9994, 28391.8417] n=12
+dp|n5000|f0.25 frac_lp                0.7504 [0.7472, 0.7537] n=12
+dp|n5000|f0.25 per_ms                 0.2562 [0.2535, 0.2589] n=12
+dp|n5000|f0.25 overhead_ms            211.8051 [206.9417, 216.6686] n=12
+dp|n5000|f0.25 overhead_frac          0.0008 [0.0008, 0.0008] n=12
+dp|n5000|f0.25 spent_ms               109975.6834 [108728.9694, 111222.3974] n=12
+dp|n5000|f0.25 items_done             4000.0000 [4000.0000, 4000.0000] n=12
+lagrangian|n5000|f0.25 benefit                31945.4177 [31744.5939, 32146.2415] n=12
+lagrangian|n5000|f0.25 frac_lp                0.8510 [0.8487, 0.8534] n=12
+lagrangian|n5000|f0.25 per_ms                 0.1217 [0.1211, 0.1223] n=12
+lagrangian|n5000|f0.25 overhead_ms            26.9667 [26.1088, 27.8245] n=12
+lagrangian|n5000|f0.25 overhead_frac          0.0001 [0.0001, 0.0001] n=12
+lagrangian|n5000|f0.25 spent_ms               262588.7924 [260664.5977, 264512.9870] n=12
+lagrangian|n5000|f0.25 items_done             4999.5833 [4998.6663, 5000.5004] n=12
+oracle|n5000|f0.25 benefit                37536.7700 [37317.5376, 37756.0025] n=12
+oracle|n5000|f0.25 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n5000|f0.25 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.25 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.25 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.25 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.25 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.5 benefit                30108.1970 [30000.2296, 30216.1644] n=12
+uniform|n5000|f0.5 frac_lp                0.7903 [0.7871, 0.7935] n=12
+uniform|n5000|f0.5 per_ms                 0.0623 [0.0619, 0.0627] n=12
+uniform|n5000|f0.5 overhead_ms            0.0175 [0.0133, 0.0217] n=12
+uniform|n5000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|f0.5 spent_ms               483278.1738 [481554.1237, 485002.2239] n=12
+uniform|n5000|f0.5 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+round_robin|n5000|f0.5 benefit                13041.9683 [12880.4220, 13203.5145] n=12
+round_robin|n5000|f0.5 frac_lp                0.3423 [0.3391, 0.3455] n=12
+round_robin|n5000|f0.5 per_ms                 0.0270 [0.0266, 0.0273] n=12
+round_robin|n5000|f0.5 overhead_ms            2.8799 [2.7479, 3.0119] n=12
+round_robin|n5000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+round_robin|n5000|f0.5 spent_ms               483662.5355 [480703.9830, 486621.0879] n=12
+round_robin|n5000|f0.5 items_done             2295.6667 [2278.0977, 2313.2356] n=12
+greedy|n5000|f0.5 benefit                30337.3094 [30193.1640, 30481.4548] n=12
+greedy|n5000|f0.5 frac_lp                0.7963 [0.7933, 0.7993] n=12
+greedy|n5000|f0.5 per_ms                 0.2691 [0.2657, 0.2726] n=12
+greedy|n5000|f0.5 overhead_ms            6.9917 [6.7772, 7.2063] n=12
+greedy|n5000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+greedy|n5000|f0.5 spent_ms               112764.1230 [111361.5907, 114166.6554] n=12
+greedy|n5000|f0.5 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+ dp|n5000|f0.5 benefit                28514.8402 [28307.1806, 28722.4998] n=12
+ dp|n5000|f0.5 frac_lp                0.7484 [0.7454, 0.7515] n=12
+ dp|n5000|f0.5 per_ms                 0.1710 [0.1687, 0.1732] n=12
+ dp|n5000|f0.5 overhead_ms            212.6651 [208.3508, 216.9793] n=12
+ dp|n5000|f0.5 overhead_frac          0.0004 [0.0004, 0.0004] n=12
+ dp|n5000|f0.5 spent_ms               166831.1959 [165042.8111, 168619.5807] n=12
+ dp|n5000|f0.5 items_done             4000.0000 [4000.0000, 4000.0000] n=12
+lagrangian|n5000|f0.5 benefit                31940.7071 [31738.6156, 32142.7985] n=12
+lagrangian|n5000|f0.5 frac_lp                0.8384 [0.8357, 0.8410] n=12
+lagrangian|n5000|f0.5 per_ms                 0.1154 [0.1140, 0.1167] n=12
+lagrangian|n5000|f0.5 overhead_ms            0.2289 [0.2087, 0.2491] n=12
+lagrangian|n5000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+lagrangian|n5000|f0.5 spent_ms               276966.3072 [274036.2947, 279896.3197] n=12
+lagrangian|n5000|f0.5 items_done             5000.0000 [5000.0000, 5000.0000] n=12
+oracle|n5000|f0.5 benefit                38099.4337 [37884.8379, 38314.0295] n=12
+oracle|n5000|f0.5 frac_lp                1.0000 [1.0000, 1.0000] n=12
+oracle|n5000|f0.5 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.5 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.5 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.5 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|f0.5 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t33 benefit                0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t33 frac_lp                0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t33 overhead_ms            0.0238 [0.0222, 0.0254] n=12
+uniform|n5000|t33 overhead_frac          0.0007 [0.0007, 0.0008] n=12
+uniform|n5000|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+round_robin|n5000|t33 benefit                115.5205 [74.2532, 156.7878] n=12
+round_robin|n5000|t33 frac_lp                0.0847 [0.0541, 0.1152] n=12
+round_robin|n5000|t33 per_ms                 10.4970 [5.4507, 15.5433] n=12
+round_robin|n5000|t33 overhead_ms            3.1031 [3.0736, 3.1326] n=12
+round_robin|n5000|t33 overhead_frac          0.0940 [0.0931, 0.0949] n=12
+round_robin|n5000|t33 spent_ms               16.1596 [10.1362, 22.1831] n=12
+round_robin|n5000|t33 items_done             20.5000 [12.9554, 28.0446] n=12
+greedy|n5000|t33 benefit                1089.0476 [1060.5990, 1117.4963] n=12
+greedy|n5000|t33 frac_lp                0.7964 [0.7810, 0.8118] n=12
+greedy|n5000|t33 per_ms                 33.5193 [32.6437, 34.3949] n=12
+greedy|n5000|t33 overhead_ms            7.1800 [7.0542, 7.3059] n=12
+greedy|n5000|t33 overhead_frac          0.2176 [0.2138, 0.2214] n=12
+greedy|n5000|t33 spent_ms               32.4901 [32.4901, 32.4901] n=12
+greedy|n5000|t33 items_done             106.0000 [106.0000, 106.0000] n=12
+  dp|n5000|t33 benefit                1078.6287 [1050.8556, 1106.4018] n=12
+  dp|n5000|t33 frac_lp                0.7888 [0.7744, 0.8031] n=12
+  dp|n5000|t33 per_ms                 33.5148 [32.6519, 34.3778] n=12
+  dp|n5000|t33 overhead_ms            59.4535 [58.1966, 60.7104] n=12
+  dp|n5000|t33 overhead_frac          1.8016 [1.7635, 1.8397] n=12
+  dp|n5000|t33 spent_ms               32.1836 [32.1836, 32.1836] n=12
+  dp|n5000|t33 items_done             105.0000 [105.0000, 105.0000] n=12
+lagrangian|n5000|t33 benefit                1089.0476 [1060.5990, 1117.4963] n=12
+lagrangian|n5000|t33 frac_lp                0.7964 [0.7810, 0.8118] n=12
+lagrangian|n5000|t33 per_ms                 33.5193 [32.6437, 34.3949] n=12
+lagrangian|n5000|t33 overhead_ms            33.2388 [32.5588, 33.9189] n=12
+lagrangian|n5000|t33 overhead_frac          1.0072 [0.9866, 1.0278] n=12
+lagrangian|n5000|t33 spent_ms               32.4901 [32.4901, 32.4901] n=12
+lagrangian|n5000|t33 items_done             106.0000 [106.0000, 106.0000] n=12
+oracle|n5000|t33 benefit                1360.4893 [1340.8072, 1380.1714] n=12
+oracle|n5000|t33 frac_lp                0.9950 [0.9950, 0.9951] n=12
+oracle|n5000|t33 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t33 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t33 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t33 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t33 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t100 benefit                0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t100 frac_lp                0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t100 per_ms                 0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t100 overhead_ms            0.0247 [0.0223, 0.0271] n=12
+uniform|n5000|t100 overhead_frac          0.0002 [0.0002, 0.0003] n=12
+uniform|n5000|t100 spent_ms               0.0000 [0.0000, 0.0000] n=12
+uniform|n5000|t100 items_done             0.0000 [0.0000, 0.0000] n=12
+round_robin|n5000|t100 benefit                128.8323 [76.4446, 181.2199] n=12
+round_robin|n5000|t100 frac_lp                0.0397 [0.0236, 0.0558] n=12
+round_robin|n5000|t100 per_ms                 6.5824 [1.8087, 11.3561] n=12
+round_robin|n5000|t100 overhead_ms            3.1279 [3.0738, 3.1819] n=12
+round_robin|n5000|t100 overhead_frac          0.0313 [0.0307, 0.0318] n=12
+round_robin|n5000|t100 spent_ms               37.0573 [22.5446, 51.5699] n=12
+round_robin|n5000|t100 items_done             22.0000 [12.7648, 31.2352] n=12
+greedy|n5000|t100 benefit                2831.8624 [2793.2100, 2870.5148] n=12
+greedy|n5000|t100 frac_lp                0.8716 [0.8665, 0.8767] n=12
+greedy|n5000|t100 per_ms                 28.6038 [28.2134, 28.9942] n=12
+greedy|n5000|t100 overhead_ms            7.1226 [6.9977, 7.2476] n=12
+greedy|n5000|t100 overhead_frac          0.0712 [0.0700, 0.0725] n=12
+greedy|n5000|t100 spent_ms               99.0030 [99.0030, 99.0030] n=12
+greedy|n5000|t100 items_done             323.0000 [323.0000, 323.0000] n=12
+ dp|n5000|t100 benefit                2719.7087 [2683.2221, 2756.1953] n=12
+ dp|n5000|t100 frac_lp                0.8371 [0.8320, 0.8421] n=12
+ dp|n5000|t100 per_ms                 28.9027 [28.5149, 29.2904] n=12
+ dp|n5000|t100 overhead_ms            136.0273 [133.8413, 138.2133] n=12
+ dp|n5000|t100 overhead_frac          1.3603 [1.3384, 1.3821] n=12
+ dp|n5000|t100 spent_ms               94.0988 [94.0988, 94.0988] n=12
+ dp|n5000|t100 items_done             307.0000 [307.0000, 307.0000] n=12
+lagrangian|n5000|t100 benefit                2831.8624 [2793.2100, 2870.5148] n=12
+lagrangian|n5000|t100 frac_lp                0.8716 [0.8665, 0.8767] n=12
+lagrangian|n5000|t100 per_ms                 28.6038 [28.2134, 28.9942] n=12
+lagrangian|n5000|t100 overhead_ms            33.5769 [32.7171, 34.4366] n=12
+lagrangian|n5000|t100 overhead_frac          0.3358 [0.3272, 0.3444] n=12
+lagrangian|n5000|t100 spent_ms               99.0030 [99.0030, 99.0030] n=12
+lagrangian|n5000|t100 items_done             323.0000 [323.0000, 323.0000] n=12
+oracle|n5000|t100 benefit                3245.9583 [3215.6516, 3276.2650] n=12
+oracle|n5000|t100 frac_lp                0.9991 [0.9988, 0.9995] n=12
+oracle|n5000|t100 per_ms                 0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t100 overhead_ms            0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t100 overhead_frac          0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t100 spent_ms               0.0000 [0.0000, 0.0000] n=12
+oracle|n5000|t100 items_done             0.0000 [0.0000, 0.0000] n=12
+uniform|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-1106.0379 t_p=2.6e-15 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.5713 t_p=1.72e-11 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=18.6679 t_p=4.43e-10 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2451 t_p=2.39e-18 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=4.8e-13 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4659.7740 t_p=9.24e-13 w_p=0.000488
+uniform|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-1091.1150 t_p=3.04e-15 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.5272 t_p=3.89e-10 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.1394 t_p=1.1e-06 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2156 t_p=1.17e-17 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=9.24e-08 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-3804.9203 t_p=2.94e-12 w_p=0.000488
+round_robin|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-183.6667 t_p=3.53e-19 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-887.8641 t_p=5.05e-13 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0491 t_p=0.000725 w_p=0.00146
+greedy|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1310 t_p=0.000207 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.1760 t_p=4.36e-14 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=9.6e-08 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-3862.3739 t_p=5.09e-12 w_p=0.000488
+greedy|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-154.5833 t_p=1.9e-20 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-892.1059 t_p=5.23e-13 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0363 t_p=0.00807 w_p=0.00488
+dp|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1373 t_p=8.52e-06 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=0.5459 t_p=1.48e-14 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0008 t_p=7.67e-13 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-3897.1195 t_p=5.16e-12 w_p=0.000488
+dp|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-157.7500 t_p=1.34e-21 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-887.9760 t_p=4.28e-13 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0488 t_p=0.000205 w_p=0.000977
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1288 t_p=8.15e-06 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=0.1720 t_p=1.23e-10 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0004 t_p=5.66e-13 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-3869.0974 t_p=4.86e-12 w_p=0.000488
+lagrangian|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-156.5000 t_p=6.02e-22 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-886.8642 t_p=5.66e-13 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0516 t_p=0.000305 w_p=0.000977
+bnb|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1287 t_p=1e-05 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=30.9244 t_p=0.0206 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0310 t_p=0.0188 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-3866.8052 t_p=5.24e-12 w_p=0.000488
+bnb|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-156.3333 t_p=1.06e-21 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 benefit: diff=-841.6244 t_p=5.38e-13 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.1824 t_p=2.27e-12 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n50|f0.1 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-865.5178 t_p=5.94e-13 w_p=0.000488
+uniform|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0170 t_p=0.0704 w_p=0.0522
+uniform|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0196 t_p=0.0556 w_p=0.0923
+uniform|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2456 t_p=3.3e-18 w_p=0.000488
+uniform|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=4.57e-14 w_p=0.000488
+uniform|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-3277.3704 t_p=5.6e-12 w_p=0.000488
+uniform|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-1054.3072 t_p=1.5e-15 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.4632 t_p=8.02e-11 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1970 t_p=3.38e-10 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2179 t_p=6.68e-18 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=3.72e-10 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-2409.2058 t_p=1.34e-11 w_p=0.000488
+round_robin|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-177.6667 t_p=5.08e-21 w_p=0.000488
+greedy|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-871.8271 t_p=3.73e-13 w_p=0.000488
+greedy|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0017 t_p=0.901 w_p=0.677
+greedy|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=0.0586 t_p=0.0806 w_p=0.0342
+greedy|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.1833 t_p=5.61e-17 w_p=0.000488
+greedy|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=4.69e-05 w_p=0.000488
+greedy|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-3597.3429 t_p=5.48e-11 w_p=0.000488
+greedy|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-855.2044 t_p=5.34e-13 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0437 t_p=0.00129 w_p=0.000977
+dp|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1061 t_p=2.48e-07 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=0.5145 t_p=2.56e-17 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=5.46e-14 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-2427.1186 t_p=4e-10 w_p=0.000488
+dp|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-150.1667 t_p=3.95e-28 w_p=0.000488
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-856.0554 t_p=5.73e-13 w_p=0.000488
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0415 t_p=0.00282 w_p=0.00342
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1116 t_p=2.11e-07 w_p=0.000488
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.0219 t_p=0.706 w_p=0.424
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=0.0124 w_p=0.064
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-2355.4077 t_p=5.84e-10 w_p=0.000488
+lagrangian|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-150.3333 t_p=1.47e-27 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-855.8690 t_p=5.61e-13 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0420 t_p=0.00242 w_p=0.00342
+bnb|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1116 t_p=2.11e-07 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=1.1968 t_p=0.00271 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0005 t_p=0.00099 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-2354.3536 t_p=5.7e-10 w_p=0.000488
+bnb|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-150.3333 t_p=1.47e-27 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 benefit: diff=-800.2812 t_p=1.13e-12 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.1845 t_p=1.59e-12 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n50|f0.25 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-878.4626 t_p=4.32e-14 w_p=0.000488
+uniform|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0275 t_p=0.0673 w_p=0.064
+uniform|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1908 t_p=7.14e-10 w_p=0.000488
+uniform|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2475 t_p=2.04e-18 w_p=0.000488
+uniform|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=6.18e-14 w_p=0.000488
+uniform|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=0.2999 t_p=0.998 w_p=0.97
+uniform|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-1006.8096 t_p=7.53e-14 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.3506 t_p=6.71e-09 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2176 t_p=2.67e-10 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2210 t_p=1.13e-17 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.8e-13 w_p=0.000488
+round_robin|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-138.3250 t_p=0.265 w_p=0.339
+round_robin|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-169.5833 t_p=1.88e-19 w_p=0.000488
+greedy|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-871.8271 t_p=3.73e-13 w_p=0.000488
+greedy|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0131 t_p=0.369 w_p=0.424
+greedy|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=0.0586 t_p=0.0806 w_p=0.0342
+greedy|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.1850 t_p=5.86e-17 w_p=0.000488
+greedy|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=1.13e-10 w_p=0.000488
+greedy|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-3597.3429 t_p=5.48e-11 w_p=0.000488
+greedy|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-856.3625 t_p=6.26e-13 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0252 t_p=0.014 w_p=0.0342
+dp|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1262 t_p=2.4e-07 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=0.5095 t_p=4.92e-18 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=4.08e-14 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-2044.8823 t_p=5.21e-08 w_p=0.000488
+dp|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-856.3625 t_p=6.26e-13 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0252 t_p=0.014 w_p=0.0342
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1262 t_p=2.4e-07 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2426 t_p=2.18e-18 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=8.2e-14 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-2044.8823 t_p=5.21e-08 w_p=0.000488
+lagrangian|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+bnb|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-856.3625 t_p=6.26e-13 w_p=0.000488
+bnb|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0252 t_p=0.014 w_p=0.0342
+bnb|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1262 t_p=2.4e-07 w_p=0.000488
+bnb|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=0.0159 t_p=6.46e-05 w_p=0.000977
+bnb|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=2.76e-12 w_p=0.000488
+bnb|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-2044.8823 t_p=5.21e-08 w_p=0.000488
+bnb|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 benefit: diff=-792.7289 t_p=1.39e-12 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n50|f0.5 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1106.0379 t_p=2.6e-15 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.3039 t_p=1.45e-06 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 per_ms: diff=18.6679 t_p=4.43e-10 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2465 t_p=2.08e-18 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=2.64e-15 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4659.7740 t_p=9.24e-13 w_p=0.000488
+uniform|n50|t33 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1118.5609 t_p=3.15e-15 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.3823 t_p=3.94e-05 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 per_ms: diff=5.1899 t_p=0.00451 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2168 t_p=4.31e-18 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0010 t_p=3.85e-16 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4645.6045 t_p=9.25e-13 w_p=0.000488
+round_robin|n50|t33 vs greedy|n200|f0.25 items_done: diff=-187.5833 t_p=3.42e-18 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1075.0723 t_p=3.5e-15 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.1182 t_p=0.00272 w_p=0.00488
+greedy|n50|t33 vs greedy|n200|f0.25 per_ms: diff=9.2484 t_p=3.41e-05 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.1848 t_p=1.55e-17 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0020 t_p=6.43e-20 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4649.2155 t_p=9.21e-13 w_p=0.000488
+greedy|n50|t33 vs greedy|n200|f0.25 items_done: diff=-183.6667 t_p=9.54e-21 w_p=0.000488
+dp|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1073.0676 t_p=4.33e-15 w_p=0.000488
+dp|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.1002 t_p=0.00133 w_p=0.00488
+dp|n50|t33 vs greedy|n200|f0.25 per_ms: diff=8.5835 t_p=2.27e-05 w_p=0.000488
+dp|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=0.0073 t_p=0.143 w_p=0.0771
+dp|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0078 t_p=4.18e-14 w_p=0.000488
+dp|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4648.1008 t_p=9.06e-13 w_p=0.000488
+dp|n50|t33 vs greedy|n200|f0.25 items_done: diff=-183.7500 t_p=1.92e-21 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1075.3117 t_p=3.36e-15 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.1196 t_p=0.00256 w_p=0.00488
+lagrangian|n50|t33 vs greedy|n200|f0.25 per_ms: diff=8.4320 t_p=2.79e-05 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=0.1778 t_p=5e-15 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0130 t_p=1.94e-19 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4648.2928 t_p=9.02e-13 w_p=0.000488
+lagrangian|n50|t33 vs greedy|n200|f0.25 items_done: diff=-183.6667 t_p=9.54e-21 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 benefit: diff=-1028.5906 t_p=3.07e-14 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 frac_lp: diff=0.1619 t_p=4.93e-11 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n50|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 benefit: diff=-1106.0379 t_p=2.6e-15 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.4310 t_p=1.4e-08 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 per_ms: diff=18.6679 t_p=4.43e-10 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2468 t_p=1.84e-18 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=4.04e-11 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4659.7740 t_p=9.24e-13 w_p=0.000488
+uniform|n50|t100 vs greedy|n200|f0.25 items_done: diff=-150.0000 t_p=0 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 benefit: diff=-1123.5274 t_p=3.09e-15 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.5031 t_p=2.96e-06 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 per_ms: diff=4.9655 t_p=0.0124 w_p=0.00244
+round_robin|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2175 t_p=3.44e-18 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=3.41e-15 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4640.4350 t_p=1e-12 w_p=0.000488
+round_robin|n50|t100 vs greedy|n200|f0.25 items_done: diff=-189.0000 t_p=2.28e-17 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 benefit: diff=-1044.2164 t_p=2.63e-14 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.1557 t_p=2.24e-06 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 per_ms: diff=2.7190 t_p=8.95e-05 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.1844 t_p=8.14e-17 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0006 t_p=3.48e-14 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4608.2219 t_p=9.61e-13 w_p=0.000488
+greedy|n50|t100 vs greedy|n200|f0.25 items_done: diff=-180.1667 t_p=1.23e-20 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 benefit: diff=-1042.7852 t_p=1.96e-14 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.1497 t_p=0.000102 w_p=0.000977
+dp|n50|t100 vs greedy|n200|f0.25 per_ms: diff=2.5507 t_p=7.54e-05 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=0.2868 t_p=1.24e-14 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0054 t_p=6.33e-17 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4605.5716 t_p=9.53e-13 w_p=0.000488
+dp|n50|t100 vs greedy|n200|f0.25 items_done: diff=-180.0833 t_p=1.31e-20 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 benefit: diff=-1042.7269 t_p=2.19e-14 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.1486 t_p=2.64e-05 w_p=0.000977
+lagrangian|n50|t100 vs greedy|n200|f0.25 per_ms: diff=2.7097 t_p=9.31e-05 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=0.1710 t_p=1.28e-14 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0042 t_p=3.61e-19 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4607.4637 t_p=9.43e-13 w_p=0.000488
+lagrangian|n50|t100 vs greedy|n200|f0.25 items_done: diff=-180.1667 t_p=1.23e-20 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 benefit: diff=-971.7175 t_p=7.54e-14 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 frac_lp: diff=0.1739 t_p=1.48e-12 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n50|t100 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=-861.6676 t_p=2.94e-13 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.5634 t_p=1.35e-14 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=17.8459 t_p=4.98e-16 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2461 t_p=1.83e-18 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.65e-14 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4646.0321 t_p=9.68e-13 w_p=0.000488
+uniform|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+round_robin|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=-959.7843 t_p=3.94e-14 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.6385 t_p=1.78e-15 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.1982 t_p=9.23e-10 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.1262 t_p=4.27e-14 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=1.13e-06 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-749.7082 t_p=7.84e-05 w_p=0.000488
+round_robin|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=-159.2500 t_p=1.5e-16 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=-40.0467 t_p=1.64e-05 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0606 t_p=3.83e-07 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0533 t_p=1.23e-06 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=0.0002 t_p=0.897 w_p=0.733
+greedy|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=3.09e-14 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-911.6309 t_p=1.11e-07 w_p=0.000488
+greedy|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=-13.9167 t_p=3.88e-07 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=-141.8941 t_p=5.4e-08 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.0173 t_p=0.0389 w_p=0.064
+dp|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1563 t_p=8.3e-08 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=2.7860 t_p=4.02e-19 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0007 t_p=1.6e-14 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-2082.6641 t_p=3.75e-11 w_p=0.000488
+dp|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=-43.3333 t_p=1.46e-13 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=-36.0338 t_p=0.00233 w_p=0.00488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0632 t_p=1.67e-06 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0660 t_p=1.62e-06 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=0.9721 t_p=9.68e-20 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=1.46e-14 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-1044.8021 t_p=2.74e-08 w_p=0.000488
+lagrangian|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=-19.7500 t_p=4.06e-09 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 benefit: diff=123.9253 t_p=3.58e-08 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.1847 t_p=1.97e-12 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n200|f0.1 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n200|f0.25 vs greedy|n200|f0.25 benefit: diff=24.9448 t_p=0.00953 w_p=0.00684
+uniform|n200|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0166 t_p=0.00777 w_p=0.00684
+uniform|n200|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0632 t_p=6.69e-07 w_p=0.000488
+uniform|n200|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2465 t_p=1.15e-18 w_p=0.000488
+uniform|n200|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.64e-14 w_p=0.000488
+uniform|n200|f0.25 vs greedy|n200|f0.25 spent_ms: diff=1602.5477 t_p=4.82e-09 w_p=0.000488
+uniform|n200|f0.25 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+round_robin|n200|f0.25 vs greedy|n200|f0.25 benefit: diff=-846.8161 t_p=5.13e-13 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.5795 t_p=2.03e-13 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2229 t_p=2.48e-10 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.1337 t_p=3.49e-16 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=2.09e-13 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 spent_ms: diff=5142.5984 t_p=8.87e-12 w_p=0.000488
+round_robin|n200|f0.25 vs greedy|n200|f0.25 items_done: diff=-139.4167 t_p=5.04e-13 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 benefit: diff=51.2396 t_p=0.000169 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0345 t_p=9.67e-05 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1043 t_p=3.55e-09 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=2.7496 t_p=1.9e-19 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=4.25e-14 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 spent_ms: diff=3494.3928 t_p=1.08e-09 w_p=0.000488
+dp|n200|f0.25 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 benefit: diff=48.5634 t_p=0.000388 w_p=0.000488
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0327 t_p=0.000244 w_p=0.000488
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1394 t_p=2.06e-09 w_p=0.000488
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=0.6053 t_p=0.00165 w_p=0.00684
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=0.00141 w_p=0.00684
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 spent_ms: diff=5818.3956 t_p=1.94e-12 w_p=0.000488
+lagrangian|n200|f0.25 vs greedy|n200|f0.25 items_done: diff=-0.6667 t_p=0.0544 w_p=0.125
+oracle|n200|f0.25 vs greedy|n200|f0.25 benefit: diff=270.5889 t_p=8.27e-12 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.95e-12 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n200|f0.25 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=7.8191 t_p=0.639 w_p=0.622
+uniform|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0059 t_p=0.579 w_p=0.677
+uniform|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1971 t_p=3.84e-10 w_p=0.000488
+uniform|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2475 t_p=1.53e-18 w_p=0.000488
+uniform|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.47e-14 w_p=0.000488
+uniform|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=14947.7792 t_p=1.56e-15 w_p=0.000488
+uniform|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+round_robin|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=-582.6031 t_p=1.58e-12 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.4045 t_p=2.27e-13 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2274 t_p=7.7e-11 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.1391 t_p=2.19e-15 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=1.44e-13 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=15222.6829 t_p=1.93e-12 w_p=0.000488
+round_robin|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=-91.5000 t_p=6.86e-13 w_p=0.000488
+greedy|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=0.0000 t_p=1 w_p=nan
+greedy|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0117 t_p=1.53e-07 w_p=0.000488
+greedy|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=0.0000 t_p=1 w_p=nan
+greedy|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=0.0006 t_p=0.851 w_p=0.791
+greedy|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.85e-13 w_p=0.000488
+greedy|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=0.0000 t_p=1 w_p=nan
+greedy|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+dp|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=48.9876 t_p=0.000279 w_p=0.000488
+dp|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0208 t_p=0.00657 w_p=0.00342
+dp|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1492 t_p=3.22e-10 w_p=0.000488
+dp|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=2.7763 t_p=4.6e-17 w_p=0.000488
+dp|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=5.23e-14 w_p=0.000488
+dp|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=6774.6514 t_p=1.93e-13 w_p=0.000488
+dp|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=48.9876 t_p=0.000279 w_p=0.000488
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0208 t_p=0.00657 w_p=0.00342
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1492 t_p=3.22e-10 w_p=0.000488
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2370 t_p=1.58e-18 w_p=0.000488
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.65e-14 w_p=0.000488
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=6774.6514 t_p=1.93e-13 w_p=0.000488
+lagrangian|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+oracle|n200|f0.5 vs greedy|n200|f0.25 benefit: diff=291.8835 t_p=4.84e-12 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n200|f0.5 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 benefit: diff=-861.6676 t_p=2.94e-13 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0742 t_p=3.52e-05 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 per_ms: diff=17.8459 t_p=4.98e-16 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2463 t_p=1.84e-18 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=2.61e-11 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4646.0321 t_p=9.68e-13 w_p=0.000488
+uniform|n200|t33 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+round_robin|n200|t33 vs greedy|n200|f0.25 benefit: diff=-1086.5657 t_p=5.03e-13 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.5757 t_p=3.78e-08 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 per_ms: diff=7.6931 t_p=0.00188 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.1242 t_p=2.43e-14 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0038 t_p=1.8e-15 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4645.7800 t_p=9.58e-13 w_p=0.000488
+round_robin|n200|t33 vs greedy|n200|f0.25 items_done: diff=-181.4167 t_p=1.14e-14 w_p=0.000488
+greedy|n200|t33 vs greedy|n200|f0.25 benefit: diff=-846.8392 t_p=1.16e-13 w_p=0.000488
+greedy|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0403 t_p=0.00327 w_p=0.00488
+greedy|n200|t33 vs greedy|n200|f0.25 per_ms: diff=15.3715 t_p=5.21e-11 w_p=0.000488
+greedy|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=0.0107 t_p=0.0108 w_p=0.0161
+greedy|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0079 t_p=2.14e-16 w_p=0.000488
+greedy|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4641.7981 t_p=9.71e-13 w_p=0.000488
+greedy|n200|t33 vs greedy|n200|f0.25 items_done: diff=-139.5000 t_p=7.66e-18 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 benefit: diff=-841.9906 t_p=2.12e-13 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0294 t_p=0.0351 w_p=0.0425
+dp|n200|t33 vs greedy|n200|f0.25 per_ms: diff=15.4832 t_p=6.17e-11 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=0.7284 t_p=2.02e-14 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0297 t_p=1.38e-15 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4641.6844 t_p=9.71e-13 w_p=0.000488
+dp|n200|t33 vs greedy|n200|f0.25 items_done: diff=-139.8333 t_p=4.42e-18 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 benefit: diff=-846.8392 t_p=1.16e-13 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0403 t_p=0.00327 w_p=0.00488
+lagrangian|n200|t33 vs greedy|n200|f0.25 per_ms: diff=15.3715 t_p=5.21e-11 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=1.1169 t_p=3.34e-12 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0414 t_p=3.61e-13 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4641.7981 t_p=9.71e-13 w_p=0.000488
+lagrangian|n200|t33 vs greedy|n200|f0.25 items_done: diff=-139.5000 t_p=7.66e-18 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 benefit: diff=-747.3542 t_p=7.25e-13 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 frac_lp: diff=0.1802 t_p=3.09e-12 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n200|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 benefit: diff=-861.6676 t_p=2.94e-13 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.2466 t_p=1.74e-09 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 per_ms: diff=17.8459 t_p=4.98e-16 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2447 t_p=9.2e-17 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=0.0415 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4646.0321 t_p=9.68e-13 w_p=0.000488
+uniform|n200|t100 vs greedy|n200|f0.25 items_done: diff=0.0000 t_p=1 w_p=nan
+round_robin|n200|t100 vs greedy|n200|f0.25 benefit: diff=-1063.1357 t_p=3.13e-13 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.5944 t_p=5.29e-10 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 per_ms: diff=5.5599 t_p=0.00344 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.1242 t_p=2.79e-16 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0012 t_p=4.75e-18 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4621.0269 t_p=1.05e-12 w_p=0.000488
+round_robin|n200|t100 vs greedy|n200|f0.25 items_done: diff=-176.9167 t_p=6.84e-15 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 benefit: diff=-775.7707 t_p=3.64e-13 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.0996 t_p=1.17e-05 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 per_ms: diff=6.8563 t_p=5.41e-08 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=0.0082 t_p=0.0279 w_p=0.0342
+greedy|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0026 t_p=1.54e-16 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4602.9564 t_p=1.26e-12 w_p=0.000488
+greedy|n200|t100 vs greedy|n200|f0.25 items_done: diff=-134.6667 t_p=1.23e-17 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 benefit: diff=-789.7776 t_p=3.39e-13 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.1226 t_p=1.85e-06 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 per_ms: diff=6.6823 t_p=1.14e-08 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=1.8609 t_p=4.11e-16 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0211 t_p=1.57e-16 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4604.1338 t_p=1.18e-12 w_p=0.000488
+dp|n200|t100 vs greedy|n200|f0.25 items_done: diff=-135.5833 t_p=7.46e-18 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 benefit: diff=-775.7707 t_p=3.64e-13 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.0996 t_p=1.17e-05 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 per_ms: diff=6.8563 t_p=5.41e-08 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=1.0885 t_p=2.1e-16 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0134 t_p=4.33e-17 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4602.9564 t_p=1.26e-12 w_p=0.000488
+lagrangian|n200|t100 vs greedy|n200|f0.25 items_done: diff=-134.6667 t_p=1.23e-17 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 benefit: diff=-612.8610 t_p=1.79e-12 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 frac_lp: diff=0.1795 t_p=5.28e-12 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n200|t100 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=493.9350 t_p=3.37e-10 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.5609 t_p=9.45e-17 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=18.1919 t_p=1.22e-18 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2413 t_p=6.98e-17 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=1.31e-13 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4572.8527 t_p=1.19e-12 w_p=0.000488
+uniform|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=-537.0779 t_p=5.92e-10 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.7163 t_p=1.05e-18 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2251 t_p=3.1e-10 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=0.3653 t_p=6.86e-15 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=9.45e-07 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=15091.4276 t_p=3.59e-16 w_p=0.000488
+round_robin|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=-82.7500 t_p=1.75e-10 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=4594.5251 t_p=4.34e-19 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0569 t_p=2.99e-06 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0556 t_p=0.000984 w_p=0.00342
+greedy|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=1.0959 t_p=1.59e-16 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=1.77e-13 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=13803.4969 t_p=2.01e-14 w_p=0.000488
+greedy|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=728.0000 t_p=1.34e-19 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=4127.0084 t_p=1.85e-18 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.0136 t_p=0.0571 w_p=0.064
+dp|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.1563 t_p=9.06e-08 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=26.7750 t_p=3.96e-17 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0012 t_p=8.04e-16 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=8196.1625 t_p=2.33e-13 w_p=0.000488
+dp|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=579.0833 t_p=6.55e-19 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=4676.1902 t_p=3.54e-19 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0691 t_p=2.09e-07 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0651 t_p=0.000155 w_p=0.00244
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=5.5657 t_p=1.12e-14 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=2.14e-13 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=13516.8120 t_p=1.54e-14 w_p=0.000488
+lagrangian|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=698.1667 t_p=1.12e-19 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 benefit: diff=5445.8926 t_p=1.46e-19 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.95e-12 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n1000|f0.1 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=4971.4381 t_p=5.66e-18 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0179 t_p=0.0136 w_p=0.00928
+uniform|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0594 t_p=0.000193 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2428 t_p=1.77e-17 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=6.73e-14 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=26347.5169 t_p=2.02e-17 w_p=0.000488
+uniform|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=233.3552 t_p=5.88e-05 w_p=0.000977
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.6223 t_p=3.04e-17 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2288 t_p=1.8e-10 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=0.3406 t_p=9.67e-14 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=1.44e-10 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=43600.3494 t_p=1.14e-17 w_p=0.000488
+round_robin|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=48.3333 t_p=2.05e-07 w_p=0.000488
+greedy|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=4796.3329 t_p=4.8e-19 w_p=0.000488
+greedy|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.0057 t_p=0.43 w_p=0.519
+greedy|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=0.0000 t_p=1 w_p=0.519
+greedy|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=1.0953 t_p=5.25e-15 w_p=0.000488
+greedy|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=0.0127 w_p=0.00928
+greedy|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=18546.8925 t_p=2.08e-15 w_p=0.000488
+greedy|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=5084.6017 t_p=1.54e-18 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0332 t_p=6.68e-05 w_p=0.000977
+dp|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0990 t_p=1.68e-06 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=26.5433 t_p=3.05e-16 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0005 t_p=8.4e-16 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=34849.5041 t_p=6.17e-15 w_p=0.000488
+dp|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=5084.0306 t_p=3.06e-18 w_p=0.000488
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0331 t_p=0.000185 w_p=0.000977
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1395 t_p=3.72e-08 w_p=0.000488
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=4.6481 t_p=5.1e-07 w_p=0.000977
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=4.92e-06 w_p=0.000977
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=48191.5287 t_p=1.92e-19 w_p=0.000488
+lagrangian|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=797.8333 t_p=1.07e-28 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 benefit: diff=6208.8626 t_p=1.11e-20 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n1000|f0.25 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=4785.7375 t_p=1.24e-19 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0193 t_p=0.0136 w_p=0.0161
+uniform|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1969 t_p=8.38e-10 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2452 t_p=5.03e-18 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.6e-14 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=92631.9312 t_p=7.18e-21 w_p=0.000488
+uniform|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=1511.5524 t_p=3.96e-13 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.4551 t_p=9.49e-16 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2306 t_p=1.74e-10 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=0.3118 t_p=1.61e-13 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.72e-13 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=92953.4157 t_p=1.33e-17 w_p=0.000488
+round_robin|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=278.5833 t_p=4.84e-17 w_p=0.000488
+greedy|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=4796.3329 t_p=4.8e-19 w_p=0.000488
+greedy|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0180 t_p=0.0282 w_p=0.0425
+greedy|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=0.0000 t_p=1 w_p=0.519
+greedy|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=1.1060 t_p=9.85e-14 w_p=0.000488
+greedy|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=9.93e-10 w_p=0.000488
+greedy|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=18546.8925 t_p=2.08e-15 w_p=0.000488
+greedy|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=5086.7662 t_p=2.44e-18 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0206 t_p=0.00604 w_p=0.00928
+dp|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1470 t_p=3.85e-08 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=26.6289 t_p=2.65e-16 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=0.0002 t_p=1.05e-15 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=51825.6099 t_p=1.82e-16 w_p=0.000488
+dp|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=5086.7662 t_p=2.44e-18 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0206 t_p=0.00604 w_p=0.00928
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1470 t_p=3.85e-08 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.1729 t_p=3.52e-09 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=7.27e-14 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=51825.6099 t_p=1.82e-16 w_p=0.000488
+lagrangian|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 benefit: diff=6322.5474 t_p=1.57e-20 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n1000|f0.5 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-1191.5466 t_p=2.29e-15 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.8149 t_p=1.7e-19 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2415 t_p=1.74e-17 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=4.02e-05 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+uniform|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-1116.2463 t_p=8.35e-14 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.7335 t_p=7.98e-12 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=5.5253 t_p=0.00961 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=0.3789 t_p=1.39e-14 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0191 t_p=6.1e-17 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4649.0745 t_p=1.03e-12 w_p=0.000488
+round_robin|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-187.3333 t_p=5.52e-14 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-352.0059 t_p=4.31e-09 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=0.0927 t_p=7.53e-08 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=25.5604 t_p=8.44e-17 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=1.1535 t_p=9.73e-15 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0425 t_p=1.31e-15 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4631.7538 t_p=1e-12 w_p=0.000488
+greedy|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-93.9167 t_p=3.37e-29 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-364.6399 t_p=3.84e-09 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=0.0791 t_p=7.16e-07 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=25.6821 t_p=1.15e-16 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=7.8445 t_p=1.3e-14 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.2453 t_p=9.11e-15 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4632.3924 t_p=9.99e-13 w_p=0.000488
+dp|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-96.0000 t_p=0 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-352.0059 t_p=4.31e-09 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=0.0927 t_p=7.53e-08 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=25.5604 t_p=8.44e-17 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=6.1797 t_p=6.14e-16 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.1948 t_p=4e-16 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4631.7538 t_p=1e-12 w_p=0.000488
+lagrangian|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-93.9167 t_p=3.37e-29 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 benefit: diff=-269.6663 t_p=4.09e-08 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 frac_lp: diff=0.1818 t_p=1.79e-12 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n1000|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 benefit: diff=493.9350 t_p=3.37e-10 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0953 t_p=6.65e-07 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=18.1919 t_p=1.22e-18 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2432 t_p=7.25e-18 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=0.000148 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4572.8527 t_p=1.19e-12 w_p=0.000488
+uniform|n1000|t100 vs greedy|n200|f0.25 items_done: diff=800.0000 t_p=0 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 benefit: diff=-1076.4972 t_p=1.4e-13 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.7525 t_p=4.7e-15 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=6.1599 t_p=0.011 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=0.3757 t_p=5.44e-15 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0062 t_p=1.85e-17 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4625.2248 t_p=1.17e-12 w_p=0.000488
+round_robin|n1000|t100 vs greedy|n200|f0.25 items_done: diff=-180.5833 t_p=3.65e-15 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 benefit: diff=501.7277 t_p=1.25e-10 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0996 t_p=1.16e-07 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=17.9712 t_p=3.12e-19 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=1.1221 t_p=2.39e-15 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0137 t_p=2.75e-16 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4571.3825 t_p=1.19e-12 w_p=0.000488
+greedy|n1000|t100 vs greedy|n200|f0.25 items_done: diff=98.5833 t_p=1.41e-10 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 benefit: diff=454.5812 t_p=2.11e-10 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0743 t_p=9.44e-08 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=18.7026 t_p=5.96e-19 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=17.5436 t_p=3.19e-17 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.1779 t_p=2.77e-17 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4577.4503 t_p=1.14e-12 w_p=0.000488
+dp|n1000|t100 vs greedy|n200|f0.25 items_done: diff=83.2500 t_p=7.91e-15 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 benefit: diff=502.3428 t_p=1.25e-10 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0999 t_p=1.13e-07 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=17.9382 t_p=6.63e-19 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=6.2093 t_p=1.3e-13 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0646 t_p=8.35e-14 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4571.1793 t_p=1.18e-12 w_p=0.000488
+lagrangian|n1000|t100 vs greedy|n200|f0.25 items_done: diff=98.5833 t_p=1.41e-10 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 benefit: diff=658.6924 t_p=8.94e-12 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.1844 t_p=2.1e-12 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n1000|t100 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=7359.5558 t_p=2.95e-17 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.5617 t_p=1.64e-17 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=18.3125 t_p=6.53e-24 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2286 t_p=1.2e-15 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=7.47e-14 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4203.8138 t_p=3.49e-12 w_p=0.000488
+uniform|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=1572.0127 t_p=5.99e-13 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.7330 t_p=5.13e-19 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2298 t_p=1.57e-10 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=2.8591 t_p=2.93e-17 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=3.91e-06 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=92287.2026 t_p=2.45e-20 w_p=0.000488
+round_robin|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=279.3333 t_p=7.65e-16 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=28131.3242 t_p=5.04e-23 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0532 t_p=1.01e-06 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0653 t_p=9.91e-05 w_p=0.00146
+greedy|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=6.6610 t_p=7.62e-17 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=4.38e-13 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=85994.2679 t_p=9.75e-19 w_p=0.000488
+greedy|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=4440.0833 t_p=9.45e-25 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=22438.9815 t_p=4.17e-21 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=-0.1153 t_p=1.22e-10 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.2359 t_p=1.48e-10 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=216.3228 t_p=8.47e-14 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0020 t_p=1.14e-13 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=43189.5211 t_p=7.5e-18 w_p=0.000488
+dp|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=2981.0833 t_p=3.61e-25 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=28726.1191 t_p=4.63e-22 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.0708 t_p=3.24e-08 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=0.0801 t_p=1.51e-05 w_p=0.000977
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=29.9332 t_p=9.61e-15 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=0.0003 t_p=1.57e-14 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=83779.3846 t_p=5.89e-19 w_p=0.000488
+lagrangian|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=4287.8333 t_p=5.42e-25 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 benefit: diff=32588.1513 t_p=6.74e-23 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n5000|f0.1 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=30132.2245 t_p=6.67e-23 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0196 t_p=0.00235 w_p=0.00684
+uniform|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0524 t_p=0.000369 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2322 t_p=1.85e-17 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.66e-14 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=147502.2176 t_p=1.75e-20 w_p=0.000488
+uniform|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=5485.5670 t_p=1.02e-18 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.6370 t_p=3.86e-18 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2306 t_p=1.85e-10 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=2.7314 t_p=1.02e-16 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=2.69e-10 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=236220.2065 t_p=2.33e-21 w_p=0.000488
+round_robin|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=967.2500 t_p=3.46e-21 w_p=0.000488
+greedy|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=29145.7628 t_p=1.27e-24 w_p=0.000488
+greedy|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.0066 t_p=0.252 w_p=0.266
+greedy|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=0.0108 t_p=0.325 w_p=0.176
+greedy|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=6.6886 t_p=2.35e-15 w_p=0.000488
+greedy|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0000 t_p=0.00405 w_p=0.00342
+greedy|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=108099.8535 t_p=4.47e-20 w_p=0.000488
+greedy|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=26976.8739 t_p=2.33e-22 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=-0.0645 t_p=4.28e-08 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.0021 t_p=0.832 w_p=0.677
+dp|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=211.5542 t_p=2e-17 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0008 t_p=3.5e-17 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=105311.4139 t_p=1.3e-20 w_p=0.000488
+dp|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=3800.0000 t_p=0 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=30753.8711 t_p=1.97e-23 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.0362 t_p=1.84e-05 w_p=0.000977
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.1367 t_p=4.57e-08 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=26.7158 t_p=7.76e-16 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=0.0001 t_p=3.08e-14 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=257924.5229 t_p=1.96e-22 w_p=0.000488
+lagrangian|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=4799.5833 t_p=2.65e-40 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 benefit: diff=36345.2234 t_p=1.07e-23 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n5000|f0.25 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=28916.6504 t_p=1.34e-25 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0246 t_p=0.00181 w_p=0.00488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1960 t_p=9.5e-10 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2334 t_p=1.9e-16 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.17e-14 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=478613.9044 t_p=4.41e-26 w_p=0.000488
+uniform|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=11850.4217 t_p=6.42e-20 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.4726 t_p=4.87e-17 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2313 t_p=1.46e-10 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=2.6290 t_p=1.12e-13 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=2.25e-12 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=478998.2660 t_p=1.43e-23 w_p=0.000488
+round_robin|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=2095.6667 t_p=3.07e-22 w_p=0.000488
+greedy|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=29145.7628 t_p=1.27e-24 w_p=0.000488
+greedy|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0186 t_p=0.00556 w_p=0.00684
+greedy|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=0.0108 t_p=0.325 w_p=0.176
+greedy|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=6.7408 t_p=6.93e-16 w_p=0.000488
+greedy|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=4.37e-10 w_p=0.000488
+greedy|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=108099.8535 t_p=4.47e-20 w_p=0.000488
+greedy|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=27323.2936 t_p=8.31e-23 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=-0.0664 t_p=3.05e-08 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.0873 t_p=4.02e-06 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=212.4142 t_p=5.14e-18 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=0.0004 t_p=4.32e-18 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=162166.9264 t_p=1.22e-20 w_p=0.000488
+dp|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=3800.0000 t_p=0 w_p=0.000488
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=30749.1604 t_p=2.13e-23 w_p=0.000488
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.0235 t_p=0.000633 w_p=0.00342
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.1430 t_p=3.18e-08 w_p=0.000488
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.0220 t_p=0.0336 w_p=0.0923
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.61e-14 w_p=0.000488
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=272302.0377 t_p=8.01e-21 w_p=0.000488
+lagrangian|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=4800.0000 t_p=0 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 benefit: diff=36907.8871 t_p=7.5e-24 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 frac_lp: diff=0.1851 t_p=1.94e-12 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n5000|f0.5 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 benefit: diff=-1191.5466 t_p=2.29e-15 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.8149 t_p=1.7e-19 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2271 t_p=2.04e-17 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0007 t_p=3.99e-12 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+uniform|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 benefit: diff=-1076.0261 t_p=1.19e-12 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.7302 t_p=2.94e-14 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=10.2387 t_p=0.000944 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=2.8522 t_p=1.57e-21 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.0940 t_p=1.22e-21 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4648.1098 t_p=9e-13 w_p=0.000488
+round_robin|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-179.5000 t_p=1.52e-14 w_p=0.000488
+greedy|n5000|t33 vs greedy|n200|f0.25 benefit: diff=-102.4990 t_p=0.000485 w_p=0.00244
+greedy|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0184 t_p=0.0598 w_p=0.0771
+greedy|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=33.2610 t_p=9.07e-17 w_p=0.000488
+greedy|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=6.9291 t_p=1.41e-18 w_p=0.000488
+greedy|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=0.2176 t_p=1.02e-18 w_p=0.000488
+greedy|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4631.7793 t_p=1e-12 w_p=0.000488
+greedy|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-94.0000 t_p=0 w_p=0.000488
+dp|n5000|t33 vs greedy|n200|f0.25 benefit: diff=-112.9179 t_p=0.000189 w_p=0.000977
+dp|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0261 t_p=0.00927 w_p=0.00928
+dp|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=33.2565 t_p=7.69e-17 w_p=0.000488
+dp|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=59.2026 t_p=8.22e-18 w_p=0.000488
+dp|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=1.8016 t_p=8.02e-18 w_p=0.000488
+dp|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4632.0859 t_p=1e-12 w_p=0.000488
+dp|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-95.0000 t_p=0 w_p=0.000488
+lagrangian|n5000|t33 vs greedy|n200|f0.25 benefit: diff=-102.4990 t_p=0.000485 w_p=0.00244
+lagrangian|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=-0.0184 t_p=0.0598 w_p=0.0771
+lagrangian|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=33.2610 t_p=9.07e-17 w_p=0.000488
+lagrangian|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=32.9879 t_p=5.9e-18 w_p=0.000488
+lagrangian|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=1.0072 t_p=5.6e-18 w_p=0.000488
+lagrangian|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4631.7793 t_p=1e-12 w_p=0.000488
+lagrangian|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-94.0000 t_p=0 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 benefit: diff=168.9427 t_p=4.13e-06 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 frac_lp: diff=0.1802 t_p=2.62e-12 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n5000|t33 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 benefit: diff=-1191.5466 t_p=2.29e-15 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.8149 t_p=1.7e-19 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2262 t_p=8.27e-17 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0002 t_p=5.68e-10 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+uniform|n5000|t100 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 benefit: diff=-1062.7143 t_p=8.69e-14 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=-0.7752 t_p=1.01e-16 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=6.3241 t_p=0.0139 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=2.8770 t_p=2.07e-18 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0313 t_p=8.75e-19 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4627.2122 t_p=7.6e-13 w_p=0.000488
+round_robin|n5000|t100 vs greedy|n200|f0.25 items_done: diff=-178.0000 t_p=1.52e-13 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 benefit: diff=1640.3158 t_p=5.42e-15 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0567 t_p=2.07e-06 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=28.3455 t_p=7.31e-20 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=6.8717 t_p=1.46e-18 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.0712 t_p=1.03e-18 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4565.2665 t_p=1.17e-12 w_p=0.000488
+greedy|n5000|t100 vs greedy|n200|f0.25 items_done: diff=123.0000 t_p=0 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 benefit: diff=1528.1621 t_p=9.21e-15 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0222 t_p=0.00455 w_p=0.00928
+dp|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=28.6444 t_p=6.11e-20 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=135.7764 t_p=3.96e-19 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=1.3602 t_p=3.94e-19 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4570.1707 t_p=1.16e-12 w_p=0.000488
+dp|n5000|t100 vs greedy|n200|f0.25 items_done: diff=107.0000 t_p=0 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 benefit: diff=1640.3158 t_p=5.42e-15 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.0567 t_p=2.07e-06 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=28.3455 t_p=7.31e-20 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=33.3260 t_p=6.91e-17 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=0.3357 t_p=6.58e-17 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4565.2665 t_p=1.17e-12 w_p=0.000488
+lagrangian|n5000|t100 vs greedy|n200|f0.25 items_done: diff=123.0000 t_p=0 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 benefit: diff=2054.4117 t_p=5.56e-17 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 frac_lp: diff=0.1843 t_p=1.95e-12 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 per_ms: diff=-0.2583 t_p=4.69e-11 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 overhead_ms: diff=-0.2509 t_p=1.59e-18 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 overhead_frac: diff=-0.0000 t_p=5.25e-14 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 spent_ms: diff=-4664.2695 t_p=9.27e-13 w_p=0.000488
+oracle|n5000|t100 vs greedy|n200|f0.25 items_done: diff=-200.0000 t_p=0 w_p=0.000488
+-> docs/final_eval_v3/data/bench/allocator_scaling

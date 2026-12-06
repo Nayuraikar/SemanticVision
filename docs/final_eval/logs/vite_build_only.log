@@ -1,0 +1,20 @@
+vite v5.4.21 building for production...
+transforming...
+✓ 276 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/index.html                                                 0.50 kB │ gzip:     0.34 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/jobs.worker-gMhTatT8.js                            41.09 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/textClip.worker-B4gIO-h1.js                       532.19 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/clip.worker-CnCHqGHb.js                           565.38 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm  26,861.78 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/index-Cn77Li2z.css                                 58.29 kB │ gzip:    11.76 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/backdropEngine-CI6exsoS.js                          7.12 kB │ gzip:     2.98 kB
+../../../../../private/tmp/claude-501/s/671119679140/scratchpad/vdist/assets/index-DVm4XR6U.js                               5,786.93 kB │ gzip: 2,107.87 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.78s
+exit 0

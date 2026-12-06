@@ -1,0 +1,16 @@
+### k3_ablation start 2026-12-05T17:34:06+05:30 load: 3.46 5.18 6.34
+### k3_ablation exit 0 wall 49s
+### metric_disagreement start 2026-12-05T17:34:55+05:30 load: 4.50 5.21 6.29
+### metric_disagreement exit 0 wall 55s
+### stability_ablation start 2026-12-05T17:35:50+05:30 load: 4.88 5.20 6.21
+### stability_ablation exit 0 wall 186s
+### solver_compare start 2026-12-05T17:38:56+05:30 load: 12.55 9.22 7.74
+### solver_compare exit 0 wall 277s
+### allocator_quality start 2026-12-05T17:43:33+05:30 load: 5.25 7.53 7.39
+### allocator_quality exit 0 wall 302s
+### calibration_recovery start 2026-12-05T17:48:35+05:30 load: 4.69 5.72 6.52
+### calibration_recovery exit 0 wall 297s
+### profile_error start 2026-12-05T17:53:32+05:30 load: 3.80 4.51 5.74
+### profile_error exit 0 wall 345s
+### allocator_scaling start 2026-12-05T17:59:17+05:30 load: 4.27 3.87 4.98
+### allocator_scaling exit 0 wall 26s

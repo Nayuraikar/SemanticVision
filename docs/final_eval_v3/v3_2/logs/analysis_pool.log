@@ -1,0 +1,307 @@
+EXPLORATORY-V3.2 cells (rows with pairs): {'g16': 1344, 'g17': 1344, 'g18': 1010, 'g19': 1006, 'g20': 110, 'g21': 1006, 'g22': 1268, 'g23': 1344, 'g24': 1120, 'g25': 1344, 'g26': 368, 'g27': 968}
+
+=== PD: complete cells 184, scenes 12
+                 method   n     R  R_rand    Rcc  Rcc_lo  Rcc_hi  R_minus_rand   d_lo   d_hi  composite  comp_lo  comp_hi  kendall  ssim  dE_orig  tier1            label stratum
+               identity 184 0.128   0.809 -3.570  -4.850  -2.666        -0.681 -0.732 -0.624      0.103    0.052    0.163    0.777 1.000    0.000  0.000 EXPLORATORY-V3.2      PD
+                 random 184 0.809   0.809  0.000   0.000   0.000         0.000  0.000  0.000      0.000    0.000    0.000    0.106 0.899   23.313  3.168 EXPLORATORY-V3.2      PD
+                hue_rot 184 0.285   0.809 -2.746  -3.703  -2.099        -0.524 -0.602 -0.447      0.000    0.000    0.000    0.811 0.965   18.520  2.951 EXPLORATORY-V3.2      PD
+                 Kuhn08 184 0.359   0.809 -2.363  -2.907  -1.993        -0.451 -0.527 -0.381      0.000    0.000    0.000    0.738 0.988    7.547  3.168 EXPLORATORY-V3.2      PD
+                  M&O10 184 0.411   0.809 -2.089  -2.831  -1.571        -0.399 -0.524 -0.281      0.000    0.000    0.000    0.712 0.967   11.425  2.103 EXPLORATORY-V3.2      PD
+              err_shift 184 0.348   0.809 -2.418  -3.287  -1.840        -0.461 -0.529 -0.394      0.022    0.000    0.047    0.718 0.980    4.382  1.880 EXPLORATORY-V3.2      PD
+               Enhanced 184 0.309   0.809 -2.621  -3.903  -1.727        -0.500 -0.591 -0.404      0.158    0.089    0.236    0.718 0.985    2.134  0.332 EXPLORATORY-V3.2      PD
+               Standard 184 0.290   0.809 -2.722  -4.006  -1.809        -0.519 -0.606 -0.425      0.147    0.086    0.214    0.711 0.991    1.477  0.277 EXPLORATORY-V3.2      PD
+                     B1 184 0.984   0.809  0.919   0.830   0.992         0.175  0.134  0.221      0.576    0.423    0.724    0.566 0.976    4.647  0.000 EXPLORATORY-V3.2      PD
+                     B3 184 0.962   0.809  0.800   0.630   0.920         0.153  0.096  0.215      0.511    0.401    0.617    0.554 0.965    6.158  0.000 EXPLORATORY-V3.2      PD
+                     B6 184 0.983   0.809  0.913   0.810   0.979         0.174  0.124  0.228      0.745    0.665    0.820    0.652 0.982    3.881  0.000 EXPLORATORY-V3.2      PD
+      B1_wrong_observer 184 0.950   0.809  0.738   0.544   0.877         0.141  0.089  0.194      0.549    0.383    0.705    0.573 0.977    4.571  0.000 EXPLORATORY-V3.2      PD
+                  RS_tm 184 0.941   0.809  0.693   0.555   0.816         0.132  0.092  0.175      0.212    0.130    0.292    0.400 0.960    7.100  0.000 EXPLORATORY-V3.2      PD
+           B1_no_cboost 184 0.984   0.809  0.915   0.821   0.992         0.175  0.133  0.220      0.527    0.402    0.665    0.556 0.975    4.655  0.000 EXPLORATORY-V3.2      PD
+B1_no_displacement_cost 184 0.995   0.809  0.975   0.934   1.000         0.186  0.142  0.234      0.239    0.125    0.367    0.401 0.954    8.284  0.000 EXPLORATORY-V3.2      PD
+         B1_single_pass 184 0.983   0.809  0.911   0.817   0.989         0.174  0.131  0.221      0.478    0.333    0.653    0.540 0.970    5.013  0.000 EXPLORATORY-V3.2      PD
+         B1_coarse_grid 184 0.982   0.809  0.905   0.802   0.963         0.173  0.128  0.220      0.462    0.309    0.632    0.523 0.972    5.167  0.000 EXPLORATORY-V3.2      PD
+           B1_sim_S_BRE 184 0.982   0.809  0.907   0.805   0.975         0.173  0.130  0.218      0.592    0.459    0.740    0.576 0.978    4.244  0.000 EXPLORATORY-V3.2      PD
+           B1_sim_S_VIE 184 0.975   0.809  0.866   0.735   0.949         0.165  0.117  0.215      0.571    0.439    0.724    0.593 0.978    4.400  0.000 EXPLORATORY-V3.2      PD
+           B1_sim_S_MAC 184 0.984   0.809  0.919   0.830   0.992         0.175  0.134  0.221      0.576    0.423    0.724    0.566 0.976    4.647  0.000 EXPLORATORY-V3.2      PD
+           KUHN08_a0.25 184 0.134   0.809 -3.542  -4.707  -2.727        -0.675 -0.713 -0.634      0.000    0.000    0.000    0.772 0.997    1.690  3.168 EXPLORATORY-V3.2      PD
+            KUHN08_a0.5 184 0.213   0.809 -3.125  -4.162  -2.407        -0.596 -0.644 -0.547      0.000    0.000    0.000    0.752 0.995    3.571  3.168 EXPLORATORY-V3.2      PD
+           KUHN08_a0.75 184 0.289   0.809 -2.728  -3.479  -2.208        -0.520 -0.576 -0.462      0.000    0.000    0.000    0.729 0.992    5.553  3.168 EXPLORATORY-V3.2      PD
+            KUHN08_tau0 184 0.405   0.809 -2.118  -2.629  -1.712        -0.404 -0.497 -0.307      0.000    0.000    0.000    0.763 0.984   11.096  3.168 EXPLORATORY-V3.2      PD
+           KUHN08_tau30 184 0.288   0.809 -2.734  -3.398  -2.264        -0.521 -0.598 -0.451      0.000    0.000    0.000    0.771 0.989    6.600  3.168 EXPLORATORY-V3.2      PD
+           KUHN08_tau60 184 0.244   0.809 -2.965  -3.841  -2.366        -0.565 -0.634 -0.494      0.000    0.000    0.000    0.793 0.990    6.138  3.168 EXPLORATORY-V3.2      PD
+             MO10_a0.25 184 0.137   0.809 -3.525  -4.636  -2.804        -0.672 -0.722 -0.630      0.022    0.000    0.045    0.750 0.995    2.502  1.424 EXPLORATORY-V3.2      PD
+              MO10_a0.5 184 0.241   0.809 -2.978  -3.912  -2.431        -0.568 -0.652 -0.499      0.011    0.000    0.036    0.719 0.987    5.245  1.793 EXPLORATORY-V3.2      PD
+             MO10_a0.75 184 0.327   0.809 -2.529  -3.135  -2.147        -0.482 -0.561 -0.408      0.000    0.000    0.000    0.702 0.978    8.246  1.995 EXPLORATORY-V3.2      PD
+                                     check    est     lo     hi  passed  random_comp            label stratum
+                       V2a identity R_cc<0 -3.570 -4.850 -2.666    True          NaN EXPLORATORY-V3.2      PD
+                             V2b B1 R_cc>0  0.919  0.830  0.992    True          NaN EXPLORATORY-V3.2      PD
+               V2c B1 > wrong observer (R)  0.035  0.015  0.062    True          NaN EXPLORATORY-V3.2      PD
+V2d composite B1-random>0 and random<=0.05  0.576  0.423  0.724    True          0.0 EXPLORATORY-V3.2      PD
+                    V2e R_cc B1 > Enhanced  3.539  2.641  4.804    True          NaN EXPLORATORY-V3.2      PD
+METRIC SET PASSES V2: True
+   method     x  y_Rcc  on_front  n_dominating  P_dominated
+ identity 0.777 -3.570     False             1        0.999
+   random 0.106  0.000     False             3        1.000
+  hue_rot 0.811 -2.746      True             0        0.009
+   Kuhn08 0.738 -2.363      True             0        0.323
+    M&O10 0.712 -2.089      True             0        0.255
+err_shift 0.718 -2.418     False             1        0.509
+ Enhanced 0.718 -2.621     False             2        0.852
+ Standard 0.711 -2.722     False             4        0.950
+       B1 0.566  0.919      True             0        0.428
+       B3 0.554  0.800     False             2        1.000
+       B6 0.652  0.913      True             0        0.000
+axis
+kendall          [hue_rot, Kuhn08, M&O10, B1, B6]
+negdE      [identity, Enhanced, Standard, B1, B6]
+ssim         [identity, Kuhn08, Standard, B1, B6]
+matched:
+        sweep    axis   B1_x  B1_Rcc  curve_Rcc_at_B1x  diff    lo    hi  share_replicates_in_range  supported            label stratum
+Kuhn08_alpha kendall  0.566   0.919               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2      PD
+Kuhn08_alpha dE_orig -4.647   0.919            -2.909 3.828 3.154 4.919                      1.000       True EXPLORATORY-V3.2      PD
+  Kuhn08_tau kendall  0.566   0.919               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2      PD
+  Kuhn08_tau dE_orig -4.647   0.919               NaN   NaN   NaN   NaN                      0.001      False EXPLORATORY-V3.2      PD
+ M&O10_alpha kendall  0.566   0.919               NaN   NaN   NaN   NaN                      0.004      False EXPLORATORY-V3.2      PD
+ M&O10_alpha dE_orig -4.647   0.919            -3.097 4.016 3.378 5.076                      1.000       True EXPLORATORY-V3.2      PD
+    contrast metric   diff  mm_lo  mm_hi  cr_lo  cr_hi  mm_p_holm  loso_survives  scenes_same_sign  supported
+ B1-Enhanced    sep  0.675  0.609  0.731  0.607  0.743      0.000           True                12       True
+ B1-Standard    sep  0.694  0.635  0.745  0.634  0.755      0.000           True                12       True
+   B1-Kuhn08    sep  0.626  0.541  0.750  0.503  0.749      0.000           True                12       True
+    B1-M&O10    sep  0.574  0.416  0.723  0.408  0.739      0.000           True                12       True
+B1-err_shift    sep  0.636  0.551  0.714  0.550  0.723      0.000           True                12       True
+   B1-random    sep  0.175  0.131  0.218  0.125  0.226      0.000           True                12       True
+  B1-hue_rot    sep  0.699  0.618  0.781  0.602  0.796      0.000           True                12       True
+ B1-Enhanced   kend -0.152 -0.228 -0.079 -0.239 -0.066      0.000           True                11       True
+ B1-Standard   kend -0.145 -0.209 -0.076 -0.220 -0.069      0.000           True                 9       True
+   B1-Kuhn08   kend -0.172 -0.261 -0.099 -0.264 -0.080      0.000           True                10       True
+    B1-M&O10   kend -0.146 -0.226 -0.062 -0.239 -0.053      0.001           True                 9       True
+B1-err_shift   kend -0.152 -0.216 -0.088 -0.225 -0.080      0.000           True                11       True
+   B1-random   kend  0.460  0.375  0.530  0.370  0.550      0.000           True                12       True
+  B1-hue_rot   kend -0.246 -0.318 -0.181 -0.325 -0.166      0.000           True                11       True
+ B1-Enhanced   ssim -0.008 -0.014 -0.002 -0.015 -0.002      0.031           True                 8       True
+ B1-Standard   ssim -0.014 -0.020 -0.007 -0.020 -0.008      0.000           True                 9       True
+   B1-Kuhn08   ssim -0.012 -0.019 -0.004 -0.020 -0.003      0.007           True                10       True
+    B1-M&O10   ssim  0.009 -0.002  0.019 -0.004  0.022      0.258          False                 9      False
+B1-err_shift   ssim -0.003 -0.013  0.006 -0.015  0.009      0.499          False                 6      False
+   B1-random   ssim  0.077  0.072  0.084  0.070  0.084      0.000           True                12       True
+  B1-hue_rot   ssim  0.011  0.003  0.019  0.001  0.021      0.031           True                10       True
+ B1-Enhanced   comp  0.418  0.178  0.550  0.215  0.622      0.000           True                 9       True
+ B1-Standard   comp  0.429  0.252  0.552  0.255  0.604      0.000           True                11       True
+   B1-Kuhn08   comp  0.576  0.407  0.697  0.402  0.750      0.000           True                11       True
+    B1-M&O10   comp  0.576  0.407  0.697  0.402  0.750      0.000           True                11       True
+B1-err_shift   comp  0.554  0.383  0.682  0.374  0.734      0.000           True                11       True
+   B1-random   comp  0.576  0.407  0.697  0.402  0.750      0.000           True                11       True
+  B1-hue_rot   comp  0.576  0.407  0.697  0.402  0.750      0.000           True                11       True
+                    arm   Rcc  kendall  ssim  tier1  composite  B1_minus_Rcc  Rcc_lo  Rcc_hi  B1_minus_kendall  kendall_lo  kendall_hi  B1_minus_ssim  ssim_lo  ssim_hi  B1_minus_composite  composite_lo  composite_hi            label stratum
+                     B1 0.919    0.566 0.976    0.0      0.576           NaN     NaN     NaN               NaN         NaN         NaN            NaN      NaN      NaN                 NaN           NaN           NaN EXPLORATORY-V3.2      PD
+           B1_no_cboost 0.915    0.556 0.975    0.0      0.527         0.004   0.000   0.014             0.009      -0.016       0.031          0.001   -0.001    0.003               0.049        -0.008         0.110 EXPLORATORY-V3.2      PD
+B1_no_displacement_cost 0.975    0.401 0.954    0.0      0.239        -0.057  -0.130   0.000             0.164       0.103       0.233          0.022    0.016    0.029               0.337         0.166         0.503 EXPLORATORY-V3.2      PD
+         B1_single_pass 0.911    0.540 0.970    0.0      0.478         0.008   0.000   0.023             0.026       0.010       0.041          0.006    0.001    0.012               0.098         0.017         0.172 EXPLORATORY-V3.2      PD
+         B1_coarse_grid 0.905    0.523 0.972    0.0      0.462         0.013  -0.054   0.091             0.043      -0.016       0.089          0.005    0.001    0.009               0.114        -0.019         0.232 EXPLORATORY-V3.2      PD
+                  RS_tm 0.693    0.400 0.960    0.0      0.212         0.226   0.120   0.359             0.166       0.125       0.209          0.017    0.011    0.022               0.364         0.258         0.468 EXPLORATORY-V3.2      PD
+                     B3 0.800    0.554 0.965    0.0      0.511         0.118  -0.025   0.285             0.011      -0.051       0.082          0.012    0.004    0.020               0.065        -0.100         0.246 EXPLORATORY-V3.2      PD
+                     B6 0.913    0.652 0.982    0.0      0.745         0.006  -0.097   0.103            -0.086      -0.125      -0.044         -0.006   -0.011   -0.001              -0.168        -0.270        -0.063 EXPLORATORY-V3.2      PD
+B1 search beats time-matched random search on R_cc: True | composite B1-RS >= 0 (CI lo): 0.2575734893848666
+
+=== TRI_S_BRE: complete cells 109, scenes 12
+                 method   n     R  R_rand    Rcc  Rcc_lo  Rcc_hi  R_minus_rand   d_lo   d_hi  composite  comp_lo  comp_hi  kendall  ssim  dE_orig  tier1            label   stratum
+               identity 109 0.278    0.85 -3.800  -4.517  -3.256        -0.571 -0.618 -0.526      0.018    0.000    0.042    0.809 1.000    0.000  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+                 random 109 0.850    0.85  0.000   0.000   0.000         0.000  0.000  0.000      0.000    0.000    0.000    0.095 0.900   23.184  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+                hue_rot 109 0.646    0.85 -1.354  -1.793  -0.920        -0.204 -0.296 -0.126      0.000    0.000    0.000    0.850 0.963   19.412  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+                 Kuhn08 109 0.567    0.85 -1.878  -2.408  -1.391        -0.282 -0.367 -0.199      0.000    0.000    0.000    0.775 0.977   13.584  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+                  M&O10 109 0.586    0.85 -1.750  -2.641  -1.114        -0.263 -0.373 -0.174      0.000    0.000    0.000    0.746 0.965   13.000  1.972 EXPLORATORY-V3.2 TRI_S_BRE
+               Enhanced 109 0.437    0.85 -2.745  -3.562  -2.025        -0.413 -0.477 -0.339      0.101    0.039    0.168    0.733 0.990    1.880  0.312 EXPLORATORY-V3.2 TRI_S_BRE
+               Standard 109 0.430    0.85 -2.789  -3.490  -2.143        -0.419 -0.490 -0.344      0.092    0.025    0.183    0.754 0.990    1.673  0.229 EXPLORATORY-V3.2 TRI_S_BRE
+                     B1 109 0.926    0.85  0.510   0.273   0.716         0.077  0.038  0.116      0.477    0.368    0.582    0.586 0.981    3.367  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+                     B3 109 0.849    0.85 -0.007  -0.264   0.217        -0.001 -0.035  0.036      0.266    0.177    0.353    0.546 0.969    4.980  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+                     B6 109 0.874    0.85  0.165  -0.092   0.395         0.025 -0.012  0.065      0.422    0.297    0.565    0.641 0.983    3.059  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+      B1_wrong_observer 109 0.782    0.85 -0.448  -1.146   0.077        -0.067 -0.157  0.013      0.404    0.308    0.495    0.566 0.980    4.084  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+                  RS_tm 109 0.894    0.85  0.297   0.097   0.474         0.045  0.014  0.074      0.156    0.082    0.248    0.384 0.968    5.699  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+           B1_no_cboost 109 0.922    0.85  0.484   0.258   0.688         0.073  0.035  0.112      0.440    0.351    0.532    0.579 0.982    3.428  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+B1_no_displacement_cost 109 0.924    0.85  0.494   0.283   0.678         0.074  0.040  0.108      0.165    0.081    0.299    0.442 0.953    7.494  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+         B1_single_pass 109 0.925    0.85  0.501   0.270   0.707         0.075  0.037  0.115      0.450    0.327    0.571    0.584 0.979    3.542  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+         B1_coarse_grid 109 0.902    0.85  0.351   0.101   0.604         0.053  0.014  0.097      0.394    0.317    0.495    0.538 0.979    4.159  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+           B1_sim_S_BRE 109 0.997    0.85  0.979   0.953   1.000         0.147  0.124  0.172      0.440    0.349    0.548    0.581 0.976    4.508  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+           B1_sim_S_MAC 109 0.926    0.85  0.510   0.273   0.716         0.077  0.038  0.116      0.477    0.368    0.582    0.586 0.981    3.367  0.000 EXPLORATORY-V3.2 TRI_S_BRE
+           KUHN08_a0.25 109 0.321    0.85 -3.515  -4.097  -3.073        -0.529 -0.607 -0.446      0.000    0.000    0.000    0.793 0.996    3.171  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+            KUHN08_a0.5 109 0.449    0.85 -2.667  -3.186  -2.136        -0.401 -0.485 -0.305      0.000    0.000    0.000    0.770 0.991    6.675  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+           KUHN08_a0.75 109 0.517    0.85 -2.213  -2.819  -1.639        -0.333 -0.425 -0.235      0.000    0.000    0.000    0.771 0.985   10.256  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+            KUHN08_tau0 109 0.661    0.85 -1.252  -1.677  -0.772        -0.188 -0.256 -0.112      0.000    0.000    0.000    0.777 0.956   18.223  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+           KUHN08_tau30 109 0.547    0.85 -2.011  -2.523  -1.555        -0.302 -0.389 -0.226      0.000    0.000    0.000    0.802 0.977   13.241  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+           KUHN08_tau60 109 0.509    0.85 -2.262  -2.798  -1.735        -0.340 -0.427 -0.250      0.000    0.000    0.000    0.802 0.978   12.986  3.028 EXPLORATORY-V3.2 TRI_S_BRE
+             MO10_a0.25 109 0.257    0.85 -3.941  -4.583  -3.411        -0.593 -0.627 -0.552      0.009    0.000    0.028    0.784 0.995    2.925  1.505 EXPLORATORY-V3.2 TRI_S_BRE
+              MO10_a0.5 109 0.343    0.85 -3.366  -4.181  -2.708        -0.506 -0.574 -0.443      0.000    0.000    0.000    0.752 0.988    6.162  1.862 EXPLORATORY-V3.2 TRI_S_BRE
+             MO10_a0.75 109 0.483    0.85 -2.437  -3.078  -1.929        -0.367 -0.443 -0.295      0.000    0.000    0.000    0.734 0.980    9.606  1.954 EXPLORATORY-V3.2 TRI_S_BRE
+                                     check    est     lo     hi  passed  random_comp            label   stratum
+                       V2a identity R_cc<0 -3.800 -4.517 -3.256    True          NaN EXPLORATORY-V3.2 TRI_S_BRE
+                             V2b B1 R_cc>0  0.510  0.273  0.716    True          NaN EXPLORATORY-V3.2 TRI_S_BRE
+               V2c B1 > wrong observer (R)  0.144  0.068  0.230    True          NaN EXPLORATORY-V3.2 TRI_S_BRE
+V2d composite B1-random>0 and random<=0.05  0.477  0.368  0.582    True          0.0 EXPLORATORY-V3.2 TRI_S_BRE
+                    V2e R_cc B1 > Enhanced  3.255  2.647  3.988    True          NaN EXPLORATORY-V3.2 TRI_S_BRE
+METRIC SET PASSES V2: True
+  method     x  y_Rcc  on_front  n_dominating  P_dominated
+identity 0.809 -3.800     False             1        0.965
+  random 0.095  0.000     False             2        1.000
+ hue_rot 0.850 -1.354      True             0        0.000
+  Kuhn08 0.775 -1.878     False             1        0.974
+   M&O10 0.746 -1.750     False             1        0.788
+Enhanced 0.733 -2.745     False             3        0.998
+Standard 0.754 -2.789     False             2        0.999
+      B1 0.586  0.510      True             0        0.000
+      B3 0.546 -0.007     False             2        1.000
+      B6 0.641  0.165      True             0        0.087
+axis
+kendall                         [hue_rot, B1, B6]
+negdE      [identity, Enhanced, Standard, B1, B6]
+ssim       [identity, Enhanced, Standard, B1, B6]
+matched:
+        sweep    axis   B1_x  B1_Rcc  curve_Rcc_at_B1x  diff    lo    hi  share_replicates_in_range  supported            label   stratum
+Kuhn08_alpha kendall  0.586    0.51               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2 TRI_S_BRE
+Kuhn08_alpha dE_orig -3.367    0.51            -3.468 3.978 3.509 4.619                      1.000       True EXPLORATORY-V3.2 TRI_S_BRE
+  Kuhn08_tau kendall  0.586    0.51               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2 TRI_S_BRE
+  Kuhn08_tau dE_orig -3.367    0.51               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2 TRI_S_BRE
+ M&O10_alpha kendall  0.586    0.51               NaN   NaN   NaN   NaN                      0.001      False EXPLORATORY-V3.2 TRI_S_BRE
+ M&O10_alpha dE_orig -3.367    0.51            -3.863 4.373 3.761 5.057                      1.000       True EXPLORATORY-V3.2 TRI_S_BRE
+   contrast metric   diff  mm_lo  mm_hi  cr_lo  cr_hi  mm_p_holm  loso_survives  scenes_same_sign  supported
+B1-Enhanced    sep  0.489  0.415  0.564  0.429  0.550      0.000           True                12       True
+B1-Standard    sep  0.496  0.414  0.574  0.411  0.581      0.000           True                12       True
+  B1-Kuhn08    sep  0.359  0.234  0.465  0.239  0.479      0.000           True                11       True
+   B1-M&O10    sep  0.340  0.220  0.453  0.200  0.479      0.000           True                12       True
+  B1-random    sep  0.077  0.033  0.119  0.031  0.122      0.001           True                10       True
+ B1-hue_rot    sep  0.280  0.158  0.397  0.158  0.403      0.000           True                11       True
+B1-Enhanced   kend -0.147 -0.219 -0.076 -0.227 -0.068      0.000           True                11       True
+B1-Standard   kend -0.168 -0.282 -0.050 -0.253 -0.083      0.005           True                10       True
+  B1-Kuhn08   kend -0.189 -0.255 -0.121 -0.243 -0.135      0.000           True                11       True
+   B1-M&O10   kend -0.160 -0.229 -0.090 -0.237 -0.083      0.000           True                10       True
+  B1-random   kend  0.490  0.418  0.565  0.412  0.569      0.000           True                12       True
+ B1-hue_rot   kend -0.264 -0.328 -0.195 -0.328 -0.200      0.000           True                11       True
+B1-Enhanced   ssim -0.008 -0.013 -0.003 -0.013 -0.003      0.008           True                 9       True
+B1-Standard   ssim -0.008 -0.015 -0.002 -0.014 -0.003      0.025           True                 8       True
+  B1-Kuhn08   ssim  0.005 -0.001  0.011 -0.002  0.011      0.130          False                 9      False
+   B1-M&O10   ssim  0.016  0.005  0.025  0.004  0.029      0.008           True                10       True
+  B1-random   ssim  0.082  0.078  0.086  0.078  0.086      0.000           True                12       True
+ B1-hue_rot   ssim  0.018  0.013  0.024  0.012  0.025      0.000           True                12       True
+B1-Enhanced   comp  0.376  0.254  0.498  0.258  0.495      0.000           True                11       True
+B1-Standard   comp  0.385  0.221  0.538  0.228  0.542      0.000           True                10       True
+  B1-Kuhn08   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+   B1-M&O10   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+  B1-random   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+ B1-hue_rot   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+                    arm    Rcc  kendall  ssim  tier1  composite  B1_minus_Rcc  Rcc_lo  Rcc_hi  B1_minus_kendall  kendall_lo  kendall_hi  B1_minus_ssim  ssim_lo  ssim_hi  B1_minus_composite  composite_lo  composite_hi            label   stratum
+                     B1  0.510    0.586 0.981    0.0      0.477           NaN     NaN     NaN               NaN         NaN         NaN            NaN      NaN      NaN                 NaN           NaN           NaN EXPLORATORY-V3.2 TRI_S_BRE
+           B1_no_cboost  0.484    0.579 0.982    0.0      0.440         0.026  -0.008   0.080             0.007      -0.013       0.029         -0.000   -0.001    0.001               0.037        -0.011         0.097 EXPLORATORY-V3.2 TRI_S_BRE
+B1_no_displacement_cost  0.494    0.442 0.953    0.0      0.165         0.016  -0.074   0.140             0.144       0.048       0.214          0.028    0.021    0.036               0.312         0.194         0.418 EXPLORATORY-V3.2 TRI_S_BRE
+         B1_single_pass  0.501    0.584 0.979    0.0      0.450         0.009  -0.009   0.027             0.002      -0.010       0.012          0.002    0.001    0.004               0.028        -0.029         0.092 EXPLORATORY-V3.2 TRI_S_BRE
+         B1_coarse_grid  0.351    0.538 0.979    0.0      0.394         0.159   0.034   0.287             0.048       0.008       0.084          0.003   -0.000    0.006               0.083        -0.033         0.188 EXPLORATORY-V3.2 TRI_S_BRE
+                  RS_tm  0.297    0.384 0.968    0.0      0.156         0.213   0.123   0.291             0.201       0.135       0.284          0.014    0.011    0.017               0.321         0.222         0.413 EXPLORATORY-V3.2 TRI_S_BRE
+                     B3 -0.007    0.546 0.969    0.0      0.266         0.516   0.340   0.720             0.040      -0.013       0.096          0.013    0.007    0.018               0.211         0.156         0.271 EXPLORATORY-V3.2 TRI_S_BRE
+                     B6  0.165    0.641 0.983    0.0      0.422         0.345   0.160   0.566            -0.056      -0.143       0.025         -0.002   -0.006    0.003               0.055        -0.083         0.195 EXPLORATORY-V3.2 TRI_S_BRE
+B1 search beats time-matched random search on R_cc: True | composite B1-RS >= 0 (CI lo): 0.2222222222222222
+
+=== TRI_M2: complete cells 109, scenes 12
+                 method   n     R  R_rand    Rcc  Rcc_lo  Rcc_hi  R_minus_rand   d_lo   d_hi  composite  comp_lo  comp_hi  kendall  ssim  dE_orig  tier1            label stratum
+               identity 109 0.217   0.866 -4.838  -5.453  -4.344        -0.649 -0.720 -0.572      0.018    0.000    0.042    0.809 1.000    0.000  0.000 EXPLORATORY-V3.2  TRI_M2
+                 random 109 0.866   0.866  0.000   0.000   0.000         0.000  0.000  0.000      0.000    0.000    0.000    0.095 0.900   23.184  3.028 EXPLORATORY-V3.2  TRI_M2
+                hue_rot 109 0.676   0.866 -1.418  -2.081  -0.878        -0.190 -0.286 -0.113      0.000    0.000    0.000    0.850 0.963   19.412  3.028 EXPLORATORY-V3.2  TRI_M2
+                 Kuhn08 109 0.614   0.866 -1.878  -2.421  -1.320        -0.252 -0.335 -0.170      0.000    0.000    0.000    0.775 0.977   13.584  3.028 EXPLORATORY-V3.2  TRI_M2
+                  M&O10 109 0.639   0.866 -1.690  -2.484  -0.902        -0.227 -0.348 -0.116      0.000    0.000    0.000    0.746 0.965   13.000  1.972 EXPLORATORY-V3.2  TRI_M2
+               Enhanced 109 0.352   0.866 -3.832  -4.460  -3.229        -0.514 -0.588 -0.424      0.101    0.039    0.168    0.733 0.990    1.880  0.312 EXPLORATORY-V3.2  TRI_M2
+               Standard 109 0.332   0.866 -3.984  -4.609  -3.367        -0.534 -0.624 -0.439      0.092    0.025    0.183    0.754 0.990    1.673  0.229 EXPLORATORY-V3.2  TRI_M2
+                     B1 109 0.764   0.866 -0.759  -1.202  -0.355        -0.102 -0.153 -0.049      0.477    0.368    0.582    0.586 0.981    3.367  0.000 EXPLORATORY-V3.2  TRI_M2
+                     B3 109 0.656   0.866 -1.567  -2.037  -1.161        -0.210 -0.259 -0.159      0.266    0.177    0.353    0.546 0.969    4.980  0.000 EXPLORATORY-V3.2  TRI_M2
+                     B6 109 0.664   0.866 -1.503  -2.019  -1.009        -0.201 -0.264 -0.137      0.422    0.297    0.565    0.641 0.983    3.059  0.000 EXPLORATORY-V3.2  TRI_M2
+      B1_wrong_observer 109 0.752   0.866 -0.852  -1.409  -0.354        -0.114 -0.181 -0.047      0.404    0.308    0.495    0.566 0.980    4.084  0.000 EXPLORATORY-V3.2  TRI_M2
+                  RS_tm 109 0.748   0.866 -0.882  -1.281  -0.460        -0.118 -0.166 -0.062      0.156    0.082    0.248    0.384 0.968    5.699  0.000 EXPLORATORY-V3.2  TRI_M2
+           B1_no_cboost 109 0.775   0.866 -0.680  -1.149  -0.261        -0.091 -0.146 -0.036      0.440    0.351    0.532    0.579 0.982    3.428  0.000 EXPLORATORY-V3.2  TRI_M2
+B1_no_displacement_cost 109 0.790   0.866 -0.564  -0.983  -0.148        -0.076 -0.127 -0.020      0.165    0.081    0.299    0.442 0.953    7.494  0.000 EXPLORATORY-V3.2  TRI_M2
+         B1_single_pass 109 0.763   0.866 -0.766  -1.230  -0.353        -0.103 -0.155 -0.049      0.450    0.327    0.571    0.584 0.979    3.542  0.000 EXPLORATORY-V3.2  TRI_M2
+         B1_coarse_grid 109 0.772   0.866 -0.700  -1.108  -0.296        -0.094 -0.142 -0.041      0.394    0.317    0.495    0.538 0.979    4.159  0.000 EXPLORATORY-V3.2  TRI_M2
+           B1_sim_S_BRE 109 0.801   0.866 -0.488  -0.969  -0.031        -0.065 -0.126 -0.004      0.440    0.349    0.548    0.581 0.976    4.508  0.000 EXPLORATORY-V3.2  TRI_M2
+           B1_sim_S_MAC 109 0.764   0.866 -0.759  -1.202  -0.355        -0.102 -0.153 -0.049      0.477    0.368    0.582    0.586 0.981    3.367  0.000 EXPLORATORY-V3.2  TRI_M2
+           KUHN08_a0.25 109 0.432   0.866 -3.238  -3.772  -2.770        -0.434 -0.516 -0.356      0.000    0.000    0.000    0.793 0.996    3.171  3.028 EXPLORATORY-V3.2  TRI_M2
+            KUHN08_a0.5 109 0.539   0.866 -2.436  -3.193  -1.593        -0.327 -0.440 -0.211      0.000    0.000    0.000    0.770 0.991    6.675  3.028 EXPLORATORY-V3.2  TRI_M2
+           KUHN08_a0.75 109 0.574   0.866 -2.179  -2.793  -1.523        -0.292 -0.383 -0.199      0.000    0.000    0.000    0.771 0.985   10.256  3.028 EXPLORATORY-V3.2  TRI_M2
+            KUHN08_tau0 109 0.678   0.866 -1.402  -2.039  -0.779        -0.188 -0.267 -0.102      0.000    0.000    0.000    0.777 0.956   18.223  3.028 EXPLORATORY-V3.2  TRI_M2
+           KUHN08_tau30 109 0.588   0.866 -2.076  -2.774  -1.458        -0.278 -0.378 -0.189      0.000    0.000    0.000    0.802 0.977   13.241  3.028 EXPLORATORY-V3.2  TRI_M2
+           KUHN08_tau60 109 0.554   0.866 -2.327  -3.008  -1.663        -0.312 -0.411 -0.214      0.000    0.000    0.000    0.802 0.978   12.986  3.028 EXPLORATORY-V3.2  TRI_M2
+             MO10_a0.25 109 0.351   0.866 -3.844  -4.396  -3.297        -0.515 -0.617 -0.401      0.009    0.000    0.028    0.784 0.995    2.925  1.505 EXPLORATORY-V3.2  TRI_M2
+              MO10_a0.5 109 0.459   0.866 -3.036  -3.654  -2.459        -0.407 -0.513 -0.306      0.000    0.000    0.000    0.752 0.988    6.162  1.862 EXPLORATORY-V3.2  TRI_M2
+             MO10_a0.75 109 0.590   0.866 -2.062  -2.720  -1.378        -0.276 -0.385 -0.176      0.000    0.000    0.000    0.734 0.980    9.606  1.954 EXPLORATORY-V3.2  TRI_M2
+                                     check    est     lo     hi  passed  random_comp            label stratum
+                       V2a identity R_cc<0 -4.838 -5.453 -4.344    True          NaN EXPLORATORY-V3.2  TRI_M2
+                             V2b B1 R_cc>0 -0.759 -1.202 -0.355   False          NaN EXPLORATORY-V3.2  TRI_M2
+               V2c B1 > wrong observer (R)  0.012 -0.068  0.091   False          NaN EXPLORATORY-V3.2  TRI_M2
+V2d composite B1-random>0 and random<=0.05  0.477  0.368  0.582    True          0.0 EXPLORATORY-V3.2  TRI_M2
+                    V2e R_cc B1 > Enhanced  3.072  2.634  3.590    True          NaN EXPLORATORY-V3.2  TRI_M2
+METRIC SET PASSES V2: False
+  method     x  y_Rcc  on_front  n_dominating  P_dominated
+identity 0.809 -4.838     False             1        0.965
+  random 0.095  0.000      True             0        0.000
+ hue_rot 0.850 -1.418      True             0        0.000
+  Kuhn08 0.775 -1.878     False             1        0.930
+   M&O10 0.746 -1.690     False             1        0.707
+Enhanced 0.733 -3.832     False             3        1.000
+Standard 0.754 -3.984     False             2        1.000
+      B1 0.586 -0.759      True             0        0.079
+      B3 0.546 -1.567     False             3        0.994
+      B6 0.641 -1.503     False             1        0.676
+axis
+kendall                             [random, hue_rot, B1]
+negdE      [identity, random, Enhanced, Standard, B1, B6]
+ssim       [identity, random, Enhanced, Standard, B1, B6]
+matched:
+        sweep    axis   B1_x  B1_Rcc  curve_Rcc_at_B1x  diff    lo    hi  share_replicates_in_range  supported            label stratum
+Kuhn08_alpha kendall  0.586  -0.759               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2  TRI_M2
+Kuhn08_alpha dE_orig -3.367  -0.759            -3.194 2.434 1.874 3.054                      1.000       True EXPLORATORY-V3.2  TRI_M2
+  Kuhn08_tau kendall  0.586  -0.759               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2  TRI_M2
+  Kuhn08_tau dE_orig -3.367  -0.759               NaN   NaN   NaN   NaN                      0.000      False EXPLORATORY-V3.2  TRI_M2
+ M&O10_alpha kendall  0.586  -0.759               NaN   NaN   NaN   NaN                      0.001      False EXPLORATORY-V3.2  TRI_M2
+ M&O10_alpha dE_orig -3.367  -0.759            -3.734 2.975 2.277 3.589                      1.000       True EXPLORATORY-V3.2  TRI_M2
+   contrast metric   diff  mm_lo  mm_hi  cr_lo  cr_hi  mm_p_holm  loso_survives  scenes_same_sign  supported
+B1-Enhanced    sep  0.412  0.317  0.501  0.324  0.500      0.000           True                12       True
+B1-Standard    sep  0.432  0.304  0.545  0.317  0.547      0.000           True                12       True
+  B1-Kuhn08    sep  0.150  0.057  0.245  0.047  0.252      0.007           True                10       True
+   B1-M&O10    sep  0.125 -0.004  0.260 -0.029  0.279      0.116          False                 8      False
+  B1-random    sep -0.102 -0.165 -0.038 -0.163 -0.040      0.007           True                10       True
+ B1-hue_rot    sep  0.088 -0.041  0.223 -0.050  0.227      0.179          False                 6      False
+B1-Enhanced   kend -0.147 -0.219 -0.076 -0.227 -0.068      0.000           True                11       True
+B1-Standard   kend -0.168 -0.282 -0.050 -0.253 -0.083      0.005           True                10       True
+  B1-Kuhn08   kend -0.189 -0.255 -0.121 -0.243 -0.135      0.000           True                11       True
+   B1-M&O10   kend -0.160 -0.229 -0.090 -0.237 -0.083      0.000           True                10       True
+  B1-random   kend  0.490  0.418  0.565  0.412  0.569      0.000           True                12       True
+ B1-hue_rot   kend -0.264 -0.328 -0.195 -0.328 -0.200      0.000           True                11       True
+B1-Enhanced   ssim -0.008 -0.013 -0.003 -0.013 -0.003      0.008           True                 9       True
+B1-Standard   ssim -0.008 -0.015 -0.002 -0.014 -0.003      0.025           True                 8       True
+  B1-Kuhn08   ssim  0.005 -0.001  0.011 -0.002  0.011      0.130          False                 9      False
+   B1-M&O10   ssim  0.016  0.005  0.025  0.004  0.029      0.008           True                10       True
+  B1-random   ssim  0.082  0.078  0.086  0.078  0.086      0.000           True                12       True
+ B1-hue_rot   ssim  0.018  0.013  0.024  0.012  0.025      0.000           True                12       True
+B1-Enhanced   comp  0.376  0.254  0.498  0.258  0.495      0.000           True                11       True
+B1-Standard   comp  0.385  0.221  0.538  0.228  0.542      0.000           True                10       True
+  B1-Kuhn08   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+   B1-M&O10   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+  B1-random   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+ B1-hue_rot   comp  0.477  0.366  0.593  0.352  0.603      0.000           True                12       True
+                    arm    Rcc  kendall  ssim  tier1  composite  B1_minus_Rcc  Rcc_lo  Rcc_hi  B1_minus_kendall  kendall_lo  kendall_hi  B1_minus_ssim  ssim_lo  ssim_hi  B1_minus_composite  composite_lo  composite_hi            label stratum
+                     B1 -0.759    0.586 0.981    0.0      0.477           NaN     NaN     NaN               NaN         NaN         NaN            NaN      NaN      NaN                 NaN           NaN           NaN EXPLORATORY-V3.2  TRI_M2
+           B1_no_cboost -0.680    0.579 0.982    0.0      0.440        -0.079  -0.142  -0.015             0.007      -0.013       0.029         -0.000   -0.001    0.001               0.037        -0.011         0.097 EXPLORATORY-V3.2  TRI_M2
+B1_no_displacement_cost -0.564    0.442 0.953    0.0      0.165        -0.195  -0.317  -0.086             0.144       0.048       0.214          0.028    0.021    0.036               0.312         0.194         0.418 EXPLORATORY-V3.2  TRI_M2
+         B1_single_pass -0.766    0.584 0.979    0.0      0.450         0.006  -0.060   0.085             0.002      -0.010       0.012          0.002    0.001    0.004               0.028        -0.029         0.092 EXPLORATORY-V3.2  TRI_M2
+         B1_coarse_grid -0.700    0.538 0.979    0.0      0.394        -0.059  -0.162   0.028             0.048       0.008       0.084          0.003   -0.000    0.006               0.083        -0.033         0.188 EXPLORATORY-V3.2  TRI_M2
+                  RS_tm -0.882    0.384 0.968    0.0      0.156         0.122  -0.062   0.305             0.201       0.135       0.284          0.014    0.011    0.017               0.321         0.222         0.413 EXPLORATORY-V3.2  TRI_M2
+                     B3 -1.567    0.546 0.969    0.0      0.266         0.808   0.660   0.995             0.040      -0.013       0.096          0.013    0.007    0.018               0.211         0.156         0.271 EXPLORATORY-V3.2  TRI_M2
+                     B6 -1.503    0.641 0.983    0.0      0.422         0.743   0.432   1.070            -0.056      -0.143       0.025         -0.002   -0.006    0.003               0.055        -0.083         0.195 EXPLORATORY-V3.2  TRI_M2
+B1 search beats time-matched random search on R_cc: False | composite B1-RS >= 0 (CI lo): 0.2222222222222222
+
+R3 matrix (R_cc):
+scored_under                M1     M2     M3  S_BRE  S_MAC  S_VIE
+stratum optimised_under                                          
+PD      M1               0.958  0.949  0.925  0.931  0.958  0.936
+        S_BRE            0.657  0.884  0.913  0.956  0.657  0.869
+        S_MAC            0.958  0.949  0.925  0.931  0.958  0.936
+        S_VIE            0.617  0.959  0.796  0.818  0.617  0.962
+TRI     M1               0.915 -1.019  0.326  0.347  0.915    NaN
+        S_BRE            0.734 -0.758  0.918  0.921  0.734    NaN
+        S_MAC            0.915 -1.019  0.326  0.347  0.915    NaN
+stratum  diag_Rcc  offdiag_Rcc  transfer_ratio  ratio_lo  ratio_hi  transfer_holds   n
+     PD     0.958        0.848           0.885     0.823     0.930            True 212
+    TRI     0.916        0.094           0.102    -0.273     0.361           False 116

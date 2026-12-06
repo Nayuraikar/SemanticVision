@@ -1,0 +1,20 @@
+23:45:24 industrial protan industrial protan0.5 standard ok settled=false Rall=0 t1=0
+23:47:31 industrial protan industrial protan0.5 enhanced ok settled=false Rall=0 t1=4
+23:49:38 industrial protan industrial protan0.5 b1 ok settled=false Rall=0 t1=0
+23:49:38 done industrial protan 470s
+23:52:24 railway protan railway protan0.5 standard ok settled=false Rall=0 t1=0
+23:54:29 railway protan railway protan0.5 enhanced ok settled=false Rall=0 t1=1
+23:56:34 railway protan railway protan0.5 b1 ok settled=false Rall=0 t1=0
+23:56:34 done railway protan 413s
+00:00:15 hospital protan hospital protan0.5 standard ok settled=false Rall=0 t1=0
+00:02:24 hospital protan hospital protan0.5 enhanced ok settled=false Rall=0 t1=0
+00:04:30 hospital protan hospital protan0.5 b1 ok settled=false Rall=0 t1=0
+00:04:30 done hospital protan 473s
+00:07:01 airport protan airport protan0.5 standard ok settled=false Rall=NaN t1=0
+00:09:04 airport protan airport protan0.5 enhanced ok settled=false Rall=NaN t1=0
+00:11:08 airport protan airport protan0.5 b1 ok settled=false Rall=NaN t1=0
+00:11:08 done airport protan 395s
+00:14:34 supermarket protan supermarket protan0.5 standard ok settled=false Rall=0 t1=0
+00:16:43 supermarket protan supermarket protan0.5 enhanced ok settled=false Rall=0.0007 t1=0
+00:18:54 supermarket protan supermarket protan0.5 b1 ok settled=false Rall=0 t1=0
+00:18:54 done supermarket protan 463s

@@ -1,0 +1,41 @@
+syn_grid27                   distances=    9720 cpu_identical=12/12 | metal vs seq: dE00=4.50e-12 lab=3.28e-12 cpu_fallback_pairs=13 | gpu_configs_ok=9/9 ok
+syn_refine6                  distances=    1200 cpu_identical=12/12 | metal vs seq: dE00=1.82e-12 lab=1.83e-12 cpu_fallback_pairs=9 | gpu_configs_ok=9/9 ok
+syn_all_models_adapted       distances=  480000 cpu_identical=12/12 | metal vs seq: dE00=2.49e-11 lab=1.41e-11 cpu_fallback_pairs=1481 | gpu_configs_ok=9/9 ok
+syn_all_models_unadapted     distances=  480000 cpu_identical=12/12 | metal vs seq: dE00=1.64e-11 lab=3.89e-12 cpu_fallback_pairs=2032 | gpu_configs_ok=9/9 ok
+syn_large                    distances= 4128768 cpu_identical=12/12 | metal vs seq: dE00=9.68e-12 lab=3.77e-12 cpu_fallback_pairs=19580 | gpu_configs_ok=9/9 ok
+syn_edges_adapted            distances=   15625 cpu_identical=12/12 | metal vs seq: dE00=2.98e-12 lab=2.35e-12 cpu_fallback_pairs=4555 | gpu_configs_ok=9/9 ok
+syn_edges_unadapted          distances=   15625 cpu_identical=12/12 | metal vs seq: dE00=3.21e-12 lab=2.33e-12 cpu_fallback_pairs=9662 | gpu_configs_ok=9/9 ok
+app_viewer_traffic_150       distances=  385842 cpu_identical=12/12 | metal vs seq: dE00=1.44e-12 lab=2.61e-12 cpu_fallback_pairs=1000 | gpu_configs_ok=9/9 ok
+app_viewer_traffic_384       distances=  501835 cpu_identical=12/12 | metal vs seq: dE00=1.98e-12 lab=2.61e-12 cpu_fallback_pairs=13732 | gpu_configs_ok=9/9 ok
+app_traffic_night            distances= 3828370 cpu_identical=12/12 | metal vs seq: dE00=2.32e-12 lab=2.05e-12 cpu_fallback_pairs=546 | gpu_configs_ok=9/9 ok
+app_traffic_fog              distances=  354590 cpu_identical=12/12 | metal vs seq: dE00=9.16e-12 lab=2.55e-12 cpu_fallback_pairs=38440 | gpu_configs_ok=9/9 ok
+app_traffic_rain             distances=  354590 cpu_identical=12/12 | metal vs seq: dE00=3.17e-12 lab=2.12e-12 cpu_fallback_pairs=6499 | gpu_configs_ok=9/9 ok
+app_dashboard_normal         distances=  159265 cpu_identical=12/12 | metal vs seq: dE00=4.84e-12 lab=2.01e-12 cpu_fallback_pairs=2241 | gpu_configs_ok=9/9 ok
+app_toy_scene                distances=    1806 cpu_identical=12/12 | metal vs seq: dE00=1.02e-12 lab=1.83e-12 cpu_fallback_pairs=0 | gpu_configs_ok=9/9 ok
+
+config           runs identical max|dE00-seq| max|Lab-seq|  vs_python(general / near-neutral / lab)  slices_ok
+seq                14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+neon               14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp1-static        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp2-static        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp4-static        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp6-static        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp8-static        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp10-static       14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp4-guided        14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp10-guided       14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp10-dynamic      14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+omp10-threshold    14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  
+metal              14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  
+hybrid-omp-000     14        14     0.00e+00     0.00e+00  1.79e-11 / 2.07e-06 / 6.04e-13  14/14
+hybrid-omp-025     14         2     1.10e-11     8.66e-12  1.79e-11 / 2.07e-06 / 8.93e-12  14/14
+hybrid-omp-050     14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+hybrid-omp-075     14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+hybrid-omp-090     14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+hybrid-omp-100     14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+hybrid-neon-050    14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+hybrid-seq-050     14         0     2.49e-11     1.41e-11  2.45e-11 / 2.07e-06 / 1.42e-11  14/14
+tolerances (unchanged): dE00 1e-09, near-neutral 1e-05, Lab 1e-10
+PASS (294 runs)
+-> bench/results/pagp_verify/20261205-145820-verify
+timeout 900 .venv/bin/python -m native.verify  54.06s user 9.62s system 142% cpu 44.570 total

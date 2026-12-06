@@ -1,0 +1,1 @@
+objects in scene 167, visible 37, near pairs 535, confusable pairs 86, movable confusable pairs 86, tier1 objects 0 (deutan1.0 enhanced cam0)

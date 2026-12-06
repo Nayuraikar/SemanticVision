@@ -1,0 +1,246 @@
+      ref|none min_de00               2.6021 [1.5612, 3.6430] n=10
+      ref|none success_rate           0.0000 [0.0000, 0.0000] n=10
+      ref|none deviation              0.0000 [0.0000, 0.0000] n=10
+      ref|none worst_deg              0.0000 [0.0000, 0.0000] n=10
+      ref|none min_cell               2.5070 [1.4835, 3.5305] n=10
+ correct|point min_de00               9.4111 [7.4548, 11.3674] n=10
+ correct|point success_rate           0.9958 [0.9864, 1.0053] n=10
+ correct|point deviation              5.5019 [5.1367, 5.8672] n=10
+ correct|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+ correct|point min_cell               8.5773 [6.3691, 10.7854] n=10
+  correct|cvar min_de00               8.4280 [6.6007, 10.2552] n=10
+  correct|cvar success_rate           0.9958 [0.9864, 1.0053] n=10
+  correct|cvar deviation              5.0211 [4.4346, 5.6076] n=10
+  correct|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+  correct|cvar min_cell               7.4191 [5.2427, 9.5954] n=10
+ correct|worst min_de00               8.0194 [6.3947, 9.6441] n=10
+ correct|worst success_rate           0.9958 [0.9864, 1.0053] n=10
+ correct|worst deviation              4.9211 [4.4948, 5.3474] n=10
+ correct|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+ correct|worst min_cell               6.9106 [4.8866, 8.9346] n=10
+wide_correct|point min_de00               9.4380 [7.4488, 11.4272] n=10
+wide_correct|point success_rate           0.9958 [0.9864, 1.0053] n=10
+wide_correct|point deviation              5.4854 [5.0800, 5.8907] n=10
+wide_correct|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+wide_correct|point min_cell               8.6779 [6.4742, 10.8816] n=10
+wide_correct|cvar min_de00               7.4684 [5.2237, 9.7132] n=10
+wide_correct|cvar success_rate           0.9097 [0.7922, 1.0272] n=10
+wide_correct|cvar deviation              4.4285 [3.4759, 5.3811] n=10
+wide_correct|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+wide_correct|cvar min_cell               6.2865 [3.6339, 8.9391] n=10
+wide_correct|worst min_de00               5.6281 [3.8044, 7.4519] n=10
+wide_correct|worst success_rate           0.4719 [0.2146, 0.7292] n=10
+wide_correct|worst deviation              3.4071 [2.3379, 4.4763] n=10
+wide_correct|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+wide_correct|worst min_cell               4.3628 [2.2736, 6.4519] n=10
+sev_over|point min_de00               8.9202 [7.1771, 10.6634] n=10
+sev_over|point success_rate           0.9917 [0.9728, 1.0105] n=10
+sev_over|point deviation              5.4029 [4.8656, 5.9402] n=10
+sev_over|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+sev_over|point min_cell               8.0745 [6.1137, 10.0354] n=10
+ sev_over|cvar min_de00               7.9671 [6.2290, 9.7052] n=10
+ sev_over|cvar success_rate           0.9875 [0.9592, 1.0158] n=10
+ sev_over|cvar deviation              5.1247 [4.4858, 5.7636] n=10
+ sev_over|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+ sev_over|cvar min_cell               6.8997 [4.8947, 8.9047] n=10
+sev_over|worst min_de00               7.3642 [5.4888, 9.2396] n=10
+sev_over|worst success_rate           0.9764 [0.9407, 1.0121] n=10
+sev_over|worst deviation              5.0829 [4.3743, 5.7915] n=10
+sev_over|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+sev_over|worst min_cell               6.3730 [4.3059, 8.4401] n=10
+sev_under|point min_de00               8.7561 [6.9326, 10.5795] n=10
+sev_under|point success_rate           0.9917 [0.9728, 1.0105] n=10
+sev_under|point deviation              5.3063 [4.9886, 5.6239] n=10
+sev_under|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+sev_under|point min_cell               7.7571 [5.7265, 9.7877] n=10
+sev_under|cvar min_de00               8.3425 [6.2821, 10.4029] n=10
+sev_under|cvar success_rate           0.9958 [0.9864, 1.0053] n=10
+sev_under|cvar deviation              4.9124 [4.3431, 5.4817] n=10
+sev_under|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+sev_under|cvar min_cell               7.1131 [4.8000, 9.4263] n=10
+sev_under|worst min_de00               7.8232 [5.7403, 9.9060] n=10
+sev_under|worst success_rate           0.9958 [0.9864, 1.0053] n=10
+sev_under|worst deviation              4.4196 [3.7336, 5.1057] n=10
+sev_under|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+sev_under|worst min_cell               6.5094 [4.1738, 8.8449] n=10
+narrow_wrong|point min_de00               9.0073 [7.2966, 10.7180] n=10
+narrow_wrong|point success_rate           0.9917 [0.9728, 1.0105] n=10
+narrow_wrong|point deviation              5.5603 [5.1793, 5.9412] n=10
+narrow_wrong|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+narrow_wrong|point min_cell               8.1365 [6.1906, 10.0823] n=10
+narrow_wrong|cvar min_de00               8.7294 [6.9815, 10.4772] n=10
+narrow_wrong|cvar success_rate           0.9917 [0.9728, 1.0105] n=10
+narrow_wrong|cvar deviation              5.4849 [5.0618, 5.9080] n=10
+narrow_wrong|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+narrow_wrong|cvar min_cell               7.8725 [5.8917, 9.8533] n=10
+narrow_wrong|worst min_de00               8.5155 [6.7202, 10.3108] n=10
+narrow_wrong|worst success_rate           0.9917 [0.9728, 1.0105] n=10
+narrow_wrong|worst deviation              5.3778 [4.8955, 5.8601] n=10
+narrow_wrong|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+narrow_wrong|worst min_cell               7.7787 [5.7871, 9.7704] n=10
+wide_wrong|point min_de00               8.7821 [6.9245, 10.6397] n=10
+wide_wrong|point success_rate           0.9917 [0.9728, 1.0105] n=10
+wide_wrong|point deviation              5.4336 [5.0087, 5.8584] n=10
+wide_wrong|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+wide_wrong|point min_cell               7.8977 [5.7781, 10.0172] n=10
+wide_wrong|cvar min_de00               5.3593 [3.6961, 7.0226] n=10
+wide_wrong|cvar success_rate           0.4931 [0.2311, 0.7550] n=10
+wide_wrong|cvar deviation              3.5624 [2.6529, 4.4718] n=10
+wide_wrong|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+wide_wrong|cvar min_cell               4.2119 [2.3758, 6.0479] n=10
+wide_wrong|worst min_de00               3.4411 [2.1434, 4.7387] n=10
+wide_wrong|worst success_rate           0.2167 [-0.0350, 0.4683] n=10
+wide_wrong|worst deviation              1.9623 [0.9019, 3.0228] n=10
+wide_wrong|worst worst_deg              0.0255 [-0.0322, 0.0833] n=10
+wide_wrong|worst min_cell               2.7615 [1.5661, 3.9570] n=10
+type_ambiguous|point min_de00               8.9402 [7.2569, 10.6236] n=10
+type_ambiguous|point success_rate           0.9958 [0.9864, 1.0053] n=10
+type_ambiguous|point deviation              5.4990 [5.1188, 5.8791] n=10
+type_ambiguous|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+type_ambiguous|point min_cell               8.0981 [6.2664, 9.9299] n=10
+type_ambiguous|cvar min_de00               8.4860 [6.7715, 10.2006] n=10
+type_ambiguous|cvar success_rate           0.9958 [0.9864, 1.0053] n=10
+type_ambiguous|cvar deviation              5.2353 [4.6468, 5.8237] n=10
+type_ambiguous|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+type_ambiguous|cvar min_cell               7.3429 [5.2712, 9.4145] n=10
+type_ambiguous|worst min_de00               8.0776 [6.3986, 9.7567] n=10
+type_ambiguous|worst success_rate           0.9958 [0.9864, 1.0053] n=10
+type_ambiguous|worst deviation              5.1704 [4.5109, 5.8300] n=10
+type_ambiguous|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+type_ambiguous|worst min_cell               7.0328 [4.9846, 9.0811] n=10
+wrong_type|point min_de00               8.8439 [7.3783, 10.3095] n=10
+wrong_type|point success_rate           0.9958 [0.9864, 1.0053] n=10
+wrong_type|point deviation              5.4554 [5.0910, 5.8198] n=10
+wrong_type|point worst_deg              0.0000 [0.0000, 0.0000] n=10
+wrong_type|point min_cell               8.0320 [6.3951, 9.6689] n=10
+wrong_type|cvar min_de00               7.8005 [6.5242, 9.0768] n=10
+wrong_type|cvar success_rate           0.9958 [0.9864, 1.0053] n=10
+wrong_type|cvar deviation              4.9316 [4.2503, 5.6129] n=10
+wrong_type|cvar worst_deg              0.0000 [0.0000, 0.0000] n=10
+wrong_type|cvar min_cell               6.8301 [5.3576, 8.3027] n=10
+wrong_type|worst min_de00               7.3316 [5.9248, 8.7384] n=10
+wrong_type|worst success_rate           0.9958 [0.9864, 1.0053] n=10
+wrong_type|worst deviation              4.5513 [3.7013, 5.4012] n=10
+wrong_type|worst worst_deg              0.0000 [0.0000, 0.0000] n=10
+wrong_type|worst min_cell               6.1822 [4.6925, 7.6718] n=10
+ref|none vs correct|point min_de00: diff=-6.8090 t_p=1.85e-06 w_p=0.00195
+ref|none vs correct|point success_rate: diff=-0.9958 t_p=2e-18 w_p=0.00195
+ref|none vs correct|point deviation: diff=-5.5019 t_p=7.97e-11 w_p=0.00195
+ref|none vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+ref|none vs correct|point min_cell: diff=-6.0703 t_p=2.52e-05 w_p=0.00195
+correct|cvar vs correct|point min_de00: diff=-0.9831 t_p=0.000706 w_p=0.00195
+correct|cvar vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+correct|cvar vs correct|point deviation: diff=-0.4808 t_p=0.0166 w_p=0.00977
+correct|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+correct|cvar vs correct|point min_cell: diff=-1.1582 t_p=0.000258 w_p=0.00195
+correct|worst vs correct|point min_de00: diff=-1.3917 t_p=0.000477 w_p=0.00195
+correct|worst vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+correct|worst vs correct|point deviation: diff=-0.5808 t_p=0.00118 w_p=0.00391
+correct|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+correct|worst vs correct|point min_cell: diff=-1.6667 t_p=5.03e-06 w_p=0.00195
+wide_correct|point vs correct|point min_de00: diff=0.0269 t_p=0.725 w_p=1
+wide_correct|point vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+wide_correct|point vs correct|point deviation: diff=-0.0166 t_p=0.843 w_p=0.695
+wide_correct|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wide_correct|point vs correct|point min_cell: diff=0.1006 t_p=0.47 w_p=0.82
+wide_correct|cvar vs correct|point min_de00: diff=-1.9426 t_p=0.00104 w_p=0.00391
+wide_correct|cvar vs correct|point success_rate: diff=-0.0861 t_p=0.131 w_p=0.25
+wide_correct|cvar vs correct|point deviation: diff=-1.0734 t_p=0.0136 w_p=0.00586
+wide_correct|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wide_correct|cvar vs correct|point min_cell: diff=-2.2908 t_p=0.000865 w_p=0.00391
+wide_correct|worst vs correct|point min_de00: diff=-3.7829 t_p=0.000941 w_p=0.00391
+wide_correct|worst vs correct|point success_rate: diff=-0.5239 t_p=0.00131 w_p=0.00781
+wide_correct|worst vs correct|point deviation: diff=-2.0948 t_p=0.000754 w_p=0.00391
+wide_correct|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wide_correct|worst vs correct|point min_cell: diff=-4.2145 t_p=0.000399 w_p=0.00391
+sev_over|point vs correct|point min_de00: diff=-0.4908 t_p=0.027 w_p=0.0371
+sev_over|point vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+sev_over|point vs correct|point deviation: diff=-0.0990 t_p=0.57 w_p=0.625
+sev_over|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_over|point vs correct|point min_cell: diff=-0.5027 t_p=0.0332 w_p=0.0488
+sev_over|cvar vs correct|point min_de00: diff=-1.4440 t_p=0.000121 w_p=0.00195
+sev_over|cvar vs correct|point success_rate: diff=-0.0083 t_p=0.343 w_p=1
+sev_over|cvar vs correct|point deviation: diff=-0.3772 t_p=0.0722 w_p=0.0195
+sev_over|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_over|cvar vs correct|point min_cell: diff=-1.6776 t_p=6.99e-05 w_p=0.00391
+sev_over|worst vs correct|point min_de00: diff=-2.0468 t_p=2e-05 w_p=0.00195
+sev_over|worst vs correct|point success_rate: diff=-0.0194 t_p=0.173 w_p=0.5
+sev_over|worst vs correct|point deviation: diff=-0.4190 t_p=0.094 w_p=0.084
+sev_over|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_over|worst vs correct|point min_cell: diff=-2.2043 t_p=6.32e-06 w_p=0.00195
+sev_under|point vs correct|point min_de00: diff=-0.6550 t_p=0.0336 w_p=0.00391
+sev_under|point vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+sev_under|point vs correct|point deviation: diff=-0.1956 t_p=0.0826 w_p=0.084
+sev_under|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_under|point vs correct|point min_cell: diff=-0.8202 t_p=0.0147 w_p=0.00586
+sev_under|cvar vs correct|point min_de00: diff=-1.0686 t_p=0.00769 w_p=0.00195
+sev_under|cvar vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+sev_under|cvar vs correct|point deviation: diff=-0.5895 t_p=0.00991 w_p=0.00195
+sev_under|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_under|cvar vs correct|point min_cell: diff=-1.4641 t_p=0.000661 w_p=0.00195
+sev_under|worst vs correct|point min_de00: diff=-1.5879 t_p=0.00711 w_p=0.00195
+sev_under|worst vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+sev_under|worst vs correct|point deviation: diff=-1.0823 t_p=0.000533 w_p=0.00195
+sev_under|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+sev_under|worst vs correct|point min_cell: diff=-2.0679 t_p=0.00118 w_p=0.00195
+narrow_wrong|point vs correct|point min_de00: diff=-0.4038 t_p=0.0923 w_p=0.16
+narrow_wrong|point vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+narrow_wrong|point vs correct|point deviation: diff=0.0583 t_p=0.468 w_p=0.322
+narrow_wrong|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+narrow_wrong|point vs correct|point min_cell: diff=-0.4408 t_p=0.074 w_p=0.16
+narrow_wrong|cvar vs correct|point min_de00: diff=-0.6817 t_p=0.00613 w_p=0.00195
+narrow_wrong|cvar vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+narrow_wrong|cvar vs correct|point deviation: diff=-0.0171 t_p=0.699 w_p=0.322
+narrow_wrong|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+narrow_wrong|cvar vs correct|point min_cell: diff=-0.7048 t_p=0.00369 w_p=0.00195
+narrow_wrong|worst vs correct|point min_de00: diff=-0.8956 t_p=0.00155 w_p=0.00195
+narrow_wrong|worst vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+narrow_wrong|worst vs correct|point deviation: diff=-0.1241 t_p=0.145 w_p=0.105
+narrow_wrong|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+narrow_wrong|worst vs correct|point min_cell: diff=-0.7985 t_p=0.00269 w_p=0.00195
+wide_wrong|point vs correct|point min_de00: diff=-0.6290 t_p=0.00549 w_p=0.00586
+wide_wrong|point vs correct|point success_rate: diff=-0.0042 t_p=0.343 w_p=1
+wide_wrong|point vs correct|point deviation: diff=-0.0684 t_p=0.347 w_p=0.695
+wide_wrong|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wide_wrong|point vs correct|point min_cell: diff=-0.6796 t_p=0.00311 w_p=0.00586
+wide_wrong|cvar vs correct|point min_de00: diff=-4.0517 t_p=4.21e-05 w_p=0.00195
+wide_wrong|cvar vs correct|point success_rate: diff=-0.5028 t_p=0.00197 w_p=0.00781
+wide_wrong|cvar vs correct|point deviation: diff=-1.9396 t_p=0.000447 w_p=0.00391
+wide_wrong|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wide_wrong|cvar vs correct|point min_cell: diff=-4.3654 t_p=1.58e-05 w_p=0.00195
+wide_wrong|worst vs correct|point min_de00: diff=-5.9700 t_p=1.01e-05 w_p=0.00195
+wide_wrong|worst vs correct|point success_rate: diff=-0.7792 t_p=6.24e-05 w_p=0.00391
+wide_wrong|worst vs correct|point deviation: diff=-3.5396 t_p=3.05e-05 w_p=0.00195
+wide_wrong|worst vs correct|point worst_deg: diff=0.0255 t_p=0.343 w_p=1
+wide_wrong|worst vs correct|point min_cell: diff=-5.8157 t_p=3.17e-05 w_p=0.00195
+type_ambiguous|point vs correct|point min_de00: diff=-0.4708 t_p=0.0714 w_p=0.084
+type_ambiguous|point vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|point vs correct|point deviation: diff=-0.0030 t_p=0.975 w_p=0.77
+type_ambiguous|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|point vs correct|point min_cell: diff=-0.4791 t_p=0.0538 w_p=0.0195
+type_ambiguous|cvar vs correct|point min_de00: diff=-0.9250 t_p=0.00455 w_p=0.00391
+type_ambiguous|cvar vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|cvar vs correct|point deviation: diff=-0.2667 t_p=0.0783 w_p=0.0195
+type_ambiguous|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|cvar vs correct|point min_cell: diff=-1.2344 t_p=4.41e-05 w_p=0.00195
+type_ambiguous|worst vs correct|point min_de00: diff=-1.3334 t_p=0.000548 w_p=0.00195
+type_ambiguous|worst vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|worst vs correct|point deviation: diff=-0.3315 t_p=0.0817 w_p=0.0371
+type_ambiguous|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+type_ambiguous|worst vs correct|point min_cell: diff=-1.5444 t_p=2.58e-05 w_p=0.00195
+wrong_type|point vs correct|point min_de00: diff=-0.5672 t_p=0.0964 w_p=0.105
+wrong_type|point vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+wrong_type|point vs correct|point deviation: diff=-0.0465 t_p=0.542 w_p=0.625
+wrong_type|point vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wrong_type|point vs correct|point min_cell: diff=-0.5453 t_p=0.101 w_p=0.0273
+wrong_type|cvar vs correct|point min_de00: diff=-1.6105 t_p=0.00563 w_p=0.00195
+wrong_type|cvar vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+wrong_type|cvar vs correct|point deviation: diff=-0.5703 t_p=0.0258 w_p=0.0645
+wrong_type|cvar vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wrong_type|cvar vs correct|point min_cell: diff=-1.7472 t_p=0.00211 w_p=0.00195
+wrong_type|worst vs correct|point min_de00: diff=-2.0795 t_p=0.00268 w_p=0.00195
+wrong_type|worst vs correct|point success_rate: diff=0.0000 t_p=1 w_p=nan
+wrong_type|worst vs correct|point deviation: diff=-0.9507 t_p=0.0153 w_p=0.00195
+wrong_type|worst vs correct|point worst_deg: diff=0.0000 t_p=1 w_p=nan
+wrong_type|worst vs correct|point min_cell: diff=-2.3951 t_p=0.000553 w_p=0.00195
+-> docs/final_eval_v3/data/bench/profile_error

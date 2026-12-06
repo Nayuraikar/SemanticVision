@@ -1,0 +1,117 @@
+{
+ "floor_main": {
+  "class": "floor",
+  "role": "surface_path"
+ },
+ "wall_back": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "wall_left": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "counter_1a": {
+  "class": "counter",
+  "role": "structure_decor"
+ },
+ "counter_1b": {
+  "class": "counter",
+  "role": "structure_decor"
+ },
+ "fridge_2a": {
+  "class": "fridge",
+  "role": "structure_decor"
+ },
+ "fridge_2b": {
+  "class": "fridge",
+  "role": "structure_decor"
+ },
+ "vegetable_crate_3a": {
+  "class": "vegetable crate",
+  "role": "interactive"
+ },
+ "vegetable_crate_3b": {
+  "class": "vegetable crate",
+  "role": "interactive"
+ },
+ "pot_4a": {
+  "class": "pot",
+  "role": "interactive"
+ },
+ "pot_4b": {
+  "class": "pot",
+  "role": "interactive"
+ },
+ "tray_5a": {
+  "class": "tray",
+  "role": "interactive"
+ },
+ "tray_5b": {
+  "class": "tray",
+  "role": "interactive"
+ },
+ "indicator_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "indicator_0_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_0_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_0_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_1_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "indicator_1_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_1_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "indicator_1_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "fire_extinguisher_2": {
+  "class": "fire extinguisher",
+  "role": "interactive",
+  "task_tags": [
+   "hazard"
+  ]
+ }
+}

@@ -1,0 +1,277 @@
+[
+ [
+  "tables/07_v3_V2_controls.tex",
+  "docs/final_eval_v3/tables/V2_controls.tex",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)"
+ ],
+ [
+  "tables/07_v3_V3_matched.tex",
+  "docs/final_eval_v3/tables/V3_matched.tex",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)"
+ ],
+ [
+  "tables/09_v3_bench_allocator_quality.tex",
+  "docs/final_eval_v3/tables/bench_allocator_quality.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_calibration_recovery.tex",
+  "docs/final_eval_v3/tables/bench_calibration_recovery.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_k3_ablation.tex",
+  "docs/final_eval_v3/tables/bench_k3_ablation.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_metric_disagreement.tex",
+  "docs/final_eval_v3/tables/bench_metric_disagreement.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_profile_error.tex",
+  "docs/final_eval_v3/tables/bench_profile_error.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_solver_compare.tex",
+  "docs/final_eval_v3/tables/bench_solver_compare.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/09_v3_bench_stability_ablation.tex",
+  "docs/final_eval_v3/tables/bench_stability_ablation.tex",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)"
+ ],
+ [
+  "tables/07_v3_conf_ablation_B1.tex",
+  "docs/final_eval_v3/tables/conf_ablation_B1.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_conf_conditions.tex",
+  "docs/final_eval_v3/tables/conf_conditions.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_conf_heldout_H.tex",
+  "docs/final_eval_v3/tables/conf_heldout_H.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_conf_hypotheses.tex",
+  "docs/final_eval_v3/tables/conf_hypotheses.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/11_v3_pagp_cpu.tex",
+  "docs/final_eval_v3/tables/pagp_cpu.tex",
+  "UNAFFECTED-BY-ID-BUG; CONFIRMATORY-V3.1 (load not idle)"
+ ],
+ [
+  "tables/01_v3_related_work.tex",
+  "docs/final_eval_v3/tables/related_work.tex",
+  "NOT-A-RESULT (feature comparison)"
+ ],
+ [
+  "tables/07_v3_smoke_conditions.tex",
+  "docs/final_eval_v3/tables/smoke_conditions.tex",
+  "smoke/pilot run (old masks); EXPLORATORY"
+ ],
+ [
+  "tables/07_v3_smoke_hypotheses.tex",
+  "docs/final_eval_v3/tables/smoke_hypotheses.tex",
+  "smoke/pilot run (old masks); EXPLORATORY"
+ ],
+ [
+  "tables/07_v3_v3x_vs_B1.tex",
+  "docs/final_eval_v3/tables/v3x_vs_B1.tex",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)"
+ ],
+ [
+  "tables/07_v3_2_r1_metrics_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_metrics_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_2_r1_metrics_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_metrics_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r1_metrics_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_metrics_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r1_v2_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_v2_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_2_r1_v2_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_v2_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r1_v2_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r1_v2_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r2_matched_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_matched_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_2_r2_matched_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_matched_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r2_matched_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_matched_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r2_pareto_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_pareto_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_2_r2_pareto_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_pareto_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r2_pareto_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r2_pareto_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_PD_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_PD_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_PD_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_PD_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_PD_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_PD_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_TRI_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_TRI_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_TRI_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_TRI_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/08_v3_2_r3_matrix_TRI_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r3_matrix_TRI_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r4_contrasts_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r4_contrasts_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v3_2_r4_contrasts_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r4_contrasts_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/07_v3_2_r4_contrasts_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r4_contrasts_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/09_v3_2_r6_ablation_conf32.tex",
+  "docs/final_eval_v3/v3_2/tables/r6_ablation_conf32.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/09_v3_2_r6_ablation_expl.tex",
+  "docs/final_eval_v3/v3_2/tables/r6_ablation_expl.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/09_v3_2_r6_ablation_pool.tex",
+  "docs/final_eval_v3/v3_2/tables/r6_ablation_pool.tex",
+  "EXPLORATORY or pooled (old masks)"
+ ],
+ [
+  "tables/08_v3_3_n1_auc_PD_HO.tex",
+  "docs/final_eval_v3/v3_3/tables/n1_auc_PD_HO.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n1_methods_PD_HO.tex",
+  "docs/final_eval_v3/v3_3/tables/n1_methods_PD_HO.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n1_methods_PD_in.tex",
+  "docs/final_eval_v3/v3_3/tables/n1_methods_PD_in.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n1_ranks.tex",
+  "docs/final_eval_v3/v3_3/tables/n1_ranks.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n2_hypervolume.tex",
+  "docs/final_eval_v3/v3_3/tables/n2_hypervolume.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n2_matched.tex",
+  "docs/final_eval_v3/v3_3/tables/n2_matched.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n3_matrix.tex",
+  "docs/final_eval_v3/v3_3/tables/n3_matrix.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/08_v3_3_n3_ratios.tex",
+  "docs/final_eval_v3/v3_3/tables/n3_ratios.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v4_conf_conditions.tex",
+  "docs/final_eval_v4/data/rescored/v3root/tables/conf_conditions.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/07_v4_conf_hypotheses.tex",
+  "docs/final_eval_v4/data/rescored/v3root/tables/conf_hypotheses.tex",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)"
+ ],
+ [
+  "tables/10_v4_methods.tex",
+  "docs/final_eval_v4/tables/methods.tex",
+  "V4 INCOMPLETE (G=1 scene); EXPLORATORY/NOT ESTIMABLE"
+ ],
+ [
+  "tables/10_v4_primary.tex",
+  "docs/final_eval_v4/tables/primary.tex",
+  "V4 INCOMPLETE (G=1 scene); EXPLORATORY/NOT ESTIMABLE"
+ ],
+ [
+  "tables/10_v4_tasks.tex",
+  "docs/final_eval_v4/tables/tasks.tex",
+  "V4 INCOMPLETE (G=1 scene); EXPLORATORY/NOT ESTIMABLE"
+ ]
+]

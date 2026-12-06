@@ -1,0 +1,8 @@
+           day train_pairs            3.3333 [2.0820, 4.5847] n=12
+         night train_pairs            4.3333 [2.7459, 5.9208] n=12
+           fog train_pairs            4.5833 [3.3883, 5.7784] n=12
+          rain train_pairs            5.0833 [3.5638, 6.6029] n=12
+night vs day train_pairs: diff=1.0000 t_p=0.191 w_p=0.231
+fog vs day train_pairs: diff=1.2500 t_p=0.014 w_p=0.0215
+rain vs day train_pairs: diff=1.7500 t_p=0.00303 w_p=0.00879
+-> docs/final_eval/data/bench/traffic_census

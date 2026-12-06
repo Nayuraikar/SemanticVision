@@ -1,0 +1,192 @@
+
+ RUN  v2.1.9 /Users/nayana/Downloads/SemanticVision/viewer
+
+stdout | src/live/tier1.test.ts > lockTier1 > protan 0.5: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked protan 0.5: 1 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > protan 0.7: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked protan 0.7: 1 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > protan 1: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked protan 1: 3 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > deutan 0.5: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked deutan 0.5: 2 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > deutan 0.7: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked deutan 0.7: 3 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > deutan 1: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked deutan 1: 3 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > tritan 0.5: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked tritan 0.5: 1 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > tritan 0.7: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked tritan 0.7: 1 Tier-1 material changes
+
+stdout | src/live/tier1.test.ts > lockTier1 > tritan 1: every Tier-1 object is exactly unchanged after the lock, Tier 2 still moves where it did
+TIER1 unlocked tritan 1: 1 Tier-1 material changes
+
+ ✓ src/live/tier1.test.ts (13 tests) 207ms
+ ✓ src/live/paletteCorrectorB1.test.ts (53 tests) 506ms
+stdout | src/live/integrityReal.test.ts > integrity decision on the real Road capture (DEV, real WebGL, Enhanced draw) > injected wrong colour (another object's colour drawn on this one): the bracket detects as many as the point predictor did
+REAL swap detection: point 14/17, bracket 14/17
+
+ ✓ src/live/integrityReal.test.ts (4 tests) 4ms
+stdout | src/live/integrityReal.test.ts > integrity decision on the real Road capture (DEV, real WebGL, Enhanced draw) > override not applied (after == before): not flagged by photometry (documented loss; object keeps its authored colour = safe fallback)
+REAL not-applied: point flagged 9/17; bracket 0
+
+ ↓ src/live/b1Eval.test.ts (1 test | 1 skipped)
+ ✓ src/live/integrityAudit.test.ts (8 tests) 3205ms
+   ✓ integrity audit: engine-level read-only record (software stand-in) > B1 run: every overridden measured object has a verdict, none failed, and the record changes no decision 3194ms
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > B1 is not rolled back or rejected because pairs it does not optimise become less separated; hard constraints and Tier 1 hold on what is drawn
+B1POLICY neverWorseWouldFlag=25 rollbacks=0 protection={"rejections":0,"restored":0,"violations":{"tier1":0,"integrity":0,"invalid":0},"phase":"none"}
+
+stdout | src/live/b1Engine.test.ts > B1 in the engine (software stand-in) > the B1 palette is applied to the scene objects themselves; Tier 1 exact at material and rendered level; one shot
+B1ENGINE rollbacks=0 hold=none worstRendered=25 err= objects=73 pairsFrom=ids moved=30 confusable=155 resolved=155 unresolved=0 worsened=0 rejected=0 ms=101.9 overrides=30
+B1APPLIED solver=30 drawn=30 takenBack=0 rollbacks=0
+
+stdout | src/live/tier1Lock.test.ts > rollback, engine level > one update damages two independent pairs: the real engine rolls both back and the picture heals
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_W_green (2 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted veh6_brake (5 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_S_green (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a genuine Tier-1 violation (a corrected object becomes Tier 1) is restored at once, stays restored, and the other corrections stay
+[correction v2] B1 guard: ground (tier1); reverted ground (1 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a genuine Tier-1 violation (a corrected object becomes Tier 1) is restored at once, stays restored, and the other corrections stay
+B1TIER1 id=ground solvesBefore=2 solvesNow=2 protection={"rejections":0,"restored":1,"violations":{"tier1":1,"integrity":0,"invalid":0},"phase":"holding"}
+
+stdout | src/live/tier1Lock.test.ts > rollback, engine level > one update damages two independent pairs: the real engine rolls both back and the picture heals
+ROLLBACK damaged=[["veh6_brake","veh5_brake"],["sig_E_green","sig_S_green"]] reverted=["sig_W_green","veh6_brake","sig_S_green"] worsenedPairsJudged=35
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a genuine Tier-1 violation (a corrected object becomes Tier 1) is restored at once, stays restored, and the other corrections stay
+[correction v2] B1 guard verified; hold on 1 object(s) released
+
+stdout | src/live/b1Engine.test.ts > B1 in the engine (software stand-in) > switching Standard -> B1 -> Standard: no stale overrides from the previous algorithm
+B1SWITCH standard=27 b1=30 standardAgain=26 leftoverB1=0
+
+stdout | src/live/tier1Lock.test.ts > rollback, engine level > final state: after the rollback is verified and the scene settles, no damaged pair is worsened and no victim is recoloured
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_W_green (2 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted veh6_brake (5 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_S_green (2 objects)
+
+stdout | src/live/b1Engine.test.ts > B1 in the engine (software stand-in) > rendering damage under B1 (Phase 3D): the integrity guard rolls the damaged object back at once and holds it; the never-worse rule and its hard-pair re-solve are not involved
+[correction v2] B1 guard: bystander1 (integrity); reverted bystander1 (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a wrong draw (an overridden object shown with another object's colour) is rolled back from the next frame; once the draw is right the hold is verified and released
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted bystander1 (2 objects)
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted mark_e (3 objects)
+
+stderr | src/live/b1Engine.test.ts > B1 in the engine (software stand-in) > rendering damage under B1 (Phase 3D): the integrity guard rolls the damaged object back at once and holds it; the never-worse rule and its hard-pair re-solve are not involved
+[correction v2] Correction rejected: B1 guard: bystander1 (integrity) failed again after the colours were put back; 30 objects keep their authored colours.
+
+stdout | src/live/b1Engine.test.ts > B1 in the engine (software stand-in) > rendering damage under B1 (Phase 3D): the integrity guard rolls the damaged object back at once and holds it; the never-worse rule and its hard-pair re-solve are not involved
+B1ROLLBACK rollbacks=1 phase=rejected error=Correction rejected: B1 guard: bystander1 (integrity) failed again after the colours were put back; 30 objects keep their authored colours.
+
+ ✓ src/live/b1Engine.test.ts (5 tests) 9693ms
+   ✓ B1 in the engine (software stand-in) > the B1 palette is applied to the scene objects themselves; Tier 1 exact at material and rendered level; one shot 3153ms
+   ✓ B1 in the engine (software stand-in) > deterministic: two runs on the same paused scene give the same palette 1859ms
+   ✓ B1 in the engine (software stand-in) > switching Standard -> B1 -> Standard: no stale overrides from the previous algorithm 2368ms
+   ✓ B1 in the engine (software stand-in) > rendering damage under B1 (Phase 3D): the integrity guard rolls the damaged object back at once and holds it; the never-worse rule and its hard-pair re-solve are not involved 2123ms
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a wrong draw (an overridden object shown with another object's colour) is rolled back from the next frame; once the draw is right the hold is verified and released
+[correction v2] B1 guard verified; hold on 5 object(s) released
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a wrong draw (an overridden object shown with another object's colour) is rolled back from the next frame; once the draw is right the hold is verified and released
+B1INTEGRITY transient: victims=2 backAfterRelease=2 drawn=30/30 rollbacks=2
+
+stdout | src/live/tier1Lock.test.ts > rollback, engine level > final state: after the rollback is verified and the scene settles, no damaged pair is worsened and no victim is recoloured
+ROLLBACKFINAL reverted=3 worstLeft=0 err=
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a draw that stays wrong: the candidate is rejected, EVERY object of it goes back to its authored colour immediately, it cannot come back on a later solve, and no more rollbacks happen
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted bystander1 (2 objects)
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted mark_e (3 objects)
+
+stderr | src/live/b1Protection.test.ts > B1 protection policy: engine level > a draw that stays wrong: the candidate is rejected, EVERY object of it goes back to its authored colour immediately, it cannot come back on a later solve, and no more rollbacks happen
+[correction v2] Correction rejected: B1 guard: bystander2 (integrity), mark_e (integrity) failed again after the colours were put back; 30 objects keep their authored colours.
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > a draw that stays wrong: the candidate is rejected, EVERY object of it goes back to its authored colour immediately, it cannot come back on a later solve, and no more rollbacks happen
+B1REJECT candidate=30 strayAfterRejection=0 protection={"rejections":1,"restored":30,"violations":{"tier1":0,"integrity":4,"invalid":0},"phase":"rejected"} rollbacks=2
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_W_green (2 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted veh6_brake (5 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_S_green (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard and Enhanced keep the never-worse rule: the same rendering damage rolls back, with no B1 guard involved
+[correction v2] rollback (damaged): 14 pair(s) fell below the rendered floor; reverted sig_S_red (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard and Enhanced keep the never-worse rule: the same rendering damage rolls back, with no B1 guard involved
+NEVERWORSE standard rollbacks=1 worst=14 protection={"rejections":0,"restored":2,"violations":{"tier1":0,"integrity":0,"invalid":0},"phase":"holding"}
+
+stderr | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails)
+[correction v2] Correction rejected: 11 pair(s) stayed worse than the original after 2 rollback(s); 29 objects keep their authored colours.
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted sig_W_green (2 objects)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted bystander1 (2 objects)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted ground (1 objects)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted veh6 (1 objects)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted sig_S_red (2 objects)
+[correction v2] rollback (stuck): 11 pair(s) fell below the rendered floor; reverted veh0_ind_r (16 objects)
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails) > the forced hard-pair re-solve lands during the hold and does not reapply the taken entries
+HOLD solvesDuringHold=7
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails) > unrelated objects keep receiving corrections while the hold is on
+HOLD unrelatedStillCorrected(min)=6
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails) > Phase 3D issue 1: a rejected candidate restores EVERY object of it (not only the held ones), at once, and none returns
+HOLD issue1 drawnBeforeRejection=24 heldAtRejection=29 framesChecked=79
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (persistent damage: verification fails) > failed verification escalates to rejection, reported, and stays bounded (no rollback after rejection)
+HOLD phases=["none","holding","probing","rejected"] rollbacks=9 rejectedAtFrame=243 framesAfter=80 error=Correction rejected: 11 pair(s) stayed worse than the original after 2 rollback(s); 29 objects keep their authored colours.
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (transient damage: verification succeeds)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_W_green (2 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted veh6_brake (5 objects)
+[correction v2] rollback (damaged): 35 pair(s) fell below the rendered floor; reverted sig_S_green (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard and Enhanced keep the never-worse rule: the same rendering damage rolls back, with no B1 guard involved
+[correction v2] rollback (damaged): 10 pair(s) fell below the rendered floor; reverted sig_S_red (2 objects)
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard and Enhanced keep the never-worse rule: the same rendering damage rolls back, with no B1 guard involved
+NEVERWORSE enhanced rollbacks=1 worst=10 protection={"rejections":0,"restored":2,"violations":{"tier1":0,"integrity":0,"invalid":0},"phase":"holding"}
+
+stdout | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard -> B1 (rejected) -> Standard: no stale override and no protection state carried over
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted bystander1 (2 objects)
+[correction v2] B1 guard: bystander2 (integrity), mark_e (integrity); reverted mark_e (3 objects)
+
+stderr | src/live/b1Protection.test.ts > B1 protection policy: engine level > Standard -> B1 (rejected) -> Standard: no stale override and no protection state carried over
+[correction v2] Correction rejected: B1 guard: bystander2 (integrity), mark_e (integrity) failed again after the colours were put back; 30 objects keep their authored colours.
+
+ ✓ src/live/b1Protection.test.ts (10 tests) 34937ms
+   ✓ B1 protection policy: engine level > B1 is not rolled back or rejected because pairs it does not optimise become less separated; hard constraints and Tier 1 hold on what is drawn 3105ms
+   ✓ B1 protection policy: engine level > a genuine Tier-1 violation (a corrected object becomes Tier 1) is restored at once, stays restored, and the other corrections stay 4320ms
+   ✓ B1 protection policy: engine level > a wrong draw (an overridden object shown with another object's colour) is rolled back from the next frame; once the draw is right the hold is verified and released 3316ms
+   ✓ B1 protection policy: engine level > a draw that stays wrong: the candidate is rejected, EVERY object of it goes back to its authored colour immediately, it cannot come back on a later solve, and no more rollbacks happen 6830ms
+   ✓ B1 protection policy: engine level > invalid solver output never reaches a material: NaN, out-of-gamut and unknown-id colours are dropped and counted; valid ones stay 1554ms
+   ✓ B1 protection policy: engine level > Standard and Enhanced keep the never-worse rule: the same rendering damage rolls back, with no B1 guard involved 12202ms
+   ✓ B1 protection policy: engine level > Standard -> B1 (rejected) -> Standard: no stale override and no protection state carried over 3603ms
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (transient damage: verification succeeds)
+[correction v2] rollback verified; hold on 6 object(s) released
+
+stdout | src/live/tier1Lock.test.ts > rollback hold, engine level (transient damage: verification succeeds) > verification succeeds: holding, then one probe, then the hold is released and corrections return
+HOLD transient sequence=["none","holding","probing","none"] rollbacks=3
+
+ ✓ src/live/tier1Lock.test.ts (12 tests | 1 skipped) 45326ms
+   ✓ rollback, engine level > one update damages two independent pairs: the real engine rolls both back and the picture heals 5008ms
+   ✓ rollback, engine level > final state: after the rollback is verified and the scene settles, no damaged pair is worsened and no victim is recoloured 6334ms
+   ✓ rollback, engine level > no damaged pair: the engine takes nothing back 4648ms
+   ✓ Tier-1 lock, engine level > lock on: no Tier-1 override reaches the scene, audit exact at both levels, Tier 2 still corrected 3273ms
+   ✓ Tier-1 lock, engine level > lock off (default Enhanced and Standard): flag clear, behaviour unchanged by the option 5720ms
+stdout | src/live/tier1Lock.test.ts > Tier-1 lock, engine level > lock off (default Enhanced and Standard): flag clear, behaviour unchanged by the option
+TIER1 unlocked Enhanced: 8 material changes of 24; Standard: 8
+
+
+ Test Files  7 passed | 1 skipped (8)
+      Tests  104 passed | 2 skipped (106)
+   Start at  14:58:39
+   Duration  46.56s (transform 834ms, setup 0ms, collect 4.31s, tests 93.88s, environment 1ms, prepare 550ms)
+

@@ -1,0 +1,106 @@
+
+=== solver_compare: 40 paired comparisons, 32 significant after Holm
+       arm    baseline       metric  n  mean_diff  wilcoxon_p  holm_p
+      none global_dalt     min_de00 16    -1.2699      0.0034  0.0400
+      none global_dalt success_rate 16    -0.2661      0.0033  0.0400
+local_dalt global_dalt     min_de00 16     0.3760      0.2721  1.0000
+local_dalt global_dalt success_rate 16     0.0390      0.3743  1.0000
+  kuhn2008 global_dalt     min_de00 16    -0.4331      0.1167  0.9333
+  kuhn2008 global_dalt success_rate 16    -0.0243      0.7987  1.0000
+        cd global_dalt     min_de00 16     5.0044      0.0000  0.0012
+        cd global_dalt success_rate 16     0.7161      0.0004  0.0068
+        de global_dalt     min_de00 16     5.4166      0.0000  0.0012
+        de global_dalt success_rate 16     0.7168      0.0004  0.0068
+
+=== allocator_quality: 126 paired comparisons, 0 significant after Holm
+              arm    baseline   metric  n  mean_diff  wilcoxon_p  holm_p
+             none greedy|f0.3 wsuccess  8    -0.9014      0.0078  0.9844
+             none greedy|f0.3 min_de00  8    -6.7756      0.0078  0.9844
+             full greedy|f0.3 wsuccess  8     0.0088      0.2188  1.0000
+             full greedy|f0.3 min_de00  8    -0.2150      0.9453  1.0000
+    uniform|f0.15 greedy|f0.3 wsuccess  8    -0.9014      0.0078  0.9844
+    uniform|f0.15 greedy|f0.3 min_de00  8    -6.7756      0.0078  0.9844
+round_robin|f0.15 greedy|f0.3 wsuccess  8    -0.5344      0.0078  0.9844
+round_robin|f0.15 greedy|f0.3 min_de00  8    -5.7403      0.0078  0.9844
+     greedy|f0.15 greedy|f0.3 wsuccess  8    -0.0416      0.2500  1.0000
+     greedy|f0.15 greedy|f0.3 min_de00  8    -1.1579      0.0391  1.0000
+         dp|f0.15 greedy|f0.3 wsuccess  8    -0.0489      0.1250  1.0000
+         dp|f0.15 greedy|f0.3 min_de00  8    -1.4011      0.0547  1.0000
+ lagrangian|f0.15 greedy|f0.3 wsuccess  8    -0.0452      0.2500  1.0000
+ lagrangian|f0.15 greedy|f0.3 min_de00  8    -1.1616      0.0391  1.0000
+     uniform|f0.3 greedy|f0.3 wsuccess  8     0.0013      0.6250  1.0000
+     uniform|f0.3 greedy|f0.3 min_de00  8     0.0188      0.9375  1.0000
+ round_robin|f0.3 greedy|f0.3 wsuccess  8    -0.3812      0.0156  1.0000
+ round_robin|f0.3 greedy|f0.3 min_de00  8    -5.4084      0.0078  0.9844
+          dp|f0.3 greedy|f0.3 wsuccess  8    -0.0193      0.1250  1.0000
+          dp|f0.3 greedy|f0.3 min_de00  8    -0.2450      0.1094  1.0000
+  lagrangian|f0.3 greedy|f0.3 wsuccess  8    -0.0189      0.1250  1.0000
+  lagrangian|f0.3 greedy|f0.3 min_de00  8    -0.2360      0.1094  1.0000
+     uniform|f0.6 greedy|f0.3 wsuccess  8     0.0116      0.0312  1.0000
+     uniform|f0.6 greedy|f0.3 min_de00  8    -0.3464      0.7422  1.0000
+ round_robin|f0.6 greedy|f0.3 wsuccess  8    -0.1171      0.0156  1.0000
+ round_robin|f0.6 greedy|f0.3 min_de00  8    -3.4200      0.0078  0.9844
+      greedy|f0.6 greedy|f0.3 min_de00  8     0.0048      1.0000  1.0000
+          dp|f0.6 greedy|f0.3 wsuccess  8    -0.0107      0.1250  1.0000
+          dp|f0.6 greedy|f0.3 min_de00  8    -0.1782      0.1562  1.0000
+  lagrangian|f0.6 greedy|f0.3 wsuccess  8    -0.0107      0.1250  1.0000
+  lagrangian|f0.6 greedy|f0.3 min_de00  8    -0.1782      0.1562  1.0000
+
+=== stability_ablation: 79 paired comparisons, 58 significant after Holm
+         arm baseline             metric  n  mean_diff  wilcoxon_p  holm_p
+ uncorrected     none            flicker 14   -38.0212      0.0001  0.0096
+ uncorrected     none         latency_ms 14   634.9709      0.0008  0.0297
+ uncorrected     none crit_success_final 14    -0.9384      0.0008  0.0308
+         ema     none            flicker 14   -28.6991      0.0001  0.0096
+         ema     none         latency_ms 14   215.2688      0.0001  0.0096
+         ema     none crit_success_final 14    -0.0772      0.0180  0.3412
+  hysteresis     none            flicker 14   -14.5728      0.0004  0.0165
+  hysteresis     none         latency_ms 14    24.0492      0.0183  0.3412
+  hysteresis     none crit_success_final 14     0.0102      0.3173  1.0000
+        slew     none            flicker 14   -15.1927      0.0012  0.0319
+        slew     none         latency_ms 14    95.3180      0.0010  0.0319
+        slew     none crit_success_final 14    -0.0067      0.1797  1.0000
+event_driven     none            flicker 14   -25.8195      0.0001  0.0096
+event_driven     none         latency_ms 14    22.6886      0.0183  0.3412
+event_driven     none crit_success_final 14    -0.0006      0.3173  1.0000
+    combined     none            flicker 14   -33.9727      0.0001  0.0096
+    combined     none         latency_ms 14   191.4348      0.0001  0.0096
+    combined     none crit_success_final 14    -0.0636      0.0277  0.3879
+      no_ema     none            flicker 14   -32.1733      0.0001  0.0096
+      no_ema     none         latency_ms 14    85.6834      0.0010  0.0319
+      no_ema     none crit_success_final 14     0.0067      0.6547  1.0000
+
+=== profile_error: 0 paired comparisons, 0 significant after Holm
+Empty DataFrame
+Columns: [arm, baseline, metric, n, mean_diff, wilcoxon_p, holm_p]
+Index: []
+
+=== calibration_recovery: 0 paired comparisons, 0 significant after Holm
+Empty DataFrame
+Columns: [arm, baseline, metric, n, mean_diff, wilcoxon_p, holm_p]
+Index: []
+
+=== importance_eval: 8 paired comparisons, 8 significant after Holm
+      arm baseline   metric  n  mean_diff  wilcoxon_p  holm_p
+      mlp    rules spearman 12     0.2138      0.0005  0.0039
+      mlp    rules    top20 12     0.3885      0.0005  0.0039
+mlp_noecc    rules spearman 12     0.2313      0.0005  0.0039
+mlp_noecc    rules    top20 12     0.4002      0.0005  0.0039
+area_only    rules spearman 12    -0.3327      0.0005  0.0039
+area_only    rules    top20 12    -0.0409      0.0161  0.0161
+   random    rules spearman 12    -0.3990      0.0005  0.0039
+   random    rules    top20 12    -0.0541      0.0005  0.0039
+
+=== traffic_replay: 8 paired comparisons, 0 significant after Holm
+
+=== metric_disagreement: 8 paired comparisons, 6 significant after Holm
+
+=== observer_gap: 1 paired comparisons, 0 significant after Holm
+
+=== allocator_scaling: 843 paired comparisons, 0 significant after Holm
+
+=== allocator_bandit: 9 paired comparisons, 9 significant after Holm
+
+=== allocator_predictor: 3 paired comparisons, 3 significant after Holm
+
+=== traffic_census: 3 paired comparisons, 2 significant after Holm

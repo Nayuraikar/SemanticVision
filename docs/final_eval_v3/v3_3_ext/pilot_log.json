@@ -1,0 +1,19 @@
+{
+ "settle_s": 3.9,
+ "settled_within_limit": true,
+ "world_checksum_before": -10124.193711757942,
+ "world_checksum_after_1s": -10124.193711757942,
+ "animation_frozen": true,
+ "worldPaused_flag": true,
+ "__svPause": true,
+ "n_meshes": 167,
+ "result": "ok",
+ "open_s": 5.7,
+ "solve_wait_s": 3.86,
+ "labels": 167,
+ "classes": [
+  "uncertain"
+ ],
+ "console_errors": [],
+ "rollbacks": 0
+}

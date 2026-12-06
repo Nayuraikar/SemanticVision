@@ -1,0 +1,17 @@
+          scene  n_objects              mode   n  p50_ms  p95_ms  p99_ms  mean_ms     rps
+0   toy_fixture          4   cold_sequential  30    7.59    9.44   32.12     8.67  115.40
+1   toy_fixture          4   warm_sequential  60    4.00    4.82    5.67     4.15  241.21
+2   toy_fixture          4  cold_concurrent4  40   24.46   35.29   35.72    25.69  147.37
+3   toy_fixture          4  cold_concurrent8  40   29.11   33.22   34.43    29.05  265.15
+4      synth_10         10   cold_sequential  30    9.07   10.48   11.08     8.87  112.75
+5      synth_10         10   warm_sequential  60    5.12    6.39    6.95     5.25  190.61
+6      synth_10         10  cold_concurrent4  40   36.17   41.05   46.29    33.27  117.86
+7      synth_10         10  cold_concurrent8  40   38.16   43.36   47.61    38.39  202.87
+8      synth_50         50   cold_sequential  30   37.79   61.56   89.11    40.62   24.62
+9      synth_50         50   warm_sequential  60   24.63   26.96   36.50    25.23   39.64
+10     synth_50         50  cold_concurrent4  40  168.01  202.27  214.99   160.30   24.66
+11     synth_50         50  cold_concurrent8  40  235.91  319.13  326.70   247.10   32.18
+12    synth_100        100   cold_sequential  30   79.02  114.44  118.04    79.02   12.65
+13    synth_100        100   warm_sequential  60   60.10   96.32  146.06    66.96   14.93
+14    synth_100        100  cold_concurrent4  40  325.34  394.77  464.45   300.75   13.19
+15    synth_100        100  cold_concurrent8  40  527.78  903.03  997.88   608.30   13.10

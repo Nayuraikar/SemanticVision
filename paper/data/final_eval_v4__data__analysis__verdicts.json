@@ -1,0 +1,25 @@
+{
+ "included_scenes": [
+  "s01"
+ ],
+ "cells_with_pairs": 6,
+ "cells_total": 6,
+ "views_low_info(<20 pairs)": 2,
+ "views": 6,
+ "primary_claim_supported": false,
+ "taskB_random_minus_uncorrected": {
+  "diff": -0.45389224065694656,
+  "ci95": [
+   NaN,
+   NaN
+  ],
+  "expectation_random_below_uncorrected": false
+ },
+ "taskA_B1_minus_uncorrected": {
+  "diff": 0.08734183555447084,
+  "ci95": [
+   NaN,
+   NaN
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v3/v3_2/code/make_v32.py", line 4, in <module>
+    label = sys.argv[1]; STATUS = {"conf32": "CONFIRMATORY-V3.2", "expl": "EXPLORATORY-V3.2", "pool": "EXPLORATORY-V3.2"}[label]; DD = D32 / "data" / label; TB, FG = D32 / "tables", D32 / "figures"
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+KeyError: 'pool conf32,expl'

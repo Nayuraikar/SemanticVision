@@ -1,0 +1,20 @@
+         rules spearman               0.3949 [0.3656, 0.4242] n=12
+         rules top20                  0.2454 [0.2280, 0.2628] n=12
+           mlp spearman               0.6087 [0.5773, 0.6402] n=12
+           mlp top20                  0.6339 [0.6160, 0.6518] n=12
+     mlp_noecc spearman               0.6262 [0.5988, 0.6535] n=12
+     mlp_noecc top20                  0.6456 [0.6122, 0.6790] n=12
+     area_only spearman               0.0622 [0.0310, 0.0935] n=12
+     area_only top20                  0.2045 [0.1745, 0.2345] n=12
+        random spearman               -0.0041 [-0.0251, 0.0170] n=12
+        random top20                  0.1913 [0.1799, 0.2027] n=12
+            _n train_samples          651.0000 [621.4036, 680.5964] n=12
+mlp vs rules spearman: diff=0.2138 t_p=1.19e-08 w_p=0.000488
+mlp vs rules top20: diff=0.3885 t_p=2e-12 w_p=0.000488
+mlp_noecc vs rules spearman: diff=0.2313 t_p=2.71e-10 w_p=0.000488
+mlp_noecc vs rules top20: diff=0.4002 t_p=3.01e-11 w_p=0.000488
+area_only vs rules spearman: diff=-0.3327 t_p=2.29e-10 w_p=0.000488
+area_only vs rules top20: diff=-0.0409 t_p=0.0114 w_p=0.0161
+random vs rules spearman: diff=-0.3990 t_p=5.68e-12 w_p=0.000488
+random vs rules top20: diff=-0.0541 t_p=0.000118 w_p=0.000488
+-> docs/final_eval/data/bench/importance_eval

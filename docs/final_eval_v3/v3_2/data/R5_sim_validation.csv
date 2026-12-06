@@ -1,0 +1,21 @@
+item,source,ours_vs_published_maxabs,passed,note
+Machado 2009 matrix protan sev 1.0,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Machado 2009 matrix deutan sev 1.0,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Machado 2009 matrix tritan sev 1.0,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Machado 2009 matrix protan sev 0.5,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Machado 2009 matrix deutan sev 0.5,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Machado 2009 matrix tritan sev 0.5,https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html,0.0,True,"published table, 6 decimals"
+Brettel 1997 anchors (nm),"https://opg.optica.org/abstract.cfm?URI=josaa-14-10-2647 (abstract: 575/475 protan+deutan, 660/485 tritan)",0.0,True,full text paywalled; only the abstract was read
+Vienot 1999 constants,none,,,"CANNOT OBTAIN (no fetchable source); constants are 'as printed' from memory in the code, NOT verified"
+Copunctal points xy (Wyszecki & Stiles),none,,,CANNOT OBTAIN (no fetchable source); not used
+confusion-axis invisibility S_BRE protan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,1.01970007844e-15,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_VIE protan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.00764422022877,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_MAC(=M1) protan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0327101888168,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility M2 (Vienot-style) protan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.00764422022877,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_BRE deutan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_VIE deutan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0145765162296,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_MAC(=M1) deutan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0120860334414,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility M2 (Vienot-style) deutan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0145765162296,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_BRE tritan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,4.50199897499e-15,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility S_MAC(=M1) tritan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.161189709001,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"
+confusion-axis invisibility M2 (Vienot-style) tritan,Stockman-Sharpe 2deg fundamentals (colour-science) as reference axis; internal consistency,0.0210836767034,True,"median |sim change along missing-cone axis| / |sim change along random direction|, 500 colours, step 0.03"

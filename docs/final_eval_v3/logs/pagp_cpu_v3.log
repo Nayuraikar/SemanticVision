@@ -1,0 +1,147 @@
+power: Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)	87%; charging; 0:42 remaining present: true
+low power mode: 0  load: [4.32666015625, 3.31884765625, 4.05322265625]
+gate passed: 115 (workload, configuration) pairs
+round 1/5 done  load: (4.59814453125, 3.79638671875, 4.1396484375)
+round 2/5 done  load: (5.52392578125, 4.52587890625, 4.39208984375)
+round 3/5 done  load: (5.56787109375, 4.6669921875, 4.453125)
+round 4/5 done  load: (4.01123046875, 4.53759765625, 4.43798828125)
+round 5/5 done  load: (4.37744140625, 4.45068359375, 4.40966796875)
+
+toy_b6 [small] B=6 M=1 P=6 E=4 distances=36
+  seq           threads= 1 n=1500 median=        5.6us p95=        5.9us rounds=[5.6, 5.9] speedup= 1.00 
+  seq-novec     threads= 1 n=1500 median=        5.5us p95=        5.7us rounds=[5.5, 5.6] speedup= 1.01 
+  neon          threads= 1 n=1500 median=        4.4us p95=        4.5us rounds=[4.4, 4.4] speedup= 1.29 
+  omp1-static   threads= 1 n=1500 median=        5.9us p95=        6.0us rounds=[5.8, 5.9] speedup= 0.96 
+  omp2-static   threads= 1 n=1500 median=        5.8us p95=        6.7us rounds=[5.8, 6.6] speedup= 0.96 
+  omp4-static   threads= 1 n=1500 median=        5.8us p95=        6.0us rounds=[5.8, 5.9] speedup= 0.96 
+  omp6-static   threads= 1 n=1500 median=        5.9us p95=        6.2us rounds=[5.8, 6.2] speedup= 0.96 
+  omp8-static   threads= 1 n=1500 median=        5.9us p95=        6.2us rounds=[5.8, 6.2] speedup= 0.96 
+  omp10-static  threads= 1 n=1500 median=        5.8us p95=        6.0us rounds=[5.8, 5.9] speedup= 0.96 
+  omp4-guided   threads= 1 n=1500 median=        5.8us p95=        6.0us rounds=[5.8, 5.8] speedup= 0.96 
+  omp10-guided  threads= 1 n=1500 median=        5.8us p95=        6.0us rounds=[5.8, 6.0] speedup= 0.96 
+  omp4-forced   threads= 4 n=1500 median=       24.5us p95=       31.3us rounds=[23.4, 25.9] speedup= 0.23 eff=0.06
+  omp10-forced  threads=10 n=1500 median=      130.4us p95=      190.9us rounds=[114.5, 142.6] speedup= 0.04 eff=0.00
+
+day_b1 [small] B=1 M=1 P=642 E=39 distances=642
+  seq           threads= 1 n=1500 median=       90.5us p95=       99.3us rounds=[90.1, 91.7] speedup= 1.00 
+  seq-novec     threads= 1 n=1500 median=       90.2us p95=      102.3us rounds=[89.9, 101.7] speedup= 1.00 
+  neon          threads= 1 n=1500 median=       67.7us p95=       72.8us rounds=[67.6, 69.5] speedup= 1.34 
+  omp1-static   threads= 1 n=1500 median=       91.4us p95=       96.7us rounds=[91.2, 91.5] speedup= 0.99 
+  omp2-static   threads= 1 n=1500 median=       91.3us p95=       96.8us rounds=[91.1, 92.0] speedup= 0.99 
+  omp4-static   threads= 1 n=1500 median=       91.4us p95=       95.0us rounds=[91.2, 91.5] speedup= 0.99 
+  omp6-static   threads= 1 n=1500 median=       91.3us p95=       99.3us rounds=[91.0, 92.8] speedup= 0.99 
+  omp8-static   threads= 1 n=1500 median=       91.4us p95=       96.3us rounds=[91.2, 91.4] speedup= 0.99 
+  omp10-static  threads= 1 n=1500 median=       91.5us p95=      103.5us rounds=[91.1, 103.3] speedup= 0.99 
+  omp4-guided   threads= 1 n=1500 median=       91.5us p95=       99.3us rounds=[91.2, 92.6] speedup= 0.99 
+  omp10-guided  threads= 1 n=1500 median=       91.3us p95=       95.0us rounds=[91.1, 91.5] speedup= 0.99 
+  omp4-forced   threads= 4 n=1500 median=       64.5us p95=       84.7us rounds=[53.0, 69.4] speedup= 1.40 eff=0.35
+  omp10-forced  threads=10 n=1500 median=      167.5us p95=      242.0us rounds=[150.2, 200.2] speedup= 0.54 eff=0.05
+
+day_b6 [small] B=6 M=1 P=642 E=39 distances=3852
+  seq           threads= 1 n=1500 median=      542.5us p95=      564.6us rounds=[541.5, 544.5] speedup= 1.00 
+  seq-novec     threads= 1 n=1500 median=      538.9us p95=      554.5us rounds=[538.4, 539.4] speedup= 1.01 
+  neon          threads= 1 n=1500 median=      406.5us p95=      466.1us rounds=[404.0, 425.8] speedup= 1.33 
+  omp1-static   threads= 1 n=1500 median=      546.8us p95=      571.3us rounds=[545.5, 550.4] speedup= 0.99 
+  omp2-static   threads= 2 n=1500 median=      308.6us p95=      336.9us rounds=[306.1, 311.8] speedup= 1.76 eff=0.88
+  omp4-static   threads= 4 n=1500 median=      192.3us p95=      216.9us rounds=[186.2, 207.7] speedup= 2.82 eff=0.71
+  omp6-static   threads= 6 n=1500 median=      272.8us p95=      316.6us rounds=[268.8, 277.1] speedup= 1.99 eff=0.33
+  omp8-static   threads= 8 n=1500 median=      254.5us p95=      308.9us rounds=[236.3, 260.3] speedup= 2.13 eff=0.27
+  omp10-static  threads=10 n=1500 median=      281.7us p95=      344.3us rounds=[275.3, 296.0] speedup= 1.93 eff=0.19
+  omp4-guided   threads= 4 n=1500 median=      187.1us p95=      232.8us rounds=[185.7, 189.5] speedup= 2.90 eff=0.72
+  omp10-guided  threads=10 n=1500 median=      285.7us p95=      360.7us rounds=[266.6, 312.2] speedup= 1.90 eff=0.19
+  omp4-forced   threads= 4 n=1500 median=      188.5us p95=      286.8us rounds=[186.8, 193.8] speedup= 2.88 eff=0.72
+  omp10-forced  threads=10 n=1500 median=      274.0us p95=      339.5us rounds=[269.2, 280.7] speedup= 1.98 eff=0.20
+
+day_b27 [small] B=27 M=1 P=642 E=39 distances=17334
+  seq           threads= 1 n=1500 median=     2438.5us p95=     2539.0us rounds=[2434.2, 2442.1] speedup= 1.00 
+  seq-novec     threads= 1 n=1500 median=     2422.7us p95=     2508.3us rounds=[2417.4, 2429.7] speedup= 1.01 
+  neon          threads= 1 n=1500 median=     1825.1us p95=     2061.5us rounds=[1815.8, 1924.4] speedup= 1.34 
+  omp1-static   threads= 1 n=1500 median=     2461.2us p95=     2927.3us rounds=[2457.3, 2525.2] speedup= 0.99 
+  omp2-static   threads= 2 n=1500 median=     1310.1us p95=     1391.1us rounds=[1308.4, 1315.9] speedup= 1.86 eff=0.93
+  omp4-static   threads= 4 n=1500 median=      755.0us p95=      983.3us rounds=[719.2, 767.2] speedup= 3.23 eff=0.81
+  omp6-static   threads= 6 n=1500 median=      837.5us p95=      967.2us rounds=[821.5, 939.4] speedup= 2.91 eff=0.49
+  omp8-static   threads= 8 n=1500 median=      727.6us p95=      842.3us rounds=[705.0, 741.5] speedup= 3.35 eff=0.42
+  omp10-static  threads=10 n=1500 median=      724.9us p95=      878.9us rounds=[714.2, 738.5] speedup= 3.36 eff=0.34
+  omp4-guided   threads= 4 n=1500 median=      755.8us p95=     1012.1us rounds=[711.0, 838.4] speedup= 3.23 eff=0.81
+  omp10-guided  threads=10 n=1500 median=      694.1us p95=      812.1us rounds=[660.4, 724.0] speedup= 3.51 eff=0.35
+  omp4-forced   threads= 4 n=1500 median=      752.4us p95=      833.8us rounds=[719.7, 761.8] speedup= 3.24 eff=0.81
+  omp10-forced  threads=10 n=1500 median=      746.3us p95=      995.3us rounds=[723.6, 809.6] speedup= 3.27 eff=0.33
+
+night_b6 [small] B=6 M=7 P=910 E=47 distances=38220
+  seq           threads= 1 n=1500 median=     5766.2us p95=     6411.7us rounds=[5743.1, 5864.1] speedup= 1.00 
+  seq-novec     threads= 1 n=1500 median=     5702.1us p95=     5843.6us rounds=[5688.6, 5712.5] speedup= 1.01 
+  neon          threads= 1 n=1500 median=     4362.6us p95=     4747.4us rounds=[4349.5, 4400.9] speedup= 1.32 
+  omp1-static   threads= 1 n=1500 median=     5810.3us p95=     6427.3us rounds=[5796.1, 5879.2] speedup= 0.99 
+  omp2-static   threads= 2 n=1500 median=     3046.3us p95=     3602.0us rounds=[2992.3, 3294.6] speedup= 1.89 eff=0.95
+  omp4-static   threads= 4 n=1500 median=     1709.8us p95=     2053.5us rounds=[1593.2, 1792.0] speedup= 3.37 eff=0.84
+  omp6-static   threads= 6 n=1500 median=     1786.1us p95=     2267.8us rounds=[1746.1, 1866.1] speedup= 3.23 eff=0.54
+  omp8-static   threads= 8 n=1500 median=     1611.8us p95=     2083.0us rounds=[1503.4, 1790.5] speedup= 3.58 eff=0.45
+  omp10-static  threads=10 n=1500 median=     1553.3us p95=     2110.1us rounds=[1482.2, 1577.3] speedup= 3.71 eff=0.37
+  omp4-guided   threads= 4 n=1500 median=     1785.7us p95=     2330.0us rounds=[1686.0, 1829.4] speedup= 3.23 eff=0.81
+  omp10-guided  threads=10 n=1500 median=     1395.3us p95=     1741.4us rounds=[1338.7, 1463.8] speedup= 4.13 eff=0.41
+  omp4-forced   threads= 4 n=1500 median=     1719.1us p95=     2021.8us rounds=[1595.1, 1800.3] speedup= 3.35 eff=0.84
+  omp10-forced  threads=10 n=1500 median=     1522.8us p95=     1999.3us rounds=[1455.9, 1860.5] speedup= 3.79 eff=0.38
+
+night_b27 [medium] B=27 M=7 P=910 E=47 distances=171990
+  seq           threads= 1 n= 100 median=    25905.9us p95=    26743.8us rounds=[25831.0, 26008.9] speedup= 1.00 
+  seq-novec     threads= 1 n= 100 median=    25735.2us p95=    28021.5us rounds=[25665.7, 27001.0] speedup= 1.01 
+  neon          threads= 1 n= 100 median=    19607.7us p95=    20539.4us rounds=[19528.5, 20091.6] speedup= 1.32 
+  omp1-static   threads= 1 n= 100 median=    26097.2us p95=    27081.5us rounds=[25985.8, 26138.7] speedup= 0.99 
+  omp2-static   threads= 2 n= 100 median=    13430.1us p95=    14939.7us rounds=[13291.3, 14333.3] speedup= 1.93 eff=0.96
+  omp4-static   threads= 4 n= 100 median=     7524.2us p95=     8927.7us rounds=[6933.1, 7828.3] speedup= 3.44 eff=0.86
+  omp6-static   threads= 6 n= 100 median=     7545.9us p95=     9238.6us rounds=[7348.2, 7704.9] speedup= 3.43 eff=0.57
+  omp8-static   threads= 8 n= 100 median=     6490.9us p95=     7755.0us rounds=[6277.4, 6899.2] speedup= 3.99 eff=0.50
+  omp10-static  threads=10 n= 100 median=     6105.1us p95=     7355.5us rounds=[5858.0, 6454.2] speedup= 4.24 eff=0.42
+  omp4-guided   threads= 4 n= 100 median=     7563.9us p95=     8208.8us rounds=[6925.6, 7923.5] speedup= 3.42 eff=0.86
+  omp10-guided  threads=10 n= 100 median=     5601.0us p95=     6709.3us rounds=[5350.4, 5832.9] speedup= 4.63 eff=0.46
+
+day_all [medium] B=601 M=1 P=642 E=39 distances=385842
+  seq           threads= 1 n= 100 median=    54758.8us p95=    56762.1us rounds=[54548.9, 54958.0] speedup= 1.00 
+  seq-novec     threads= 1 n= 100 median=    54267.0us p95=    57616.9us rounds=[54138.2, 55538.8] speedup= 1.01 
+  neon          threads= 1 n= 100 median=    40816.9us p95=    42863.5us rounds=[40475.1, 42009.1] speedup= 1.34 
+  omp1-static   threads= 1 n= 100 median=    55231.7us p95=    58967.0us rounds=[55082.0, 55685.2] speedup= 0.99 
+  omp2-static   threads= 2 n= 100 median=    28830.9us p95=    30588.1us rounds=[28254.3, 29894.4] speedup= 1.90 eff=0.95
+  omp4-static   threads= 4 n= 100 median=    16276.5us p95=    18225.1us rounds=[14654.8, 16839.3] speedup= 3.36 eff=0.84
+  omp6-static   threads= 6 n= 100 median=    16178.0us p95=    17272.2us rounds=[15420.8, 16736.5] speedup= 3.38 eff=0.56
+  omp8-static   threads= 8 n= 100 median=    13705.4us p95=    15951.2us rounds=[13308.8, 14114.9] speedup= 4.00 eff=0.50
+  omp10-static  threads=10 n= 100 median=    13823.0us p95=    17593.6us rounds=[12594.7, 14515.9] speedup= 3.96 eff=0.40
+  omp4-guided   threads= 4 n= 100 median=    16518.9us p95=    18410.6us rounds=[14543.1, 17483.8] speedup= 3.31 eff=0.83
+  omp10-guided  threads=10 n= 100 median=    12321.1us p95=    14592.6us rounds=[11267.2, 12859.6] speedup= 4.44 eff=0.44
+
+night_all [large] B=601 M=7 P=910 E=47 distances=3828370
+  seq           threads= 1 n=  35 median=   580928.1us p95=   598660.8us rounds=[579722.2, 581731.8] speedup= 1.00 
+  seq-novec     threads= 1 n=  35 median=   578055.5us p95=   646041.6us rounds=[576691.5, 582992.5] speedup= 1.00 
+  neon          threads= 1 n=  35 median=   443482.8us p95=   477590.8us rounds=[439099.7, 449767.7] speedup= 1.31 
+  omp1-static   threads= 1 n=  35 median=   587841.4us p95=   603822.4us rounds=[584247.9, 589178.9] speedup= 0.99 
+  omp2-static   threads= 2 n=  35 median=   304196.5us p95=   318169.4us rounds=[298711.1, 309878.0] speedup= 1.91 eff=0.95
+  omp4-static   threads= 4 n=  35 median=   178163.9us p95=   189260.0us rounds=[158043.3, 184203.4] speedup= 3.26 eff=0.82
+  omp6-static   threads= 6 n=  35 median=   157490.2us p95=   202778.7us rounds=[137730.7, 183716.7] speedup= 3.69 eff=0.61
+  omp8-static   threads= 8 n=  35 median=   138938.8us p95=   155517.7us rounds=[123869.2, 143175.9] speedup= 4.18 eff=0.52
+  omp10-static  threads=10 n=  35 median=   141328.4us p95=   178511.4us rounds=[132815.2, 152323.8] speedup= 4.11 eff=0.41
+  omp4-guided   threads= 4 n=  35 median=   175589.2us p95=   182273.4us rounds=[165117.2, 180617.0] speedup= 3.31 eff=0.83
+  omp10-guided  threads=10 n=  35 median=   128086.2us p95=   133846.5us rounds=[117484.0, 133623.5] speedup= 4.54 eff=0.45
+
+syn_large [large] B=256 M=8 P=2016 E=64 distances=4128768
+  seq           threads= 1 n=  35 median=   686840.8us p95=   722332.3us rounds=[686004.4, 698590.9] speedup= 1.00 
+  seq-novec     threads= 1 n=  35 median=   683669.4us p95=   770810.6us rounds=[682623.1, 689924.2] speedup= 1.00 
+  neon          threads= 1 n=  35 median=   531507.0us p95=   575700.0us rounds=[528780.6, 538792.5] speedup= 1.29 
+  omp1-static   threads= 1 n=  35 median=   691391.5us p95=   711654.2us rounds=[689210.1, 692504.0] speedup= 0.99 
+  omp2-static   threads= 2 n=  35 median=   356082.5us p95=   410256.9us rounds=[352259.5, 363781.2] speedup= 1.93 eff=0.96
+  omp4-static   threads= 4 n=  35 median=   212359.2us p95=   259697.5us rounds=[183385.4, 244717.3] speedup= 3.23 eff=0.81
+  omp6-static   threads= 6 n=  35 median=   179223.6us p95=   193219.4us rounds=[160895.5, 188713.2] speedup= 3.83 eff=0.64
+  omp8-static   threads= 8 n=  35 median=   159658.2us p95=   176231.2us rounds=[148207.7, 170207.0] speedup= 4.30 eff=0.54
+  omp10-static  threads=10 n=  35 median=   168572.3us p95=   200581.0us rounds=[145127.5, 172947.7] speedup= 4.07 eff=0.41
+  omp4-guided   threads= 4 n=  35 median=   215200.8us p95=   255062.6us rounds=[183415.3, 217004.0] speedup= 3.19 eff=0.80
+  omp10-guided  threads=10 n=  35 median=   151642.8us p95=   164552.0us rounds=[138260.9, 153888.4] speedup= 4.53 eff=0.45
+
+night_all_perception [large] B=601 M=7 P=0 E=47 distances=0
+  seq           threads= 1 n=  35 median=     6821.0us p95=     7369.0us rounds=[6449.7, 7351.9] speedup= 1.00 
+  neon          threads= 1 n=  35 median=     4580.1us p95=     5286.3us rounds=[4444.9, 5141.6] speedup= 1.49 
+  omp10-static  threads=10 n=  35 median=     1940.2us p95=     2397.2us rounds=[1921.5, 1975.7] speedup= 3.52 eff=0.35
+
+syn_large_perception [large] B=256 M=8 P=0 E=64 distances=0
+  seq           threads= 1 n=  35 median=     4365.1us p95=     4971.8us rounds=[4328.7, 4936.2] speedup= 1.00 
+  neon          threads= 1 n=  35 median=     2978.9us p95=     3401.0us rounds=[2942.8, 3048.5] speedup= 1.47 
+  omp10-static  threads=10 n=  35 median=     1253.2us p95=     1432.0us rounds=[1227.6, 1318.6] speedup= 3.48 eff=0.35
+
+-> docs/final_eval_v3/data/pagp_cpu_v3

@@ -1,0 +1,20 @@
+00:21:33 industrial tritan industrial tritan1 standard ok settled=false Rall=0.0938 t1=1
+00:23:35 industrial tritan industrial tritan1 enhanced ok settled=false Rall=0.2162 t1=7
+00:25:44 industrial tritan industrial tritan1 b1 ok settled=false Rall=0.3125 t1=0
+00:25:44 done industrial tritan 403s
+00:28:40 railway tritan railway tritan1 standard ok settled=false Rall=0.4368 t1=0
+00:30:46 railway tritan railway tritan1 enhanced ok settled=false Rall=0.5393 t1=1
+00:32:51 railway tritan railway tritan1 b1 ok settled=false Rall=0.0562 t1=0
+00:32:51 done railway tritan 424s
+00:36:24 hospital tritan hospital tritan1 standard ok settled=false Rall=0.0566 t1=0
+00:38:29 hospital tritan hospital tritan1 enhanced ok settled=false Rall=0.1132 t1=0
+00:40:34 hospital tritan hospital tritan1 b1 ok settled=false Rall=0.6102 t1=0
+00:40:34 done hospital tritan 460s
+00:43:15 airport tritan airport tritan1 standard ok settled=false Rall=NaN t1=0
+00:45:18 airport tritan airport tritan1 enhanced ok settled=false Rall=NaN t1=0
+00:47:22 airport tritan airport tritan1 b1 ok settled=false Rall=NaN t1=0
+00:47:22 done airport tritan 405s
+00:50:38 supermarket tritan supermarket tritan1 standard ok settled=false Rall=0.0956 t1=0
+00:52:53 supermarket tritan supermarket tritan1 enhanced ok settled=false Rall=0.0594 t1=0
+00:55:08 supermarket tritan supermarket tritan1 b1 ok settled=false Rall=0.4071 t1=0
+00:55:08 done supermarket tritan 463s

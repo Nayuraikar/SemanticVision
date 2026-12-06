@@ -1,0 +1,72 @@
+included scenes ['s01']
+ family  a        b  mean_a  mean_b  diff  se  G  n_cells  p_one_sided  ci95_lo  ci95_hi  ci90_lo  ci90_hi  mm_lo  mm_hi  loso_min  loso_max  p_holm  reject                 verdict
+primary B1 Enhanced     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B1   Kuhn08     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B1    M&O10     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B1   random     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B1 identity     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B6 Enhanced     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B6   Kuhn08     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B6    M&O10     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B6   random     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+primary B6 identity     0.0     0.0   0.0 NaN  1        6          1.0      NaN      NaN      NaN      NaN    NaN    NaN       NaN       NaN     1.0   False NOT ESTIMABLE (1 scene)
+                 family  a         b  mean_a  mean_b  diff  ci95_lo  ci95_hi                 verdict
+        secondary_worst B1  Standard     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B1  Standard     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B1 err_shift     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B1 err_shift     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B1   hue_rot     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B1   hue_rot     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B1  B1_wrong     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B1  B1_wrong     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B6  Standard     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B6  Standard     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B6 err_shift     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B6 err_shift     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B6   hue_rot     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B6   hue_rot     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B6  B1_wrong     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B6  B1_wrong     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B3  Enhanced     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B3  Enhanced     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+        secondary_worst B3    random     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+secondary_ensemble_mean B3    random     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B1  Enhanced     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B6  Enhanced     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B1    Kuhn08     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B6    Kuhn08     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B1     M&O10     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B6     M&O10     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B1    random     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B6    random     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B1  identity     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+primary_family_ensemble B6  identity     0.0     0.0   0.0      NaN      NaN NOT ESTIMABLE (1 scene)
+               B1_vs_B6 B1        B6     0.0     0.0   0.0      NaN      NaN            inconclusive
+           worst_case_pass  ensemble_pass  rcc_mean  kendall   ssim  tier1_changed
+identity               0.0            0.0    -4.057    0.306  1.000          0.000
+random                 0.0            0.0     0.000    0.111  0.873         24.667
+hue_rot                0.0            0.0    -0.936    0.661  0.941         24.667
+Kuhn08                 0.0            0.0    -3.557    0.319  0.985          4.333
+M&O10                  0.0            0.0    -1.120    0.717  0.943         18.667
+err_shift              0.0            0.0    -0.649    0.458  0.945         18.667
+Enhanced               0.0            0.0    -2.755    0.249  0.982          0.667
+Standard               0.0            0.0    -3.205    0.246  0.989          1.167
+B1                     0.0            0.0     0.136    0.198  0.956          0.000
+B3                     0.0            0.0     0.408    0.154  0.965          0.000
+B6                     0.0            0.0     0.536    0.179  0.958          0.000
+B1_wrong               0.0            0.0    -0.462    0.206  0.956          0.000
+                          A_psep  A_ari  B_acc  n_cells  pareto
+identity                   0.669  0.756  0.823      6.0   False
+random                     0.739  0.700  0.369      6.0   False
+hue_rot                    0.770  0.737  0.879      6.0    True
+Kuhn08                     0.669  0.737  0.823      6.0   False
+M&O10                      0.778  0.654  0.728      6.0   False
+err_shift                  0.669  0.496  0.733      6.0   False
+Enhanced                   0.760  0.685  0.879      6.0   False
+Standard                   0.842  0.749  0.851      6.0    True
+B1                         0.757  0.832  0.823      6.0   False
+B3                         0.709  0.711  0.823      6.0   False
+B6                         0.759  0.837  0.823      6.0   False
+B1_wrong                   0.760  0.798  0.823      6.0   False
+original (normal vision)   0.847  0.821  1.000      6.0   False
+done

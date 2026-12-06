@@ -6,7 +6,7 @@ import { LOOK_NAME, hasLook, setLook } from "./look";
 
 beforeEach(() => {
   const ctx = new Proxy({}, { get: (_t, k) => (k === "createLinearGradient" || k === "createRadialGradient" ? () => ({ addColorStop() {} }) : () => {}), set: () => true });
-  vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(ctx as unknown as CanvasRenderingContext2D);
+  vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(ctx as unknown as GPUCanvasContext);
 });
 afterEach(() => vi.restoreAllMocks());
 

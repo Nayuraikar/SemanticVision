@@ -1,0 +1,30 @@
+### solver_compare start 2026-12-05T14:53:50+05:30
+### solver_compare exit 0 wall 346s
+### k3_ablation start 2026-12-05T14:59:36+05:30
+### k3_ablation exit 0 wall 64s
+### calibration_recovery start 2026-12-05T15:00:40+05:30
+### calibration_recovery exit 0 wall 91s
+### stability_ablation start 2026-12-05T15:02:11+05:30
+### stability_ablation exit 0 wall 110s
+### allocator_quality start 2026-12-05T15:04:01+05:30
+### allocator_quality exit 0 wall 209s
+### allocator_scaling start 2026-12-05T15:07:30+05:30
+### allocator_scaling exit 0 wall 28s
+### allocator_bandit start 2026-12-05T15:07:58+05:30
+### allocator_bandit exit 0 wall 7s
+### allocator_predictor start 2026-12-05T15:08:05+05:30
+### allocator_predictor exit 0 wall 5s
+### profile_error start 2026-12-05T15:08:10+05:30
+### profile_error exit 0 wall 104s
+### observer_gap start 2026-12-05T15:09:54+05:30
+### observer_gap exit 0 wall 2s
+### metric_disagreement start 2026-12-05T15:09:56+05:30
+### metric_disagreement exit 0 wall 76s
+### importance_eval start 2026-12-05T15:11:12+05:30
+### importance_eval exit 0 wall 20s
+### traffic_census start 2026-12-05T15:11:32+05:30
+### traffic_census exit 0 wall 124s
+### traffic_replay start 2026-12-05T15:13:36+05:30
+### traffic_replay exit 0 wall 109s
+### transfer start 2026-12-05T15:15:25+05:30
+### transfer exit 0 wall 180s

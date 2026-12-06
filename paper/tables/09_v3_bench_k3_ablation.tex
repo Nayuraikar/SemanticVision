@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\small
+\caption{CONFIRMATORY k3_ablation: paired contrasts over seeds (n=12). diff = mean(a)-mean(b), 95\% bootstrap CI.}\label{tab:bench_k3_ablation}
+\begin{tabular}{llllllll}
+\toprule
+metric & cmp & n & diff & ci\_lo & ci\_hi & p\_holm & cliff \\
+\midrule
+f1 & sh2 vs albedo & 12 & 0.1046 & 0.0569 & 0.1560 & 0.00732 & 0.83 \\
+f1 & sh2\_shadow vs sh2 & 12 & -0.0004 & -0.0423 & 0.0302 & 0.679 & 0.25 \\
+f1 & sh2\_cat16 vs sh2 & 12 & 0.0750 & 0.0548 & 0.0988 & 0.00293 & 1.00 \\
+f1 & sh2\_full vs sh2\_cat16 & 12 & -0.0105 & -0.0818 & 0.0360 & 0.679 & 0.33 \\
+f1 & sh2\_full vs sh2\_shadow & 12 & 0.0649 & 0.0431 & 0.0917 & 0.00391 & 0.92 \\
+f1 & sh2\_full vs albedo & 12 & 0.1692 & 0.1368 & 0.2057 & 0.00293 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

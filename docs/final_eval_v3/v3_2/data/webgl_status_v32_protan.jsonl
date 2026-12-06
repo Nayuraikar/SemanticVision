@@ -1,0 +1,15 @@
+{"scene": "industrial", "kind": "protan", "sev": 0.5, "variant": "standard", "status": "not_settled", "reason": "industrial protan0.5 standard ok settled=false Rall=0 t1=0", "wall_s": 215}
+{"scene": "industrial", "kind": "protan", "sev": 0.5, "variant": "enhanced", "status": "not_settled", "reason": "industrial protan0.5 enhanced ok settled=false Rall=0 t1=4", "wall_s": 343}
+{"scene": "industrial", "kind": "protan", "sev": 0.5, "variant": "b1", "status": "not_settled", "reason": "industrial protan0.5 b1 ok settled=false Rall=0 t1=0", "wall_s": 469}
+{"scene": "railway", "kind": "protan", "sev": 0.5, "variant": "standard", "status": "not_settled", "reason": "railway protan0.5 standard ok settled=false Rall=0 t1=0", "wall_s": 163}
+{"scene": "railway", "kind": "protan", "sev": 0.5, "variant": "enhanced", "status": "not_settled", "reason": "railway protan0.5 enhanced ok settled=false Rall=0 t1=1", "wall_s": 288}
+{"scene": "railway", "kind": "protan", "sev": 0.5, "variant": "b1", "status": "not_settled", "reason": "railway protan0.5 b1 ok settled=false Rall=0 t1=0", "wall_s": 413}
+{"scene": "hospital", "kind": "protan", "sev": 0.5, "variant": "standard", "status": "not_settled", "reason": "hospital protan0.5 standard ok settled=false Rall=0 t1=0", "wall_s": 219}
+{"scene": "hospital", "kind": "protan", "sev": 0.5, "variant": "enhanced", "status": "not_settled", "reason": "hospital protan0.5 enhanced ok settled=false Rall=0 t1=0", "wall_s": 347}
+{"scene": "hospital", "kind": "protan", "sev": 0.5, "variant": "b1", "status": "not_settled", "reason": "hospital protan0.5 b1 ok settled=false Rall=0 t1=0", "wall_s": 473}
+{"scene": "airport", "kind": "protan", "sev": 0.5, "variant": "standard", "status": "not_settled", "reason": "airport protan0.5 standard ok settled=false Rall=NaN t1=0", "wall_s": 148}
+{"scene": "airport", "kind": "protan", "sev": 0.5, "variant": "enhanced", "status": "not_settled", "reason": "airport protan0.5 enhanced ok settled=false Rall=NaN t1=0", "wall_s": 271}
+{"scene": "airport", "kind": "protan", "sev": 0.5, "variant": "b1", "status": "not_settled", "reason": "airport protan0.5 b1 ok settled=false Rall=NaN t1=0", "wall_s": 395}
+{"scene": "supermarket", "kind": "protan", "sev": 0.5, "variant": "standard", "status": "not_settled", "reason": "supermarket protan0.5 standard ok settled=false Rall=0 t1=0", "wall_s": 204}
+{"scene": "supermarket", "kind": "protan", "sev": 0.5, "variant": "enhanced", "status": "not_settled", "reason": "supermarket protan0.5 enhanced ok settled=false Rall=0.0007 t1=0", "wall_s": 333}
+{"scene": "supermarket", "kind": "protan", "sev": 0.5, "variant": "b1", "status": "not_settled", "reason": "supermarket protan0.5 b1 ok settled=false Rall=0 t1=0", "wall_s": 463}

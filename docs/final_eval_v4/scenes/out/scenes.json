@@ -1,0 +1,297 @@
+[
+ {
+  "id": "s01",
+  "theme": "plaza",
+  "light": "day",
+  "seed": 20270101,
+  "objects": 88,
+  "tier1": 42,
+  "pairs": [
+   {
+    "a": "bollard_1a",
+    "b": "bollard_1b",
+    "kind": "protan",
+    "typ_dE00": 14.58,
+    "sim_dE00_M1_0p7": 5.98,
+    "cls": "bollard"
+   },
+   {
+    "a": "fountain_2a",
+    "b": "fountain_2b",
+    "kind": "tritan",
+    "typ_dE00": 13.61,
+    "sim_dE00_M1_0p7": 5.95,
+    "cls": "fountain"
+   },
+   {
+    "a": "tree_3a",
+    "b": "tree_3b",
+    "kind": "deutan",
+    "typ_dE00": 14.26,
+    "sim_dE00_M1_0p7": 3.94,
+    "cls": "tree"
+   },
+   {
+    "a": "bench_4a",
+    "b": "bench_4b",
+    "kind": "protan",
+    "typ_dE00": 16.02,
+    "sim_dE00_M1_0p7": 6.35,
+    "cls": "bench"
+   },
+   {
+    "a": "cone_5a",
+    "b": "cone_5b",
+    "kind": "tritan",
+    "typ_dE00": 13.08,
+    "sim_dE00_M1_0p7": 6.9,
+    "cls": "cone"
+   },
+   {
+    "a": "planter_6a",
+    "b": "planter_6b",
+    "kind": "deutan",
+    "typ_dE00": 13.32,
+    "sim_dE00_M1_0p7": 3.32,
+    "cls": "planter"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "s02",
+  "theme": "market",
+  "light": "dusk",
+  "seed": 20270102,
+  "objects": 91,
+  "tier1": 42,
+  "pairs": [
+   {
+    "a": "basket_1a",
+    "b": "basket_1b",
+    "kind": "tritan",
+    "typ_dE00": 12.81,
+    "sim_dE00_M1_0p7": 6.79,
+    "cls": "basket"
+   },
+   {
+    "a": "umbrella_2a",
+    "b": "umbrella_2b",
+    "kind": "deutan",
+    "typ_dE00": 14.98,
+    "sim_dE00_M1_0p7": 5.95,
+    "cls": "umbrella"
+   },
+   {
+    "a": "barrel_3a",
+    "b": "barrel_3b",
+    "kind": "protan",
+    "typ_dE00": 16.72,
+    "sim_dE00_M1_0p7": 5.17,
+    "cls": "barrel"
+   },
+   {
+    "a": "crate_4a",
+    "b": "crate_4b",
+    "kind": "tritan",
+    "typ_dE00": 12.34,
+    "sim_dE00_M1_0p7": 6.33,
+    "cls": "crate"
+   },
+   {
+    "a": "melon_5a",
+    "b": "melon_5b",
+    "kind": "deutan",
+    "typ_dE00": 16.99,
+    "sim_dE00_M1_0p7": 4.1,
+    "cls": "melon"
+   },
+   {
+    "a": "jar_6a",
+    "b": "jar_6b",
+    "kind": "protan",
+    "typ_dE00": 13.66,
+    "sim_dE00_M1_0p7": 2.85,
+    "cls": "jar"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "s03",
+  "theme": "lab",
+  "light": "indoor_warm",
+  "seed": 20270103,
+  "objects": 91,
+  "tier1": 42,
+  "pairs": [
+   {
+    "a": "cabinet_1a",
+    "b": "cabinet_1b",
+    "kind": "deutan",
+    "typ_dE00": 12.32,
+    "sim_dE00_M1_0p7": 3.61,
+    "cls": "cabinet"
+   },
+   {
+    "a": "beaker_2a",
+    "b": "beaker_2b",
+    "kind": "protan",
+    "typ_dE00": 13.46,
+    "sim_dE00_M1_0p7": 4.25,
+    "cls": "beaker"
+   },
+   {
+    "a": "lamp_3a",
+    "b": "lamp_3b",
+    "kind": "tritan",
+    "typ_dE00": 15.15,
+    "sim_dE00_M1_0p7": 6.65,
+    "cls": "lamp"
+   },
+   {
+    "a": "flask_4a",
+    "b": "flask_4b",
+    "kind": "deutan",
+    "typ_dE00": 13.04,
+    "sim_dE00_M1_0p7": 2.66,
+    "cls": "flask"
+   },
+   {
+    "a": "drum_5a",
+    "b": "drum_5b",
+    "kind": "protan",
+    "typ_dE00": 15.57,
+    "sim_dE00_M1_0p7": 3.86,
+    "cls": "drum"
+   },
+   {
+    "a": "spool_6a",
+    "b": "spool_6b",
+    "kind": "tritan",
+    "typ_dE00": 12.16,
+    "sim_dE00_M1_0p7": 6.07,
+    "cls": "spool"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "s04",
+  "theme": "control_hall",
+  "light": "mixed_colour",
+  "seed": 20270104,
+  "objects": 90,
+  "tier1": 42,
+  "pairs": [
+   {
+    "a": "cabinet_1a",
+    "b": "cabinet_1b",
+    "kind": "protan",
+    "typ_dE00": 15.71,
+    "sim_dE00_M1_0p7": 6.6,
+    "cls": "cabinet"
+   },
+   {
+    "a": "drum_2a",
+    "b": "drum_2b",
+    "kind": "tritan",
+    "typ_dE00": 12.83,
+    "sim_dE00_M1_0p7": 5.17,
+    "cls": "drum"
+   },
+   {
+    "a": "console_3a",
+    "b": "console_3b",
+    "kind": "deutan",
+    "typ_dE00": 12.98,
+    "sim_dE00_M1_0p7": 6.59,
+    "cls": "console"
+   },
+   {
+    "a": "stool_4a",
+    "b": "stool_4b",
+    "kind": "protan",
+    "typ_dE00": 13.87,
+    "sim_dE00_M1_0p7": 6.03,
+    "cls": "stool"
+   },
+   {
+    "a": "pipe_loop_5a",
+    "b": "pipe_loop_5b",
+    "kind": "tritan",
+    "typ_dE00": 12.84,
+    "sim_dE00_M1_0p7": 6.41,
+    "cls": "pipe_loop"
+   },
+   {
+    "a": "tank_6a",
+    "b": "tank_6b",
+    "kind": "deutan",
+    "typ_dE00": 18.81,
+    "sim_dE00_M1_0p7": 6.93,
+    "cls": "tank"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "s05",
+  "theme": "depot",
+  "light": "day",
+  "seed": 20270105,
+  "objects": 89,
+  "tier1": 42,
+  "pairs": [
+   {
+    "a": "container_1a",
+    "b": "container_1b",
+    "kind": "tritan",
+    "typ_dE00": 12.8,
+    "sim_dE00_M1_0p7": 6.81,
+    "cls": "container"
+   },
+   {
+    "a": "bollard_2a",
+    "b": "bollard_2b",
+    "kind": "deutan",
+    "typ_dE00": 16.3,
+    "sim_dE00_M1_0p7": 5.2,
+    "cls": "bollard"
+   },
+   {
+    "a": "barrel_3a",
+    "b": "barrel_3b",
+    "kind": "protan",
+    "typ_dE00": 13.37,
+    "sim_dE00_M1_0p7": 6.21,
+    "cls": "barrel"
+   },
+   {
+    "a": "drum_4a",
+    "b": "drum_4b",
+    "kind": "tritan",
+    "typ_dE00": 12.81,
+    "sim_dE00_M1_0p7": 6.34,
+    "cls": "drum"
+   },
+   {
+    "a": "wheel_5a",
+    "b": "wheel_5b",
+    "kind": "deutan",
+    "typ_dE00": 12.18,
+    "sim_dE00_M1_0p7": 4.68,
+    "cls": "wheel"
+   },
+   {
+    "a": "tent_6a",
+    "b": "tent_6b",
+    "kind": "protan",
+    "typ_dE00": 18.37,
+    "sim_dE00_M1_0p7": 5.38,
+    "cls": "tent"
+   }
+  ],
+  "synthetic": true
+ }
+]

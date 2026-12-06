@@ -1,0 +1,46 @@
+CPU configs ['neon', 'omp1-static', 'omp10-forced', 'omp10-guided', 'omp10-static', 'omp2-static', 'omp4-forced', 'omp4-guided', 'omp4-static', 'omp6-static', 'omp8-static', 'seq', 'seq-novec']
+neon speedup over seq: median 1.25 max 1.63 min 0.9 | best-eff 
+omp10-static speedup over seq: median 2.43 max 3.71 min 0.83 | best-eff 0.37
+      workload  distances    median_us   speedup  efficiency
+21      day_b1        642     119.9580  0.853774         NaN
+34      day_b6       3852     372.0620  1.785938    0.178594
+47     day_b27      17334     831.8960  3.074578    0.307458
+60    night_b6      38220    2504.3335  2.314638    0.231464
+73   night_b27     171990    7100.3960  3.711040    0.371104
+84     day_all     385842   22468.7080  2.432341    0.243234
+95   night_all    3828370  215503.6670  2.709031    0.270903
+106  syn_large    4128768  256043.7090  2.725640    0.272564
+['workload', 'size', 'config', 'threads_used', 'samples', 'median_us', 'p95_us', 'round_median_min_us', 'round_median_max_us', 'speedup', 'efficiency', 'alloc_ms', 'upload_ms', 'encode_ms', 'gpu_ms', 'wait_ms', 'inflight_ms', 'readback_ms', 'fallback_ms', 'fallback_pairs', 'bytes_up', 'bytes_down', 'cpu_candidates', 'gpu_candidates', 'split_ms', 'cpu_ms', 'merge_ms', 'launch_sync_ms', 'kernel_only_us', 'B', 'M', 'P', 'distances', 'max_abs_de00_vs_seq', 'set']
+                speedup
+config                 
+hybrid-25          4.17
+hybrid-50          3.31
+hybrid-75          2.68
+hybrid-90          2.66
+hybrid-neon-50     2.17
+hybrid-policy      4.10
+metal              2.33
+neon               1.34
+omp10-guided       3.20
+omp10-static       2.92
+omp4-static        2.60
+seq                1.00
+{
+ "threshold": 11556,
+ "fraction": 0.9,
+ "chosen": "hybrid-90",
+ "geometric_mean_speedup": {
+  "hybrid-25": 4.992,
+  "hybrid-50": 5.876,
+  "hybrid-75": 6.322,
+  "hybrid-90": 6.385,
+  "metal": 5.956
+ },
+ "tuning_sizes_where_cpu_won": [
+  642,
+  1284,
+  1926,
+  3852,
+  7704
+ ]
+}

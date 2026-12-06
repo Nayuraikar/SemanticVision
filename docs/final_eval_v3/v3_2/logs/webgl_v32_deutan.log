@@ -1,0 +1,20 @@
+23:07:39 industrial deutan industrial deutan1 standard ok settled=false Rall=0 t1=0
+23:09:43 industrial deutan industrial deutan1 enhanced ok settled=false Rall=0.1773 t1=2
+23:11:52 industrial deutan industrial deutan1 b1 ok settled=false Rall=0.7656 t1=0
+23:11:52 done industrial deutan 405s
+23:14:36 railway deutan railway deutan1 standard ok settled=false Rall=0.025 t1=0
+23:16:41 railway deutan railway deutan1 enhanced ok settled=false Rall=0.4881 t1=0
+23:18:48 railway deutan railway deutan1 b1 ok settled=false Rall=0.1932 t1=0
+23:18:48 done railway deutan 413s
+23:22:25 hospital deutan hospital deutan1 standard ok settled=false Rall=0 t1=0
+23:24:39 hospital deutan hospital deutan1 enhanced ok settled=false Rall=0.7451 t1=0
+23:26:49 hospital deutan hospital deutan1 b1 ok settled=false Rall=0.9535 t1=0
+23:26:49 done hospital deutan 478s
+23:29:38 airport deutan airport deutan1 standard ok settled=false Rall=NaN t1=0
+23:31:42 airport deutan airport deutan1 enhanced ok settled=false Rall=NaN t1=0
+23:33:46 airport deutan airport deutan1 b1 ok settled=false Rall=NaN t1=0
+23:33:46 done airport deutan 413s
+23:38:04 supermarket deutan supermarket deutan1 standard ok settled=false Rall=0.0785 t1=0
+23:40:18 supermarket deutan supermarket deutan1 enhanced ok settled=false Rall=0.171 t1=0
+23:41:41 supermarket deutan supermarket deutan1 b1 ok settled=true Rall=0.6839 t1=0
+23:41:41 done supermarket deutan 472s

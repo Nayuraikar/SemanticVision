@@ -1,0 +1,473 @@
+    day|albedo tp                     15.7500 [9.2688, 22.2312] n=20
+    day|albedo fp                     5.3500 [3.0862, 7.6138] n=20
+    day|albedo fn                     1.1000 [0.5546, 1.6454] n=20
+    day|albedo n_true                 16.8500 [10.3096, 23.3904] n=20
+    day|albedo n_pairs                788.7000 [727.2827, 850.1173] n=20
+    day|albedo precision              0.5884 [0.4168, 0.7601] n=20
+    day|albedo recall                 0.8229 [0.6734, 0.9724] n=20
+    day|albedo f1                     0.6365 [0.4632, 0.8097] n=20
+       day|sh2 tp                     15.3000 [8.9387, 21.6613] n=20
+       day|sh2 fp                     3.2000 [1.5674, 4.8326] n=20
+       day|sh2 fn                     1.5500 [0.6847, 2.4153] n=20
+       day|sh2 n_true                 16.8500 [10.3096, 23.3904] n=20
+       day|sh2 n_pairs                788.7000 [727.2827, 850.1173] n=20
+       day|sh2 precision              0.7433 [0.5797, 0.9069] n=20
+       day|sh2 recall                 0.8607 [0.7506, 0.9709] n=20
+       day|sh2 f1                     0.7514 [0.5984, 0.9044] n=20
+day|sh2_shadow tp                     14.7000 [8.2971, 21.1029] n=20
+day|sh2_shadow fp                     2.6500 [1.1601, 4.1399] n=20
+day|sh2_shadow fn                     2.1500 [0.7561, 3.5439] n=20
+day|sh2_shadow n_true                 16.8500 [10.3096, 23.3904] n=20
+day|sh2_shadow n_pairs                788.7000 [727.2827, 850.1173] n=20
+day|sh2_shadow precision              0.7343 [0.5817, 0.8870] n=20
+day|sh2_shadow recall                 0.8271 [0.6991, 0.9551] n=20
+day|sh2_shadow f1                     0.7332 [0.5827, 0.8837] n=20
+ day|sh2_cat16 tp                     15.6000 [9.1696, 22.0304] n=20
+ day|sh2_cat16 fp                     3.4000 [1.7973, 5.0027] n=20
+ day|sh2_cat16 fn                     1.2500 [0.5081, 1.9919] n=20
+ day|sh2_cat16 n_true                 16.8500 [10.3096, 23.3904] n=20
+ day|sh2_cat16 n_pairs                788.7000 [727.2827, 850.1173] n=20
+ day|sh2_cat16 precision              0.7365 [0.5751, 0.8980] n=20
+ day|sh2_cat16 recall                 0.8751 [0.7665, 0.9837] n=20
+ day|sh2_cat16 f1                     0.7561 [0.6028, 0.9094] n=20
+  day|sh2_full tp                     15.0000 [8.5328, 21.4672] n=20
+  day|sh2_full fp                     2.8500 [1.4153, 4.2847] n=20
+  day|sh2_full fn                     1.8500 [0.5502, 3.1498] n=20
+  day|sh2_full n_true                 16.8500 [10.3096, 23.3904] n=20
+  day|sh2_full n_pairs                788.7000 [727.2827, 850.1173] n=20
+  day|sh2_full precision              0.7297 [0.5802, 0.8791] n=20
+  day|sh2_full recall                 0.8414 [0.7166, 0.9661] n=20
+  day|sh2_full f1                     0.7396 [0.5911, 0.8880] n=20
+  night|albedo tp                     15.1000 [9.1588, 21.0412] n=20
+  night|albedo fp                     7.3000 [4.8795, 9.7205] n=20
+  night|albedo fn                     11.6500 [8.2368, 15.0632] n=20
+  night|albedo n_true                 26.7500 [19.2282, 34.2718] n=20
+  night|albedo n_pairs                791.4000 [738.1523, 844.6477] n=20
+  night|albedo precision              0.5724 [0.4272, 0.7177] n=20
+  night|albedo recall                 0.4831 [0.3494, 0.6168] n=20
+  night|albedo f1                     0.5121 [0.3763, 0.6479] n=20
+     night|sh2 tp                     21.9000 [14.8660, 28.9340] n=20
+     night|sh2 fp                     5.9500 [3.1155, 8.7845] n=20
+     night|sh2 fn                     4.8500 [3.1641, 6.5359] n=20
+     night|sh2 n_true                 26.7500 [19.2282, 34.2718] n=20
+     night|sh2 n_pairs                791.4000 [738.1523, 844.6477] n=20
+     night|sh2 precision              0.7550 [0.6450, 0.8651] n=20
+     night|sh2 recall                 0.7755 [0.6967, 0.8544] n=20
+     night|sh2 f1                     0.7435 [0.6486, 0.8383] n=20
+night|sh2_shadow tp                     21.9000 [14.8923, 28.9077] n=20
+night|sh2_shadow fp                     3.4000 [1.6929, 5.1071] n=20
+night|sh2_shadow fn                     4.8500 [3.1102, 6.5898] n=20
+night|sh2_shadow n_true                 26.7500 [19.2282, 34.2718] n=20
+night|sh2_shadow n_pairs                791.4000 [738.1523, 844.6477] n=20
+night|sh2_shadow precision              0.8376 [0.7486, 0.9266] n=20
+night|sh2_shadow recall                 0.7802 [0.7045, 0.8558] n=20
+night|sh2_shadow f1                     0.7890 [0.7096, 0.8684] n=20
+night|sh2_cat16 tp                     24.1500 [16.9855, 31.3145] n=20
+night|sh2_cat16 fp                     5.8500 [3.5709, 8.1291] n=20
+night|sh2_cat16 fn                     2.6000 [1.2385, 3.9615] n=20
+night|sh2_cat16 n_true                 26.7500 [19.2282, 34.2718] n=20
+night|sh2_cat16 n_pairs                791.4000 [738.1523, 844.6477] n=20
+night|sh2_cat16 precision              0.7646 [0.6673, 0.8619] n=20
+night|sh2_cat16 recall                 0.8702 [0.7988, 0.9417] n=20
+night|sh2_cat16 f1                     0.7973 [0.7128, 0.8818] n=20
+night|sh2_full tp                     24.6000 [17.1127, 32.0873] n=20
+night|sh2_full fp                     3.1500 [1.6069, 4.6931] n=20
+night|sh2_full fn                     2.1500 [1.1745, 3.1255] n=20
+night|sh2_full n_true                 26.7500 [19.2282, 34.2718] n=20
+night|sh2_full n_pairs                791.4000 [738.1523, 844.6477] n=20
+night|sh2_full precision              0.8692 [0.7866, 0.9518] n=20
+night|sh2_full recall                 0.8826 [0.8140, 0.9512] n=20
+night|sh2_full f1                     0.8629 [0.7872, 0.9386] n=20
+    fog|albedo tp                     18.6000 [11.9980, 25.2020] n=20
+    fog|albedo fp                     2.9500 [1.5544, 4.3456] n=20
+    fog|albedo fn                     1.0000 [0.3209, 1.6791] n=20
+    fog|albedo n_true                 19.6000 [13.0489, 26.1511] n=20
+    fog|albedo n_pairs                791.7000 [734.8152, 848.5848] n=20
+    fog|albedo precision              0.7528 [0.6187, 0.8868] n=20
+    fog|albedo recall                 0.8659 [0.7429, 0.9888] n=20
+    fog|albedo f1                     0.7914 [0.6645, 0.9184] n=20
+       fog|sh2 tp                     19.0500 [12.4952, 25.6048] n=20
+       fog|sh2 fp                     2.8500 [1.3601, 4.3399] n=20
+       fog|sh2 fn                     0.5500 [0.0826, 1.0174] n=20
+       fog|sh2 n_true                 19.6000 [13.0489, 26.1511] n=20
+       fog|sh2 n_pairs                791.7000 [734.8152, 848.5848] n=20
+       fog|sh2 precision              0.8351 [0.7417, 0.9284] n=20
+       fog|sh2 recall                 0.9628 [0.9200, 1.0055] n=20
+       fog|sh2 f1                     0.8804 [0.8087, 0.9521] n=20
+fog|sh2_shadow tp                     19.0500 [12.4952, 25.6048] n=20
+fog|sh2_shadow fp                     2.6500 [1.1835, 4.1165] n=20
+fog|sh2_shadow fn                     0.5500 [0.0826, 1.0174] n=20
+fog|sh2_shadow n_true                 19.6000 [13.0489, 26.1511] n=20
+fog|sh2_shadow n_pairs                791.7000 [734.8152, 848.5848] n=20
+fog|sh2_shadow precision              0.8483 [0.7656, 0.9309] n=20
+fog|sh2_shadow recall                 0.9628 [0.9200, 1.0055] n=20
+fog|sh2_shadow f1                     0.8901 [0.8297, 0.9505] n=20
+ fog|sh2_cat16 tp                     19.2000 [12.5646, 25.8354] n=20
+ fog|sh2_cat16 fp                     2.9500 [1.4356, 4.4644] n=20
+ fog|sh2_cat16 fn                     0.4000 [-0.0401, 0.8401] n=20
+ fog|sh2_cat16 n_true                 19.6000 [13.0489, 26.1511] n=20
+ fog|sh2_cat16 n_pairs                791.7000 [734.8152, 848.5848] n=20
+ fog|sh2_cat16 precision              0.8318 [0.7381, 0.9256] n=20
+ fog|sh2_cat16 recall                 0.9676 [0.9251, 1.0101] n=20
+ fog|sh2_cat16 f1                     0.8807 [0.8085, 0.9529] n=20
+  fog|sh2_full tp                     19.2000 [12.5646, 25.8354] n=20
+  fog|sh2_full fp                     2.8000 [1.2999, 4.3001] n=20
+  fog|sh2_full fn                     0.4000 [-0.0401, 0.8401] n=20
+  fog|sh2_full n_true                 19.6000 [13.0489, 26.1511] n=20
+  fog|sh2_full n_pairs                791.7000 [734.8152, 848.5848] n=20
+  fog|sh2_full precision              0.8417 [0.7543, 0.9292] n=20
+  fog|sh2_full recall                 0.9676 [0.9251, 1.0101] n=20
+  fog|sh2_full f1                     0.8868 [0.8213, 0.9524] n=20
+ tinted|albedo tp                     14.6500 [8.4183, 20.8817] n=20
+ tinted|albedo fp                     6.1500 [3.5496, 8.7504] n=20
+ tinted|albedo fn                     3.9500 [2.2764, 5.6236] n=20
+ tinted|albedo n_true                 18.6000 [12.1696, 25.0304] n=20
+ tinted|albedo n_pairs                827.1000 [773.1678, 881.0322] n=20
+ tinted|albedo precision              0.5613 [0.3930, 0.7295] n=20
+ tinted|albedo recall                 0.6878 [0.5120, 0.8635] n=20
+ tinted|albedo f1                     0.5824 [0.4140, 0.7508] n=20
+    tinted|sh2 tp                     15.4500 [9.4729, 21.4271] n=20
+    tinted|sh2 fp                     6.5000 [4.3607, 8.6393] n=20
+    tinted|sh2 fn                     3.1500 [1.8591, 4.4409] n=20
+    tinted|sh2 n_true                 18.6000 [12.1696, 25.0304] n=20
+    tinted|sh2 n_pairs                827.1000 [773.1678, 881.0322] n=20
+    tinted|sh2 precision              0.5984 [0.4499, 0.7469] n=20
+    tinted|sh2 recall                 0.7458 [0.6009, 0.8907] n=20
+    tinted|sh2 f1                     0.6302 [0.4851, 0.7754] n=20
+tinted|sh2_shadow tp                     15.4000 [9.1037, 21.6963] n=20
+tinted|sh2_shadow fp                     5.9000 [3.7585, 8.0415] n=20
+tinted|sh2_shadow fn                     3.2000 [1.6323, 4.7677] n=20
+tinted|sh2_shadow n_true                 18.6000 [12.1696, 25.0304] n=20
+tinted|sh2_shadow n_pairs                827.1000 [773.1678, 881.0322] n=20
+tinted|sh2_shadow precision              0.6293 [0.4783, 0.7803] n=20
+tinted|sh2_shadow recall                 0.7369 [0.5887, 0.8851] n=20
+tinted|sh2_shadow f1                     0.6446 [0.4962, 0.7930] n=20
+tinted|sh2_cat16 tp                     16.5500 [10.3962, 22.7038] n=20
+tinted|sh2_cat16 fp                     3.8000 [1.8938, 5.7062] n=20
+tinted|sh2_cat16 fn                     2.0500 [1.1205, 2.9795] n=20
+tinted|sh2_cat16 n_true                 18.6000 [12.1696, 25.0304] n=20
+tinted|sh2_cat16 n_pairs                827.1000 [773.1678, 881.0322] n=20
+tinted|sh2_cat16 precision              0.6911 [0.5340, 0.8482] n=20
+tinted|sh2_cat16 recall                 0.8008 [0.6605, 0.9410] n=20
+tinted|sh2_cat16 f1                     0.7060 [0.5553, 0.8567] n=20
+tinted|sh2_full tp                     16.7000 [10.2630, 23.1370] n=20
+tinted|sh2_full fp                     2.6000 [1.0938, 4.1062] n=20
+tinted|sh2_full fn                     1.9000 [0.7347, 3.0653] n=20
+tinted|sh2_full n_true                 18.6000 [12.1696, 25.0304] n=20
+tinted|sh2_full n_pairs                827.1000 [773.1678, 881.0322] n=20
+tinted|sh2_full precision              0.7545 [0.5950, 0.9141] n=20
+tinted|sh2_full recall                 0.8036 [0.6593, 0.9480] n=20
+tinted|sh2_full f1                     0.7460 [0.5885, 0.9035] n=20
+ street|albedo tp                     13.8500 [8.0794, 19.6206] n=20
+ street|albedo fp                     7.1500 [4.3655, 9.9345] n=20
+ street|albedo fn                     5.4500 [2.6980, 8.2020] n=20
+ street|albedo n_true                 19.3000 [13.5739, 25.0261] n=20
+ street|albedo n_pairs                764.7000 [719.8957, 809.5043] n=20
+ street|albedo precision              0.5528 [0.3759, 0.7297] n=20
+ street|albedo recall                 0.6297 [0.4547, 0.8046] n=20
+ street|albedo f1                     0.5580 [0.3843, 0.7317] n=20
+    street|sh2 tp                     13.6000 [8.3589, 18.8411] n=20
+    street|sh2 fp                     4.2500 [2.2709, 6.2291] n=20
+    street|sh2 fn                     5.7000 [3.1451, 8.2549] n=20
+    street|sh2 n_true                 19.3000 [13.5739, 25.0261] n=20
+    street|sh2 n_pairs                764.7000 [719.8957, 809.5043] n=20
+    street|sh2 precision              0.6371 [0.4749, 0.7993] n=20
+    street|sh2 recall                 0.6356 [0.4752, 0.7960] n=20
+    street|sh2 f1                     0.5978 [0.4360, 0.7596] n=20
+street|sh2_shadow tp                     14.8000 [9.4950, 20.1050] n=20
+street|sh2_shadow fp                     2.0500 [0.6794, 3.4206] n=20
+street|sh2_shadow fn                     4.5000 [1.8942, 7.1058] n=20
+street|sh2_shadow n_true                 19.3000 [13.5739, 25.0261] n=20
+street|sh2_shadow n_pairs                764.7000 [719.8957, 809.5043] n=20
+street|sh2_shadow precision              0.8026 [0.6622, 0.9431] n=20
+street|sh2_shadow recall                 0.7016 [0.5365, 0.8667] n=20
+street|sh2_shadow f1                     0.7150 [0.5649, 0.8650] n=20
+street|sh2_cat16 tp                     17.2500 [11.6423, 22.8577] n=20
+street|sh2_cat16 fp                     3.6500 [1.7579, 5.5421] n=20
+street|sh2_cat16 fn                     2.0500 [0.7935, 3.3065] n=20
+street|sh2_cat16 n_true                 19.3000 [13.5739, 25.0261] n=20
+street|sh2_cat16 n_pairs                764.7000 [719.8957, 809.5043] n=20
+street|sh2_cat16 precision              0.8082 [0.6966, 0.9199] n=20
+street|sh2_cat16 recall                 0.8900 [0.8320, 0.9480] n=20
+street|sh2_cat16 f1                     0.8132 [0.7112, 0.9152] n=20
+street|sh2_full tp                     18.1500 [12.5765, 23.7235] n=20
+street|sh2_full fp                     1.6000 [0.4396, 2.7604] n=20
+street|sh2_full fn                     1.1500 [0.2355, 2.0645] n=20
+street|sh2_full n_true                 19.3000 [13.5739, 25.0261] n=20
+street|sh2_full n_pairs                764.7000 [719.8957, 809.5043] n=20
+street|sh2_full precision              0.9136 [0.8616, 0.9657] n=20
+street|sh2_full recall                 0.9414 [0.8952, 0.9877] n=20
+street|sh2_full f1                     0.9203 [0.8846, 0.9560] n=20
+   dusk|albedo tp                     14.9500 [8.3671, 21.5329] n=20
+   dusk|albedo fp                     7.4000 [4.8619, 9.9381] n=20
+   dusk|albedo fn                     0.8500 [0.2189, 1.4811] n=20
+   dusk|albedo n_true                 15.8000 [9.0800, 22.5200] n=20
+   dusk|albedo n_pairs                859.5000 [788.9948, 930.0052] n=20
+   dusk|albedo precision              0.5894 [0.4246, 0.7541] n=20
+   dusk|albedo recall                 0.8918 [0.7687, 1.0150] n=20
+   dusk|albedo f1                     0.6505 [0.4774, 0.8236] n=20
+      dusk|sh2 tp                     13.6000 [7.4052, 19.7948] n=20
+      dusk|sh2 fp                     5.0000 [2.6772, 7.3228] n=20
+      dusk|sh2 fn                     2.2000 [0.5325, 3.8675] n=20
+      dusk|sh2 n_true                 15.8000 [9.0800, 22.5200] n=20
+      dusk|sh2 n_pairs                859.5000 [788.9948, 930.0052] n=20
+      dusk|sh2 precision              0.5781 [0.3972, 0.7590] n=20
+      dusk|sh2 recall                 0.8443 [0.7220, 0.9666] n=20
+      dusk|sh2 f1                     0.5998 [0.4182, 0.7814] n=20
+dusk|sh2_shadow tp                     14.3000 [7.7073, 20.8927] n=20
+dusk|sh2_shadow fp                     3.4500 [1.4850, 5.4150] n=20
+dusk|sh2_shadow fn                     1.5000 [0.3189, 2.6811] n=20
+dusk|sh2_shadow n_true                 15.8000 [9.0800, 22.5200] n=20
+dusk|sh2_shadow n_pairs                859.5000 [788.9948, 930.0052] n=20
+dusk|sh2_shadow precision              0.7268 [0.5655, 0.8882] n=20
+dusk|sh2_shadow recall                 0.8644 [0.7439, 0.9848] n=20
+dusk|sh2_shadow f1                     0.7353 [0.5757, 0.8949] n=20
+dusk|sh2_cat16 tp                     13.8500 [7.6480, 20.0520] n=20
+dusk|sh2_cat16 fp                     4.4000 [1.9031, 6.8969] n=20
+dusk|sh2_cat16 fn                     1.9500 [0.3613, 3.5387] n=20
+dusk|sh2_cat16 n_true                 15.8000 [9.0800, 22.5200] n=20
+dusk|sh2_cat16 n_pairs                859.5000 [788.9948, 930.0052] n=20
+dusk|sh2_cat16 precision              0.6043 [0.4169, 0.7917] n=20
+dusk|sh2_cat16 recall                 0.8642 [0.7506, 0.9779] n=20
+dusk|sh2_cat16 f1                     0.6219 [0.4371, 0.8067] n=20
+ dusk|sh2_full tp                     14.5000 [7.9364, 21.0636] n=20
+ dusk|sh2_full fp                     2.8500 [0.8169, 4.8831] n=20
+ dusk|sh2_full fn                     1.3000 [0.2690, 2.3310] n=20
+ dusk|sh2_full n_true                 15.8000 [9.0800, 22.5200] n=20
+ dusk|sh2_full n_pairs                859.5000 [788.9948, 930.0052] n=20
+ dusk|sh2_full precision              0.7591 [0.5962, 0.9221] n=20
+ dusk|sh2_full recall                 0.8828 [0.7722, 0.9934] n=20
+ dusk|sh2_full f1                     0.7616 [0.6027, 0.9205] n=20
+day|sh2 vs day|albedo tp: diff=-0.4500 t_p=0.176 w_p=0.196
+day|sh2 vs day|albedo fp: diff=-2.1500 t_p=0.052 w_p=0.0455
+day|sh2 vs day|albedo fn: diff=0.4500 t_p=0.176 w_p=0.196
+day|sh2 vs day|albedo n_true: diff=0.0000 t_p=1 w_p=nan
+day|sh2 vs day|albedo n_pairs: diff=0.0000 t_p=1 w_p=nan
+day|sh2 vs day|albedo precision: diff=0.1549 t_p=0.0186 w_p=0.0113
+day|sh2 vs day|albedo recall: diff=0.0378 t_p=0.511 w_p=0.889
+day|sh2 vs day|albedo f1: diff=0.1149 t_p=0.0591 w_p=0.0684
+day|sh2_shadow vs day|albedo tp: diff=-1.0500 t_p=0.0737 w_p=0.065
+day|sh2_shadow vs day|albedo fp: diff=-2.7000 t_p=0.00139 w_p=0.00284
+day|sh2_shadow vs day|albedo fn: diff=1.0500 t_p=0.0737 w_p=0.065
+day|sh2_shadow vs day|albedo n_true: diff=0.0000 t_p=1 w_p=nan
+day|sh2_shadow vs day|albedo n_pairs: diff=0.0000 t_p=1 w_p=nan
+day|sh2_shadow vs day|albedo precision: diff=0.1459 t_p=0.0282 w_p=0.0113
+day|sh2_shadow vs day|albedo recall: diff=0.0041 t_p=0.951 w_p=0.575
+day|sh2_shadow vs day|albedo f1: diff=0.0967 t_p=0.162 w_p=0.113
+day|sh2_cat16 vs day|albedo tp: diff=-0.1500 t_p=0.643 w_p=0.903
+day|sh2_cat16 vs day|albedo fp: diff=-1.9500 t_p=0.0775 w_p=0.0718
+day|sh2_cat16 vs day|albedo fn: diff=0.1500 t_p=0.643 w_p=0.903
+day|sh2_cat16 vs day|albedo n_true: diff=0.0000 t_p=1 w_p=nan
+day|sh2_cat16 vs day|albedo n_pairs: diff=0.0000 t_p=1 w_p=nan
+day|sh2_cat16 vs day|albedo precision: diff=0.1481 t_p=0.0247 w_p=0.0217
+day|sh2_cat16 vs day|albedo recall: diff=0.0521 t_p=0.36 w_p=0.594
+day|sh2_cat16 vs day|albedo f1: diff=0.1196 t_p=0.0477 w_p=0.0442
+day|sh2_full vs day|albedo tp: diff=-0.7500 t_p=0.183 w_p=0.365
+day|sh2_full vs day|albedo fp: diff=-2.5000 t_p=0.00265 w_p=0.00504
+day|sh2_full vs day|albedo fn: diff=0.7500 t_p=0.183 w_p=0.365
+day|sh2_full vs day|albedo n_true: diff=0.0000 t_p=1 w_p=nan
+day|sh2_full vs day|albedo n_pairs: diff=0.0000 t_p=1 w_p=nan
+day|sh2_full vs day|albedo precision: diff=0.1413 t_p=0.0315 w_p=0.02
+day|sh2_full vs day|albedo recall: diff=0.0185 t_p=0.777 w_p=0.953
+day|sh2_full vs day|albedo f1: diff=0.1031 t_p=0.125 w_p=0.0929
+night|albedo vs day|albedo tp: diff=-0.6500 t_p=0.36 w_p=0.43
+night|albedo vs day|albedo fp: diff=1.9500 t_p=0.0703 w_p=0.0919
+night|albedo vs day|albedo fn: diff=10.5500 t_p=3.28e-06 w_p=8.75e-05
+night|albedo vs day|albedo n_true: diff=9.9000 t_p=3.54e-05 w_p=0.000386
+night|albedo vs day|albedo n_pairs: diff=2.7000 t_p=0.892 w_p=0.852
+night|albedo vs day|albedo precision: diff=-0.0160 t_p=0.673 w_p=0.469
+night|albedo vs day|albedo recall: diff=-0.3398 t_p=0.000147 w_p=0.000837
+night|albedo vs day|albedo f1: diff=-0.1243 t_p=0.0111 w_p=0.0123
+night|sh2 vs day|albedo tp: diff=6.1500 t_p=0.00116 w_p=0.0025
+night|sh2 vs day|albedo fp: diff=0.6000 t_p=0.71 w_p=0.984
+night|sh2 vs day|albedo fn: diff=3.7500 t_p=0.000169 w_p=0.000332
+night|sh2 vs day|albedo n_true: diff=9.9000 t_p=3.54e-05 w_p=0.000386
+night|sh2 vs day|albedo n_pairs: diff=2.7000 t_p=0.892 w_p=0.852
+night|sh2 vs day|albedo precision: diff=0.1666 t_p=0.0206 w_p=0.0362
+night|sh2 vs day|albedo recall: diff=-0.0474 t_p=0.374 w_p=0.123
+night|sh2 vs day|albedo f1: diff=0.1070 t_p=0.0836 w_p=0.232
+night|sh2_shadow vs day|albedo tp: diff=6.1500 t_p=0.00101 w_p=0.00227
+night|sh2_shadow vs day|albedo fp: diff=-1.9500 t_p=0.0618 w_p=0.04
+night|sh2_shadow vs day|albedo fn: diff=3.7500 t_p=0.000235 w_p=0.000331
+night|sh2_shadow vs day|albedo n_true: diff=9.9000 t_p=3.54e-05 w_p=0.000386
+night|sh2_shadow vs day|albedo n_pairs: diff=2.7000 t_p=0.892 w_p=0.852
+night|sh2_shadow vs day|albedo precision: diff=0.2492 t_p=0.000791 w_p=0.000395
+night|sh2_shadow vs day|albedo recall: diff=-0.0428 t_p=0.466 w_p=0.114
+night|sh2_shadow vs day|albedo f1: diff=0.1525 t_p=0.0188 w_p=0.04
+night|sh2_cat16 vs day|albedo tp: diff=8.4000 t_p=0.000308 w_p=0.00107
+night|sh2_cat16 vs day|albedo fp: diff=0.5000 t_p=0.748 w_p=0.812
+night|sh2_cat16 vs day|albedo fn: diff=1.5000 t_p=0.0607 w_p=0.0717
+night|sh2_cat16 vs day|albedo n_true: diff=9.9000 t_p=3.54e-05 w_p=0.000386
+night|sh2_cat16 vs day|albedo n_pairs: diff=2.7000 t_p=0.892 w_p=0.852
+night|sh2_cat16 vs day|albedo precision: diff=0.1762 t_p=0.0168 w_p=0.0266
+night|sh2_cat16 vs day|albedo recall: diff=0.0473 t_p=0.431 w_p=0.872
+night|sh2_cat16 vs day|albedo f1: diff=0.1609 t_p=0.0151 w_p=0.0731
+night|sh2_full vs day|albedo tp: diff=8.8500 t_p=9.55e-05 w_p=0.000588
+night|sh2_full vs day|albedo fp: diff=-2.2000 t_p=0.0548 w_p=0.0637
+night|sh2_full vs day|albedo fn: diff=1.0500 t_p=0.0692 w_p=0.0881
+night|sh2_full vs day|albedo n_true: diff=9.9000 t_p=3.54e-05 w_p=0.000386
+night|sh2_full vs day|albedo n_pairs: diff=2.7000 t_p=0.892 w_p=0.852
+night|sh2_full vs day|albedo precision: diff=0.2808 t_p=0.00133 w_p=0.000851
+night|sh2_full vs day|albedo recall: diff=0.0597 t_p=0.327 w_p=0.879
+night|sh2_full vs day|albedo f1: diff=0.2264 t_p=0.00257 w_p=0.000395
+fog|albedo vs day|albedo tp: diff=2.8500 t_p=0.0363 w_p=0.0539
+fog|albedo vs day|albedo fp: diff=-2.4000 t_p=0.0298 w_p=0.0322
+fog|albedo vs day|albedo fn: diff=-0.1000 t_p=0.716 w_p=0.438
+fog|albedo vs day|albedo n_true: diff=2.7500 t_p=0.0453 w_p=0.0516
+fog|albedo vs day|albedo n_pairs: diff=3.0000 t_p=0.83 w_p=0.629
+fog|albedo vs day|albedo precision: diff=0.1644 t_p=0.0186 w_p=0.0176
+fog|albedo vs day|albedo recall: diff=0.0429 t_p=0.118 w_p=0.0464
+fog|albedo vs day|albedo f1: diff=0.1550 t_p=0.0196 w_p=0.00497
+fog|sh2 vs day|albedo tp: diff=3.3000 t_p=0.02 w_p=0.0375
+fog|sh2 vs day|albedo fp: diff=-2.5000 t_p=0.0354 w_p=0.0375
+fog|sh2 vs day|albedo fn: diff=-0.5500 t_p=0.0235 w_p=0.0347
+fog|sh2 vs day|albedo n_true: diff=2.7500 t_p=0.0453 w_p=0.0516
+fog|sh2 vs day|albedo n_pairs: diff=3.0000 t_p=0.83 w_p=0.629
+fog|sh2 vs day|albedo precision: diff=0.2466 t_p=0.00416 w_p=0.0051
+fog|sh2 vs day|albedo recall: diff=0.1398 t_p=0.0525 w_p=0.0052
+fog|sh2 vs day|albedo f1: diff=0.2439 t_p=0.00294 w_p=0.000395
+fog|sh2_shadow vs day|albedo tp: diff=3.3000 t_p=0.02 w_p=0.0375
+fog|sh2_shadow vs day|albedo fp: diff=-2.7000 t_p=0.0232 w_p=0.0233
+fog|sh2_shadow vs day|albedo fn: diff=-0.5500 t_p=0.0235 w_p=0.0347
+fog|sh2_shadow vs day|albedo n_true: diff=2.7500 t_p=0.0453 w_p=0.0516
+fog|sh2_shadow vs day|albedo n_pairs: diff=3.0000 t_p=0.83 w_p=0.629
+fog|sh2_shadow vs day|albedo precision: diff=0.2599 t_p=0.00331 w_p=0.00511
+fog|sh2_shadow vs day|albedo recall: diff=0.1398 t_p=0.0525 w_p=0.0052
+fog|sh2_shadow vs day|albedo f1: diff=0.2536 t_p=0.00258 w_p=0.000395
+fog|sh2_cat16 vs day|albedo tp: diff=3.4500 t_p=0.0179 w_p=0.0321
+fog|sh2_cat16 vs day|albedo fp: diff=-2.4000 t_p=0.0449 w_p=0.0478
+fog|sh2_cat16 vs day|albedo fn: diff=-0.7000 t_p=0.0153 w_p=0.02
+fog|sh2_cat16 vs day|albedo n_true: diff=2.7500 t_p=0.0453 w_p=0.0516
+fog|sh2_cat16 vs day|albedo n_pairs: diff=3.0000 t_p=0.83 w_p=0.629
+fog|sh2_cat16 vs day|albedo precision: diff=0.2434 t_p=0.00482 w_p=0.00573
+fog|sh2_cat16 vs day|albedo recall: diff=0.1447 t_p=0.0453 w_p=0.0052
+fog|sh2_cat16 vs day|albedo f1: diff=0.2443 t_p=0.00289 w_p=0.000395
+fog|sh2_full vs day|albedo tp: diff=3.4500 t_p=0.0179 w_p=0.0321
+fog|sh2_full vs day|albedo fp: diff=-2.5500 t_p=0.0333 w_p=0.0359
+fog|sh2_full vs day|albedo fn: diff=-0.7000 t_p=0.0153 w_p=0.02
+fog|sh2_full vs day|albedo n_true: diff=2.7500 t_p=0.0453 w_p=0.0516
+fog|sh2_full vs day|albedo n_pairs: diff=3.0000 t_p=0.83 w_p=0.629
+fog|sh2_full vs day|albedo precision: diff=0.2533 t_p=0.00413 w_p=0.00573
+fog|sh2_full vs day|albedo recall: diff=0.1447 t_p=0.0453 w_p=0.0052
+fog|sh2_full vs day|albedo f1: diff=0.2504 t_p=0.00262 w_p=0.00102
+tinted|albedo vs day|albedo tp: diff=-1.1000 t_p=0.138 w_p=0.125
+tinted|albedo vs day|albedo fp: diff=0.8000 t_p=0.494 w_p=0.909
+tinted|albedo vs day|albedo fn: diff=2.8500 t_p=0.00113 w_p=0.00284
+tinted|albedo vs day|albedo n_true: diff=1.7500 t_p=0.157 w_p=0.154
+tinted|albedo vs day|albedo n_pairs: diff=38.4000 t_p=0.0659 w_p=0.0759
+tinted|albedo vs day|albedo precision: diff=-0.0272 t_p=0.552 w_p=0.422
+tinted|albedo vs day|albedo recall: diff=-0.1352 t_p=0.082 w_p=0.0309
+tinted|albedo vs day|albedo f1: diff=-0.0541 t_p=0.217 w_p=0.0609
+tinted|sh2 vs day|albedo tp: diff=-0.3000 t_p=0.776 w_p=0.777
+tinted|sh2 vs day|albedo fp: diff=1.1500 t_p=0.395 w_p=0.337
+tinted|sh2 vs day|albedo fn: diff=2.0500 t_p=0.00379 w_p=0.00703
+tinted|sh2 vs day|albedo n_true: diff=1.7500 t_p=0.157 w_p=0.154
+tinted|sh2 vs day|albedo n_pairs: diff=38.4000 t_p=0.0659 w_p=0.0759
+tinted|sh2 vs day|albedo precision: diff=0.0100 t_p=0.85 w_p=0.569
+tinted|sh2 vs day|albedo recall: diff=-0.0771 t_p=0.241 w_p=0.155
+tinted|sh2 vs day|albedo f1: diff=-0.0062 t_p=0.854 w_p=0.501
+tinted|sh2_shadow vs day|albedo tp: diff=-0.3500 t_p=0.766 w_p=0.753
+tinted|sh2_shadow vs day|albedo fp: diff=0.5500 t_p=0.625 w_p=0.746
+tinted|sh2_shadow vs day|albedo fn: diff=2.1000 t_p=0.0105 w_p=0.013
+tinted|sh2_shadow vs day|albedo n_true: diff=1.7500 t_p=0.157 w_p=0.154
+tinted|sh2_shadow vs day|albedo n_pairs: diff=38.4000 t_p=0.0659 w_p=0.0759
+tinted|sh2_shadow vs day|albedo precision: diff=0.0409 t_p=0.449 w_p=0.836
+tinted|sh2_shadow vs day|albedo recall: diff=-0.0861 t_p=0.209 w_p=0.222
+tinted|sh2_shadow vs day|albedo f1: diff=0.0081 t_p=0.829 w_p=0.981
+tinted|sh2_cat16 vs day|albedo tp: diff=0.8000 t_p=0.527 w_p=0.636
+tinted|sh2_cat16 vs day|albedo fp: diff=-1.5500 t_p=0.3 w_p=0.348
+tinted|sh2_cat16 vs day|albedo fn: diff=0.9500 t_p=0.1 w_p=0.114
+tinted|sh2_cat16 vs day|albedo n_true: diff=1.7500 t_p=0.157 w_p=0.154
+tinted|sh2_cat16 vs day|albedo n_pairs: diff=38.4000 t_p=0.0659 w_p=0.0759
+tinted|sh2_cat16 vs day|albedo precision: diff=0.1027 t_p=0.102 w_p=0.179
+tinted|sh2_cat16 vs day|albedo recall: diff=-0.0221 t_p=0.787 w_p=0.535
+tinted|sh2_cat16 vs day|albedo f1: diff=0.0695 t_p=0.171 w_p=0.246
+tinted|sh2_full vs day|albedo tp: diff=0.9500 t_p=0.478 w_p=0.513
+tinted|sh2_full vs day|albedo fp: diff=-2.7500 t_p=0.0159 w_p=0.0215
+tinted|sh2_full vs day|albedo fn: diff=0.8000 t_p=0.217 w_p=0.373
+tinted|sh2_full vs day|albedo n_true: diff=1.7500 t_p=0.157 w_p=0.154
+tinted|sh2_full vs day|albedo n_pairs: diff=38.4000 t_p=0.0659 w_p=0.0759
+tinted|sh2_full vs day|albedo precision: diff=0.1661 t_p=0.0229 w_p=0.0299
+tinted|sh2_full vs day|albedo recall: diff=-0.0193 t_p=0.822 w_p=0.82
+tinted|sh2_full vs day|albedo f1: diff=0.1096 t_p=0.0785 w_p=0.0495
+street|albedo vs day|albedo tp: diff=-1.9000 t_p=0.0562 w_p=0.0397
+street|albedo vs day|albedo fp: diff=1.8000 t_p=0.128 w_p=0.191
+street|albedo vs day|albedo fn: diff=4.3500 t_p=0.0043 w_p=0.00289
+street|albedo vs day|albedo n_true: diff=2.4500 t_p=0.0979 w_p=0.107
+street|albedo vs day|albedo n_pairs: diff=-24.0000 t_p=0.214 w_p=0.296
+street|albedo vs day|albedo precision: diff=-0.0356 t_p=0.596 w_p=0.148
+street|albedo vs day|albedo recall: diff=-0.1933 t_p=0.034 w_p=0.0262
+street|albedo vs day|albedo f1: diff=-0.0785 t_p=0.2 w_p=0.0309
+street|sh2 vs day|albedo tp: diff=-2.1500 t_p=0.0173 w_p=0.0216
+street|sh2 vs day|albedo fp: diff=-1.1000 t_p=0.381 w_p=0.491
+street|sh2 vs day|albedo fn: diff=4.6000 t_p=0.00156 w_p=0.00174
+street|sh2 vs day|albedo n_true: diff=2.4500 t_p=0.0979 w_p=0.107
+street|sh2 vs day|albedo n_pairs: diff=-24.0000 t_p=0.214 w_p=0.296
+street|sh2 vs day|albedo precision: diff=0.0487 t_p=0.424 w_p=0.642
+street|sh2 vs day|albedo recall: diff=-0.1873 t_p=0.0349 w_p=0.0217
+street|sh2 vs day|albedo f1: diff=-0.0386 t_p=0.471 w_p=0.246
+street|sh2_shadow vs day|albedo tp: diff=-0.9500 t_p=0.387 w_p=0.325
+street|sh2_shadow vs day|albedo fp: diff=-3.3000 t_p=0.0181 w_p=0.0176
+street|sh2_shadow vs day|albedo fn: diff=3.4000 t_p=0.0135 w_p=0.0141
+street|sh2_shadow vs day|albedo n_true: diff=2.4500 t_p=0.0979 w_p=0.107
+street|sh2_shadow vs day|albedo n_pairs: diff=-24.0000 t_p=0.214 w_p=0.296
+street|sh2_shadow vs day|albedo precision: diff=0.2142 t_p=0.0262 w_p=0.0494
+street|sh2_shadow vs day|albedo recall: diff=-0.1214 t_p=0.183 w_p=0.14
+street|sh2_shadow vs day|albedo f1: diff=0.0785 t_p=0.305 w_p=0.248
+street|sh2_cat16 vs day|albedo tp: diff=1.5000 t_p=0.304 w_p=0.274
+street|sh2_cat16 vs day|albedo fp: diff=-1.7000 t_p=0.175 w_p=0.241
+street|sh2_cat16 vs day|albedo fn: diff=0.9500 t_p=0.185 w_p=0.436
+street|sh2_cat16 vs day|albedo n_true: diff=2.4500 t_p=0.0979 w_p=0.107
+street|sh2_cat16 vs day|albedo n_pairs: diff=-24.0000 t_p=0.214 w_p=0.296
+street|sh2_cat16 vs day|albedo precision: diff=0.2198 t_p=0.00744 w_p=0.0108
+street|sh2_cat16 vs day|albedo recall: diff=0.0671 t_p=0.378 w_p=0.796
+street|sh2_cat16 vs day|albedo f1: diff=0.1767 t_p=0.0262 w_p=0.0684
+street|sh2_full vs day|albedo tp: diff=2.4000 t_p=0.13 w_p=0.0973
+street|sh2_full vs day|albedo fp: diff=-3.7500 t_p=0.00728 w_p=0.00707
+street|sh2_full vs day|albedo fn: diff=0.0500 t_p=0.922 w_p=0.61
+street|sh2_full vs day|albedo n_true: diff=2.4500 t_p=0.0979 w_p=0.107
+street|sh2_full vs day|albedo n_pairs: diff=-24.0000 t_p=0.214 w_p=0.296
+street|sh2_full vs day|albedo precision: diff=0.3252 t_p=0.000813 w_p=0.000679
+street|sh2_full vs day|albedo recall: diff=0.1185 t_p=0.135 w_p=0.245
+street|sh2_full vs day|albedo f1: diff=0.2838 t_p=0.00345 w_p=0.00209
+dusk|albedo vs day|albedo tp: diff=-0.8000 t_p=0.473 w_p=0.551
+dusk|albedo vs day|albedo fp: diff=2.0500 t_p=0.0611 w_p=0.0675
+dusk|albedo vs day|albedo fn: diff=-0.2500 t_p=0.367 w_p=0.31
+dusk|albedo vs day|albedo n_true: diff=-1.0500 t_p=0.392 w_p=0.408
+dusk|albedo vs day|albedo n_pairs: diff=70.8000 t_p=0.00191 w_p=0.00376
+dusk|albedo vs day|albedo precision: diff=0.0009 t_p=0.991 w_p=0.569
+dusk|albedo vs day|albedo recall: diff=0.0689 t_p=0.422 w_p=0.198
+dusk|albedo vs day|albedo f1: diff=0.0141 t_p=0.852 w_p=0.653
+dusk|sh2 vs day|albedo tp: diff=-2.1500 t_p=0.0354 w_p=0.0419
+dusk|sh2 vs day|albedo fp: diff=-0.3500 t_p=0.745 w_p=0.686
+dusk|sh2 vs day|albedo fn: diff=1.1000 t_p=0.161 w_p=0.27
+dusk|sh2 vs day|albedo n_true: diff=-1.0500 t_p=0.392 w_p=0.408
+dusk|sh2 vs day|albedo n_pairs: diff=70.8000 t_p=0.00191 w_p=0.00376
+dusk|sh2 vs day|albedo precision: diff=-0.0103 t_p=0.869 w_p=0.918
+dusk|sh2 vs day|albedo recall: diff=0.0214 t_p=0.815 w_p=0.776
+dusk|sh2 vs day|albedo f1: diff=-0.0367 t_p=0.5 w_p=0.352
+dusk|sh2_shadow vs day|albedo tp: diff=-1.4500 t_p=0.234 w_p=0.183
+dusk|sh2_shadow vs day|albedo fp: diff=-1.9000 t_p=0.233 w_p=0.116
+dusk|sh2_shadow vs day|albedo fn: diff=0.4000 t_p=0.513 w_p=0.968
+dusk|sh2_shadow vs day|albedo n_true: diff=-1.0500 t_p=0.392 w_p=0.408
+dusk|sh2_shadow vs day|albedo n_pairs: diff=70.8000 t_p=0.00191 w_p=0.00376
+dusk|sh2_shadow vs day|albedo precision: diff=0.1384 t_p=0.166 w_p=0.0777
+dusk|sh2_shadow vs day|albedo recall: diff=0.0414 t_p=0.646 w_p=0.683
+dusk|sh2_shadow vs day|albedo f1: diff=0.0988 t_p=0.284 w_p=0.184
+dusk|sh2_cat16 vs day|albedo tp: diff=-1.9000 t_p=0.0671 w_p=0.0966
+dusk|sh2_cat16 vs day|albedo fp: diff=-0.9500 t_p=0.404 w_p=0.407
+dusk|sh2_cat16 vs day|albedo fn: diff=0.8500 t_p=0.259 w_p=0.63
+dusk|sh2_cat16 vs day|albedo n_true: diff=-1.0500 t_p=0.392 w_p=0.408
+dusk|sh2_cat16 vs day|albedo n_pairs: diff=70.8000 t_p=0.00191 w_p=0.00376
+dusk|sh2_cat16 vs day|albedo precision: diff=0.0159 t_p=0.803 w_p=0.501
+dusk|sh2_cat16 vs day|albedo recall: diff=0.0413 t_p=0.656 w_p=0.865
+dusk|sh2_cat16 vs day|albedo f1: diff=-0.0146 t_p=0.796 w_p=0.877
+dusk|sh2_full vs day|albedo tp: diff=-1.2500 t_p=0.299 w_p=0.325
+dusk|sh2_full vs day|albedo fp: diff=-2.5000 t_p=0.121 w_p=0.0507
+dusk|sh2_full vs day|albedo fn: diff=0.2000 t_p=0.718 w_p=0.486
+dusk|sh2_full vs day|albedo n_true: diff=-1.0500 t_p=0.392 w_p=0.408
+dusk|sh2_full vs day|albedo n_pairs: diff=70.8000 t_p=0.00191 w_p=0.00376
+dusk|sh2_full vs day|albedo precision: diff=0.1707 t_p=0.0981 w_p=0.0428
+dusk|sh2_full vs day|albedo recall: diff=0.0599 t_p=0.512 w_p=0.397
+dusk|sh2_full vs day|albedo f1: diff=0.1252 t_p=0.188 w_p=0.0777
+-> docs/final_eval/data/bench/k3_ablation

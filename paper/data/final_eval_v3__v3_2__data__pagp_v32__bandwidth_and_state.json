@@ -1,0 +1,41 @@
+{
+ "numpy_copy_bandwidth_GBs": 5.598062934044688,
+ "lower_bound_traffic_GBs_omp8_full": 0.2303311562822499,
+ "traffic_fraction_of_bw": 0.04114479579739773,
+ "before": {
+  "time": "2026-12-06 01:02:10",
+  "power": "Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)\t100%; charged; 0:00 remaining present: true",
+  "low_power_mode": "0",
+  "thermal": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+  "loadavg": [
+   2.69482421875,
+   3.26708984375,
+   4.02734375
+  ],
+  "busiest": [
+   " 91.6 /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+   "  8.0 /usr/libexec/dasd",
+   "  5.8 claude",
+   "  5.3 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal",
+   "  3.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer"
+  ]
+ },
+ "after": {
+  "time": "2026-12-06 01:09:47",
+  "power": "Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)\t100%; charged; 0:00 remaining present: true",
+  "low_power_mode": "0",
+  "thermal": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+  "loadavg": [
+   4.267578125,
+   3.537109375,
+   3.82958984375
+  ],
+  "busiest": [
+   "188.0 /Users/nayana/Downloads/Bagflow/target/release/build/bagflow-core/202fd9587538dfe5/out/collect-202fd9587538dfe5",
+   " 40.6 /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+   " 12.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer",
+   "  5.7 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock",
+   "  4.9 claude"
+  ]
+ }
+}

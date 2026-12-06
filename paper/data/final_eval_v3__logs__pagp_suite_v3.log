@@ -1,0 +1,16 @@
+start 2026-12-05T18:26:31+05:30 load: 18:26  up 1 day,  3:34, 3 users, load averages: 1.88 2.77 3.90
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23199843)	87%; charging; 0:42 remaining present: true
+verify exit 0
+cpu exit 0
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+gpu exit 0
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+end 2026-12-05T18:46:52+05:30 load: 18:46  up 1 day,  3:54, 3 users, load averages: 8.90 6.70 5.43

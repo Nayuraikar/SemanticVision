@@ -1,0 +1,15 @@
+XYZ->LMS fit relative RMS residual 0.0247
+protan S_BRE vs M1 mean dE00 2.44
+protan S_BRE vs M2 mean dE00 6.43
+protan S_BRE vs M3 mean dE00 0.77
+protan S_VIE vs M2 mean dE00 0.18 | S_MAC vs M1 0.0000
+protan jump near the neutral axis (max |s(p)-s(g)|) 0.00047 | grey error 0.00000
+deutan S_BRE vs M1 mean dE00 2.03
+deutan S_BRE vs M2 mean dE00 6.27
+deutan S_BRE vs M3 mean dE00 0.70
+deutan S_VIE vs M2 mean dE00 0.81 | S_MAC vs M1 0.0000
+deutan jump near the neutral axis (max |s(p)-s(g)|) 0.00037 | grey error 0.00000
+tritan S_BRE vs M1 mean dE00 7.03
+tritan S_BRE vs M2 mean dE00 29.21
+tritan S_BRE vs M3 mean dE00 4.49
+tritan jump near the neutral axis (max |s(p)-s(g)|) 0.00035 | grey error 0.00000

@@ -1,0 +1,38 @@
+{
+ "road": {
+  "clicked_play": true,
+  "mode": "play",
+  "cam_before": null,
+  "cam_after": null,
+  "frame_ms": {
+   "p50": 16.699999999254942,
+   "p95": 17.5,
+   "max": 17.800000000745058
+  },
+  "hud": true
+ },
+ "dashboard": {
+  "clicked_play": true,
+  "mode": "play",
+  "cam_before": null,
+  "cam_after": null,
+  "frame_ms": {
+   "p50": 16.600000001490116,
+   "p95": 19.399999998509884,
+   "max": 20.199999999254942
+  },
+  "hud": true
+ },
+ "toy": {
+  "clicked_play": true,
+  "mode": "play",
+  "cam_before": null,
+  "cam_after": null,
+  "frame_ms": {
+   "p50": 16.600000001490116,
+   "p95": 19.699999999254942,
+   "max": 23.100000001490116
+  },
+  "hud": true
+ }
+}

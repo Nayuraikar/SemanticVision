@@ -17,7 +17,7 @@ def test_projected_normalised_and_old_path_fails(clip):
     m, p = clip
     img = np.zeros((224, 224, 3), np.uint8); img[..., 0] = 200
     with torch.no_grad():
-        fi = image_features(m, p, [img, img[::-1]]); ft = text_features(m, p, ["a red square", "a green square", "a stop sign"])
+        fi = image_features(m, p, [img, np.ascontiguousarray(img[::-1])]); ft = text_features(m, p, ["a red square", "a green square", "a stop sign"])
         raw = m.get_image_features(**p(images=[img], return_tensors="pt"))
     assert fi.shape == (2, 512) and ft.shape == (3, 512)
     assert torch.allclose(fi.norm(dim=-1), torch.ones(2), atol=1e-5) and torch.allclose(ft.norm(dim=-1), torch.ones(3), atol=1e-5)

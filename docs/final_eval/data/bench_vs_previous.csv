@@ -1,0 +1,16 @@
+experiment,n_rows,seeds,compared,max_abs_diff_nonwall,n_diff_gt_1e6_nonwall,max_abs_diff_wall,n_old_seeds
+allocator_bandit,12,16,0,,,,
+allocator_predictor,8,16,0,,,,
+allocator_quality,136,8,0,,,,
+allocator_scaling,861,12,0,,,,
+calibration_recovery,79,4,79,0.0,0.0,,4.0
+importance_eval,11,12,0,,,,
+k3_ablation,240,20,240,0.0,0.0,,20.0
+metric_disagreement,12,20,12,0.0,0.0,,20.0
+observer_gap,2,5,2,0.0,0.0,,5.0
+profile_error,125,4,0,,,,
+solver_compare,54,16,54,6.393554866596141,19.0,1028.6860788399213,16.0
+stability_ablation,112,14,0,,,,
+traffic_census,4,12,0,,,,
+traffic_replay,175,6,175,1.9592915049657889,32.0,1547.2222222222222,6.0
+transfer,240,8,240,97.29791666666664,46.0,120.6799268695977,8.0

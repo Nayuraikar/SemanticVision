@@ -1,0 +1,268 @@
+power: Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)	92%; charging; 0:36 remaining present: true
+low power mode: 0  load: [1.529296875, 3.3798828125, 3.9873046875]
+phase 1: tuning workloads
+gate passed: 99 (workload, configuration) pairs; worst GPU-path |dE00 - seq| = 9.68e-12
+  round 1/7 done
+  round 2/7 done
+  round 3/7 done
+  round 4/7 done
+  round 5/7 done
+  round 6/7 done
+  round 7/7 done
+policy from tuning data: {"threshold": 24514, "fraction": 0.75, "chosen": "hybrid-75", "geometric_mean_speedup": {"hybrid-25": 5.631, "hybrid-50": 7.014, "hybrid-75": 9.391, "hybrid-90": 8.205, "metal": 7.34}, "tuning_sizes_where_cpu_won": [642, 1284, 1926, 3852, 7704, 17334]}
+phase 2: held-out workloads
+gate passed: 108 (workload, configuration) pairs; worst GPU-path |dE00 - seq| = 9.16e-12
+  round 1/7 done
+  round 2/7 done
+  round 3/7 done
+  round 4/7 done
+  round 5/7 done
+  round 6/7 done
+  round 7/7 done
+
+day150_b1 distances=642 (B=1 M=1 P=642)
+  seq             median=    0.091ms p95=    0.103 rounds=[0.090,0.103] speedup=  1.00
+  neon            median=    0.068ms p95=    0.071 rounds=[0.068,0.068] speedup=  1.34
+  omp4-static     median=    0.091ms p95=    0.097 rounds=[0.091,0.096] speedup=  0.99
+  omp10-static    median=    0.093ms p95=    0.104 rounds=[0.091,0.096] speedup=  0.98
+  omp10-guided    median=    0.091ms p95=    0.111 rounds=[0.091,0.110] speedup=  0.99
+  metal           median=    0.418ms p95=    0.525 rounds=[0.403,0.437] speedup=  0.22 | gpu=0.201ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) launch+sync=0.209
+  hybrid-25       median=    0.092ms p95=    0.098 rounds=[0.092,0.097] speedup=  0.98 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.091ms waited_for_gpu=0.000 split=0.000 merge=0.000 cand cpu/gpu=1/0
+  hybrid-50       median=    0.411ms p95=    0.506 rounds=[0.372,0.453] speedup=  0.22 | gpu=0.189ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.000ms waited_for_gpu=0.398 split=0.000 merge=0.000 cand cpu/gpu=0/1
+  hybrid-75       median=    0.407ms p95=    0.497 rounds=[0.348,0.423] speedup=  0.22 | gpu=0.190ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.000ms waited_for_gpu=0.395 split=0.000 merge=0.000 cand cpu/gpu=0/1
+  hybrid-90       median=    0.420ms p95=    0.495 rounds=[0.391,0.450] speedup=  0.22 | gpu=0.199ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.000ms waited_for_gpu=0.406 split=0.000 merge=0.000 cand cpu/gpu=0/1
+  hybrid-neon-50  median=    0.409ms p95=    0.514 rounds=[0.360,0.450] speedup=  0.22 | gpu=0.187ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.000ms waited_for_gpu=0.396 split=0.000 merge=0.000 cand cpu/gpu=0/1
+
+day150_b2 distances=1284 (B=2 M=1 P=642)
+  seq             median=    0.181ms p95=    0.205 rounds=[0.180,0.190] speedup=  1.00
+  neon            median=    0.135ms p95=    0.164 rounds=[0.135,0.164] speedup=  1.34
+  omp4-static     median=    0.183ms p95=    0.193 rounds=[0.182,0.192] speedup=  0.99
+  omp10-static    median=    0.182ms p95=    0.188 rounds=[0.182,0.183] speedup=  0.99
+  omp10-guided    median=    0.182ms p95=    0.192 rounds=[0.182,0.188] speedup=  0.99
+  metal           median=    0.414ms p95=    0.516 rounds=[0.397,0.427] speedup=  0.44 | gpu=0.197ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) launch+sync=0.206
+  hybrid-25       median=    0.410ms p95=    0.515 rounds=[0.399,0.424] speedup=  0.44 | gpu=0.194ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.097ms waited_for_gpu=0.299 split=0.000 merge=0.000 cand cpu/gpu=1/1
+  hybrid-50       median=    0.399ms p95=    0.484 rounds=[0.331,0.435] speedup=  0.45 | gpu=0.184ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.096ms waited_for_gpu=0.289 split=0.000 merge=0.000 cand cpu/gpu=1/1
+  hybrid-75       median=    0.417ms p95=    0.519 rounds=[0.405,0.437] speedup=  0.44 | gpu=0.196ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.000ms waited_for_gpu=0.403 split=0.000 merge=0.000 cand cpu/gpu=0/2
+  hybrid-90       median=    0.413ms p95=    0.503 rounds=[0.286,0.447] speedup=  0.44 | gpu=0.194ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.000ms waited_for_gpu=0.398 split=0.000 merge=0.000 cand cpu/gpu=0/2
+  hybrid-neon-50  median=    0.418ms p95=    0.493 rounds=[0.396,0.453] speedup=  0.43 | gpu=0.199ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.072ms waited_for_gpu=0.333 split=0.000 merge=0.000 cand cpu/gpu=1/1
+
+day150_b3 distances=1926 (B=3 M=1 P=642)
+  seq             median=    0.272ms p95=    0.294 rounds=[0.270,0.289] speedup=  1.00
+  neon            median=    0.206ms p95=    0.270 rounds=[0.202,0.248] speedup=  1.32
+  omp4-static     median=    0.096ms p95=    0.122 rounds=[0.096,0.098] speedup=  2.84
+  omp10-static    median=    0.189ms p95=    0.252 rounds=[0.146,0.224] speedup=  1.44
+  omp10-guided    median=    0.174ms p95=    0.243 rounds=[0.131,0.203] speedup=  1.56
+  metal           median=    0.487ms p95=    0.583 rounds=[0.467,0.521] speedup=  0.56 | gpu=0.262ms enc=0.007 up=0.001 back=0.001 fallback=0.002ms(3) launch+sync=0.214
+  hybrid-25       median=    0.384ms p95=    0.457 rounds=[0.367,0.411] speedup=  0.71 | gpu=0.177ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(1) cpu=0.188ms waited_for_gpu=0.181 split=0.000 merge=0.000 cand cpu/gpu=2/1
+  hybrid-50       median=    0.417ms p95=    0.486 rounds=[0.398,0.443] speedup=  0.65 | gpu=0.190ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.096ms waited_for_gpu=0.307 split=0.000 merge=0.000 cand cpu/gpu=1/2
+  hybrid-75       median=    0.402ms p95=    0.499 rounds=[0.390,0.430] speedup=  0.68 | gpu=0.190ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.096ms waited_for_gpu=0.291 split=0.000 merge=0.000 cand cpu/gpu=1/2
+  hybrid-90       median=    0.491ms p95=    0.589 rounds=[0.424,0.517] speedup=  0.56 | gpu=0.259ms enc=0.007 up=0.001 back=0.001 fallback=0.002ms(3) cpu=0.000ms waited_for_gpu=0.475 split=0.000 merge=0.000 cand cpu/gpu=0/3
+  hybrid-neon-50  median=    0.400ms p95=    0.517 rounds=[0.239,0.428] speedup=  0.68 | gpu=0.188ms enc=0.007 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.072ms waited_for_gpu=0.314 split=0.000 merge=0.000 cand cpu/gpu=1/2
+
+day150_b6 distances=3852 (B=6 M=1 P=642)
+  seq             median=    0.541ms p95=    0.552 rounds=[0.539,0.544] speedup=  1.00
+  neon            median=    0.407ms p95=    0.568 rounds=[0.404,0.499] speedup=  1.33
+  omp4-static     median=    0.169ms p95=    0.245 rounds=[0.168,0.172] speedup=  3.20
+  omp10-static    median=    0.271ms p95=    0.342 rounds=[0.238,0.288] speedup=  2.00
+  omp10-guided    median=    0.255ms p95=    0.329 rounds=[0.196,0.281] speedup=  2.12
+  metal           median=    0.689ms p95=    0.851 rounds=[0.640,0.723] speedup=  0.79 | gpu=0.445ms enc=0.008 up=0.001 back=0.001 fallback=0.004ms(6) launch+sync=0.229
+  hybrid-25       median=    0.396ms p95=    0.454 rounds=[0.383,0.414] speedup=  1.37 | gpu=0.179ms enc=0.008 up=0.000 back=0.001 fallback=0.001ms(2) cpu=0.217ms waited_for_gpu=0.160 split=0.001 merge=0.001 cand cpu/gpu=4/2
+  hybrid-50       median=    0.458ms p95=    0.531 rounds=[0.382,0.475] speedup=  1.18 | gpu=0.241ms enc=0.007 up=0.001 back=0.001 fallback=0.002ms(3) cpu=0.209ms waited_for_gpu=0.232 split=0.001 merge=0.001 cand cpu/gpu=3/3
+  hybrid-75       median=    0.535ms p95=    0.629 rounds=[0.465,0.563] speedup=  1.01 | gpu=0.308ms enc=0.007 up=0.001 back=0.001 fallback=0.003ms(5) cpu=0.097ms waited_for_gpu=0.417 split=0.001 merge=0.001 cand cpu/gpu=1/5
+  hybrid-90       median=    0.535ms p95=    0.727 rounds=[0.523,0.547] speedup=  1.01 | gpu=0.308ms enc=0.007 up=0.001 back=0.001 fallback=0.003ms(5) cpu=0.098ms waited_for_gpu=0.417 split=0.001 merge=0.001 cand cpu/gpu=1/5
+  hybrid-neon-50  median=    0.475ms p95=    0.570 rounds=[0.459,0.487] speedup=  1.14 | gpu=0.242ms enc=0.007 up=0.001 back=0.001 fallback=0.002ms(3) cpu=0.208ms waited_for_gpu=0.248 split=0.000 merge=0.001 cand cpu/gpu=3/3
+
+day150_b12 distances=7704 (B=12 M=1 P=642)
+  seq             median=    1.084ms p95=    1.118 rounds=[1.081,1.097] speedup=  1.00
+  neon            median=    0.809ms p95=    0.836 rounds=[0.806,0.811] speedup=  1.34
+  omp4-static     median=    0.328ms p95=    0.375 rounds=[0.324,0.340] speedup=  3.31
+  omp10-static    median=    0.417ms p95=    0.517 rounds=[0.381,0.448] speedup=  2.60
+  omp10-guided    median=    0.381ms p95=    0.452 rounds=[0.361,0.389] speedup=  2.85
+  metal           median=    0.859ms p95=    1.026 rounds=[0.707,0.905] speedup=  1.26 | gpu=0.617ms enc=0.008 up=0.002 back=0.002 fallback=0.007ms(12) launch+sync=0.219
+  hybrid-25       median=    0.464ms p95=    0.585 rounds=[0.448,0.471] speedup=  2.33 | gpu=0.242ms enc=0.008 up=0.001 back=0.001 fallback=0.002ms(3) cpu=0.326ms waited_for_gpu=0.119 split=0.001 merge=0.002 cand cpu/gpu=9/3
+  hybrid-50       median=    0.655ms p95=    0.871 rounds=[0.478,0.667] speedup=  1.65 | gpu=0.427ms enc=0.008 up=0.001 back=0.001 fallback=0.004ms(6) cpu=0.255ms waited_for_gpu=0.374 split=0.001 merge=0.001 cand cpu/gpu=6/6
+  hybrid-75       median=    0.736ms p95=    0.892 rounds=[0.385,0.788] speedup=  1.47 | gpu=0.505ms enc=0.008 up=0.001 back=0.002 fallback=0.005ms(9) cpu=0.200ms waited_for_gpu=0.496 split=0.001 merge=0.001 cand cpu/gpu=3/9
+  hybrid-90       median=    0.792ms p95=    0.933 rounds=[0.426,0.859] speedup=  1.37 | gpu=0.554ms enc=0.008 up=0.001 back=0.002 fallback=0.006ms(11) cpu=0.102ms waited_for_gpu=0.661 split=0.001 merge=0.001 cand cpu/gpu=1/11
+  hybrid-neon-50  median=    0.671ms p95=    0.826 rounds=[0.654,0.716] speedup=  1.62 | gpu=0.434ms enc=0.007 up=0.001 back=0.001 fallback=0.003ms(6) cpu=0.413ms waited_for_gpu=0.236 split=0.001 merge=0.001 cand cpu/gpu=6/6
+
+day150_b27 distances=17334 (B=27 M=1 P=642)
+  seq             median=    2.438ms p95=    2.499 rounds=[2.434,2.441] speedup=  1.00
+  neon            median=    1.820ms p95=    1.880 rounds=[1.816,1.827] speedup=  1.34
+  omp4-static     median=    0.722ms p95=    0.888 rounds=[0.719,0.754] speedup=  3.37
+  omp10-static    median=    0.738ms p95=    1.930 rounds=[0.697,1.472] speedup=  3.30
+  omp10-guided    median=    0.678ms p95=    0.827 rounds=[0.655,0.724] speedup=  3.60
+  metal           median=    0.947ms p95=    1.489 rounds=[0.611,1.130] speedup=  2.57 | gpu=0.646ms enc=0.010 up=0.003 back=0.005 fallback=0.016ms(27) launch+sync=0.255
+  hybrid-25       median=    0.698ms p95=    0.851 rounds=[0.679,0.713] speedup=  3.49 | gpu=0.446ms enc=0.008 up=0.001 back=0.002 fallback=0.004ms(7) cpu=0.530ms waited_for_gpu=0.146 split=0.001 merge=0.003 cand cpu/gpu=20/7
+  hybrid-50       median=    0.865ms p95=    1.405 rounds=[0.752,0.902] speedup=  2.82 | gpu=0.621ms enc=0.008 up=0.002 back=0.003 fallback=0.008ms(14) cpu=0.392ms waited_for_gpu=0.399 split=0.001 merge=0.003 cand cpu/gpu=13/14
+  hybrid-75       median=    0.907ms p95=    1.216 rounds=[0.726,0.963] speedup=  2.69 | gpu=0.647ms enc=0.008 up=0.002 back=0.004 fallback=0.011ms(20) cpu=0.282ms waited_for_gpu=0.577 split=0.001 merge=0.003 cand cpu/gpu=7/20
+  hybrid-90       median=    0.847ms p95=    1.321 rounds=[0.600,1.029] speedup=  2.88 | gpu=0.571ms enc=0.009 up=0.003 back=0.004 fallback=0.013ms(24) cpu=0.196ms waited_for_gpu=0.599 split=0.001 merge=0.003 cand cpu/gpu=3/24
+  hybrid-neon-50  median=    0.918ms p95=    1.032 rounds=[0.914,0.928] speedup=  2.65 | gpu=0.643ms enc=0.007 up=0.001 back=0.002 fallback=0.007ms(14) cpu=0.884ms waited_for_gpu=0.000 split=0.001 merge=0.003 cand cpu/gpu=13/14
+
+day150_b54 distances=34668 (B=54 M=1 P=642)
+  seq             median=    4.889ms p95=    5.130 rounds=[4.873,4.899] speedup=  1.00
+  neon            median=    3.655ms p95=    4.144 rounds=[3.638,3.763] speedup=  1.34
+  omp4-static     median=    1.405ms p95=    1.661 rounds=[1.379,1.458] speedup=  3.48
+  omp10-static    median=    1.290ms p95=    1.643 rounds=[1.258,1.325] speedup=  3.79
+  omp10-guided    median=    1.167ms p95=    1.500 rounds=[1.155,1.204] speedup=  4.19
+  metal           median=    1.185ms p95=    1.698 rounds=[1.072,1.320] speedup=  4.13 | gpu=0.839ms enc=0.010 up=0.006 back=0.010 fallback=0.034ms(54) launch+sync=0.265
+  hybrid-25       median=    0.983ms p95=    1.209 rounds=[0.954,1.039] speedup=  4.97 | gpu=0.645ms enc=0.008 up=0.002 back=0.003 fallback=0.008ms(14) cpu=0.937ms waited_for_gpu=0.000 split=0.002 merge=0.006 cand cpu/gpu=40/14
+  hybrid-50       median=    1.036ms p95=    1.438 rounds=[0.741,1.089] speedup=  4.72 | gpu=0.750ms enc=0.008 up=0.003 back=0.004 fallback=0.014ms(27) cpu=0.660ms waited_for_gpu=0.278 split=0.002 merge=0.006 cand cpu/gpu=27/27
+  hybrid-75       median=    1.040ms p95=    1.403 rounds=[0.818,1.121] speedup=  4.70 | gpu=0.757ms enc=0.009 up=0.004 back=0.007 fallback=0.022ms(41) cpu=0.403ms waited_for_gpu=0.537 split=0.002 merge=0.006 cand cpu/gpu=13/41
+  hybrid-90       median=    1.181ms p95=    1.577 rounds=[1.127,1.245] speedup=  4.14 | gpu=0.864ms enc=0.009 up=0.005 back=0.008 fallback=0.029ms(49) cpu=0.241ms waited_for_gpu=0.845 split=0.002 merge=0.007 cand cpu/gpu=5/49
+  hybrid-neon-50  median=    1.880ms p95=    2.149 rounds=[1.874,1.909] speedup=  2.60 | gpu=1.073ms enc=0.007 up=0.003 back=0.004 fallback=0.013ms(27) cpu=1.831ms waited_for_gpu=0.000 split=0.001 merge=0.005 cand cpu/gpu=27/27
+
+day150_all distances=385842 (B=601 M=1 P=642)
+  seq             median=   54.685ms p95=   66.543 rounds=[54.388,59.432] speedup=  1.00
+  neon            median=   40.645ms p95=   41.930 rounds=[40.592,41.088] speedup=  1.35
+  omp4-static     median=   15.992ms p95=   18.602 rounds=[14.654,16.601] speedup=  3.42
+  omp10-static    median=   13.211ms p95=   18.170 rounds=[12.662,17.021] speedup=  4.14
+  omp10-guided    median=   12.139ms p95=   13.735 rounds=[11.641,12.552] speedup=  4.50
+  metal           median=    5.878ms p95=    8.433 rounds=[5.568,7.977] speedup=  9.30 | gpu=4.434ms enc=0.020 up=0.073 back=0.118 fallback=0.528ms(1000) launch+sync=0.318
+  hybrid-25       median=    9.208ms p95=   10.263 rounds=[8.700,10.033] speedup=  5.94 | gpu=3.874ms enc=0.017 up=0.014 back=0.023 fallback=0.108ms(288) cpu=8.854ms waited_for_gpu=0.000 split=0.011 merge=0.060 cand cpu/gpu=451/150
+  hybrid-50       median=    6.263ms p95=    7.373 rounds=[6.072,6.662] speedup=  8.73 | gpu=4.040ms enc=0.021 up=0.027 back=0.044 fallback=0.208ms(596) cpu=5.660ms waited_for_gpu=0.000 split=0.011 merge=0.057 cand cpu/gpu=300/301
+  hybrid-75       median=    4.647ms p95=    5.625 rounds=[4.236,5.203] speedup= 11.77 | gpu=3.588ms enc=0.022 up=0.041 back=0.066 fallback=0.305ms(825) cpu=3.037ms waited_for_gpu=0.675 split=0.011 merge=0.054 cand cpu/gpu=150/451
+  hybrid-90       median=    5.310ms p95=    6.599 rounds=[5.077,5.825] speedup= 10.30 | gpu=4.000ms enc=0.027 up=0.059 back=0.092 fallback=0.442ms(940) cpu=1.477ms waited_for_gpu=2.800 split=0.013 merge=0.058 cand cpu/gpu=60/541
+  hybrid-neon-50  median=   20.899ms p95=   24.898 rounds=[20.786,21.407] speedup=  2.62 | gpu=7.110ms enc=0.022 up=0.027 back=0.042 fallback=0.208ms(596) cpu=20.353ms waited_for_gpu=0.000 split=0.010 merge=0.053 cand cpu/gpu=300/301
+
+syn_large distances=4128768 (B=256 M=8 P=2016)
+  seq             median=  687.900ms p95=  755.035 rounds=[683.853,739.049] speedup=  1.00
+  neon            median=  529.485ms p95=  583.702 rounds=[527.692,533.062] speedup=  1.30
+  omp4-static     median=  203.383ms p95=  211.533 rounds=[186.666,209.349] speedup=  3.38
+  omp10-static    median=  155.920ms p95=  189.216 rounds=[150.948,162.915] speedup=  4.41
+  omp10-guided    median=  148.565ms p95=  156.726 rounds=[141.183,154.480] speedup=  4.63
+  metal           median=   66.798ms p95=   69.610 rounds=[61.525,68.319] speedup= 10.30 | gpu=47.141ms enc=0.068 up=0.842 back=2.104 fallback=12.313ms(19580) launch+sync=0.669
+  hybrid-25       median=  113.820ms p95=  127.708 rounds=[110.433,119.920] speedup=  6.04 | gpu=21.316ms enc=0.053 up=0.174 back=0.365 fallback=1.613ms(4845) cpu=108.460ms waited_for_gpu=0.002 split=0.011 merge=1.135 cand cpu/gpu=192/64
+  hybrid-50       median=   82.135ms p95=  102.923 rounds=[77.251,101.463] speedup=  8.38 | gpu=26.053ms enc=0.054 up=0.336 back=0.736 fallback=3.212ms(9446) cpu=74.447ms waited_for_gpu=0.002 split=0.011 merge=1.148 cand cpu/gpu=128/128
+  hybrid-75       median=   45.958ms p95=   49.502 rounds=[45.623,48.946] speedup= 14.97 | gpu=35.127ms enc=0.051 up=0.475 back=0.980 fallback=4.560ms(14130) cpu=37.116ms waited_for_gpu=0.001 split=0.011 merge=1.008 cand cpu/gpu=64/192
+  hybrid-90       median=   53.067ms p95=   55.723 rounds=[52.745,53.187] speedup= 12.96 | gpu=42.204ms enc=0.051 up=0.557 back=1.087 fallback=5.764ms(17138) cpu=14.004ms waited_for_gpu=27.997 split=0.011 merge=1.026 cand cpu/gpu=26/230
+  hybrid-neon-50  median=  271.797ms p95=  276.973 rounds=[271.245,273.194] speedup=  2.53 | gpu=32.916ms enc=0.057 up=0.409 back=0.654 fallback=2.792ms(9446) cpu=264.692ms waited_for_gpu=0.002 split=0.012 merge=1.250 cand cpu/gpu=128/128
+
+toy_b6 distances=36 (B=6 M=1 P=6)
+  seq             median=    0.006ms p95=    0.007 rounds=[0.006,0.007] speedup=  1.00
+  neon            median=    0.005ms p95=    0.005 rounds=[0.004,0.005] speedup=  1.23
+  omp4-static     median=    0.006ms p95=    0.006 rounds=[0.006,0.006] speedup=  0.96
+  omp10-static    median=    0.006ms p95=    0.007 rounds=[0.006,0.007] speedup=  0.92
+  omp10-guided    median=    0.006ms p95=    0.008 rounds=[0.006,0.008] speedup=  0.96
+  metal           median=    0.376ms p95=    0.472 rounds=[0.276,0.394] speedup=  0.02 | gpu=0.168ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) launch+sync=0.201
+  hybrid-25       median=    0.385ms p95=    0.490 rounds=[0.374,0.410] speedup=  0.01 | gpu=0.168ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.005ms waited_for_gpu=0.370 split=0.000 merge=0.000 cand cpu/gpu=4/2
+  hybrid-50       median=    0.376ms p95=    0.459 rounds=[0.366,0.397] speedup=  0.02 | gpu=0.166ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.004ms waited_for_gpu=0.362 split=0.000 merge=0.000 cand cpu/gpu=3/3
+  hybrid-75       median=    0.380ms p95=    0.505 rounds=[0.371,0.414] speedup=  0.01 | gpu=0.167ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.002ms waited_for_gpu=0.367 split=0.000 merge=0.000 cand cpu/gpu=1/5
+  hybrid-90       median=    0.376ms p95=    0.498 rounds=[0.364,0.396] speedup=  0.02 | gpu=0.168ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.002ms waited_for_gpu=0.364 split=0.000 merge=0.000 cand cpu/gpu=1/5
+  hybrid-neon-50  median=    0.377ms p95=    0.464 rounds=[0.369,0.388] speedup=  0.02 | gpu=0.167ms enc=0.007 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.003ms waited_for_gpu=0.365 split=0.000 merge=0.000 cand cpu/gpu=3/3
+  hybrid-policy   median=    0.006ms p95=    0.008 rounds=[0.006,0.008] speedup=  0.91 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.006ms waited_for_gpu=0.000 split=0.000 merge=0.000 cand cpu/gpu=6/0
+
+night_b1 distances=6370 (B=1 M=7 P=910)
+  seq             median=    0.958ms p95=    1.081 rounds=[0.956,1.024] speedup=  1.00
+  neon            median=    0.728ms p95=    0.805 rounds=[0.723,0.762] speedup=  1.32
+  omp4-static     median=    0.297ms p95=    0.450 rounds=[0.288,0.322] speedup=  3.23
+  omp10-static    median=    0.381ms p95=    0.474 rounds=[0.371,0.434] speedup=  2.51
+  omp10-guided    median=    0.360ms p95=    0.444 rounds=[0.333,0.376] speedup=  2.66
+  metal           median=    0.843ms p95=    1.088 rounds=[0.704,0.912] speedup=  1.14 | gpu=0.605ms enc=0.008 up=0.001 back=0.002 fallback=0.003ms(0) launch+sync=0.218
+  hybrid-25       median=    0.376ms p95=    1.088 rounds=[0.346,0.947] speedup=  2.55 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.373ms waited_for_gpu=0.000 split=0.001 merge=0.001 cand cpu/gpu=1/0
+  hybrid-50       median=    0.769ms p95=    1.160 rounds=[0.382,0.878] speedup=  1.25 | gpu=0.513ms enc=0.009 up=0.001 back=0.002 fallback=0.003ms(0) cpu=0.000ms waited_for_gpu=0.745 split=0.001 merge=0.001 cand cpu/gpu=0/1
+  hybrid-75       median=    0.836ms p95=    1.183 rounds=[0.733,0.899] speedup=  1.15 | gpu=0.568ms enc=0.008 up=0.001 back=0.002 fallback=0.003ms(0) cpu=0.000ms waited_for_gpu=0.806 split=0.001 merge=0.001 cand cpu/gpu=0/1
+  hybrid-90       median=    0.765ms p95=    1.226 rounds=[0.585,0.893] speedup=  1.25 | gpu=0.507ms enc=0.008 up=0.001 back=0.002 fallback=0.003ms(0) cpu=0.000ms waited_for_gpu=0.734 split=0.001 merge=0.001 cand cpu/gpu=0/1
+  hybrid-neon-50  median=    0.813ms p95=    0.996 rounds=[0.518,0.928] speedup=  1.18 | gpu=0.544ms enc=0.008 up=0.001 back=0.002 fallback=0.003ms(0) cpu=0.000ms waited_for_gpu=0.787 split=0.001 merge=0.001 cand cpu/gpu=0/1
+  hybrid-policy   median=    0.383ms p95=    0.647 rounds=[0.339,0.510] speedup=  2.50 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.379ms waited_for_gpu=0.000 split=0.001 merge=0.001 cand cpu/gpu=1/0
+
+day384_b6 distances=5010 (B=6 M=1 P=835)
+  seq             median=    0.706ms p95=    0.758 rounds=[0.704,0.737] speedup=  1.00
+  neon            median=    0.528ms p95=    0.595 rounds=[0.526,0.538] speedup=  1.34
+  omp4-static     median=    0.227ms p95=    0.295 rounds=[0.216,0.258] speedup=  3.11
+  omp10-static    median=    0.315ms p95=    0.385 rounds=[0.293,0.347] speedup=  2.24
+  omp10-guided    median=    0.298ms p95=    0.374 rounds=[0.249,0.316] speedup=  2.36
+  metal           median=    0.722ms p95=    0.983 rounds=[0.411,0.759] speedup=  0.98 | gpu=0.460ms enc=0.008 up=0.001 back=0.002 fallback=0.033ms(132) launch+sync=0.216
+  hybrid-25       median=    0.392ms p95=    0.523 rounds=[0.304,0.408] speedup=  1.80 | gpu=0.178ms enc=0.007 up=0.001 back=0.001 fallback=0.010ms(44) cpu=0.254ms waited_for_gpu=0.104 split=0.001 merge=0.001 cand cpu/gpu=4/2
+  hybrid-50       median=    0.536ms p95=    0.783 rounds=[0.516,0.554] speedup=  1.32 | gpu=0.297ms enc=0.008 up=0.001 back=0.001 fallback=0.015ms(66) cpu=0.228ms waited_for_gpu=0.277 split=0.001 merge=0.001 cand cpu/gpu=3/3
+  hybrid-75       median=    0.708ms p95=    0.874 rounds=[0.687,0.726] speedup=  1.00 | gpu=0.448ms enc=0.008 up=0.001 back=0.001 fallback=0.027ms(110) cpu=0.129ms waited_for_gpu=0.535 split=0.001 merge=0.001 cand cpu/gpu=1/5
+  hybrid-90       median=    0.687ms p95=    0.871 rounds=[0.432,0.705] speedup=  1.03 | gpu=0.437ms enc=0.008 up=0.001 back=0.001 fallback=0.026ms(110) cpu=0.127ms waited_for_gpu=0.513 split=0.001 merge=0.001 cand cpu/gpu=1/5
+  hybrid-neon-50  median=    0.538ms p95=    0.710 rounds=[0.334,0.562] speedup=  1.31 | gpu=0.296ms enc=0.008 up=0.001 back=0.001 fallback=0.015ms(66) cpu=0.272ms waited_for_gpu=0.231 split=0.001 merge=0.001 cand cpu/gpu=3/3
+  hybrid-policy   median=    0.306ms p95=    0.401 rounds=[0.270,0.352] speedup=  2.30 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.303ms waited_for_gpu=0.000 split=0.001 merge=0.001 cand cpu/gpu=6/0
+
+day384_b27 distances=22545 (B=27 M=1 P=835)
+  seq             median=    3.168ms p95=    3.645 rounds=[3.158,3.336] speedup=  1.00
+  neon            median=    2.446ms p95=    2.961 rounds=[2.365,2.579] speedup=  1.29
+  omp4-static     median=    0.917ms p95=    1.429 rounds=[0.909,1.232] speedup=  3.46
+  omp10-static    median=    0.914ms p95=    1.235 rounds=[0.875,1.048] speedup=  3.47
+  omp10-guided    median=    0.855ms p95=    1.065 rounds=[0.816,0.949] speedup=  3.70
+  metal           median=    1.500ms p95=    2.237 rounds=[1.257,1.731] speedup=  2.11 | gpu=1.012ms enc=0.011 up=0.004 back=0.007 fallback=0.169ms(621) launch+sync=0.260
+  hybrid-25       median=    0.818ms p95=    1.196 rounds=[0.713,0.850] speedup=  3.87 | gpu=0.534ms enc=0.008 up=0.001 back=0.002 fallback=0.035ms(161) cpu=0.645ms waited_for_gpu=0.089 split=0.001 merge=0.004 cand cpu/gpu=20/7
+  hybrid-50       median=    0.970ms p95=    1.413 rounds=[0.651,1.156] speedup=  3.26 | gpu=0.625ms enc=0.008 up=0.002 back=0.003 fallback=0.071ms(322) cpu=0.473ms waited_for_gpu=0.392 split=0.002 merge=0.004 cand cpu/gpu=13/14
+  hybrid-75       median=    1.191ms p95=    1.724 rounds=[0.961,1.385] speedup=  2.66 | gpu=0.801ms enc=0.009 up=0.003 back=0.005 fallback=0.112ms(460) cpu=0.318ms waited_for_gpu=0.718 split=0.002 merge=0.005 cand cpu/gpu=7/20
+  hybrid-90       median=    1.462ms p95=    2.047 rounds=[1.265,1.555] speedup=  2.17 | gpu=1.031ms enc=0.010 up=0.004 back=0.006 fallback=0.152ms(552) cpu=0.231ms waited_for_gpu=1.021 split=0.002 merge=0.005 cand cpu/gpu=3/24
+  hybrid-neon-50  median=    1.246ms p95=    2.269 rounds=[1.238,1.277] speedup=  2.54 | gpu=0.807ms enc=0.006 up=0.002 back=0.003 fallback=0.067ms(322) cpu=1.149ms waited_for_gpu=0.000 split=0.001 merge=0.004 cand cpu/gpu=13/14
+  hybrid-policy   median=    0.847ms p95=    1.062 rounds=[0.813,0.891] speedup=  3.74 | gpu=0.000ms enc=0.000 up=0.000 back=0.000 fallback=0.000ms(0) cpu=0.839ms waited_for_gpu=0.000 split=0.001 merge=0.004 cand cpu/gpu=27/0
+
+night_b6 distances=38220 (B=6 M=7 P=910)
+  seq             median=    5.831ms p95=   15.001 rounds=[5.746,11.883] speedup=  1.00
+  neon            median=    4.463ms p95=    5.701 rounds=[4.344,5.413] speedup=  1.31
+  omp4-static     median=    1.795ms p95=    2.823 rounds=[1.697,2.159] speedup=  3.25
+  omp10-static    median=    1.557ms p95=    2.163 rounds=[1.481,1.743] speedup=  3.75
+  omp10-guided    median=    1.433ms p95=    1.932 rounds=[1.351,1.658] speedup=  4.07
+  metal           median=    1.267ms p95=    2.061 rounds=[1.144,1.503] speedup=  4.60 | gpu=0.913ms enc=0.011 up=0.005 back=0.011 fallback=0.018ms(0) launch+sync=0.274
+  hybrid-25       median=    1.113ms p95=    1.504 rounds=[1.000,1.274] speedup=  5.24 | gpu=0.740ms enc=0.009 up=0.002 back=0.004 fallback=0.005ms(0) cpu=0.978ms waited_for_gpu=0.000 split=0.002 merge=0.006 cand cpu/gpu=4/2
+  hybrid-50       median=    0.958ms p95=    1.273 rounds=[0.828,1.042] speedup=  6.09 | gpu=0.683ms enc=0.008 up=0.002 back=0.005 fallback=0.007ms(0) cpu=0.778ms waited_for_gpu=0.095 split=0.001 merge=0.006 cand cpu/gpu=3/3
+  hybrid-75       median=    1.102ms p95=    1.679 rounds=[1.019,1.258] speedup=  5.29 | gpu=0.796ms enc=0.009 up=0.004 back=0.008 fallback=0.013ms(0) cpu=0.373ms waited_for_gpu=0.672 split=0.001 merge=0.007 cand cpu/gpu=1/5
+  hybrid-90       median=    1.103ms p95=    1.523 rounds=[1.044,1.224] speedup=  5.29 | gpu=0.792ms enc=0.009 up=0.004 back=0.008 fallback=0.013ms(0) cpu=0.357ms waited_for_gpu=0.667 split=0.001 merge=0.007 cand cpu/gpu=1/5
+  hybrid-neon-50  median=    2.228ms p95=    2.556 rounds=[2.223,2.288] speedup=  2.62 | gpu=1.264ms enc=0.007 up=0.002 back=0.004 fallback=0.006ms(0) cpu=2.189ms waited_for_gpu=0.000 split=0.001 merge=0.005 cand cpu/gpu=3/3
+  hybrid-policy   median=    1.098ms p95=    1.637 rounds=[0.943,1.247] speedup=  5.31 | gpu=0.793ms enc=0.009 up=0.004 back=0.009 fallback=0.013ms(0) cpu=0.374ms waited_for_gpu=0.664 split=0.001 merge=0.007 cand cpu/gpu=1/5
+
+night_b27 distances=171990 (B=27 M=7 P=910)
+  seq             median=   25.907ms p95=   26.564 rounds=[25.827,25.944] speedup=  1.00
+  neon            median=   19.915ms p95=   21.850 rounds=[19.590,21.126] speedup=  1.30
+  omp4-static     median=    7.473ms p95=    8.900 rounds=[6.984,8.329] speedup=  3.47
+  omp10-static    median=    6.242ms p95=    8.207 rounds=[5.895,7.435] speedup=  4.15
+  omp10-guided    median=    5.815ms p95=    7.782 rounds=[5.345,7.316] speedup=  4.46
+  metal           median=    2.697ms p95=    4.300 rounds=[2.606,3.729] speedup=  9.61 | gpu=2.185ms enc=0.011 up=0.020 back=0.043 fallback=0.067ms(0) launch+sync=0.256
+  hybrid-25       median=    4.667ms p95=   11.679 rounds=[4.237,9.046] speedup=  5.55 | gpu=2.297ms enc=0.014 up=0.005 back=0.011 fallback=0.017ms(0) cpu=4.557ms waited_for_gpu=0.000 split=0.002 merge=0.033 cand cpu/gpu=20/7
+  hybrid-50       median=    3.372ms p95=    4.463 rounds=[2.881,3.989] speedup=  7.68 | gpu=2.237ms enc=0.013 up=0.010 back=0.021 fallback=0.032ms(0) cpu=3.214ms waited_for_gpu=0.000 split=0.002 merge=0.025 cand cpu/gpu=13/14
+  hybrid-75       median=    2.300ms p95=    3.505 rounds=[2.174,2.700] speedup= 11.27 | gpu=1.853ms enc=0.010 up=0.013 back=0.028 fallback=0.043ms(0) cpu=1.523ms waited_for_gpu=0.569 split=0.002 merge=0.023 cand cpu/gpu=7/20
+  hybrid-90       median=    2.528ms p95=    3.233 rounds=[2.339,2.734] speedup= 10.25 | gpu=2.041ms enc=0.011 up=0.016 back=0.036 fallback=0.056ms(0) cpu=0.756ms waited_for_gpu=1.453 split=0.002 merge=0.025 cand cpu/gpu=3/24
+  hybrid-neon-50  median=    9.764ms p95=   10.860 rounds=[9.565,10.787] speedup=  2.65 | gpu=3.900ms enc=0.010 up=0.009 back=0.019 fallback=0.029ms(0) cpu=9.579ms waited_for_gpu=0.000 split=0.001 merge=0.020 cand cpu/gpu=13/14
+  hybrid-policy   median=    2.400ms p95=    3.095 rounds=[2.198,2.657] speedup= 10.79 | gpu=1.938ms enc=0.010 up=0.013 back=0.028 fallback=0.043ms(0) cpu=1.523ms waited_for_gpu=0.623 split=0.002 merge=0.024 cand cpu/gpu=7/20
+
+fog_all distances=354590 (B=601 M=1 P=590)
+  seq             median=   51.329ms p95=   54.082 rounds=[50.865,51.804] speedup=  1.00
+  neon            median=   39.955ms p95=   45.377 rounds=[38.850,44.685] speedup=  1.28
+  omp4-static     median=   15.648ms p95=   18.926 rounds=[14.951,16.049] speedup=  3.28
+  omp10-static    median=   12.954ms p95=   15.912 rounds=[12.066,13.887] speedup=  3.96
+  omp10-guided    median=   11.965ms p95=   14.161 rounds=[10.565,13.055] speedup=  4.29
+  metal           median=   15.493ms p95=   19.143 rounds=[14.299,16.660] speedup=  3.31 | gpu=7.492ms enc=0.035 up=0.060 back=0.095 fallback=6.846ms(38440) launch+sync=0.599
+  hybrid-25       median=   10.647ms p95=   13.738 rounds=[9.945,12.574] speedup=  4.82 | gpu=3.801ms enc=0.021 up=0.014 back=0.022 fallback=1.823ms(9585) cpu=8.469ms waited_for_gpu=0.000 split=0.011 merge=0.059 cand cpu/gpu=451/150
+  hybrid-50       median=   10.128ms p95=   11.614 rounds=[9.521,11.056] speedup=  5.07 | gpu=5.672ms enc=0.019 up=0.024 back=0.041 fallback=3.220ms(19229) cpu=5.576ms waited_for_gpu=0.419 split=0.010 merge=0.050 cand cpu/gpu=300/301
+  hybrid-75       median=   12.553ms p95=   15.780 rounds=[11.309,15.064] speedup=  4.09 | gpu=6.816ms enc=0.021 up=0.037 back=0.066 fallback=4.825ms(28817) cpu=2.819ms waited_for_gpu=4.438 split=0.010 merge=0.046 cand cpu/gpu=150/451
+  hybrid-90       median=   14.213ms p95=   18.373 rounds=[13.077,14.986] speedup=  3.61 | gpu=7.120ms enc=0.028 up=0.046 back=0.080 fallback=5.874ms(34618) cpu=1.273ms waited_for_gpu=6.234 split=0.010 merge=0.047 cand cpu/gpu=60/541
+  hybrid-neon-50  median=   23.387ms p95=   25.862 rounds=[22.809,24.772] speedup=  2.19 | gpu=6.816ms enc=0.027 up=0.025 back=0.040 fallback=3.243ms(19229) cpu=19.713ms waited_for_gpu=0.000 split=0.010 merge=0.054 cand cpu/gpu=300/301
+  hybrid-policy   median=   13.013ms p95=   16.459 rounds=[11.887,14.838] speedup=  3.94 | gpu=7.211ms enc=0.029 up=0.038 back=0.069 fallback=4.843ms(28817) cpu=2.966ms waited_for_gpu=4.572 split=0.010 merge=0.051 cand cpu/gpu=150/451
+
+day384_all distances=501835 (B=601 M=1 P=835)
+  seq             median=   71.000ms p95=   73.366 rounds=[70.607,71.622] speedup=  1.00
+  neon            median=   54.249ms p95=   64.309 rounds=[52.730,60.969] speedup=  1.31
+  omp4-static     median=   21.883ms p95=   26.564 rounds=[20.860,24.833] speedup=  3.24
+  omp10-static    median=   18.254ms p95=   22.970 rounds=[16.651,21.671] speedup=  3.89
+  omp10-guided    median=   16.451ms p95=   19.091 rounds=[15.091,18.390] speedup=  4.32
+  metal           median=   11.802ms p95=   15.346 rounds=[10.781,12.698] speedup=  6.02 | gpu=6.574ms enc=0.044 up=0.096 back=0.163 fallback=4.099ms(13732) launch+sync=0.522
+  hybrid-25       median=   13.466ms p95=   17.459 rounds=[12.935,15.511] speedup=  5.27 | gpu=4.605ms enc=0.034 up=0.021 back=0.032 fallback=0.859ms(3401) cpu=12.193ms waited_for_gpu=0.000 split=0.014 merge=0.094 cand cpu/gpu=451/150
+  hybrid-50       median=    9.828ms p95=   11.924 rounds=[8.887,11.633] speedup=  7.22 | gpu=5.602ms enc=0.031 up=0.038 back=0.059 fallback=1.614ms(6842) cpu=7.670ms waited_for_gpu=0.000 split=0.013 merge=0.080 cand cpu/gpu=300/301
+  hybrid-75       median=    9.449ms p95=   11.543 rounds=[8.258,9.919] speedup=  7.51 | gpu=6.017ms enc=0.033 up=0.054 back=0.095 fallback=2.148ms(10251) cpu=3.919ms waited_for_gpu=2.390 split=0.012 merge=0.074 cand cpu/gpu=150/451
+  hybrid-90       median=   10.224ms p95=   12.382 rounds=[9.675,10.632] speedup=  6.94 | gpu=6.100ms enc=0.034 up=0.070 back=0.114 fallback=2.913ms(12352) cpu=1.794ms waited_for_gpu=4.622 split=0.013 merge=0.068 cand cpu/gpu=60/541
+  hybrid-neon-50  median=   28.827ms p95=   31.001 rounds=[28.209,30.408] speedup=  2.46 | gpu=8.428ms enc=0.030 up=0.037 back=0.059 fallback=1.439ms(6842) cpu=26.880ms waited_for_gpu=0.000 split=0.013 merge=0.084 cand cpu/gpu=300/301
+  hybrid-policy   median=    9.481ms p95=   11.255 rounds=[8.344,10.020] speedup=  7.49 | gpu=6.383ms enc=0.033 up=0.054 back=0.093 fallback=2.148ms(10251) cpu=3.861ms waited_for_gpu=2.710 split=0.012 merge=0.073 cand cpu/gpu=150/451
+
+night_all distances=3828370 (B=601 M=7 P=910)
+  seq             median=  586.988ms p95=  636.446 rounds=[582.187,594.180] speedup=  1.00
+  neon            median=  447.524ms p95=  513.338 rounds=[439.187,456.502] speedup=  1.31
+  omp4-static     median=  181.284ms p95=  197.721 rounds=[174.025,194.171] speedup=  3.24
+  omp10-static    median=  147.882ms p95=  207.148 rounds=[138.219,206.767] speedup=  3.97
+  omp10-guided    median=  134.031ms p95=  160.524 rounds=[126.074,149.400] speedup=  4.38
+  metal           median=   56.899ms p95=   62.049 rounds=[49.671,60.815] speedup= 10.32 | gpu=43.799ms enc=0.074 up=0.894 back=2.853 fallback=4.090ms(546) launch+sync=0.868
+  hybrid-25       median=  104.726ms p95=  120.532 rounds=[99.421,117.383] speedup=  5.60 | gpu=21.376ms enc=0.057 up=0.164 back=0.358 fallback=0.451ms(235) cpu=100.688ms waited_for_gpu=0.002 split=0.020 merge=1.266 cand cpu/gpu=451/150
+  hybrid-50       median=   70.974ms p95=   93.531 rounds=[66.569,82.947] speedup=  8.27 | gpu=23.282ms enc=0.054 up=0.313 back=0.681 fallback=0.890ms(427) cpu=66.965ms waited_for_gpu=0.002 split=0.017 merge=0.953 cand cpu/gpu=300/301
+  hybrid-75       median=   41.473ms p95=   83.221 rounds=[38.518,79.281] speedup= 14.15 | gpu=32.671ms enc=0.057 up=0.460 back=0.999 fallback=1.252ms(442) cpu=34.832ms waited_for_gpu=0.002 split=0.017 merge=1.073 cand cpu/gpu=150/451
+  hybrid-90       median=   46.377ms p95=   50.183 rounds=[44.984,49.812] speedup= 12.66 | gpu=39.641ms enc=0.053 up=0.533 back=1.071 fallback=1.422ms(536) cpu=12.588ms waited_for_gpu=27.051 split=0.015 merge=0.911 cand cpu/gpu=60/541
+  hybrid-neon-50  median=  227.536ms p95=  244.121 rounds=[223.701,242.246] speedup=  2.58 | gpu=31.491ms enc=0.059 up=0.387 back=0.627 fallback=0.734ms(427) cpu=222.784ms waited_for_gpu=0.002 split=0.019 merge=1.064 cand cpu/gpu=300/301
+  hybrid-policy   median=   41.835ms p95=   50.312 rounds=[38.942,48.916] speedup= 14.03 | gpu=33.312ms enc=0.055 up=0.447 back=0.968 fallback=1.272ms(442) cpu=34.582ms waited_for_gpu=0.001 split=0.016 merge=1.039 cand cpu/gpu=150/451
+
+cold: Metal setup per process median=23.5ms min=18.4 max=63.5 (n=819)
+
+-> docs/final_eval_v3/data/pagp_gpu_v3/20261205-183839

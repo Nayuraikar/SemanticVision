@@ -1,0 +1,38 @@
+{
+ "file": "scene.glb",
+ "units": "metres",
+ "title": "s05",
+ "description": "SYNTHETIC richer scene s05 authored by us (depot, day, seed 20270105); not independent, not external",
+ "cameras": {
+  "orbit": {
+   "target": [
+    0,
+    0.8,
+    0
+   ],
+   "azimuth_deg": 0,
+   "elevation_deg": 20,
+   "radius": 12.439
+  },
+  "eye": {
+   "target": [
+    0,
+    1.6,
+    0
+   ],
+   "azimuth_deg": 0,
+   "elevation_deg": 2,
+   "radius": 8.112
+  },
+  "close": {
+   "target": [
+    -0.848,
+    1.0,
+    -4.235
+   ],
+   "azimuth_deg": 0,
+   "elevation_deg": 12,
+   "radius": 4.11
+  }
+ }
+}

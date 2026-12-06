@@ -1,0 +1,296 @@
+[
+ {
+  "id": "g16",
+  "theme": "traffic",
+  "seed": 20261219,
+  "objects": 20,
+  "pairs": [
+   {
+    "a": "car_1a",
+    "b": "car_1b",
+    "kind": "deutan",
+    "typ_dE00": 12.96,
+    "sim_dE00_M1_0p7": 6.2,
+    "cls": "car"
+   },
+   {
+    "a": "bus_2a",
+    "b": "bus_2b",
+    "kind": "protan",
+    "typ_dE00": 13.55,
+    "sim_dE00_M1_0p7": 6.36,
+    "cls": "bus"
+   },
+   {
+    "a": "van_3a",
+    "b": "van_3b",
+    "kind": "tritan",
+    "typ_dE00": 12.32,
+    "sim_dE00_M1_0p7": 6.89,
+    "cls": "van"
+   },
+   {
+    "a": "building_4a",
+    "b": "building_4b",
+    "kind": "deutan",
+    "typ_dE00": 17.63,
+    "sim_dE00_M1_0p7": 3.77,
+    "cls": "building"
+   },
+   {
+    "a": "tree_5a",
+    "b": "tree_5b",
+    "kind": "protan",
+    "typ_dE00": 12.6,
+    "sim_dE00_M1_0p7": 6.92,
+    "cls": "tree"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "g17",
+  "theme": "rail_yard",
+  "seed": 20261220,
+  "objects": 22,
+  "pairs": [
+   {
+    "a": "wagon_1a",
+    "b": "wagon_1b",
+    "kind": "deutan",
+    "typ_dE00": 12.0,
+    "sim_dE00_M1_0p7": 5.86,
+    "cls": "wagon"
+   },
+   {
+    "a": "container_2a",
+    "b": "container_2b",
+    "kind": "protan",
+    "typ_dE00": 12.17,
+    "sim_dE00_M1_0p7": 4.57,
+    "cls": "container"
+   },
+   {
+    "a": "shed_3a",
+    "b": "shed_3b",
+    "kind": "tritan",
+    "typ_dE00": 12.28,
+    "sim_dE00_M1_0p7": 6.82,
+    "cls": "shed"
+   },
+   {
+    "a": "tree_4a",
+    "b": "tree_4b",
+    "kind": "deutan",
+    "typ_dE00": 12.17,
+    "sim_dE00_M1_0p7": 6.22,
+    "cls": "tree"
+   },
+   {
+    "a": "locomotive_5a",
+    "b": "locomotive_5b",
+    "kind": "protan",
+    "typ_dE00": 16.2,
+    "sim_dE00_M1_0p7": 5.22,
+    "cls": "locomotive"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "g18",
+  "theme": "ward",
+  "seed": 20261221,
+  "objects": 25,
+  "pairs": [
+   {
+    "a": "bed_1a",
+    "b": "bed_1b",
+    "kind": "deutan",
+    "typ_dE00": 12.33,
+    "sim_dE00_M1_0p7": 4.79,
+    "cls": "bed"
+   },
+   {
+    "a": "curtain_2a",
+    "b": "curtain_2b",
+    "kind": "protan",
+    "typ_dE00": 16.67,
+    "sim_dE00_M1_0p7": 4.09,
+    "cls": "curtain"
+   },
+   {
+    "a": "cabinet_3a",
+    "b": "cabinet_3b",
+    "kind": "tritan",
+    "typ_dE00": 12.73,
+    "sim_dE00_M1_0p7": 6.87,
+    "cls": "cabinet"
+   },
+   {
+    "a": "chair_4a",
+    "b": "chair_4b",
+    "kind": "deutan",
+    "typ_dE00": 17.83,
+    "sim_dE00_M1_0p7": 4.59,
+    "cls": "chair"
+   },
+   {
+    "a": "trolley_5a",
+    "b": "trolley_5b",
+    "kind": "protan",
+    "typ_dE00": 19.55,
+    "sim_dE00_M1_0p7": 6.77,
+    "cls": "trolley"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "g19",
+  "theme": "warehouse",
+  "seed": 20261222,
+  "objects": 21,
+  "pairs": [
+   {
+    "a": "crate_1a",
+    "b": "crate_1b",
+    "kind": "deutan",
+    "typ_dE00": 15.71,
+    "sim_dE00_M1_0p7": 6.78,
+    "cls": "crate"
+   },
+   {
+    "a": "pallet_2a",
+    "b": "pallet_2b",
+    "kind": "protan",
+    "typ_dE00": 14.12,
+    "sim_dE00_M1_0p7": 6.7,
+    "cls": "pallet"
+   },
+   {
+    "a": "shelf_3a",
+    "b": "shelf_3b",
+    "kind": "tritan",
+    "typ_dE00": 12.0,
+    "sim_dE00_M1_0p7": 6.94,
+    "cls": "shelf"
+   },
+   {
+    "a": "barrel_4a",
+    "b": "barrel_4b",
+    "kind": "deutan",
+    "typ_dE00": 19.15,
+    "sim_dE00_M1_0p7": 6.2,
+    "cls": "barrel"
+   },
+   {
+    "a": "forklift_5a",
+    "b": "forklift_5b",
+    "kind": "protan",
+    "typ_dE00": 13.84,
+    "sim_dE00_M1_0p7": 6.77,
+    "cls": "forklift"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "g20",
+  "theme": "kitchen",
+  "seed": 20261223,
+  "objects": 23,
+  "pairs": [
+   {
+    "a": "counter_1a",
+    "b": "counter_1b",
+    "kind": "deutan",
+    "typ_dE00": 16.9,
+    "sim_dE00_M1_0p7": 5.1,
+    "cls": "counter"
+   },
+   {
+    "a": "fridge_2a",
+    "b": "fridge_2b",
+    "kind": "protan",
+    "typ_dE00": 13.34,
+    "sim_dE00_M1_0p7": 3.86,
+    "cls": "fridge"
+   },
+   {
+    "a": "vegetable_crate_3a",
+    "b": "vegetable_crate_3b",
+    "kind": "tritan",
+    "typ_dE00": 15.6,
+    "sim_dE00_M1_0p7": 7.0,
+    "cls": "vegetable crate"
+   },
+   {
+    "a": "pot_4a",
+    "b": "pot_4b",
+    "kind": "deutan",
+    "typ_dE00": 20.56,
+    "sim_dE00_M1_0p7": 4.0,
+    "cls": "pot"
+   },
+   {
+    "a": "tray_5a",
+    "b": "tray_5b",
+    "kind": "protan",
+    "typ_dE00": 15.9,
+    "sim_dE00_M1_0p7": 5.17,
+    "cls": "tray"
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "g21",
+  "theme": "parking",
+  "seed": 20261224,
+  "objects": 20,
+  "pairs": [
+   {
+    "a": "car_1a",
+    "b": "car_1b",
+    "kind": "deutan",
+    "typ_dE00": 22.05,
+    "sim_dE00_M1_0p7": 4.87,
+    "cls": "car"
+   },
+   {
+    "a": "van_2a",
+    "b": "van_2b",
+    "kind": "protan",
+    "typ_dE00": 14.21,
+    "sim_dE00_M1_0p7": 7.0,
+    "cls": "van"
+   },
+   {
+    "a": "barrier_3a",
+    "b": "barrier_3b",
+    "kind": "tritan",
+    "typ_dE00": 12.32,
+    "sim_dE00_M1_0p7": 6.47,
+    "cls": "barrier"
+   },
+   {
+    "a": "bin_4a",
+    "b": "bin_4b",
+    "kind": "deutan",
+    "typ_dE00": 12.45,
+    "sim_dE00_M1_0p7": 5.26,
+    "cls": "bin"
+   },
+   {
+    "a": "kiosk_5a",
+    "b": "kiosk_5b",
+    "kind": "protan",
+    "typ_dE00": 20.84,
+    "sim_dE00_M1_0p7": 6.95,
+    "cls": "kiosk"
+   }
+  ],
+  "synthetic": true
+ }
+]

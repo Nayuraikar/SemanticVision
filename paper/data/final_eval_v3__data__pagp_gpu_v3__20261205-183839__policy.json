@@ -1,0 +1,20 @@
+{
+ "threshold": 24514,
+ "fraction": 0.75,
+ "chosen": "hybrid-75",
+ "geometric_mean_speedup": {
+  "hybrid-25": 5.631,
+  "hybrid-50": 7.014,
+  "hybrid-75": 9.391,
+  "hybrid-90": 8.205,
+  "metal": 7.34
+ },
+ "tuning_sizes_where_cpu_won": [
+  642,
+  1284,
+  1926,
+  3852,
+  7704,
+  17334
+ ]
+}

@@ -1,0 +1,15 @@
+{"scene": "industrial", "kind": "deutan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "industrial deutan1 standard ok settled=false Rall=0 t1=0", "wall_s": 152}
+{"scene": "industrial", "kind": "deutan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "industrial deutan1 enhanced ok settled=false Rall=0.1773 t1=2", "wall_s": 277}
+{"scene": "industrial", "kind": "deutan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "industrial deutan1 b1 ok settled=false Rall=0.7656 t1=0", "wall_s": 405}
+{"scene": "railway", "kind": "deutan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "railway deutan1 standard ok settled=false Rall=0.025 t1=0", "wall_s": 161}
+{"scene": "railway", "kind": "deutan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "railway deutan1 enhanced ok settled=false Rall=0.4881 t1=0", "wall_s": 287}
+{"scene": "railway", "kind": "deutan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "railway deutan1 b1 ok settled=false Rall=0.1932 t1=0", "wall_s": 413}
+{"scene": "hospital", "kind": "deutan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "hospital deutan1 standard ok settled=false Rall=0 t1=0", "wall_s": 214}
+{"scene": "hospital", "kind": "deutan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "hospital deutan1 enhanced ok settled=false Rall=0.7451 t1=0", "wall_s": 348}
+{"scene": "hospital", "kind": "deutan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "hospital deutan1 b1 ok settled=false Rall=0.9535 t1=0", "wall_s": 478}
+{"scene": "airport", "kind": "deutan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "airport deutan1 standard ok settled=false Rall=NaN t1=0", "wall_s": 165}
+{"scene": "airport", "kind": "deutan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "airport deutan1 enhanced ok settled=false Rall=NaN t1=0", "wall_s": 289}
+{"scene": "airport", "kind": "deutan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "airport deutan1 b1 ok settled=false Rall=NaN t1=0", "wall_s": 413}
+{"scene": "supermarket", "kind": "deutan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "supermarket deutan1 standard ok settled=false Rall=0.0785 t1=0", "wall_s": 255}
+{"scene": "supermarket", "kind": "deutan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "supermarket deutan1 enhanced ok settled=false Rall=0.171 t1=0", "wall_s": 389}
+{"scene": "supermarket", "kind": "deutan", "sev": 1.0, "variant": "b1", "status": "ok", "reason": "supermarket deutan1 b1 ok settled=true Rall=0.6839 t1=0", "wall_s": 472}

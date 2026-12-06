@@ -1,0 +1,59 @@
+stratum                            variant      method   n  pass_rate_CVD     lo    hi  pass_rate_normal            label
+     PD          full-Lab (pre-registered)    identity 102          0.868  0.695 0.973             0.923 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)      random 102          0.971  0.944 0.986             0.992 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)     hue_rot 102          0.876  0.693 0.980             0.923 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)      Kuhn08 102          0.908  0.715 1.000             0.908 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)       M&O10 102          0.830  0.646 0.966             0.862 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)   err_shift 102          0.865  0.655 0.987             0.935 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)    Enhanced 102          0.902  0.825 0.970             0.952 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)    Standard 102          0.901  0.799 0.976             0.956 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)          B1 102          1.000  1.000 1.000             1.000 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)          B3 102          0.997  0.994 1.000             1.000 EXPLORATORY-V3.2
+     PD          full-Lab (pre-registered)          B6 102          1.000  1.000 1.000             1.000 EXPLORATORY-V3.2
+     PD                           full-Lab B1-identity 102          0.132  0.027 0.305               NaN EXPLORATORY-V3.2
+     PD                           full-Lab   B1-random 102          0.029  0.014 0.056               NaN EXPLORATORY-V3.2
+     PD                           full-Lab B1-Enhanced 102          0.098  0.030 0.175               NaN EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)    identity 102          0.790  0.595 0.896             0.911 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)      random 102          0.903  0.851 0.933             0.977 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)     hue_rot 102          0.831  0.622 0.959             0.915 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)      Kuhn08 102          0.831  0.603 0.968             0.839 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)       M&O10 102          0.808  0.623 0.947             0.844 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)   err_shift 102          0.820  0.595 0.940             0.900 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)    Enhanced 102          0.768  0.580 0.890             0.896 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)    Standard 102          0.797  0.600 0.914             0.910 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)          B1 102          0.855  0.679 0.956             0.904 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)          B3 102          0.956  0.926 0.974             0.988 EXPLORATORY-V3.2
+     PD luminance-controlled (EXPLORATORY)          B6 102          0.897  0.777 0.962             0.931 EXPLORATORY-V3.2
+     PD                                 lc B1-identity 102          0.066  0.011 0.110               NaN EXPLORATORY-V3.2
+     PD                                 lc   B1-random 102         -0.048 -0.176 0.032               NaN EXPLORATORY-V3.2
+     PD                                 lc B1-Enhanced 102          0.087  0.014 0.152               NaN EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)    identity  54          0.877  0.751 0.951             0.946 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)      random  54          0.974  0.951 0.986             0.994 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)     hue_rot  54          0.902  0.717 0.989             0.942 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)      Kuhn08  54          0.925  0.791 0.993             0.933 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)       M&O10  54          0.891  0.752 0.966             0.930 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)    Enhanced  54          0.919  0.854 0.959             0.964 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)    Standard  54          0.919  0.846 0.959             0.972 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)          B1  54          0.998  0.996 1.000             1.000 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)          B3  54          0.986  0.978 0.995             0.997 EXPLORATORY-V3.2
+    TRI          full-Lab (pre-registered)          B6  54          0.993  0.985 1.000             1.000 EXPLORATORY-V3.2
+    TRI                           full-Lab B1-identity  54          0.121  0.047 0.249               NaN EXPLORATORY-V3.2
+    TRI                           full-Lab   B1-random  54          0.024  0.011 0.049               NaN EXPLORATORY-V3.2
+    TRI                           full-Lab B1-Enhanced  54          0.079  0.039 0.145               NaN EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)    identity  54          0.813  0.676 0.912             0.936 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)      random  54          0.915  0.870 0.940             0.981 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)     hue_rot  54          0.892  0.704 0.983             0.940 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)      Kuhn08  54          0.856  0.699 0.958             0.879 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)       M&O10  54          0.860  0.730 0.951             0.916 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)    Enhanced  54          0.820  0.668 0.931             0.926 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)    Standard  54          0.827  0.685 0.936             0.936 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)          B1  54          0.891  0.770 0.955             0.940 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)          B3  54          0.953  0.937 0.973             0.992 EXPLORATORY-V3.2
+    TRI luminance-controlled (EXPLORATORY)          B6  54          0.923  0.837 0.982             0.958 EXPLORATORY-V3.2
+    TRI                                 lc B1-identity  54          0.079  0.027 0.128               NaN EXPLORATORY-V3.2
+    TRI                                 lc   B1-random  54         -0.024 -0.101 0.016               NaN EXPLORATORY-V3.2
+    TRI                                 lc B1-Enhanced  54          0.071  0.019 0.126               NaN EXPLORATORY-V3.2
+SENSITIVITY PD full-Lab (pre-registered): normal 0.92 (>=0.95 False), CVD-on-original 0.87 (<= half of normal False) -> test UNINFORMATIVE
+SENSITIVITY PD luminance-controlled (EXPLORATORY): normal 0.91 (>=0.95 False), CVD-on-original 0.79 (<= half of normal False) -> test UNINFORMATIVE
+SENSITIVITY TRI full-Lab (pre-registered): normal 0.95 (>=0.95 False), CVD-on-original 0.88 (<= half of normal False) -> test UNINFORMATIVE
+SENSITIVITY TRI luminance-controlled (EXPLORATORY): normal 0.94 (>=0.95 False), CVD-on-original 0.81 (<= half of normal False) -> test UNINFORMATIVE

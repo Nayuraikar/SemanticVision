@@ -1,0 +1,6 @@
+18:53:43 GL ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)
+Traceback (most recent call last):
+  File "/Users/nayana/Downloads/SemanticVision/docs/final_eval_v3/code/webgl_drive_v3.py", line 20, in <module>
+    for _, _, kind, sev in SPECS:
+        ^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)

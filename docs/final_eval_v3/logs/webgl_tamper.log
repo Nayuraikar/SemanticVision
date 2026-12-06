@@ -1,0 +1,46 @@
+20:08:49 GL ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)
+20:09:22 road deutan 1 tamper authored {"rej": 0, "still": 3, "n": 3, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:09:52 road deutan 1 tamper swap {"rej": 1, "still": 0, "n": 3, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":2,\"invalid\":0}"}
+20:09:52 done road deutan 1 60s
+20:10:24 road protan 0.5 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":21,\"integrity\":0,\"invalid\":0}"}
+20:10:56 road protan 0.5 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:10:56 done road protan 0.5 61s
+20:11:30 road tritan 1 tamper authored {"rej": 0, "still": 3, "n": 3, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:12:02 road tritan 1 tamper swap {"rej": 1, "still": 0, "n": 3, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":4,\"invalid\":0}"}
+20:12:02 done road tritan 1 63s
+20:12:35 city_street deutan 1 tamper authored {"rej": 0, "still": 3, "n": 3, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:13:06 city_street deutan 1 tamper swap {"rej": 1, "still": 0, "n": 3, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":2,\"invalid\":0}"}
+20:13:06 done city_street deutan 1 62s
+20:13:39 city_street protan 0.5 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:14:10 city_street protan 0.5 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:14:10 done city_street protan 0.5 61s
+20:14:42 city_street tritan 1 tamper authored {"rej": 0, "still": 3, "n": 3, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:15:13 city_street tritan 1 tamper swap {"rej": 1, "still": 0, "n": 3, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":4,\"invalid\":0}"}
+20:15:13 done city_street tritan 1 60s
+20:15:44 v3fresh_g16 deutan 1 tamper authored {"rej": 0, "still": 1, "n": 1, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:16:15 v3fresh_g16 deutan 1 tamper swap {"rej": 0, "still": 1, "n": 1, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:16:15 done v3fresh_g16 deutan 1 59s
+20:16:46 v3fresh_g16 protan 0.5 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:17:16 v3fresh_g16 protan 0.5 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:17:16 done v3fresh_g16 protan 0.5 58s
+20:17:47 v3fresh_g16 tritan 1 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:18:18 v3fresh_g16 tritan 1 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:18:18 done v3fresh_g16 tritan 1 59s
+20:18:49 v3fresh_g18 deutan 1 tamper authored {"rej": 0, "still": 1, "n": 1, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:19:19 v3fresh_g18 deutan 1 tamper swap {"rej": 1, "still": 0, "n": 1, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":2,\"invalid\":0}"}
+20:19:19 done v3fresh_g18 deutan 1 59s
+20:19:51 v3fresh_g18 protan 0.5 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:20:21 v3fresh_g18 protan 0.5 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:20:21 done v3fresh_g18 protan 0.5 59s
+20:20:53 v3fresh_g18 tritan 1 tamper authored {"rej": 0, "still": 1, "n": 1, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:21:23 v3fresh_g18 tritan 1 tamper swap {"rej": 1, "still": 0, "n": 1, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":2,\"invalid\":0}"}
+20:21:23 done v3fresh_g18 tritan 1 59s
+20:21:55 v3fresh_g21 deutan 1 tamper authored {"rej": 0, "still": 2, "n": 2, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:22:24 v3fresh_g21 deutan 1 tamper swap {"rej": 1, "still": 0, "n": 2, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":4,\"invalid\":0}"}
+20:22:24 done v3fresh_g21 deutan 1 58s
+20:22:56 v3fresh_g21 protan 0.5 tamper authored {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:23:25 v3fresh_g21 protan 0.5 tamper swap {"rej": 0, "still": 0, "n": 0, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:23:25 done v3fresh_g21 protan 0.5 58s
+20:23:57 v3fresh_g21 tritan 1 tamper authored {"rej": 0, "still": 1, "n": 1, "phase": "none", "guard": "{\"tier1\":0,\"integrity\":0,\"invalid\":0}"}
+20:24:26 v3fresh_g21 tritan 1 tamper swap {"rej": 1, "still": 0, "n": 1, "phase": "rejected", "guard": "{\"tier1\":0,\"integrity\":2,\"invalid\":0}"}
+20:24:26 done v3fresh_g21 tritan 1 58s

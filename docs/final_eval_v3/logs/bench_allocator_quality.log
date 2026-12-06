@@ -1,0 +1,265 @@
+          none wsuccess               0.1142 [0.0378, 0.1907] n=12
+          none min_de00               1.4075 [0.9368, 1.8783] n=12
+          none ms                     0.0000 [0.0000, 0.0000] n=12
+          none overhead_ms            0.0000 [0.0000, 0.0000] n=12
+          none naturalness            1.2905 [1.1003, 1.4806] n=12
+          none gain                   0.0000 [0.0000, 0.0000] n=12
+          none gain_per_ms            0.0000 [0.0000, 0.0000] n=12
+          none budget_use             0.0000 [0.0000, 0.0000] n=12
+          full wsuccess               0.9964 [0.9911, 1.0018] n=12
+          full min_de00               7.5586 [6.9581, 8.1590] n=12
+          full ms                     2631.3018 [2039.4963, 3223.1073] n=12
+          full overhead_ms            0.0000 [0.0000, 0.0000] n=12
+          full naturalness            5.2133 [4.7339, 5.6927] n=12
+          full gain                   0.8822 [0.8056, 0.9588] n=12
+          full gain_per_ms            0.0004 [0.0003, 0.0005] n=12
+          full budget_use             0.0000 [0.0000, 0.0000] n=12
+ uniform|f0.15 wsuccess               0.1142 [0.0378, 0.1907] n=12
+ uniform|f0.15 min_de00               1.4075 [0.9368, 1.8783] n=12
+ uniform|f0.15 ms                     1.4891 [1.2371, 1.7411] n=12
+ uniform|f0.15 overhead_ms            1.1301 [1.0133, 1.2469] n=12
+ uniform|f0.15 naturalness            1.2905 [1.1003, 1.4806] n=12
+ uniform|f0.15 gain                   0.0000 [0.0000, 0.0000] n=12
+ uniform|f0.15 gain_per_ms            0.0000 [0.0000, 0.0000] n=12
+ uniform|f0.15 budget_use             0.0036 [0.0029, 0.0044] n=12
+round_robin|f0.15 wsuccess               0.4913 [0.3353, 0.6473] n=12
+round_robin|f0.15 min_de00               1.8264 [1.2839, 2.3689] n=12
+round_robin|f0.15 ms                     168.5234 [135.2313, 201.8156] n=12
+round_robin|f0.15 overhead_ms            1.1342 [1.0319, 1.2365] n=12
+round_robin|f0.15 naturalness            2.1349 [1.7154, 2.5545] n=12
+round_robin|f0.15 gain                   0.3771 [0.2455, 0.5087] n=12
+round_robin|f0.15 gain_per_ms            0.0024 [0.0015, 0.0034] n=12
+round_robin|f0.15 budget_use             0.3943 [0.3386, 0.4500] n=12
+  greedy|f0.15 wsuccess               0.9432 [0.8870, 0.9994] n=12
+  greedy|f0.15 min_de00               6.4753 [4.8052, 8.1454] n=12
+  greedy|f0.15 ms                     216.9808 [146.4026, 287.5590] n=12
+  greedy|f0.15 overhead_ms            1.8117 [0.3321, 3.2913] n=12
+  greedy|f0.15 naturalness            5.2380 [4.6908, 5.7851] n=12
+  greedy|f0.15 gain                   0.8290 [0.7408, 0.9172] n=12
+  greedy|f0.15 gain_per_ms            0.0053 [0.0034, 0.0073] n=12
+  greedy|f0.15 budget_use             0.4995 [0.3598, 0.6392] n=12
+      dp|f0.15 wsuccess               0.9465 [0.8889, 1.0041] n=12
+      dp|f0.15 min_de00               6.6125 [5.0028, 8.2221] n=12
+      dp|f0.15 ms                     217.6419 [147.2212, 288.0626] n=12
+      dp|f0.15 overhead_ms            1.3644 [1.2661, 1.4627] n=12
+      dp|f0.15 naturalness            5.2909 [4.7644, 5.8174] n=12
+      dp|f0.15 gain                   0.8323 [0.7446, 0.9199] n=12
+      dp|f0.15 gain_per_ms            0.0054 [0.0033, 0.0075] n=12
+      dp|f0.15 budget_use             0.4988 [0.3574, 0.6402] n=12
+lagrangian|f0.15 wsuccess               0.9432 [0.8870, 0.9994] n=12
+lagrangian|f0.15 min_de00               6.4753 [4.8052, 8.1454] n=12
+lagrangian|f0.15 ms                     206.8917 [132.7466, 281.0367] n=12
+lagrangian|f0.15 overhead_ms            1.4363 [1.1563, 1.7164] n=12
+lagrangian|f0.15 naturalness            5.2380 [4.6908, 5.7851] n=12
+lagrangian|f0.15 gain                   0.8290 [0.7408, 0.9172] n=12
+lagrangian|f0.15 gain_per_ms            0.0057 [0.0036, 0.0078] n=12
+lagrangian|f0.15 budget_use             0.4724 [0.3258, 0.6191] n=12
+  uniform|f0.3 wsuccess               0.9911 [0.9812, 1.0010] n=12
+  uniform|f0.3 min_de00               7.8527 [6.7359, 8.9695] n=12
+  uniform|f0.3 ms                     350.9820 [183.8551, 518.1089] n=12
+  uniform|f0.3 overhead_ms            1.0586 [1.0086, 1.1085] n=12
+  uniform|f0.3 naturalness            5.8440 [5.2852, 6.4028] n=12
+  uniform|f0.3 gain                   0.8769 [0.8006, 0.9533] n=12
+  uniform|f0.3 gain_per_ms            0.0039 [0.0026, 0.0052] n=12
+  uniform|f0.3 budget_use             0.3976 [0.2466, 0.5487] n=12
+round_robin|f0.3 wsuccess               0.6718 [0.5377, 0.8060] n=12
+round_robin|f0.3 min_de00               2.4295 [1.7409, 3.1180] n=12
+round_robin|f0.3 ms                     444.4395 [294.2731, 594.6059] n=12
+round_robin|f0.3 overhead_ms            1.0681 [1.0212, 1.1150] n=12
+round_robin|f0.3 naturalness            2.7842 [2.4133, 3.1551] n=12
+round_robin|f0.3 gain                   0.5576 [0.4403, 0.6749] n=12
+round_robin|f0.3 gain_per_ms            0.0015 [0.0011, 0.0020] n=12
+round_robin|f0.3 budget_use             0.5089 [0.3720, 0.6458] n=12
+   greedy|f0.3 wsuccess               0.9900 [0.9791, 1.0010] n=12
+   greedy|f0.3 min_de00               7.6936 [6.5039, 8.8834] n=12
+   greedy|f0.3 ms                     270.8936 [169.3973, 372.3900] n=12
+   greedy|f0.3 overhead_ms            1.0614 [1.0285, 1.0943] n=12
+   greedy|f0.3 naturalness            5.5691 [5.0514, 6.0869] n=12
+   greedy|f0.3 gain                   0.8758 [0.7997, 0.9519] n=12
+   greedy|f0.3 gain_per_ms            0.0042 [0.0030, 0.0054] n=12
+   greedy|f0.3 budget_use             0.3090 [0.2283, 0.3897] n=12
+       dp|f0.3 wsuccess               0.9882 [0.9723, 1.0042] n=12
+       dp|f0.3 min_de00               7.3703 [6.2165, 8.5240] n=12
+       dp|f0.3 ms                     482.5690 [308.8835, 656.2546] n=12
+       dp|f0.3 overhead_ms            1.3512 [1.2264, 1.4760] n=12
+       dp|f0.3 naturalness            5.4493 [4.8277, 6.0709] n=12
+       dp|f0.3 gain                   0.8740 [0.7990, 0.9491] n=12
+       dp|f0.3 gain_per_ms            0.0029 [0.0016, 0.0041] n=12
+       dp|f0.3 budget_use             0.5583 [0.3794, 0.7373] n=12
+lagrangian|f0.3 wsuccess               0.9843 [0.9601, 1.0086] n=12
+lagrangian|f0.3 min_de00               7.3109 [6.0870, 8.5348] n=12
+lagrangian|f0.3 ms                     486.3997 [314.3246, 658.4747] n=12
+lagrangian|f0.3 overhead_ms            1.3077 [0.7489, 1.8665] n=12
+lagrangian|f0.3 naturalness            5.4492 [4.8296, 6.0689] n=12
+lagrangian|f0.3 gain                   0.8701 [0.7950, 0.9452] n=12
+lagrangian|f0.3 gain_per_ms            0.0028 [0.0016, 0.0040] n=12
+lagrangian|f0.3 budget_use             0.5637 [0.3853, 0.7421] n=12
+  uniform|f0.6 wsuccess               0.9962 [0.9912, 1.0013] n=12
+  uniform|f0.6 min_de00               7.6164 [6.8310, 8.4017] n=12
+  uniform|f0.6 ms                     971.3468 [765.7828, 1176.9108] n=12
+  uniform|f0.6 overhead_ms            1.0531 [1.0133, 1.0929] n=12
+  uniform|f0.6 naturalness            5.6957 [5.0697, 6.3217] n=12
+  uniform|f0.6 gain                   0.8820 [0.8057, 0.9583] n=12
+  uniform|f0.6 gain_per_ms            0.0011 [0.0008, 0.0014] n=12
+  uniform|f0.6 budget_use             0.5705 [0.4661, 0.6749] n=12
+round_robin|f0.6 wsuccess               0.9185 [0.8700, 0.9669] n=12
+round_robin|f0.6 min_de00               4.8302 [3.9920, 5.6684] n=12
+round_robin|f0.6 ms                     983.5302 [768.7802, 1198.2803] n=12
+round_robin|f0.6 overhead_ms            1.1562 [1.0536, 1.2587] n=12
+round_robin|f0.6 naturalness            4.1080 [3.5509, 4.6651] n=12
+round_robin|f0.6 gain                   0.8042 [0.7210, 0.8875] n=12
+round_robin|f0.6 gain_per_ms            0.0009 [0.0007, 0.0012] n=12
+round_robin|f0.6 budget_use             0.5848 [0.4637, 0.7058] n=12
+   greedy|f0.6 wsuccess               0.9900 [0.9791, 1.0010] n=12
+   greedy|f0.6 min_de00               7.6934 [6.5035, 8.8834] n=12
+   greedy|f0.6 ms                     335.3748 [135.1453, 535.6043] n=12
+   greedy|f0.6 overhead_ms            1.1444 [1.0526, 1.2362] n=12
+   greedy|f0.6 naturalness            5.5667 [5.0497, 6.0837] n=12
+   greedy|f0.6 gain                   0.8758 [0.7997, 0.9519] n=12
+   greedy|f0.6 gain_per_ms            0.0039 [0.0029, 0.0050] n=12
+   greedy|f0.6 budget_use             0.1840 [0.1025, 0.2654] n=12
+       dp|f0.6 wsuccess               0.9944 [0.9889, 1.0000] n=12
+       dp|f0.6 min_de00               7.5223 [6.5004, 8.5442] n=12
+       dp|f0.6 ms                     578.7786 [315.7494, 841.8079] n=12
+       dp|f0.6 overhead_ms            1.4297 [1.2398, 1.6196] n=12
+       dp|f0.6 naturalness            5.4781 [4.8578, 6.0984] n=12
+       dp|f0.6 gain                   0.8802 [0.8034, 0.9570] n=12
+       dp|f0.6 gain_per_ms            0.0027 [0.0015, 0.0039] n=12
+       dp|f0.6 budget_use             0.3234 [0.2006, 0.4462] n=12
+lagrangian|f0.6 wsuccess               0.9944 [0.9889, 1.0000] n=12
+lagrangian|f0.6 min_de00               7.5223 [6.5004, 8.5442] n=12
+lagrangian|f0.6 ms                     557.8866 [308.7514, 807.0219] n=12
+lagrangian|f0.6 overhead_ms            1.1178 [1.0437, 1.1918] n=12
+lagrangian|f0.6 naturalness            5.4781 [4.8578, 6.0984] n=12
+lagrangian|f0.6 gain                   0.8802 [0.8034, 0.9570] n=12
+lagrangian|f0.6 gain_per_ms            0.0028 [0.0015, 0.0040] n=12
+lagrangian|f0.6 budget_use             0.3160 [0.1936, 0.4384] n=12
+none vs greedy|f0.3 wsuccess: diff=-0.8758 t_p=4.18e-11 w_p=0.000488
+none vs greedy|f0.3 min_de00: diff=-6.2861 t_p=3.08e-07 w_p=0.000488
+none vs greedy|f0.3 ms: diff=-270.8936 t_p=0.000107 w_p=0.000488
+none vs greedy|f0.3 overhead_ms: diff=-1.0614 t_p=5.34e-16 w_p=0.000488
+none vs greedy|f0.3 naturalness: diff=-4.2787 t_p=6.43e-10 w_p=0.000488
+none vs greedy|f0.3 gain: diff=-0.8758 t_p=4.18e-11 w_p=0.000488
+none vs greedy|f0.3 gain_per_ms: diff=-0.0042 t_p=1.04e-05 w_p=0.000488
+none vs greedy|f0.3 budget_use: diff=-0.3090 t_p=3.95e-06 w_p=0.000488
+full vs greedy|f0.3 wsuccess: diff=0.0064 t_p=0.0632 w_p=0.0625
+full vs greedy|f0.3 min_de00: diff=-0.1351 t_p=0.753 w_p=0.677
+full vs greedy|f0.3 ms: diff=2360.4082 t_p=1.44e-06 w_p=0.000488
+full vs greedy|f0.3 overhead_ms: diff=-1.0614 t_p=5.34e-16 w_p=0.000488
+full vs greedy|f0.3 naturalness: diff=-0.3559 t_p=0.0261 w_p=0.0269
+full vs greedy|f0.3 gain: diff=0.0064 t_p=0.0632 w_p=0.0625
+full vs greedy|f0.3 gain_per_ms: diff=-0.0038 t_p=1.65e-05 w_p=0.000488
+full vs greedy|f0.3 budget_use: diff=-0.3090 t_p=3.95e-06 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 wsuccess: diff=-0.8758 t_p=4.18e-11 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 min_de00: diff=-6.2861 t_p=3.08e-07 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 ms: diff=-269.4045 t_p=0.000113 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 overhead_ms: diff=0.0687 t_p=0.165 w_p=0.85
+uniform|f0.15 vs greedy|f0.3 naturalness: diff=-4.2787 t_p=6.43e-10 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 gain: diff=-0.8758 t_p=4.18e-11 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 gain_per_ms: diff=-0.0042 t_p=1.04e-05 w_p=0.000488
+uniform|f0.15 vs greedy|f0.3 budget_use: diff=-0.3054 t_p=4.53e-06 w_p=0.000488
+round_robin|f0.15 vs greedy|f0.3 wsuccess: diff=-0.4987 t_p=1.82e-05 w_p=0.000488
+round_robin|f0.15 vs greedy|f0.3 min_de00: diff=-5.8672 t_p=1.09e-07 w_p=0.000488
+round_robin|f0.15 vs greedy|f0.3 ms: diff=-102.3702 t_p=0.027 w_p=0.00244
+round_robin|f0.15 vs greedy|f0.3 overhead_ms: diff=0.0728 t_p=0.0845 w_p=0.622
+round_robin|f0.15 vs greedy|f0.3 naturalness: diff=-3.4342 t_p=3.58e-09 w_p=0.000488
+round_robin|f0.15 vs greedy|f0.3 gain: diff=-0.4987 t_p=1.82e-05 w_p=0.000488
+round_robin|f0.15 vs greedy|f0.3 gain_per_ms: diff=-0.0017 t_p=0.0182 w_p=0.0161
+round_robin|f0.15 vs greedy|f0.3 budget_use: diff=0.0853 t_p=0.0523 w_p=0.0425
+greedy|f0.15 vs greedy|f0.3 wsuccess: diff=-0.0468 t_p=0.0465 w_p=0.0625
+greedy|f0.15 vs greedy|f0.3 min_de00: diff=-1.2183 t_p=0.0142 w_p=0.00928
+greedy|f0.15 vs greedy|f0.3 ms: diff=-53.9128 t_p=0.0837 w_p=0.0522
+greedy|f0.15 vs greedy|f0.3 overhead_ms: diff=0.7503 t_p=0.285 w_p=0.021
+greedy|f0.15 vs greedy|f0.3 naturalness: diff=-0.3312 t_p=0.00523 w_p=0.00684
+greedy|f0.15 vs greedy|f0.3 gain: diff=-0.0468 t_p=0.0465 w_p=0.0625
+greedy|f0.15 vs greedy|f0.3 gain_per_ms: diff=0.0011 t_p=0.0471 w_p=0.021
+greedy|f0.15 vs greedy|f0.3 budget_use: diff=0.1905 t_p=0.00287 w_p=0.000488
+dp|f0.15 vs greedy|f0.3 wsuccess: diff=-0.0436 t_p=0.0671 w_p=0.125
+dp|f0.15 vs greedy|f0.3 min_de00: diff=-1.0812 t_p=0.022 w_p=0.0269
+dp|f0.15 vs greedy|f0.3 ms: diff=-53.2517 t_p=0.101 w_p=0.0522
+dp|f0.15 vs greedy|f0.3 overhead_ms: diff=0.3030 t_p=1.16e-05 w_p=0.000488
+dp|f0.15 vs greedy|f0.3 naturalness: diff=-0.2783 t_p=0.00586 w_p=0.00928
+dp|f0.15 vs greedy|f0.3 gain: diff=-0.0436 t_p=0.0671 w_p=0.125
+dp|f0.15 vs greedy|f0.3 gain_per_ms: diff=0.0012 t_p=0.0666 w_p=0.0269
+dp|f0.15 vs greedy|f0.3 budget_use: diff=0.1898 t_p=0.00439 w_p=0.000977
+lagrangian|f0.15 vs greedy|f0.3 wsuccess: diff=-0.0468 t_p=0.0465 w_p=0.0625
+lagrangian|f0.15 vs greedy|f0.3 min_de00: diff=-1.2183 t_p=0.0142 w_p=0.00928
+lagrangian|f0.15 vs greedy|f0.3 ms: diff=-64.0020 t_p=0.0381 w_p=0.0269
+lagrangian|f0.15 vs greedy|f0.3 overhead_ms: diff=0.3749 t_p=0.0082 w_p=0.000488
+lagrangian|f0.15 vs greedy|f0.3 naturalness: diff=-0.3312 t_p=0.00523 w_p=0.00684
+lagrangian|f0.15 vs greedy|f0.3 gain: diff=-0.0468 t_p=0.0465 w_p=0.0625
+lagrangian|f0.15 vs greedy|f0.3 gain_per_ms: diff=0.0015 t_p=0.0262 w_p=0.021
+lagrangian|f0.15 vs greedy|f0.3 budget_use: diff=0.1634 t_p=0.00978 w_p=0.000977
+uniform|f0.3 vs greedy|f0.3 wsuccess: diff=0.0011 t_p=0.434 w_p=0.75
+uniform|f0.3 vs greedy|f0.3 min_de00: diff=0.1591 t_p=0.091 w_p=0.084
+uniform|f0.3 vs greedy|f0.3 ms: diff=80.0884 t_p=0.0563 w_p=0.0342
+uniform|f0.3 vs greedy|f0.3 overhead_ms: diff=-0.0028 t_p=0.856 w_p=0.424
+uniform|f0.3 vs greedy|f0.3 naturalness: diff=0.2749 t_p=0.00227 w_p=0.000977
+uniform|f0.3 vs greedy|f0.3 gain: diff=0.0011 t_p=0.434 w_p=0.75
+uniform|f0.3 vs greedy|f0.3 gain_per_ms: diff=-0.0003 t_p=0.105 w_p=0.151
+uniform|f0.3 vs greedy|f0.3 budget_use: diff=0.0886 t_p=0.0507 w_p=0.0342
+round_robin|f0.3 vs greedy|f0.3 wsuccess: diff=-0.3182 t_p=0.000248 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 min_de00: diff=-5.2642 t_p=5.13e-07 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 ms: diff=173.5459 t_p=0.00735 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 overhead_ms: diff=0.0067 t_p=0.706 w_p=0.91
+round_robin|f0.3 vs greedy|f0.3 naturalness: diff=-2.7849 t_p=1.55e-08 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 gain: diff=-0.3182 t_p=0.000248 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 gain_per_ms: diff=-0.0026 t_p=0.000354 w_p=0.000488
+round_robin|f0.3 vs greedy|f0.3 budget_use: diff=0.1998 t_p=0.00464 w_p=0.000488
+dp|f0.3 vs greedy|f0.3 wsuccess: diff=-0.0018 t_p=0.772 w_p=1
+dp|f0.3 vs greedy|f0.3 min_de00: diff=-0.3234 t_p=0.39 w_p=0.519
+dp|f0.3 vs greedy|f0.3 ms: diff=211.6754 t_p=0.00458 w_p=0.000977
+dp|f0.3 vs greedy|f0.3 overhead_ms: diff=0.2898 t_p=0.000155 w_p=0.000488
+dp|f0.3 vs greedy|f0.3 naturalness: diff=-0.1198 t_p=0.44 w_p=0.38
+dp|f0.3 vs greedy|f0.3 gain: diff=-0.0018 t_p=0.772 w_p=1
+dp|f0.3 vs greedy|f0.3 gain_per_ms: diff=-0.0013 t_p=0.000756 w_p=0.00342
+dp|f0.3 vs greedy|f0.3 budget_use: diff=0.2493 t_p=0.00404 w_p=0.000977
+lagrangian|f0.3 vs greedy|f0.3 wsuccess: diff=-0.0057 t_p=0.564 w_p=1
+lagrangian|f0.3 vs greedy|f0.3 min_de00: diff=-0.3827 t_p=0.336 w_p=0.569
+lagrangian|f0.3 vs greedy|f0.3 ms: diff=215.5061 t_p=0.00341 w_p=0.000977
+lagrangian|f0.3 vs greedy|f0.3 overhead_ms: diff=0.2463 t_p=0.345 w_p=1
+lagrangian|f0.3 vs greedy|f0.3 naturalness: diff=-0.1199 t_p=0.439 w_p=0.38
+lagrangian|f0.3 vs greedy|f0.3 gain: diff=-0.0057 t_p=0.564 w_p=1
+lagrangian|f0.3 vs greedy|f0.3 gain_per_ms: diff=-0.0014 t_p=0.000468 w_p=0.000977
+lagrangian|f0.3 vs greedy|f0.3 budget_use: diff=0.2547 t_p=0.00323 w_p=0.000977
+uniform|f0.6 vs greedy|f0.3 wsuccess: diff=0.0062 t_p=0.0634 w_p=0.0625
+uniform|f0.6 vs greedy|f0.3 min_de00: diff=-0.0773 t_p=0.874 w_p=0.97
+uniform|f0.6 vs greedy|f0.3 ms: diff=700.4532 t_p=4.35e-06 w_p=0.000488
+uniform|f0.6 vs greedy|f0.3 overhead_ms: diff=-0.0083 t_p=0.663 w_p=0.91
+uniform|f0.6 vs greedy|f0.3 naturalness: diff=0.1266 t_p=0.361 w_p=0.266
+uniform|f0.6 vs greedy|f0.3 gain: diff=0.0062 t_p=0.0634 w_p=0.0625
+uniform|f0.6 vs greedy|f0.3 gain_per_ms: diff=-0.0031 t_p=3.92e-05 w_p=0.000488
+uniform|f0.6 vs greedy|f0.3 budget_use: diff=0.2615 t_p=0.00052 w_p=0.00342
+round_robin|f0.6 vs greedy|f0.3 wsuccess: diff=-0.0716 t_p=0.00206 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 min_de00: diff=-2.8634 t_p=3.95e-05 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 ms: diff=712.6366 t_p=1.11e-06 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 overhead_ms: diff=0.0948 t_p=0.0974 w_p=0.129
+round_robin|f0.6 vs greedy|f0.3 naturalness: diff=-1.4612 t_p=2.88e-06 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 gain: diff=-0.0716 t_p=0.00206 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 gain_per_ms: diff=-0.0033 t_p=5.47e-05 w_p=0.000488
+round_robin|f0.6 vs greedy|f0.3 budget_use: diff=0.2758 t_p=0.000264 w_p=0.000488
+greedy|f0.6 vs greedy|f0.3 wsuccess: diff=0.0000 t_p=1 w_p=nan
+greedy|f0.6 vs greedy|f0.3 min_de00: diff=-0.0002 t_p=0.339 w_p=1
+greedy|f0.6 vs greedy|f0.3 ms: diff=64.4812 t_p=0.198 w_p=0.11
+greedy|f0.6 vs greedy|f0.3 overhead_ms: diff=0.0830 t_p=0.0653 w_p=0.0923
+greedy|f0.6 vs greedy|f0.3 naturalness: diff=-0.0025 t_p=0.339 w_p=1
+greedy|f0.6 vs greedy|f0.3 gain: diff=0.0000 t_p=1 w_p=nan
+greedy|f0.6 vs greedy|f0.3 gain_per_ms: diff=-0.0002 t_p=0.169 w_p=0.301
+greedy|f0.6 vs greedy|f0.3 budget_use: diff=-0.1250 t_p=6e-07 w_p=0.000488
+dp|f0.6 vs greedy|f0.3 wsuccess: diff=0.0044 t_p=0.21 w_p=0.312
+dp|f0.6 vs greedy|f0.3 min_de00: diff=-0.1713 t_p=0.631 w_p=0.97
+dp|f0.6 vs greedy|f0.3 ms: diff=307.8850 t_p=0.00762 w_p=0.000977
+dp|f0.6 vs greedy|f0.3 overhead_ms: diff=0.3683 t_p=0.00129 w_p=0.000488
+dp|f0.6 vs greedy|f0.3 naturalness: diff=-0.0910 t_p=0.546 w_p=0.519
+dp|f0.6 vs greedy|f0.3 gain: diff=0.0044 t_p=0.21 w_p=0.312
+dp|f0.6 vs greedy|f0.3 gain_per_ms: diff=-0.0015 t_p=0.00106 w_p=0.00146
+dp|f0.6 vs greedy|f0.3 budget_use: diff=0.0144 t_p=0.763 w_p=0.97
+lagrangian|f0.6 vs greedy|f0.3 wsuccess: diff=0.0044 t_p=0.21 w_p=0.312
+lagrangian|f0.6 vs greedy|f0.3 min_de00: diff=-0.1713 t_p=0.631 w_p=0.97
+lagrangian|f0.6 vs greedy|f0.3 ms: diff=286.9930 t_p=0.00784 w_p=0.000977
+lagrangian|f0.6 vs greedy|f0.3 overhead_ms: diff=0.0563 t_p=0.0944 w_p=0.0923
+lagrangian|f0.6 vs greedy|f0.3 naturalness: diff=-0.0910 t_p=0.546 w_p=0.519
+lagrangian|f0.6 vs greedy|f0.3 gain: diff=0.0044 t_p=0.21 w_p=0.312
+lagrangian|f0.6 vs greedy|f0.3 gain_per_ms: diff=-0.0014 t_p=0.000615 w_p=0.00244
+lagrangian|f0.6 vs greedy|f0.3 budget_use: diff=0.0070 t_p=0.883 w_p=0.791
+-> docs/final_eval_v3/data/bench/allocator_quality

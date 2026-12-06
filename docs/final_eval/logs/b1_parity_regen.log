@@ -1,0 +1,18 @@
+g01_deutan0.5.json objs 20 kept 175 conf 9 resolved 9 comps [3, 2, 2, 2, 2, 2] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g01_protan0.7.json objs 20 kept 175 conf 16 resolved 16 comps [3, 2, 8, 2] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g01_tritan1.json objs 20 kept 175 conf 17 resolved 17 comps [4, 2, 3, 5] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g02_deutan0.5.json objs 22 kept 206 conf 16 resolved 16 comps [4, 2, 2, 2, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g02_protan0.7.json objs 22 kept 206 conf 16 resolved 16 comps [6, 2, 2, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g02_tritan1.json objs 22 kept 206 conf 11 resolved 11 comps [4, 4, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+g03_deutan0.5.json objs 25 kept 265 conf 13 resolved 13 comps [2, 2, 4, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 17}
+g03_protan0.7.json objs 25 kept 265 conf 14 resolved 14 comps [3, 2, 4, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 17}
+g03_tritan1.json objs 25 kept 265 conf 10 resolved 10 comps [5, 2, 2] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 17}
+g01_deutan0.json objs 20 kept 175 conf 0 resolved 0 comps [] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+edge_light_hue_deutan1.json objs 3 kept 3 conf 3 resolved 3 comps [3] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 3}
+edge_light_hue_protan0.5.json objs 3 kept 3 conf 2 resolved 2 comps [3] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 3}
+edge_grey_veg_deutan1.json objs 4 kept 5 conf 2 resolved 2 comps [3] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 4}
+edge_grey_veg_protan0.5.json objs 4 kept 5 conf 2 resolved 2 comps [3] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 4}
+edge_tier1_deutan1.json objs 5 kept 8 conf 4 resolved 4 comps [2] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 3}
+edge_tier1_protan0.5.json objs 5 kept 8 conf 0 resolved 0 comps [] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 3}
+alt_g02_deutan1.json objs 22 kept 206 conf 26 resolved 11 comps [8, 2, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}
+alt_g02_protan0.7.json objs 22 kept 206 conf 16 resolved 4 comps [6, 2, 2, 1, 1] order_sensitive False t1 0 viol {'tier1': 0, 'nat': 0, 'cap': 0, 'nan': 0, 'n_t2': 15}

@@ -1,0 +1,49 @@
+19:11:17 GL ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)
+19:12:34 road deutan 1 matrix ["road deutan1 standard ok settled=true Rall=0 t1=0", "road deutan1 enhanced ok settled=true Rall=0.0612 t1=0", "road deutan1 b1 ok settled=true Rall=0.8539 t1=0"]
+19:12:34 done road deutan 1 74s
+19:13:38 road protan 0.5 matrix ["road protan0.5 standard ok settled=true Rall=0 t1=0", "road protan0.5 enhanced ok settled=true Rall=0 t1=1", "road protan0.5 b1 ok settled=true Rall=0 t1=0"]
+19:13:38 done road protan 0.5 61s
+19:14:40 road tritan 1 matrix ["road tritan1 standard ok settled=true Rall=0 t1=0", "road tritan1 enhanced ok settled=true Rall=0.2439 t1=0", "road tritan1 b1 ok settled=true Rall=0.6136 t1=0"]
+19:14:40 done road tritan 1 59s
+19:15:38 city_street deutan 1 matrix ["city_street deutan1 standard ok settled=true Rall=0 t1=0", "city_street deutan1 enhanced ok settled=true Rall=0.0541 t1=0", "city_street deutan1 b1 ok settled=true Rall=0.6892 t1=0"]
+19:15:38 done city_street deutan 1 56s
+19:16:43 city_street protan 0.5 matrix ["city_street protan0.5 standard ok settled=true Rall=0 t1=0", "city_street protan0.5 enhanced ok settled=true Rall=0 t1=0", "city_street protan0.5 b1 ok settled=true Rall=0 t1=0"]
+19:16:43 done city_street protan 0.5 62s
+19:18:05 city_street tritan 1 matrix ["city_street tritan1 standard ok settled=true Rall=0 t1=0", "city_street tritan1 enhanced ok settled=true Rall=0.4338 t1=0", "city_street tritan1 b1 ok settled=true Rall=0.0588 t1=0"]
+19:18:05 done city_street tritan 1 80s
+19:18:42 v3fresh_g16 deutan 1 matrix ["v3fresh_g16 deutan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g16 deutan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g16 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:18:42 done v3fresh_g16 deutan 1 34s
+19:19:20 v3fresh_g16 protan 0.5 matrix ["v3fresh_g16 protan0.5 standard ok settled=true Rall=0 t1=0", "v3fresh_g16 protan0.5 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g16 protan0.5 b1 ok settled=true Rall=0 t1=0"]
+19:19:20 done v3fresh_g16 protan 0.5 35s
+19:20:03 v3fresh_g16 tritan 1 matrix ["v3fresh_g16 tritan1 standard ok settled=true Rall=0.5 t1=0", "v3fresh_g16 tritan1 enhanced ok settled=true Rall=0.5 t1=0", "v3fresh_g16 tritan1 b1 ok settled=true Rall=0 t1=0"]
+19:20:03 done v3fresh_g16 tritan 1 40s
+19:20:46 v3fresh_g17 deutan 1 matrix ["v3fresh_g17 deutan1 standard ok settled=true Rall=0.5 t1=0", "v3fresh_g17 deutan1 enhanced ok settled=true Rall=0.5 t1=0", "v3fresh_g17 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:20:46 done v3fresh_g17 deutan 1 40s
+19:21:42 v3fresh_g17 protan 0.5 matrix ["v3fresh_g17 protan0.5 standard ok settled=true Rall=0.5 t1=0", "v3fresh_g17 protan0.5 enhanced ok settled=true Rall=0.5 t1=0", "v3fresh_g17 protan0.5 b1 ok settled=true Rall=0.5 t1=0"]
+19:21:42 done v3fresh_g17 protan 0.5 53s
+19:22:24 v3fresh_g17 tritan 1 matrix ["v3fresh_g17 tritan1 standard ok settled=true Rall=0.6667 t1=0", "v3fresh_g17 tritan1 enhanced ok settled=true Rall=0.6667 t1=0", "v3fresh_g17 tritan1 b1 ok settled=true Rall=1 t1=0"]
+19:22:24 done v3fresh_g17 tritan 1 39s
+19:23:04 v3fresh_g18 deutan 1 matrix ["v3fresh_g18 deutan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g18 deutan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g18 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:23:04 done v3fresh_g18 deutan 1 37s
+19:23:47 v3fresh_g18 protan 0.5 matrix ["v3fresh_g18 protan0.5 standard ok settled=true Rall=NaN t1=0", "v3fresh_g18 protan0.5 enhanced ok settled=true Rall=NaN t1=0", "v3fresh_g18 protan0.5 b1 ok settled=true Rall=NaN t1=0"]
+19:23:47 done v3fresh_g18 protan 0.5 40s
+19:24:31 v3fresh_g18 tritan 1 matrix ["v3fresh_g18 tritan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g18 tritan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g18 tritan1 b1 ok settled=true Rall=1 t1=0"]
+19:24:31 done v3fresh_g18 tritan 1 41s
+19:25:08 v3fresh_g19 deutan 1 matrix ["v3fresh_g19 deutan1 standard ok settled=true Rall=1 t1=0", "v3fresh_g19 deutan1 enhanced ok settled=true Rall=1 t1=0", "v3fresh_g19 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:25:08 done v3fresh_g19 deutan 1 35s
+19:25:45 v3fresh_g19 protan 0.5 matrix ["v3fresh_g19 protan0.5 standard ok settled=true Rall=NaN t1=0", "v3fresh_g19 protan0.5 enhanced ok settled=true Rall=NaN t1=0", "v3fresh_g19 protan0.5 b1 ok settled=true Rall=NaN t1=0"]
+19:25:45 done v3fresh_g19 protan 0.5 34s
+19:26:25 v3fresh_g19 tritan 1 matrix ["v3fresh_g19 tritan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g19 tritan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g19 tritan1 b1 ok settled=true Rall=1 t1=0"]
+19:26:25 done v3fresh_g19 tritan 1 37s
+19:27:02 v3fresh_g20 deutan 1 matrix ["v3fresh_g20 deutan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g20 deutan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g20 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:27:03 done v3fresh_g20 deutan 1 35s
+19:27:40 v3fresh_g20 protan 0.5 matrix ["v3fresh_g20 protan0.5 standard ok settled=true Rall=NaN t1=0", "v3fresh_g20 protan0.5 enhanced ok settled=true Rall=NaN t1=0", "v3fresh_g20 protan0.5 b1 ok settled=true Rall=NaN t1=0"]
+19:27:40 done v3fresh_g20 protan 0.5 35s
+19:28:17 v3fresh_g20 tritan 1 matrix ["v3fresh_g20 tritan1 standard ok settled=true Rall=0 t1=0", "v3fresh_g20 tritan1 enhanced ok settled=true Rall=0 t1=0", "v3fresh_g20 tritan1 b1 ok settled=true Rall=0 t1=0"]
+19:28:17 done v3fresh_g20 tritan 1 34s
+19:29:09 v3fresh_g21 deutan 1 matrix ["v3fresh_g21 deutan1 standard ok settled=true Rall=1 t1=0", "v3fresh_g21 deutan1 enhanced ok settled=true Rall=1 t1=0", "v3fresh_g21 deutan1 b1 ok settled=true Rall=1 t1=0"]
+19:29:09 done v3fresh_g21 deutan 1 50s
+19:29:46 v3fresh_g21 protan 0.5 matrix ["v3fresh_g21 protan0.5 standard ok settled=true Rall=NaN t1=0", "v3fresh_g21 protan0.5 enhanced ok settled=true Rall=NaN t1=0", "v3fresh_g21 protan0.5 b1 ok settled=true Rall=NaN t1=0"]
+19:29:46 done v3fresh_g21 protan 0.5 34s
+19:30:29 v3fresh_g21 tritan 1 matrix ["v3fresh_g21 tritan1 standard ok settled=true Rall=1 t1=0", "v3fresh_g21 tritan1 enhanced ok settled=true Rall=1 t1=0", "v3fresh_g21 tritan1 b1 ok settled=true Rall=1 t1=0"]
+19:30:29 done v3fresh_g21 tritan 1 40s

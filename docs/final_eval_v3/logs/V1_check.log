@@ -1,0 +1,1 @@
+V1(a) M1 vs colour-science matrix_cvd_Machado2009 (linear sRGB in/out, matrix product clipped to [0,1] as m1_apply does): max abs difference over 3 kinds x 5 severities = 0.000e+00; pass criterion < 1e-9: True

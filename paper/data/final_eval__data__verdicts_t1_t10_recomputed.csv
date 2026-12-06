@@ -1,0 +1,11 @@
+best_B,hypothesis,verdict,evidence
+B1,T1,held,"Standard v2: diff=0.306 CI[0.248,0.390] holm_p=2.34e-12 n=135 scenes=5 win; Enhanced: diff=0.312 CI[0.252,0.386] holm_p=1.41e-13 n=135 scenes=5 win; daltonise: diff=0.391 CI[0.221,0.571] holm_p=6.88e-23 n=240 scenes=5 win"
+B1,T2,held,cells with a Tier-1 change: 0 of 576 (B1); fuzz test pass=True; all splits
+B1,T3,held,"SSIM mean 0.987 (>=0.90 True), p5 0.955 (>=0.85 True), pixel dE00 mean 0.88 (<=5 True), nat violation rate 0.000 (<=0.05 True), SSIM minus Enhanced 0.003 (>=-0.05 True)"
+B1,T4,held,"gain vs C0 M2: 0.631 CI[0.543,0.717]; gain vs C0 M3: 0.740 CI[0.682,0.793]; sign(B-Enhanced) M1/M2/M3 = +1/+1/+1"
+B1,T7,failed,"B-C3: -0.121 CI[-0.165,-0.074] n=124; B-C2: -0.095 CI[-0.165,-0.011] n=124; SD of condition means 0.260 (non-saturated if >=0.02)"
+B1,T5,held,"200 observers: mean gain 0.736, p5 0.452, worst 0.404; anomalous-shift subset (106) mean 0.737 (R under the true observer, M3)"
+B1,T6,held,"template: C0 mid acc 0.60, per-level gains [np.float64(0.226), np.float64(0.215), np.float64(0.211), np.float64(0.24), np.float64(0.201)], AUC gain 0.220 CI[0.137,0.303] ok; logistic: C0 mid acc 0.61, per-level gains [np.float64(0.212), np.float64(0.23), np.float64(0.198), np.float64(0.203), np.float64(0.211)], AUC gain 0.211 CI[0.134,0.284] ok; cnn: C0 mid acc 0.60, per-level gains [np.float64(0.192), np.float64(0.172), np.float64(0.144), np.float64(0.133), np.float64(0.078)], AUC gain 0.146 CI[0.072,0.212] ok"
+B1,T8,partly,"no_displacement_cost: dJ=0.0394 CI[0.0268,0.0512]; single_pass: dJ=0.0135 CI[0.0070,0.0226]; no_chroma_boost: dJ=0.0019 CI[-0.0026,0.0090]; coarse_grid: dJ=0.0237 CI[0.0087,0.0356]"
+B1,T9,held,"nominal M2 gain 0.696; 22 perturbation conditions, share with gain>0 1.00, mean retained 0.95; real illuminant re-render (relit) mean gain nan (not part of the share)"
+B1,T10,held,"p95 solve time 0.090 s over 12 cells (<=100 objects), Python offline, Apple M1 8 GB (labelled: not the app TypeScript)"

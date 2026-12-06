@@ -1,0 +1,6 @@
+protan S_BRE simulated-gamut principal axis from b*: -8.2 deg ; paper Fig.2 angle -11.48 ; code plane direction -11.5 deg
+protan S_MAC simulated-gamut principal axis from b*: -8.8 deg ; paper Fig.2 angle -11.48 ; code plane direction -11.5 deg
+deutan S_BRE simulated-gamut principal axis from b*: -4.8 deg ; paper Fig.2 angle -8.11 ; code plane direction -8.1 deg
+deutan S_MAC simulated-gamut principal axis from b*: -9.8 deg ; paper Fig.2 angle -8.11 ; code plane direction -8.1 deg
+tritan S_BRE simulated-gamut principal axis from b*: 67.0 deg ; paper Fig.2 angle 46.37 ; code plane direction 46.4 deg
+tritan S_MAC simulated-gamut principal axis from b*: 78.5 deg ; paper Fig.2 angle 46.37 ; code plane direction 46.4 deg

@@ -1,0 +1,20 @@
+{'machdep.cpu.brand_string': 'Apple M1', 'hw.model': 'MacBookAir10,1', 'hw.perflevel0.physicalcpu': '4', 'hw.perflevel1.physicalcpu': '4', 'hw.memsize': '8589934592', 'macos': '27.2.1', 'compiler': 'Apple clang version 21.0.0 (clang-2100.4.1.1)'}
+night_all  seq           ns/distance=  151.7  output-write-bandwidth(lower bound on traffic)= 0.053 GB/s
+night_all  neon          ns/distance=  115.8  output-write-bandwidth(lower bound on traffic)= 0.069 GB/s
+night_all  omp4-static   ns/distance=   46.5  output-write-bandwidth(lower bound on traffic)= 0.172 GB/s
+night_all  omp10-guided  ns/distance=   33.5  output-write-bandwidth(lower bound on traffic)= 0.239 GB/s
+syn_large  seq           ns/distance=  166.4  output-write-bandwidth(lower bound on traffic)= 0.048 GB/s
+syn_large  neon          ns/distance=  128.7  output-write-bandwidth(lower bound on traffic)= 0.062 GB/s
+syn_large  omp4-static   ns/distance=   51.4  output-write-bandwidth(lower bound on traffic)= 0.156 GB/s
+syn_large  omp10-guided  ns/distance=   36.7  output-write-bandwidth(lower bound on traffic)= 0.218 GB/s
+day_all    seq           ns/distance=  141.9  output-write-bandwidth(lower bound on traffic)= 0.056 GB/s
+day_all    neon          ns/distance=  105.8  output-write-bandwidth(lower bound on traffic)= 0.076 GB/s
+day_all    omp4-static   ns/distance=   42.2  output-write-bandwidth(lower bound on traffic)= 0.190 GB/s
+day_all    omp10-guided  ns/distance=   31.9  output-write-bandwidth(lower bound on traffic)= 0.251 GB/s
+            workload       config  p50_us  speedup_vs_seq
+night_all_perception          seq 6821.04            1.00
+syn_large_perception omp10-static 1253.17            3.48
+syn_large_perception          seq 4365.08            1.00
+night_all_perception         neon 4580.12            1.49
+night_all_perception omp10-static 1940.25            3.52
+syn_large_perception         neon 2978.88            1.47

@@ -1,0 +1,464 @@
+[
+ [
+  "figures/09_k3_lighting_f1_final_eval.png",
+  "docs/final_eval/figures/k3_f1.png",
+  "final_eval/data/bench/k3_ablation/k3_ablation_raw.csv",
+  "EXPLORATORY",
+  "09 lighting"
+ ],
+ [
+  "figures/10_webgl_rendered_Rall_final_eval.png",
+  "docs/final_eval/figures/webgl_rall.png",
+  "final_eval/data/webgl_final/cells_final.csv",
+  "EXPLORATORY (n=1 per bar)",
+  "10 system rendering"
+ ],
+ [
+  "figures/10_server_correct_latency_final_eval.png",
+  "docs/final_eval/figures/server_latency.png",
+  "final_eval/data/server_latency.csv",
+  "EXPLORATORY",
+  "10 server"
+ ],
+ [
+  "figures/11_pagp_cpu_speedup_final_eval_older_run.png",
+  "docs/final_eval/figures/pagp_cpu_speedup.png",
+  "final_eval/data/pagp_cpu_fresh/summary.csv",
+  "EXPLORATORY (older run; NOT the cited run, see 11)",
+  "11 PAGP"
+ ],
+ [
+  "figures/07_v3_conditions_R_resolved.png",
+  "docs/final_eval_v3/figures/fig1_conditions.png",
+  "final_eval_v3/data/conf_conditions.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)",
+  "07 separation"
+ ],
+ [
+  "figures/07_v3_conditions_R_resolved.pdf",
+  "docs/final_eval_v3/figures/fig1_conditions.pdf",
+  "final_eval_v3/data/conf_conditions.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists)",
+  "07 separation"
+ ],
+ [
+  "figures/09_v3_ablation_arms_vs_B1.png",
+  "docs/final_eval_v3/figures/fig2_arms_vs_B1.png",
+  "final_eval_v3/data/v3x_vs_B1.csv",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)",
+  "09 B1 components"
+ ],
+ [
+  "figures/09_v3_ablation_arms_vs_B1.pdf",
+  "docs/final_eval_v3/figures/fig2_arms_vs_B1.pdf",
+  "final_eval_v3/data/v3x_vs_B1.csv",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)",
+  "09 B1 components"
+ ],
+ [
+  "figures/08_v3_severity_mismatch.png",
+  "docs/final_eval_v3/figures/fig3_mismatch.png",
+  "final_eval_v3/data/V3_mismatch.csv",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)",
+  "08 robustness"
+ ],
+ [
+  "figures/08_v3_severity_mismatch.pdf",
+  "docs/final_eval_v3/figures/fig3_mismatch.pdf",
+  "final_eval_v3/data/V3_mismatch.csv",
+  "EXPLORATORY-V3.1 (NOT-RESCORED)",
+  "08 robustness"
+ ],
+ [
+  "figures/11_pagp_cpu_scaling_v3.png",
+  "docs/final_eval_v3/figures/fig4_pagp_scaling.png",
+  "final_eval_v3/data/pagp_cpu_v3_analysis.csv",
+  "UNAFFECTED-BY-ID-BUG; CONFIRMATORY-V3.1 (load not idle)",
+  "11 PAGP"
+ ],
+ [
+  "figures/11_pagp_cpu_scaling_v3.pdf",
+  "docs/final_eval_v3/figures/fig4_pagp_scaling.pdf",
+  "final_eval_v3/data/pagp_cpu_v3_analysis.csv",
+  "UNAFFECTED-BY-ID-BUG; CONFIRMATORY-V3.1 (load not idle)",
+  "11 PAGP"
+ ],
+ [
+  "figures/09_v3_lighting_ablation_F1.png",
+  "docs/final_eval_v3/figures/fig5_lighting_ablation.png",
+  "final_eval_v3/data/bench_contrasts.csv",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)",
+  "09 lighting"
+ ],
+ [
+  "figures/09_v3_lighting_ablation_F1.pdf",
+  "docs/final_eval_v3/figures/fig5_lighting_ablation.pdf",
+  "final_eval_v3/data/bench_contrasts.csv",
+  "CONFIRMATORY-VALID (bench; per FINAL_MASTER 5e)",
+  "09 lighting"
+ ],
+ [
+  "figures/10_v4_primary_claim_s01.png",
+  "docs/final_eval_v4/figures/fig_primary.png",
+  "final_eval_v4/data/analysis/primary.csv",
+  "V4 INCOMPLETE; NOT ESTIMABLE (G=1); EXPLORATORY",
+  "07 / 13 V4"
+ ],
+ [
+  "figures/10_v4_primary_claim_s01.pdf",
+  "docs/final_eval_v4/figures/fig_primary.pdf",
+  "final_eval_v4/data/analysis/primary.csv",
+  "V4 INCOMPLETE; NOT ESTIMABLE (G=1); EXPLORATORY",
+  "07 / 13 V4"
+ ],
+ [
+  "figures/09_v4_taskA_vs_taskB_s01.png",
+  "docs/final_eval_v4/figures/fig_taskA_vs_taskB.png",
+  "final_eval_v4/data/analysis/tasks_summary.csv",
+  "EXPLORATORY (descriptive, one scene)",
+  "09 / appendix"
+ ],
+ [
+  "figures/09_v4_taskA_vs_taskB_s01.pdf",
+  "docs/final_eval_v4/figures/fig_taskA_vs_taskB.pdf",
+  "final_eval_v4/data/analysis/tasks_summary.csv",
+  "EXPLORATORY (descriptive, one scene)",
+  "09 / appendix"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_conf32.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_conf32.png",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_conf32.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_conf32.pdf",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_expl.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_expl.png",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_expl.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_expl.pdf",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_pool.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_pool.png",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r1_metric_pool.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r1_metric_pool.pdf",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_conf32.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_conf32.png",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_conf32.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_conf32.pdf",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_expl.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_expl.png",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_expl.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_expl.pdf",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_pool.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_pool.png",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r2_pareto_pool.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r2_pareto_pool.pdf",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_conf32.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_conf32.png",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_conf32.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_conf32.pdf",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_expl.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_expl.png",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_expl.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_expl.pdf",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_pool.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_pool.png",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/08_v3_2_r3_cross_sim_pool.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r3_cross_sim_pool.pdf",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "08"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_conf32.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_conf32.png",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_conf32.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_conf32.pdf",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_expl.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_expl.png",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_expl.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_expl.pdf",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_pool.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_pool.png",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/07_v3_2_r4_contrasts_pool.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r4_contrasts_pool.pdf",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "07"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_conf32.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_conf32.png",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_conf32.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_conf32.pdf",
+  "final_eval_v3/v3_2/data/conf32/ (R-tables; PD/TRI CSVs)",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (g22-g27 confirmatory scenes; old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_expl.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_expl.png",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_expl.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_expl.pdf",
+  "final_eval_v3/v3_2/data/expl/ (R-tables; PD/TRI CSVs)",
+  "EXPLORATORY (old masks) ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_pool.png",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_pool.png",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/09_v3_2_r6_ablation_pool.pdf",
+  "docs/final_eval_v3/v3_2/figures/fig_r6_ablation_pool.pdf",
+  "final_eval_v3/v3_2/data/pool/ (R-tables; PD/TRI CSVs)",
+  "pooled g16-g27 (old masks), EXPLORATORY ; NOTE rescored CSVs in final_eval_v4/data/rescored/ but no rescored figure",
+  "09"
+ ],
+ [
+  "figures/08_v3_3_n1_methods.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n1_methods.png",
+  "final_eval_v3/v3_3/data/analysis/n1_methods.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n1_methods.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n1_methods.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n1_methods.pdf",
+  "final_eval_v3/v3_3/data/analysis/n1_methods.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n1_methods.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_PD_HO.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_PD_HO.png",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_PD_HO.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_PD_HO.pdf",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_TRI_HO_BRE.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_TRI_HO_BRE.png",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_TRI_HO_BRE.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_TRI_HO_BRE.pdf",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_TRI_HO_M2.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_TRI_HO_M2.png",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n2_TRI_HO_M2.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n2_TRI_HO_M2.pdf",
+  "final_eval_v3/v3_3/data/analysis/n2_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n3_matrix.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n3_matrix.png",
+  "final_eval_v3/v3_3/data/analysis/n3_matrix.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n3_matrix.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n3_matrix.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n3_matrix.pdf",
+  "final_eval_v3/v3_3/data/analysis/n3_matrix.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n3_matrix.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n3_disagreement.png",
+  "docs/final_eval_v3/v3_3/figures/fig_n3_disagreement.png",
+  "final_eval_v3/v3_3/data/analysis/n3_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n3_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/08_v3_3_n3_disagreement.pdf",
+  "docs/final_eval_v3/v3_3/figures/fig_n3_disagreement.pdf",
+  "final_eval_v3/v3_3/data/analysis/n3_points.csv",
+  "CONFIRMATORY-ON-MISALIGNED-MASKS (old; id-flip bug D27; no rescored version of this figure exists) ; rescored CSV: final_eval_v4/data/rescored/v33_analysis/n3_points.csv",
+  "08 novelty N1-N3"
+ ],
+ [
+  "figures/06_idbuffer_v2_g01_overlay_raw.png",
+  "docs/final_eval_v4/diagnostics/v2_g01_overlay_raw.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ],
+ [
+  "figures/06_idbuffer_v2_g01_overlay_flipped.png",
+  "docs/final_eval_v4/diagnostics/v2_g01_overlay_flipped.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ],
+ [
+  "figures/06_idbuffer_v3_2_g22_overlay_raw.png",
+  "docs/final_eval_v4/diagnostics/v3_2_g22_overlay_raw.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ],
+ [
+  "figures/06_idbuffer_v3_2_g22_overlay_flipped.png",
+  "docs/final_eval_v4/diagnostics/v3_2_g22_overlay_flipped.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ],
+ [
+  "figures/06_idbuffer_v3_3_g28_overlay_raw.png",
+  "docs/final_eval_v4/diagnostics/v3_3_g28_overlay_raw.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ],
+ [
+  "figures/06_idbuffer_v3_3_g28_overlay_flipped.png",
+  "docs/final_eval_v4/diagnostics/v3_3_g28_overlay_flipped.png",
+  "final_eval_v4/diagnostics/flip_diagnostic.json",
+  "D27 diagnostic (synthetic scenes g01/g22/g28; no VirtualCity)",
+  "06 id-buffer correction"
+ ]
+]

@@ -1,0 +1,5 @@
+sev 0.3 {'C0': 108, 'C2': 90, 'C3': 90, 'B1': 108, 'C4': 108}
+sev 0.5 {'C0': 108, 'C2': 96, 'C3': 96, 'B1': 108, 'C4': 108}
+sev 0.7 {'C0': 108, 'C2': 90, 'C3': 90, 'B1': 108, 'C4': 108}
+sev 1 {'C0': 108, 'C2': 0, 'C3': 0, 'B1': 108, 'C4': 108}
+(v2 rows: eval_v2/results/rows/test_final__*; cells.py formats severity with :g, capture dirs use 1.0)

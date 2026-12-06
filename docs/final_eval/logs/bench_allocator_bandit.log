@@ -1,0 +1,22 @@
+static|noshift late                   0.8510 [0.8486, 0.8535] n=16
+static|noshift early                  0.8506 [0.8482, 0.8531] n=16
+static|noshift overall                0.8509 [0.8492, 0.8526] n=16
+bandit|noshift late                   0.8493 [0.8464, 0.8521] n=16
+bandit|noshift early                  0.8429 [0.8390, 0.8469] n=16
+bandit|noshift overall                0.8472 [0.8447, 0.8497] n=16
+  static|shift late                   0.6808 [0.6783, 0.6832] n=16
+  static|shift early                  0.6801 [0.6761, 0.6841] n=16
+  static|shift overall                0.6805 [0.6784, 0.6826] n=16
+  bandit|shift late                   0.8183 [0.8156, 0.8210] n=16
+  bandit|shift early                  0.7990 [0.7949, 0.8031] n=16
+  bandit|shift overall                0.8119 [0.8095, 0.8143] n=16
+static|noshift vs static|shift late: diff=0.1703 t_p=5.52e-28 w_p=3.05e-05
+static|noshift vs static|shift early: diff=0.1705 t_p=5.63e-24 w_p=3.05e-05
+static|noshift vs static|shift overall: diff=0.1704 t_p=9.31e-29 w_p=3.05e-05
+bandit|noshift vs static|shift late: diff=0.1685 t_p=6.41e-27 w_p=3.05e-05
+bandit|noshift vs static|shift early: diff=0.1628 t_p=1.13e-23 w_p=3.05e-05
+bandit|noshift vs static|shift overall: diff=0.1666 t_p=4.82e-28 w_p=3.05e-05
+bandit|shift vs static|shift late: diff=0.1376 t_p=1.93e-24 w_p=3.05e-05
+bandit|shift vs static|shift early: diff=0.1189 t_p=1.45e-22 w_p=3.05e-05
+bandit|shift vs static|shift overall: diff=0.1314 t_p=3.29e-26 w_p=3.05e-05
+-> docs/final_eval/data/bench/allocator_bandit

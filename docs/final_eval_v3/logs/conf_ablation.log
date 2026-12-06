@@ -1,0 +1,52 @@
+                              label       metric                   cond_a    n    diff   ci_lo   ci_hi  p_holm   cliff      dz
+0                      CONFIRMATORY        R_all             B1_no_cboost  156  0.0053  0.0013  0.0094  1.0000  0.0192  0.1368
+1                      CONFIRMATORY        R_all  B1_no_displacement_cost  156  0.0247  0.0123  0.0539  0.0355  0.0962  0.1990
+2                      CONFIRMATORY        R_all           B1_single_pass  156  0.0011 -0.0036  0.0056  1.0000 -0.0128  0.0290
+3                      CONFIRMATORY        R_all           B1_coarse_grid  156  0.0127 -0.0060  0.0458  1.0000  0.0064  0.0981
+4                      CONFIRMATORY        R_all          B1_generic_kind  156  0.0346  0.0166  0.0493  0.3101  0.0897  0.1492
+5                      CONFIRMATORY        R_all         B1_generic_blind  156  0.0152 -0.0538  0.0902  1.0000  0.0064  0.0506
+6                      CONFIRMATORY        R_all                B1_preset  156 -0.0101 -0.0238 -0.0015  0.7812 -0.0256 -0.1153
+0  EXPLORATORY (held-out simulator)      R_S_BRE             B1_no_cboost  156  0.0000  0.0000  0.0000  1.0000  0.0000  0.0000
+1  EXPLORATORY (held-out simulator)      R_S_BRE  B1_no_displacement_cost  156  0.0076  0.0021  0.0132  1.0000  0.0385  0.0893
+2  EXPLORATORY (held-out simulator)      R_S_BRE           B1_single_pass  156 -0.0018 -0.0046  0.0006  1.0000 -0.0192 -0.1190
+3  EXPLORATORY (held-out simulator)      R_S_BRE           B1_coarse_grid  156 -0.0012 -0.0187  0.0177  1.0000 -0.0321 -0.0145
+4  EXPLORATORY (held-out simulator)      R_S_BRE          B1_generic_kind  156 -0.0060 -0.0112  0.0005  1.0000 -0.0128 -0.1089
+5  EXPLORATORY (held-out simulator)      R_S_BRE         B1_generic_blind  156 -0.0426 -0.0798  0.0010  0.0269 -0.1026 -0.2130
+6  EXPLORATORY (held-out simulator)      R_S_BRE                B1_preset  156 -0.0029 -0.0087  0.0007  1.0000 -0.0064 -0.0873
+0                       EXPLORATORY        J_all             B1_no_cboost  156  0.0003 -0.0030  0.0058  0.6927  0.0513  0.0114
+1                       EXPLORATORY        J_all  B1_no_displacement_cost  156 -0.0232 -0.0363 -0.0048  0.0000 -0.5513 -0.3365
+2                       EXPLORATORY        J_all           B1_single_pass  156 -0.0068 -0.0095 -0.0035  0.0000 -0.3141 -0.2679
+3                       EXPLORATORY        J_all           B1_coarse_grid  156 -0.0069 -0.0177  0.0105  0.0061 -0.3333 -0.1137
+4                       EXPLORATORY        J_all          B1_generic_kind  156  0.0102 -0.0023  0.0199  0.5638 -0.0577  0.1270
+5                       EXPLORATORY        J_all         B1_generic_blind  156 -0.0014 -0.0286  0.0293  0.5638 -0.1795 -0.0135
+6                       EXPLORATORY        J_all                B1_preset  156 -0.0033 -0.0058 -0.0011  0.2608 -0.0769 -0.0978
+0                       EXPLORATORY  kendall_sub             B1_no_cboost  147 -0.0067 -0.0262  0.0188  1.0000  0.0136 -0.0514
+1                       EXPLORATORY  kendall_sub  B1_no_displacement_cost  147 -0.1374 -0.2015 -0.0641  0.0000 -0.5578 -0.4189
+2                       EXPLORATORY  kendall_sub           B1_single_pass  147 -0.0329 -0.0429 -0.0217  0.0000 -0.2585 -0.2856
+3                       EXPLORATORY  kendall_sub           B1_coarse_grid  147 -0.0487 -0.1074  0.0382  0.0020 -0.2245 -0.2042
+4                       EXPLORATORY  kendall_sub          B1_generic_kind  147 -0.0028 -0.0475  0.0398  1.0000 -0.0952 -0.0170
+5                       EXPLORATORY  kendall_sub         B1_generic_blind  147 -0.0208 -0.0655  0.0366  0.2279 -0.1429 -0.0903
+6                       EXPLORATORY  kendall_sub                B1_preset  147  0.0020 -0.0088  0.0173  0.9114 -0.0408  0.0230
+0                       EXPLORATORY            F             B1_no_cboost  156 -0.0001 -0.0009  0.0004  1.0000  0.0641 -0.0170
+1                       EXPLORATORY            F  B1_no_displacement_cost  156 -0.0185 -0.0248 -0.0117  0.0000 -0.9231 -0.7896
+2                       EXPLORATORY            F           B1_single_pass  156 -0.0038 -0.0074 -0.0003  0.0000 -0.3269 -0.3045
+3                       EXPLORATORY            F           B1_coarse_grid  156 -0.0048 -0.0095 -0.0006  0.0002 -0.3974 -0.2911
+4                       EXPLORATORY            F          B1_generic_kind  156 -0.0028 -0.0034 -0.0019  0.0002 -0.2244 -0.2901
+5                       EXPLORATORY            F         B1_generic_blind  156 -0.0038 -0.0063 -0.0015  0.0000 -0.4359 -0.3652
+6                       EXPLORATORY            F                B1_preset  156 -0.0007 -0.0016 -0.0002  1.0000 -0.0385 -0.1403
+    id   metric   cond_b    n  mean_a  mean_b    diff   ci_lo   ci_hi  p_holm   cliff  scenes_agree
+0   H1  R_S_BRE       C3  156  0.9567  0.3333  0.6234  0.5483  0.6742     0.0  0.8590             6
+1   H1     R_M2       C3  156  0.8886  0.2907  0.5979  0.5245  0.6636     0.0  0.8205             6
+2   H1     R_M3       C3  156  0.9571  0.3538  0.6033  0.5184  0.6611     0.0  0.8462             6
+3   H2  R_S_BRE       C2  156  0.9567  0.3142  0.6425  0.5798  0.7070     0.0  0.8782             6
+4   H2     R_M2       C2  156  0.8886  0.2804  0.6082  0.5255  0.6915     0.0  0.8590             6
+5   H2     R_M3       C2  156  0.9571  0.3397  0.6174  0.5373  0.6858     0.0  0.8718             6
+6   H3  R_S_BRE   KUHN08  156  0.9567  0.4467  0.5099  0.3841  0.6167     0.0  0.7885             5
+7   H3     R_M2   KUHN08  156  0.8886  0.4738  0.4148  0.2970  0.5320     0.0  0.6474             5
+8   H3     R_M3   KUHN08  156  0.9571  0.4467  0.5104  0.3802  0.6203     0.0  0.7949             5
+9   H4  R_S_BRE     MO10  156  0.9567  0.4479  0.5087  0.4333  0.6065     0.0  0.7436             6
+10  H4     R_M2     MO10  156  0.8886  0.4825  0.4061  0.2899  0.5420     0.0  0.6090             6
+11  H4     R_M3     MO10  156  0.9571  0.4479  0.5092  0.4377  0.5962     0.0  0.7500             6
+12  H5  R_S_BRE  DALT_ER  102  0.9789  0.3657  0.6132  0.5142  0.7260     0.0  0.8529             6
+13  H5     R_M2  DALT_ER  102  0.9850  0.4256  0.5594  0.4654  0.6783     0.0  0.8235             6
+14  H5     R_M3  DALT_ER  102  0.9789  0.3563  0.6226  0.5266  0.7305     0.0  0.8725             6

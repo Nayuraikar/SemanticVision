@@ -1,0 +1,13 @@
+        kalman recall                 0.8929 [0.8359, 0.9500] n=16
+        kalman precision              0.7597 [0.7116, 0.8078] n=16
+        kalman lead_s                 0.7463 [0.5508, 0.9419] n=16
+        kalman n_enter                19.1250 [16.8403, 21.4097] n=16
+          none recall                 0.0000 [0.0000, 0.0000] n=16
+          none precision              0.0000 [0.0000, 0.0000] n=16
+          none lead_s                 0.0000 [0.0000, 0.0000] n=16
+          none n_enter                19.1250 [16.8403, 21.4097] n=16
+kalman vs none recall: diff=0.8929 t_p=1.73e-15 w_p=0.000427
+kalman vs none precision: diff=0.7597 t_p=1.52e-15 w_p=3.05e-05
+kalman vs none lead_s: diff=0.7463 t_p=7e-07 w_p=3.05e-05
+kalman vs none n_enter: diff=0.0000 t_p=1 w_p=nan
+-> docs/final_eval/data/bench/allocator_predictor

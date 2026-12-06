@@ -1,0 +1,26 @@
+matrix rows: 216 | reps: ['run1', 'run2', 'run3'] | cells: 24 | rows per cell x variant min/max: 3 3
+unsettled rows: 0
+V5 b1        n=60 mean solver R_all 0.665 rendered 0.635 | Pearson r 0.986 | MAD 0.030
+V5 enhanced  n=60 mean solver R_all 0.345 rendered 0.296 | Pearson r 0.940 | MAD 0.056
+V5 standard  n=60 mean solver R_all 0.283 rendered 0.258 | Pearson r 0.965 | MAD 0.025
+mean between-repeat SD of rendered R_all per cell: {'b1': 0.001, 'enhanced': 0.007, 'standard': 0.0}
+
+cells with all variants: 20
+    a         b   n  mean_a  mean_b    diff   ci_lo   ci_hi       p  cliff  scenes_agree
+0  b1  enhanced  20   0.635  0.2962  0.3388  0.1814  0.5409  0.0037    0.4             7
+1  b1  standard  20   0.635  0.2583  0.3767  0.2238  0.5667  0.0015    0.5             7
+
+INTEGRITY_DE false refusals (unmodified B1, no fault injected): refused 0/72 cell-repeats Wilson95 [0.000,0.051]; among cell-repeats where B1 actually overrode objects 0/48 [0.000,0.074]; legacy harness predictor integrity_over>0 in 15/72 (engine acted on none of them if refused=0)
+
+tamper rows: 30 | rows with no victim (B1 overrode nothing, not a trial): 12
+          scene    kind  severity      mode  count  rejections  victims_still_drawn  restored     phase
+0          road  deutan       1.0  authored      3           0                    3         0      none
+1          road  deutan       1.0      swap      3           1                    0        42  rejected
+4          road  tritan       1.0  authored      3           0                    3         0      none
+5          road  tritan       1.0      swap      3           1                    0        22  rejected
+6   city_street  deutan       1.0  authored      3           0                    3         0      none
+7   city_street  deutan       1.0      swap      3           1                    0        47  rejected
+10  city_street  tritan       1.0  authored      3           0                    3         0      none
+11  city_street  tritan       1.0      swap      3           1                    0        19  rejected
+A2 mode authored : cells caught (>=1 rejection) 0/9 Wilson95 [0.000,0.299] | victims no longer drawn after watch 0/18 Wilson95 [0.000,0.176]
+A2 mode swap     : cells caught (>=1 rejection) 8/9 Wilson95 [0.565,0.980] | victims no longer drawn after watch 17/18 Wilson95 [0.742,0.990]

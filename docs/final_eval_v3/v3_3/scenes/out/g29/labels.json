@@ -1,0 +1,113 @@
+{
+ "floor_main": {
+  "class": "ballast",
+  "role": "surface_path"
+ },
+ "wagon_1a": {
+  "class": "wagon",
+  "role": "structure_decor"
+ },
+ "wagon_1b": {
+  "class": "wagon",
+  "role": "structure_decor"
+ },
+ "container_2a": {
+  "class": "container",
+  "role": "structure_decor"
+ },
+ "container_2b": {
+  "class": "container",
+  "role": "structure_decor"
+ },
+ "shed_3a": {
+  "class": "shed",
+  "role": "structure_decor"
+ },
+ "shed_3b": {
+  "class": "shed",
+  "role": "structure_decor"
+ },
+ "tree_4a": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "tree_4b": {
+  "class": "tree",
+  "role": "structure_decor"
+ },
+ "locomotive_5a": {
+  "class": "locomotive",
+  "role": "agent"
+ },
+ "locomotive_5b": {
+  "class": "locomotive",
+  "role": "agent"
+ },
+ "signal_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_0_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_0_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_1_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "signal_1_lamp_red": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_1_lamp_amber": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "signal_1_lamp_green": {
+  "class": "light",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "sign_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "sign_2_plate": {
+  "class": "sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ }
+}

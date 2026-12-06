@@ -1,0 +1,11 @@
+family,a,b,mean_a,mean_b,diff,se,G,n_cells,p_one_sided,ci95_lo,ci95_hi,ci90_lo,ci90_hi,mm_lo,mm_hi,loso_min,loso_max,p_holm,reject,verdict
+primary,B1,Enhanced,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B1,Kuhn08,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B1,M&O10,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B1,random,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B1,identity,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B6,Enhanced,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B6,Kuhn08,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B6,M&O10,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B6,random,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)
+primary,B6,identity,0.0,0.0,0.0,,1,6,1.0,,,,,,,,,1.0,False,NOT ESTIMABLE (1 scene)

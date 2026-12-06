@@ -1,0 +1,78 @@
+{
+ "machdep.cpu.brand_string": "Apple M1",
+ "hw.model": "MacBookAir10,1",
+ "hw.perflevel0.physicalcpu": "4",
+ "hw.perflevel1.physicalcpu": "4",
+ "hw.memsize": "8589934592",
+ "macos": "27.2.1",
+ "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+ "compile_commands": [
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/kernel.cpp -o build/obj/kernel.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/io.cpp -o build/obj/io.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/main.cpp -o build/obj/main.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/missing_backends.cpp -o build/obj/missing_backends.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -c src/kernel_omp.cpp -o build/obj/kernel_omp.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/kernel_neon.cpp -o build/obj/kernel_neon.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL  -c src/kernel_hybrid.cpp -o build/obj/kernel_hybrid.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc -DPAGP_HAS_OPENMP -DPAGP_HAS_NEON -DPAGP_HAS_METAL -fobjc-arc -Ibuild/gen -c src/metal_backend.mm -o build/obj/metal_backend.o",
+  "/usr/bin/clang++ -std=c++20 -O2 -ffp-contract=off -fno-fast-math -Wall -Wextra -Wpedantic -Werror -Iinclude -Isrc build/obj/kernel.o build/obj/io.o build/obj/main.o build/obj/missing_backends.o build/obj/kernel_omp.o build/obj/kernel_neon.o build/obj/kernel_hybrid.o build/obj/metal_backend.o  -L/opt/homebrew/opt/libomp/lib -lomp -framework Metal -framework Foundation -o build/pagp_kernel"
+ ],
+ "omp_env": {},
+ "quick": false,
+ "rounds": 3,
+ "sizes": {
+  "tiny": [
+   20,
+   100
+  ],
+  "small": [
+   15,
+   60
+  ],
+  "medium": [
+   3,
+   15
+  ],
+  "large": [
+   2,
+   5
+  ]
+ },
+ "seed": 20261201,
+ "before": {
+  "time": "2026-12-05 15:28:04",
+  "power": "Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)\t40%; charging; 2:24 remaining present: true",
+  "low_power_mode": "0",
+  "thermal": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+  "loadavg": [
+   10.13232421875,
+   12.59765625,
+   10.74755859375
+  ],
+  "busiest": [
+   " 35.4 /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+   " 32.7 /Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/158.0.4370.45/Helpers/Microsoft Edge Helper (Aperitif Renderer).app/Contents/MacOS/Microsoft Edge Helper (Aperitif Renderer)",
+   " 29.4 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer",
+   "  9.2 /Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/158.0.4370.45/Helpers/Microsoft Edge Helper (Aperitif).app/Contents/MacOS/Microsoft Edge Helper (Aperitif)",
+   "  9.1 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer)"
+  ]
+ },
+ "after": {
+  "time": "2026-12-05 15:33:27",
+  "power": "Now drawing from 'AC Power' |  -InternalBattery-0 (id=23199843)\t43%; charging; 2:22 remaining present: true",
+  "low_power_mode": "0",
+  "thermal": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+  "loadavg": [
+   8.01708984375,
+   9.10400390625,
+   9.61865234375
+  ],
+  "busiest": [
+   " 54.8 /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+   " 26.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer",
+   " 12.8 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer)",
+   "  8.6 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper",
+   "  5.8 /Applications/Spotify.app/Contents/MacOS/Spotify"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+GL {'r': 'ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)', 'f': True}
+0 {"state": "running", "i": 0, "n": 3, "at": "city_street deutan1 standard", "log": []}
+30 {"state": "running", "i": 0, "n": 3, "at": "city_street deutan1 standard", "log": []}
+60 {"state": "running", "i": 2, "n": 3, "at": "city_street deutan1 b1", "log": ["city_street deutan1 standard ok settled=true Rall=0 t1=0", "city_street deutan1 enhanced ok settled=true Rall=0 t1=0"]}
+90 {"state": "done", "n": 3, "log": ["city_street deutan1 standard ok settled=true Rall=0 t1=0", "city_street deutan1 enhanced ok settled=true Rall=0 t1=0", "city_street deutan1 b1 ok settled=true Rall=0.6892 t1=0"], "errors": 0}

@@ -1,0 +1,25 @@
+fresh vs committed max diff 1.0 n tie steps (gap<1e-9): 12
+tie step 0 obj 9 argmax=7 runner-up=6 gap=0.000e+00 scores=4.5523285572370114 4.5523285572370114
+tie step 1 obj 8 argmax=9 runner-up=8 gap=0.000e+00 scores=6.4636170693277988 6.4636170693277988
+tie step 2 obj 7 argmax=18 runner-up=8 gap=2.665e-14 scores=7.7842807033800154 7.7842807033799888
+tie step 3 obj 6 argmax=18 runner-up=8 gap=1.243e-13 scores=11.721439945470514 11.72143994547039
+tie step 4 obj 3 argmax=9 runner-up=8 gap=0.000e+00 scores=11.395115367516073 11.395115367516073
+tie step 5 obj 2 argmax=18 runner-up=8 gap=9.237e-14 scores=11.395115367516096 11.395115367516004
+tie step 6 obj 5 argmax=10 runner-up=11 gap=0.000e+00 scores=7.8018547840981443 7.8018547840981443
+tie step 7 obj 4 argmax=18 runner-up=8 gap=2.132e-14 scores=12 11.999999999999979
+tie step 8 obj 10 argmax=18 runner-up=8 gap=2.975e-14 scores=3.131983330203302 3.1319833302032722
+tie step 9 obj 11 argmax=11 runner-up=10 gap=0.000e+00 scores=3.7560045698682067 3.7560045698682067
+tie step 10 obj 12 argmax=1 runner-up=3 gap=1.776e-15 scores=11.175632541872051 11.17563254187205
+tie step 11 obj 16 argmax=1 runner-up=3 gap=1.776e-15 scores=11.175632541872051 11.17563254187205
+flip at step 0 -> diff vs committed 1.0
+flip at step 1 -> diff vs committed 1.0
+flip at step 2 -> diff vs committed 1.0
+flip at step 3 -> diff vs committed 1.0
+flip at step 4 -> diff vs committed 1.0
+flip at step 5 -> diff vs committed 1.0
+flip at step 6 -> diff vs committed 1.0
+flip at step 7 -> diff vs committed 1.0
+flip at step 8 -> diff vs committed 1.0
+flip at step 9 -> diff vs committed 1.0
+flip at step 10 -> diff vs committed 1.0
+flip at step 11 -> diff vs committed 1.0

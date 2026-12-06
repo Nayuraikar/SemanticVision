@@ -1,0 +1,9 @@
+18:56:34 GL ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)
+18:57:55 road deutan 1 matrix ["road deutan1 standard ok settled=true Rall=0 t1=0", "road deutan1 enhanced ok settled=true Rall=0.3438 t1=0", "road deutan1 b1 ok settled=true Rall=0.8542 t1=0"]
+18:57:55 done road deutan 1 79s
+18:58:54 road protan 0.5 matrix ["road protan0.5 standard ok settled=true Rall=0 t1=0", "road protan0.5 enhanced ok settled=true Rall=0 t1=0", "road protan0.5 b1 ok settled=true Rall=0 t1=0"]
+18:58:54 done road protan 0.5 56s
+18:59:52 road tritan 1 matrix ["road tritan1 standard ok settled=true Rall=0 t1=0", "road tritan1 enhanced ok settled=true Rall=0.1463 t1=0", "road tritan1 b1 ok settled=true Rall=0.5976 t1=0"]
+18:59:52 done road tritan 1 55s
+19:07:04 industrial deutan 1 matrix ["industrial deutan1 standard ok settled=false Rall=0 t1=0", "industrial deutan1 enhanced ok settled=false Rall=0.0846 t1=0", "industrial deutan1 b1 ok settled=false Rall=0.8203 t1=0"]
+19:07:04 done industrial deutan 1 429s

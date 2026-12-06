@@ -1,0 +1,43 @@
+  j = b[["R_all", "R_S_BRE", "n_pairs", "tier1_changed", "F", "kendall_sub"]].join(e[["R_all", "kendall_sub"]], rsuffix="_enh").join(c0[["R_all"]], rsuffix="_c0")
+cells: 216 | cells with n_pairs=0: 60 | n_pairs by scene:
+        count  cells_with_pairs  mean
+scene                               
+g16       36                36   9.4
+g17       36                36   9.6
+g18       36                27   8.1
+g19       36                27   6.7
+g20       36                 3   0.4
+g21       36                27   4.2
+
+B1 R_all < Enhanced R_all: 4 of 156
+B1 R_all < 0.5: 13 of 156
+B1 R_S_BRE < 0.5: 2
+
+failure cells:
+    scene  cam    kind  sev  n_pairs  R_all  R_S_BRE  R_all_enh  R_all_c0
+0    g21   60  tritan  0.4       10  0.000    1.000      0.400       0.0
+1    g21  300  tritan  0.4        5  0.000    1.000      0.000       0.0
+2    g19   60  tritan  1.0        2  0.000    0.500      0.000       0.0
+3    g20    0  tritan  0.4        1  0.000    1.000      0.000       0.0
+4    g16  120  deutan  1.0       11  0.545    0.545      0.636       0.0
+5    g21  180  tritan  1.0        1  0.000    0.000      0.000       0.0
+6    g17  120  tritan  0.4       15  0.400    0.933      0.533       0.0
+7    g17  180  tritan  0.4        8  0.375    1.000      0.000       0.0
+8    g17  240  tritan  0.4       10  0.100    1.000      0.000       0.0
+9    g17  300  tritan  0.4        6  0.167    1.000      0.000       0.0
+10   g17    0  tritan  1.0       13  0.462    0.462      0.000       0.0
+11   g20    0  tritan  1.0       10  0.300    0.500      0.100       0.0
+12   g19    0  tritan  0.4        5  0.000    1.000      0.200       0.0
+13   g19   60  tritan  0.4        1  0.000    1.000      0.000       0.0
+
+by kind x sev (mean R_all B1, Enh):
+             R_all  R_all_enh  R_S_BRE
+kind   sev                           
+deutan 0.4  0.972      0.116    0.972
+       1.0  0.972      0.164    0.972
+protan 0.4  0.977      0.223    0.986
+       1.0  0.987      0.240    0.987
+tritan 0.4  0.561      0.215    0.990
+       1.0  0.777      0.119    0.839
+
+kendall_sub B1 < Enhanced: 101 of 147

@@ -1,0 +1,68 @@
+
+ RUN  v2.1.9 /Users/nayana/Downloads/SemanticVision/viewer
+
+ ❯ src/live/zz_tmp_fresh_parity.test.ts (53 tests | 4 failed) 368ms
+   × B1 parity: solver against the offline reference, fixture by fixture > alt_g02_protan0.7.json 8ms
+     → expected 1 to be less than 0.000001
+   × B1 evaluation metrics against the Python reference > separability and relationship on g01_deutan0.5.json equal metrics2.py 15ms
+     → expected 0.00006257857289193591 to be less than 1e-9
+   × B1 evaluation metrics against the Python reference > separability and relationship on g01_protan0.7.json equal metrics2.py 14ms
+     → expected 0.000049484330894356 to be less than 1e-9
+   × B1 evaluation metrics against the Python reference > separability and relationship on alt_g02_protan0.7.json equal metrics2.py 4ms
+     → expected 0.006488926505854087 to be less than 1e-9
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/live/zz_tmp_fresh_parity.test.ts > B1 parity: solver against the offline reference, fixture by fixture > alt_g02_protan0.7.json
+AssertionError: expected 1 to be less than 0.000001
+ ❯ src/live/zz_tmp_fresh_parity.test.ts:70:20
+     68|       const run = runB1(fx.objects, fx.pairs, obs, fx.params), val = v…
+     69|       const diff = maxAbs(run.colours, e.colours);
+     70|       expect(diff).toBeLessThan(1e-6);
+       |                    ^
+     71|       expect(Math.abs(val.objective - e.objective)).toBeLessThan(1e-6);
+     72|       expect(maxAbs([val.simAfter], [e.sim_after])).toBeLessThan(1e-6);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  src/live/zz_tmp_fresh_parity.test.ts > B1 evaluation metrics against the Python reference > separability and relationship on g01_deutan0.5.json equal metrics2.py
+AssertionError: expected 0.00006257857289193591 to be less than 1e-9
+ ❯ src/live/zz_tmp_fresh_parity.test.ts:236:68
+    234|       for (const k of ["R_M1", "R_M2", "R_M3", "R_all", "kendall_sub"]…
+    235|         if (e[k] === undefined || e[k] === null) expect(s[k] === undef…
+    236|         else expect(Math.abs((s[k] as number) - (e[k] as number))).toB…
+       |                                                                    ^
+    237|       }
+    238|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/live/zz_tmp_fresh_parity.test.ts > B1 evaluation metrics against the Python reference > separability and relationship on g01_protan0.7.json equal metrics2.py
+AssertionError: expected 0.000049484330894356 to be less than 1e-9
+ ❯ src/live/zz_tmp_fresh_parity.test.ts:236:68
+    234|       for (const k of ["R_M1", "R_M2", "R_M3", "R_all", "kendall_sub"]…
+    235|         if (e[k] === undefined || e[k] === null) expect(s[k] === undef…
+    236|         else expect(Math.abs((s[k] as number) - (e[k] as number))).toB…
+       |                                                                    ^
+    237|       }
+    238|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/live/zz_tmp_fresh_parity.test.ts > B1 evaluation metrics against the Python reference > separability and relationship on alt_g02_protan0.7.json equal metrics2.py
+AssertionError: expected 0.006488926505854087 to be less than 1e-9
+ ❯ src/live/zz_tmp_fresh_parity.test.ts:236:68
+    234|       for (const k of ["R_M1", "R_M2", "R_M3", "R_all", "kendall_sub"]…
+    235|         if (e[k] === undefined || e[k] === null) expect(s[k] === undef…
+    236|         else expect(Math.abs((s[k] as number) - (e[k] as number))).toB…
+       |                                                                    ^
+    237|       }
+    238|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 49 passed (53)
+   Start at  15:00:03
+   Duration  898ms (transform 102ms, setup 0ms, collect 120ms, tests 368ms, environment 0ms, prepare 57ms)
+

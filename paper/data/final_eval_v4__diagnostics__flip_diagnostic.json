@@ -1,0 +1,29 @@
+[
+ {
+  "case": "v2_g01",
+  "dir": "eval_v2/data/g01/deutan0.5/enhanced/cam0",
+  "std_raw": 0.09975539643372719,
+  "chroma_err_raw": 0.3579687936442114,
+  "n_objects": 17,
+  "std_flipped": 0.04423845295951224,
+  "chroma_err_flipped": 0.025264577768625788
+ },
+ {
+  "case": "v3_2_g22",
+  "dir": "docs/final_eval_v3/v3_2/data/captures/g22/deutan1.0/enhanced/cam0",
+  "std_raw": 0.10458927431569458,
+  "chroma_err_raw": 0.44447368347456234,
+  "n_objects": 17,
+  "std_flipped": 0.04361431706440091,
+  "chroma_err_flipped": 0.027838850994775115
+ },
+ {
+  "case": "v3_3_g28",
+  "dir": "docs/final_eval_v3/v3_3/data/captures/g28/deutan1.0/enhanced/cam0",
+  "std_raw": 0.09554339638577919,
+  "chroma_err_raw": 0.25593424155570543,
+  "n_objects": 17,
+  "std_flipped": 0.040231078691898105,
+  "chroma_err_flipped": 0.023846639515250602
+ }
+]

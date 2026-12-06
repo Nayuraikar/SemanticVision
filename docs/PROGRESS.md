@@ -568,3 +568,56 @@ Gap dashboard - traffic, paired by seed [95% CI], Holm p. Primary min dE00 and s
 - API: b1Protection.integrityAudit(objects,shown,rendered,eligible)->{id,verdict:safe|failure|uncertain,reason?,de?,pixels?}[]; renderIntegrity unchanged signature; engine.integrityVerdicts (read-only). Tests: integrityAudit.test.ts +6; b1Protection/rollbackEntry/b1Engine/paletteCorrectorB1/tier1 rerun pass; tsc only look.test.ts.
 - Gaps: root cause unconfirmed by measurement (needs per-object before/after dump, console snippet in report); bracket-interval predictor proposed, not implemented; no DEV calibration/VAL validation/manual results; hold can release on no-evidence checks.
 - Phase 3F update: real Road captures (DEV, user browser) confirmed the cause (rendered = albedo*D + S). INTEGRITY test now against a physical bracket (b1Protection.bracketAfter; same 6 dE, no new parameter): Road Enhanced 17 objects: false positives 2 -> 0, wrong-colour detection 14/17 unchanged, unapplied-override detection lost (9/17 -> 0, safe fallback). Tests 286 pass/7 skip, pytest 8/1, tsc only look.test.ts. Open: VAL capture (City street), live B1 re-check after change, n small. Not complete.
+
+## v3 evaluation (docs/final_eval_v3; PREREG_V3 + PREREG_V3_1; reproduce_v3.sh)
+- Done: A (fixture drift = float ties; A3 test fixes), B (faithful Brettel/Vienot/Kuhn/M&O + RELATED_WORK), confirmatory Track S on 6 fresh scenes (H1-H8), ablations, bench x12 seeds, V1-V5, PAGP CPU/GPU, real WebGL (8 scenes x 3 obs x 3 repeats + fault injection), PAPER_RESULTS.md, tables/*.tex, figures PDF+PNG.
+- API: code/{run_v3,run_v3x,sweep_v3,analysis_*,make_paper}.py; `python code/run_v3.py --scenes .. --tag T --workers N`; rows in data/rows/<tag>__*.json; stats_v3.paired_test(a,b,keys,clusters,alt)->dict, holm(p).
+- Findings: B1 R_all 0.87 vs Enhanced 0.18 but random recolouring scores 0.78 (R weak, V2 fails on R_all/J_all); B1 Kendall worse than Enhanced; no B1 component helps R_all; random search not worse; shadows no effect; INTEGRITY_DE 0/72 false refusals, swap faults caught 8/9, authored faults 0/9; PAGP 3.3x@4thr, 4.5x@10thr, Metal/hybrid 10-15x.
+- Gaps: 5 built-in WebGL scenes not run (D10); idle-machine criterion unmet (D9); Rasche/Huang/2018+ methods not reproduced; weak scaling, LOSO, time-budget sweep, NSGA-II/CSP object-level untested; 3 code tests only (code/test_v3.py).
+- Tests: tests/test_clip_compat.py and viewer look.test.ts fixed (A3); code/test_v3.py 4 passed.
+
+## V3.2 addendum (docs/final_eval_v3/v3_2; PREREG_V3_2 frozen before g22-g27 scoring; REVIEWER_RESPONSE.md, CORE_CLAIM.md)
+- Done: R1 held-out R_HO/R_cc/composite + V2 re-run, R2 Pareto + matched sweeps, R3 cross-sim matrix, R4 mixed-effects/LOSO, R5 sim validation + plate test + power-based STUDY_PROTOCOL, R6 ablation, R7 rescore (no verdict changes), R8 PAGP baselines/weak scaling/compute probe; confirmatory scenes g22-g27 (symlinks examples/v3fresh_g22..27 removed).
+- API: code/run_v32.py --scenes S --tag T --workers N; analysis_v32.py LABEL tags; make_v32.py LABEL; lib32.{load,prep,Boot,rcc,hv,dominated,loso,mixed}; reproduce_v3_2.sh; tests code/test_v32.py (5 pass).
+- Results: B1 R_cc 0.95 [0.82,1.00] protan+deutan, all V2 controls pass; random R_HO 0.81; B6 composite 0.70 > B1 0.48; tritan model-dependent (M2 fails); PAGP weak-scaling eff 0.64 at 8 threads.
+- Gaps: external scenes NOT DONE (folder absent); built-in WebGL 44/45 cells unsettled; plate test uninformative; PAGP load 2.7 (not idle); 4 baselines not reproducible; Viénot constants/copunctal points unverified.
+- User to delete manually: examples/gen_g16..21 and examples/v3fresh_g16..21 (unused after this phase).
+## V3.3 external scene VirtualCity (docs/final_eval_v3/PREREG_V3_3_EXT.md, v3_3_ext/, HANDOFF.md)
+- Done: licences (external_scenes/LICENSES.txt), frozen labelling rule (all meshes uncertain/neutral, Tier-1 not evaluated), pilot gate, full capture 6 cams x 6 obs, v3_2 scoring unmodified, EXPLORATORY-EXTERNAL comparison with g22-g27; cleanup done except .e2e-cache cap_vcity/ext_labels.
+- API: code/gen_ext_labels.py; capture_ext.py [--pilot]; run_ext.py --scenes vcity --tag ext --workers N; analysis_ext.py; pilot_pairs_ext.py kind sev cam [variant].
+- Results: only camera 0 has confusable pairs (49-112/cell); B1/B6 direction agrees with g22-g27 on R and composite; Standard/Enhanced = identity (dE 0); n = 1, no CIs.
+- Gaps: zero-pair cameras 60-300 (R undefined), unexplained SSIM<1 with dE 0 there, no tests for ext scripts, results not in PAPER_RESULTS.md, raw VirtualCity renders licence-unclear (do not publish).
+## V3.3 novelty claims N1-N3 (docs/final_eval_v3/v3_3; PREREG_V3_3 frozen before g28-g33; NOVELTY_CLAIMS.md)
+- Done: literature check (verdicts N1 novel, N2/N3 partly anticipated; many sources unverified), prereg, g28-g33 x 9 observers captured+scored (254 cells), analysis N1-N3, tables/figures, reproduce_v3_3.sh.
+- API: code/run_v33.py --scenes S --tag conf33 --workers N; analysis_v33.py conf33; make_v33.py; lib33.{load,prep,table,Boot}; tests code/test_v33.py (4 pass, 13 with v3/v3_2).
+- Results: N1 not supported as prereg (composite tie 0=0; random R_HO 0.835 > published 0.24-0.31 but < B1 0.991); N2 not supported (7/9 matched, plateau-cliff at default lam); N3 transfer failure supported (tritan ratio 0.16 vs PD 0.82), explanation partly.
+- Gaps: unread sources (CVD-MET, survey, WACV25, Luque13), M2 tritan unvalidated, 6 scenes, simulation only; symlinks removed, servers stopped.
+## V4 (docs/final_eval_v4) STOPPED at pre-generation gate, 2026-12-06
+- Done: power calc (code/power_v4.py, data/power_composite.csv: N=24 scenes planned), new generator code/gen_v4_scenes.py + capture_v4/run_v4/tasks_v4 (pilot-tested on debug scenes), D27 id-flip bug verified (diagnostics/), V4-side loader fliploader.py, v3_2 rescored (data/rescored/v32, an_rescored.py, RESCORE_REPORT.md).
+- API: run_v4.py --scenes s01.. --tag T [--cap --out --src]; capture_v4.py scene[,..]; tasks_v4.{task_a,task_b,task_b_clip}; fliploader.install(); rescore_flip.py v32|v33|v3.
+- Result: rescored v3_2 changes B1 R_cc 0.95->0.68 and several CORE_CLAIM contrast pass/fail flags (DEVIATIONS D27); no V4 scene generated, PREREG_V4 not written.
+- Gaps: v33 + v3 rescoring running in background, comparison for N1-N3/H1-H8 pending; thresholds/power must be re-derived from rescored data; symlinks examples/v4rich_p01..p04 and vite/profile_app (stopped) to clean.
+- V4 gate update: v3_3 + v3 conf rescored; docs/final_eval_v4/CORRECTION_NOTICE.md lists every earlier claim UNCHANGED/CHANGED/UNTESTED; N1, N2 (prereg form), N3 primary, H1-H5/H7/H8 unchanged; H6, N2 plateau, N3 no-M2 variant, B1 headline magnitudes changed. Awaiting go-ahead for PREREG_V4.
+## V4 (docs/final_eval_v4, PREREG_V4 sha 9962797d...) 60-minute run, 2026-12-06
+- Done: prereg + generator frozen, 5 scenes generated, only s01 fully captured+scored (protan+deutan, sev 1.0); analysis_v4.py, tasks_v4.py (Task A segmenter, Task B legend matching), tables, figures, reproduce_v4.sh.
+- API: run_v4.py --scenes s01 --kinds protan,deutan --sevs 1.0 --tag conf4; capture_v4.py; analysis_v4.py conf4; fliploader.install() (D27).
+- Result: primary claim not estimable (G=1) = NOT SUPPORTED; worst-case composite 0 for all methods in s01 (Kendall>=0.56 unmet); Task B random 0.37 vs uncorrected 0.82 (descriptive).
+- Gaps: s02-s05 not captured (page timeouts under load D31), tritan/sweep/CLIP/PAGP not done; symlinks removed, servers stopped.
+## FINAL_MASTER (docs/final_eval_v4/FINAL_MASTER.md, 2026-12-06): consolidation only, no re-runs
+- Done: 17-section master document (summary, system, timeline, D27 old-vs-rescored, master table with status labels + sources, novelty, baseline fidelity, reviewer matrix, claims, limits, not-done, cleanup, paper guide, repro index, open questions, consistency check).
+- API: none (document only). Hashes: all 8 PREREG files (eval, eval_v2, v3, v3_1, v3_2, v3_3_ext, v3_3, v4) verified OK with shasum -c.
+- Result: single defensible claim restated on rescored data (B1 R_cc 0.676 [0.554, 0.794], B6 0.848, Tier-1 0, random R_HO 0.835); V4 primary claim NOT SUPPORTED (G = 1).
+- Gaps: rescored CIs for B3/B6/H2/H4/naturalness NOT FOUND; v1/v2/B1 tuning not rescored; 14 cross-file disagreements listed in section 17 (PAGP speedups, rendered B1 R_all, guard refusals).
+- No other file modified; git not run; cleanup list in section 13 is for the user.
+
+- Done (paper/): README, 00-14, 03_components x14, 04_methodology x10, 15_appendices x7, figures (66 files), tables (55 .tex+.md), data (small CSV/JSON), MASTER_REPORT, COMPLETENESS_CHECK; documentation only, no analysis re-run.
+- API: none. Hashes: 8 PREREG files OK (eval/ and eval_v2/ OK from repo root only; path artefact).
+- Numbers: copied with source paths; rescored (EXPLORATORY-RESCORED) primary, OLD in labelled tables; VirtualCity named only, nothing of it copied; paper/ about 8.3 MB.
+- Gaps: master table holds FM section 5 rows only (not every number); rescored re-plots MISSING; B3 naming, Brettel, PAGP run disagreements open (Appendix D); no tests run.
+- No git run; no file outside paper/ and docs/PROGRESS.md modified.
+
+- Done (paper/ pass 2): consistency items 1-18 resolved to one canonical value each (item 16 UNRESOLVED), B3 = CMA-ES / B6 = B1 + L-BFGS-B from code, 5 re-plots from rescored CSVs, 18 text-vs-CSV corrections (15_appendices/corrections_log.md), master table extended (parts B1-B5 + tables/master_numbers_long.csv), COMPLETENESS_CHECK and MASTER_REPORT rebuilt.
+- API: none (documentation and plotting only; no re-scoring).
+- Figures: pre-fix plots marked OLD in 14_figure_index.md; new plots in paper/figures/*rescored*.
+- Gaps: Brettel full-text question unresolved; rescored plots of R3 matrix, tritan, N1, per-scene, LOSO, weak scaling MISSING; narrative numbers outside tables not all in master table.
+- No git run; only paper/ and docs/PROGRESS.md written; paper/ about 9.7 MB.

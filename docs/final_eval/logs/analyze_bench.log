@@ -1,0 +1,45 @@
+              experiment  n_rows  seeds  compared  max_abs_diff_nonwall  n_diff_gt_1e6_nonwall  max_abs_diff_wall  n_old_seeds
+0       allocator_bandit      12     16         0                   NaN                    NaN                NaN          NaN
+1    allocator_predictor       8     16         0                   NaN                    NaN                NaN          NaN
+2      allocator_quality     136      8         0                   NaN                    NaN                NaN          NaN
+3      allocator_scaling     861     12         0                   NaN                    NaN                NaN          NaN
+4   calibration_recovery      79      4        79              0.000000                    0.0                NaN          4.0
+5        importance_eval      11     12         0                   NaN                    NaN                NaN          NaN
+6            k3_ablation     240     20       240              0.000000                    0.0                NaN         20.0
+7    metric_disagreement      12     20        12              0.000000                    0.0                NaN         20.0
+8           observer_gap       2      5         2              0.000000                    0.0                NaN          5.0
+9          profile_error     125      4         0                   NaN                    NaN                NaN          NaN
+10        solver_compare      54     16        54              6.393555                   19.0        1028.686079         16.0
+11    stability_ablation     112     14         0                   NaN                    NaN                NaN          NaN
+12        traffic_census       4     12         0                   NaN                    NaN                NaN          NaN
+13        traffic_replay     175      6       175              1.959292                   32.0        1547.222222          6.0
+14              transfer     240      8       240             97.297917                   46.0         120.679927          8.0
+                                        comparison  n_seeds  mean_albedo  mean_rung    diff   ci_lo   ci_hi     t_p  wilcoxon_p  holm_p_wilcoxon
+0          sh2 vs albedo (F1 pooled over 6 lights)       20       0.6218     0.7005  0.0787  0.0252  0.1322  0.0062      0.0014           0.0286
+1    sh2_cat16 vs albedo (F1 pooled over 6 lights)       20       0.6218     0.7625  0.1407  0.0678  0.2137  0.0007      0.0003           0.0072
+2     sh2_full vs albedo (F1 pooled over 6 lights)       20       0.6218     0.8195  0.1977  0.1053  0.2901  0.0003      0.0000           0.0003
+3   sh2_shadow vs albedo (F1 pooled over 6 lights)       20       0.6218     0.7512  0.1294  0.0577  0.2010  0.0013      0.0002           0.0040
+4                               day: sh2 vs albedo       20       0.6365     0.7514  0.1149     NaN     NaN  0.0591      0.0684           0.6838
+5                         day: sh2_cat16 vs albedo       20       0.6365     0.7561  0.1196     NaN     NaN  0.0477      0.0442           0.4866
+6                          day: sh2_full vs albedo       20       0.6365     0.7396  0.1031     NaN     NaN  0.1252      0.0929           0.7429
+7                        day: sh2_shadow vs albedo       20       0.6365     0.7332  0.0967     NaN     NaN  0.1617      0.1128           0.7895
+8                              dusk: sh2 vs albedo       20       0.6505     0.5998 -0.0508     NaN     NaN  0.3757      0.7299           1.0000
+9                        dusk: sh2_cat16 vs albedo       20       0.6505     0.6219 -0.0286     NaN     NaN  0.6300      0.7776           1.0000
+10                        dusk: sh2_full vs albedo       20       0.6505     0.7616  0.1111     NaN     NaN  0.2397      0.0785           0.7068
+11                      dusk: sh2_shadow vs albedo       20       0.6505     0.7353  0.0847     NaN     NaN  0.3566      0.1206           0.7895
+12                              fog: sh2 vs albedo       20       0.7914     0.8804  0.0890     NaN     NaN  0.0410      0.0131           0.1703
+13                        fog: sh2_cat16 vs albedo       20       0.7914     0.8807  0.0893     NaN     NaN  0.0401      0.0071           0.1141
+14                         fog: sh2_full vs albedo       20       0.7914     0.8868  0.0954     NaN     NaN  0.0318      0.0071           0.1141
+15                       fog: sh2_shadow vs albedo       20       0.7914     0.8901  0.0986     NaN     NaN  0.0295      0.0131           0.1703
+16                            night: sh2 vs albedo       20       0.5121     0.7435  0.2313     NaN     NaN  0.0001      0.0002           0.0045
+17                      night: sh2_cat16 vs albedo       20       0.5121     0.7973  0.2852     NaN     NaN  0.0000      0.0001           0.0033
+18                       night: sh2_full vs albedo       20       0.5121     0.8629  0.3507     NaN     NaN  0.0000      0.0000           0.0001
+19                     night: sh2_shadow vs albedo       20       0.5121     0.7890  0.2768     NaN     NaN  0.0000      0.0000           0.0001
+20                           street: sh2 vs albedo       20       0.5580     0.5978  0.0399     NaN     NaN  0.2076      0.2775           1.0000
+21                     street: sh2_cat16 vs albedo       20       0.5580     0.8132  0.2552     NaN     NaN  0.0033      0.0038           0.0642
+22                      street: sh2_full vs albedo       20       0.5580     0.9203  0.3623     NaN     NaN  0.0003      0.0002           0.0045
+23                    street: sh2_shadow vs albedo       20       0.5580     0.7150  0.1570     NaN     NaN  0.0101      0.0016           0.0306
+24                           tinted: sh2 vs albedo       20       0.5824     0.6302  0.0479     NaN     NaN  0.2532      0.4380           1.0000
+25                     tinted: sh2_cat16 vs albedo       20       0.5824     0.7060  0.1236     NaN     NaN  0.0142      0.0113           0.1580
+26                      tinted: sh2_full vs albedo       20       0.5824     0.7460  0.1637     NaN     NaN  0.0055      0.0016           0.0306
+27                    tinted: sh2_shadow vs albedo       20       0.5824     0.6446  0.0622     NaN     NaN  0.1329      0.5321           1.0000

@@ -1,0 +1,21 @@
+      emissive n_pairs                561.0000 [465.9149, 656.0851] n=20
+      emissive disagree_rate          0.0068 [0.0034, 0.0103] n=20
+      emissive cam16_only_rate        0.0004 [-0.0001, 0.0009] n=20
+      emissive de00_only_rate         0.0064 [0.0029, 0.0099] n=20
+    reflective n_pairs                2626.2000 [2459.6819, 2792.7181] n=20
+    reflective disagree_rate          0.0054 [0.0040, 0.0067] n=20
+    reflective cam16_only_rate        0.0015 [0.0009, 0.0021] n=20
+    reflective de00_only_rate         0.0039 [0.0028, 0.0050] n=20
+         mixed n_pairs                3093.0000 [2793.7513, 3392.2487] n=20
+         mixed disagree_rate          0.0000 [0.0000, 0.0000] n=20
+         mixed cam16_only_rate        0.0000 [0.0000, 0.0000] n=20
+         mixed de00_only_rate         0.0000 [0.0000, 0.0000] n=20
+emissive vs reflective n_pairs: diff=-2065.2000 t_p=1.87e-16 w_p=1.91e-06
+emissive vs reflective disagree_rate: diff=0.0015 t_p=0.431 w_p=0.927
+emissive vs reflective cam16_only_rate: diff=-0.0011 t_p=0.000108 w_p=0.000352
+emissive vs reflective de00_only_rate: diff=0.0026 t_p=0.172 w_p=0.43
+mixed vs reflective n_pairs: diff=466.8000 t_p=0.000804 w_p=0.00282
+mixed vs reflective disagree_rate: diff=-0.0054 t_p=1.32e-07 w_p=1.91e-06
+mixed vs reflective cam16_only_rate: diff=-0.0015 t_p=2.25e-05 w_p=0.000293
+mixed vs reflective de00_only_rate: diff=-0.0039 t_p=5.28e-07 w_p=1.91e-06
+-> docs/final_eval/data/bench/metric_disagreement

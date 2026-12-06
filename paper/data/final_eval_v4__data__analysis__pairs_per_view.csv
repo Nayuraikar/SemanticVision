@@ -1,0 +1,7 @@
+scene,cam,kind,sev,n_pairs,low_info
+s01,0,deutan,1.0,112.0,False
+s01,0,protan,1.0,172.0,False
+s01,1,deutan,1.0,46.0,False
+s01,1,protan,1.0,82.0,False
+s01,2,deutan,1.0,1.0,True
+s01,2,protan,1.0,3.0,True

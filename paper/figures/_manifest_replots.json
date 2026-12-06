@@ -1,0 +1,37 @@
+[
+ {
+  "file": "figures/07_rescored_Rcc_composite_all_methods.png / .pdf",
+  "source_csv": "docs/final_eval_v4/data/rescored/v32root/data/conf32/R1_PD.csv",
+  "label": "EXPLORATORY-RESCORED",
+  "caption": "re-plotted from docs/final_eval_v4/data/rescored/v32root/data/conf32/R1_PD.csv, EXPLORATORY-RESCORED. B1/B3/B6 blue, baselines light blue, controls grey.",
+  "section": "07"
+ },
+ {
+  "file": "figures/07_rescored_pareto_fronts.png / .pdf",
+  "source_csv": "docs/final_eval_v4/data/rescored/v32root/data/conf32/R2_pareto_PD.csv",
+  "label": "EXPLORATORY-RESCORED",
+  "caption": "re-plotted from docs/final_eval_v4/data/rescored/v32root/data/conf32/R2_pareto_PD.csv, EXPLORATORY-RESCORED. Front marked with orange diamonds and dashed line; CI bars from the CSV.",
+  "section": "07"
+ },
+ {
+  "file": "figures/08_rescored_displacement_sweep.png / .pdf",
+  "source_csv": "docs/final_eval_v4/data/rescored/v33_analysis/n2_points.csv",
+  "label": "EXPLORATORY-RESCORED",
+  "caption": "re-plotted from docs/final_eval_v4/data/rescored/v33_analysis/n2_points.csv, EXPLORATORY-RESCORED. Sweep points lam0 to lam16 as multiples of the default; published methods and B3/B6 as squares.",
+  "section": "08"
+ },
+ {
+  "file": "figures/08_rescored_transfer_matrix.png / .pdf",
+  "source_csv": "docs/final_eval_v4/data/rescored/v33_analysis/n3_matrix.csv and n3_ratios.csv",
+  "label": "EXPLORATORY-RESCORED",
+  "caption": "re-plotted from docs/final_eval_v4/data/rescored/v33_analysis/n3_matrix.csv and n3_ratios.csv, EXPLORATORY-RESCORED. Cells show R_cc of B1 optimised under the row simulator and scored under the column simulator; S_VIE has no tritan cells (blank).",
+  "section": "08"
+ },
+ {
+  "file": "figures/07_old_vs_rescored_B1_B6.png / .pdf",
+  "source_csv": "docs/final_eval_v4/data/rescored/v32root/data/conf32/R1_PD.csv (RESCORED) and docs/final_eval_v3/v3_2/data/conf32/R1_PD.csv (OLD)",
+  "label": "EXPLORATORY-RESCORED",
+  "caption": "re-plotted from docs/final_eval_v4/data/rescored/v32root/data/conf32/R1_PD.csv (RESCORED) and docs/final_eval_v3/v3_2/data/conf32/R1_PD.csv (OLD), EXPLORATORY-RESCORED. OLD bars are the superseded misaligned-mask values, shown only for comparison.",
+  "section": "07"
+ }
+]

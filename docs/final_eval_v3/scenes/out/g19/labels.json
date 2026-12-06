@@ -1,0 +1,100 @@
+{
+ "floor_main": {
+  "class": "floor",
+  "role": "surface_path"
+ },
+ "wall_back": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "wall_left": {
+  "class": "wall",
+  "role": "structure_decor"
+ },
+ "crate_1a": {
+  "class": "crate",
+  "role": "interactive"
+ },
+ "crate_1b": {
+  "class": "crate",
+  "role": "interactive"
+ },
+ "pallet_2a": {
+  "class": "pallet",
+  "role": "interactive"
+ },
+ "pallet_2b": {
+  "class": "pallet",
+  "role": "interactive"
+ },
+ "shelf_3a": {
+  "class": "shelf",
+  "role": "structure_decor"
+ },
+ "shelf_3b": {
+  "class": "shelf",
+  "role": "structure_decor"
+ },
+ "barrel_4a": {
+  "class": "barrel",
+  "role": "interactive"
+ },
+ "barrel_4b": {
+  "class": "barrel",
+  "role": "interactive"
+ },
+ "forklift_5a": {
+  "class": "forklift",
+  "role": "agent"
+ },
+ "forklift_5b": {
+  "class": "forklift",
+  "role": "agent"
+ },
+ "status_lamp_0_housing": {
+  "class": "housing",
+  "role": "structure_decor"
+ },
+ "status_lamp_0_lamp_red": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "red",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_0_lamp_amber": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "amber",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "status_lamp_0_lamp_green": {
+  "class": "indicator",
+  "role": "status_indicator",
+  "state": "green",
+  "task_tags": [
+   "signal"
+  ]
+ },
+ "alarm_1": {
+  "class": "alarm",
+  "role": "interactive",
+  "task_tags": [
+   "hazard"
+  ]
+ },
+ "exit_sign_2_post": {
+  "class": "pole",
+  "role": "structure_decor"
+ },
+ "exit_sign_2_plate": {
+  "class": "exit sign",
+  "role": "wayfinding",
+  "task_tags": [
+   "sign"
+  ]
+ }
+}

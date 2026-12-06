@@ -1,0 +1,30 @@
+          scene    kind  severity   variant  integrity_n  integrity_max  integrity_over  rollbacks  rejections      hold  b1_rejected  guard_integrity  rend_t1_changed_strict  solver_t1_changed
+0   city_street  deutan       1.0  standard            0         0.0000               0         20           1  rejected          NaN                0                       0                  0
+1   city_street  deutan       1.0  enhanced            5         4.6309               0         16           1  rejected          NaN                0                       0                  0
+2   city_street  deutan       1.0        b1           25        11.8893               1          0           0      none          0.0                0                       0                  0
+3   city_street  protan       0.5  standard            0         0.0000               0          7           1  rejected          NaN                0                       0                  0
+4   city_street  protan       0.5  enhanced            0         0.0000               0          7           1  rejected          NaN                0                       0                  0
+5   city_street  protan       0.5        b1            0         0.0000               0          0           0      none          0.0                0                       0                  0
+6   city_street  tritan       1.0  standard            0         0.0000               0         21           1  rejected          NaN                0                       0                  0
+7   city_street  tritan       1.0  enhanced           41        11.2551               2          8           1  rejected          NaN                0                       0                  0
+8   city_street  tritan       1.0        b1            4        12.2417               1          0           0      none          0.0                0                       0                  0
+9          road  deutan       1.0  standard            0         0.0000               0         12           1  rejected          NaN                0                       0                  0
+10         road  deutan       1.0  enhanced            1         0.1111               0          5           1  rejected          NaN                0                       0                  0
+11         road  deutan       1.0        b1           22        10.1209               2          0           0      none          0.0                0                       0                  0
+12         road  protan       0.5  standard            0         0.0000               0          6           1  rejected          NaN                0                       0                  0
+13         road  protan       0.5  enhanced            0         0.0000               0          8           1  rejected          NaN                0                       0                  0
+14         road  protan       0.5        b1            0         0.0000               0          0           0      none          0.0                0                       0                  0
+15         road  tritan       1.0  standard            0         0.0000               0         16           1  rejected          NaN                0                       0                  0
+16         road  tritan       1.0  enhanced            4         2.3133               0          8           1  rejected          NaN                0                       0                  0
+17         road  tritan       1.0        b1           11        15.4731               2          0           0      none          0.0                0                       0                  0
+B1 cells 6 | rejections>0: 0 | integrity_over>0: 4
+          rend_R_all  solver_R_all  rend_kendall   ssim  solve_ms
+variant                                                          
+b1             0.368         0.467         0.675  0.993    83.233
+enhanced       0.088         0.051         0.763  0.999   372.983
+standard       0.000         0.000         0.773  1.000   318.967
+          rend_t1_changed_strict  solver_t1_changed
+variant                                            
+b1                             0                  0
+enhanced                       0                  0
+standard                       0                  0

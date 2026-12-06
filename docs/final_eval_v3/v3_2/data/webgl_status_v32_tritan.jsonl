@@ -1,0 +1,15 @@
+{"scene": "industrial", "kind": "tritan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "industrial tritan1 standard ok settled=false Rall=0.0938 t1=1", "wall_s": 152}
+{"scene": "industrial", "kind": "tritan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "industrial tritan1 enhanced ok settled=false Rall=0.2162 t1=7", "wall_s": 275}
+{"scene": "industrial", "kind": "tritan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "industrial tritan1 b1 ok settled=false Rall=0.3125 t1=0", "wall_s": 403}
+{"scene": "railway", "kind": "tritan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "railway tritan1 standard ok settled=false Rall=0.4368 t1=0", "wall_s": 173}
+{"scene": "railway", "kind": "tritan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "railway tritan1 enhanced ok settled=false Rall=0.5393 t1=1", "wall_s": 298}
+{"scene": "railway", "kind": "tritan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "railway tritan1 b1 ok settled=false Rall=0.0562 t1=0", "wall_s": 424}
+{"scene": "hospital", "kind": "tritan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "hospital tritan1 standard ok settled=false Rall=0.0566 t1=0", "wall_s": 209}
+{"scene": "hospital", "kind": "tritan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "hospital tritan1 enhanced ok settled=false Rall=0.1132 t1=0", "wall_s": 334}
+{"scene": "hospital", "kind": "tritan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "hospital tritan1 b1 ok settled=false Rall=0.6102 t1=0", "wall_s": 460}
+{"scene": "airport", "kind": "tritan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "airport tritan1 standard ok settled=false Rall=NaN t1=0", "wall_s": 157}
+{"scene": "airport", "kind": "tritan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "airport tritan1 enhanced ok settled=false Rall=NaN t1=0", "wall_s": 281}
+{"scene": "airport", "kind": "tritan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "airport tritan1 b1 ok settled=false Rall=NaN t1=0", "wall_s": 405}
+{"scene": "supermarket", "kind": "tritan", "sev": 1.0, "variant": "standard", "status": "not_settled", "reason": "supermarket tritan1 standard ok settled=false Rall=0.0956 t1=0", "wall_s": 192}
+{"scene": "supermarket", "kind": "tritan", "sev": 1.0, "variant": "enhanced", "status": "not_settled", "reason": "supermarket tritan1 enhanced ok settled=false Rall=0.0594 t1=0", "wall_s": 328}
+{"scene": "supermarket", "kind": "tritan", "sev": 1.0, "variant": "b1", "status": "not_settled", "reason": "supermarket tritan1 b1 ok settled=false Rall=0.4071 t1=0", "wall_s": 463}
