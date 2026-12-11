@@ -678,3 +678,9 @@ Gap dashboard - traffic, paired by seed [95% CI], Holm p. Primary min dE00 and s
 - API: unchanged; CSS only.
 - Checks: viewer build passed.
 - Gaps: screenshot re-check unavailable; refresh Explore to see the HMR/style update.
+## Phase: PAGP/CGVR audit close-out
+- Done: reconciled SH-L2 traceability to overall F1 0.7357345 (day|sh2 0.73656), raw p .0024414 / Holm .0073242; verified Li 2020 IEEE Access full text (i7-3.6 GHz/16 GB/GTX 980/MATLAB R2018a; 7+7 observers; 14 images; M5 0.8163+/-0.0263).
+- API: unchanged; paper/PAGP/* artifacts, paper/MAIN_IEEE_ACCESS_PAPERS.md, paper/RESEARCH_MAP.md, paper/RESULTS_TRACEABILITY.csv are documentation-only.
+- Checks: 445 targeted pytest pass, 1 skip, 2 warnings; viewer `npm run build` passes; 0 broken internal links; all CSV schemas parse (20/6/36/10/3 rows).
+- Gaps: Li 2020 publisher PDF remains HTTP 418 here, so text was read via an accessible full-text view and no local PDF is stored; M1/M5 and 4-seed/12-seed runs remain unpooled.
+- Note: IEEE Access Li 2020 does contain the 7+7 subjective study; the local CVM PDF is a separate companion paper, not the Access record.

@@ -1,0 +1,37 @@
+metric_id,run,run_date,machine,workload,distances,backend,value,unit,speedup_vs_same_run_seq,source_file,status,notes
+M1-LARGE-SEQ,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,seq,586988.333,us,1.000,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,GPU-session baseline
+M1-LARGE-NEON,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,neon,447524.459,us,1.312,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,
+M1-LARGE-OMP10G,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,omp10-guided,134031.084,us,4.379,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,
+M1-LARGE-METAL,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,metal,56899.458,us,10.316,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,
+M1-LARGE-H75,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,hybrid-75,41473.375,us,14.153,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,selected policy setting
+M1-LARGE-HPOL,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,hybrid-policy,41834.959,us,14.031,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,held-out,policy chose hybrid-75
+M1-LARGE-CORRECT,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,metal,2.319922032256727e-12,max_abs_de00,,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,correctness,versus sequential
+M1-SMALL-SEQ,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",day150_b1,642,seq,90.583,us,1.000,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,700 samples
+M1-SMALL-NEON,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",day150_b1,642,neon,67.667,us,1.339,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,
+M1-SMALL-METAL,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",day150_b1,642,metal,418.1455,us,0.217,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,
+M1-SMALL-H75,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",day150_b1,642,hybrid-75,407.312,us,0.222,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,
+M1-CPU-SEQ,M1 v3 CPU run,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,seq,580928.084,us,1.000,paper/data/final_eval_v3__data__pagp_cpu_v3_analysis.csv,held-out,separate CPU-analysis run; not mixed with GPU-session baseline
+M1-CPU-OMP10G,M1 v3 CPU run,2026-12-05,"Apple M1 MacBook Air, 8 GB",night_all,3828370,omp10-guided,128086.250,us,4.535,paper/data/final_eval_v3__data__pagp_cpu_v3_analysis.csv,held-out,
+M1-V32-PY-SEQ,M1 v3_2,2026-12-06,"Apple M1 MacBook Air, 8 GB",night_all,3828370,seq,1.338,speedup_vs_python,1.338,paper/data/final_eval_v3__v3_2__data__pagp_v32__speedup_baselines.csv,Python baseline,3 Python repetitions; wide CI
+M1-V32-PY-OMP10G,M1 v3_2,2026-12-06,"Apple M1 MacBook Air, 8 GB",night_all,3828370,omp10-guided,7.038,speedup_vs_python,7.038,paper/data/final_eval_v3__v3_2__data__pagp_v32__speedup_baselines.csv,Python baseline,3 Python repetitions; wide CI
+M1-SYN-LARGE-SEQ,M1 v3 tuning,2026-12-05,"Apple M1 MacBook Air, 8 GB",syn_large,4128768,seq,687900.417,us,1.000,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,not held out
+M1-SYN-LARGE-H75,M1 v3 tuning,2026-12-05,"Apple M1 MacBook Air, 8 GB",syn_large,4128768,hybrid-75,45958.458,us,14.968,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__summary.csv,tuning,not held out
+M1-POLICY,M1 v3,2026-12-05,"Apple M1 MacBook Air, 8 GB",policy,,hybrid,24514;0.75,threshold_distances;gpu_fraction,,paper/data/final_eval_v3__data__pagp_gpu_v3__20261205-183839__policy.json,policy,"eta=24514, g=0.75"
+M1-VERIFY,M1/final eval,2026-12,"Apple M1 MacBook Air, 8 GB",verification suite,,multiple,294,runs,,paper/data/final_eval__data__pagp_verify_report.csv,correctness,all passed
+M1-CAMPAIGN-MAX-CORRECT,final eval campaign,2026-12,"Apple M1 MacBook Air, 8 GB",verification suite,,metal/hybrid,2.5e-11,max_abs_de00,,docs/PAGP.md section 11,correctness,"campaign maximum, not every session"
+M5-LARGE-SEQ,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,seq,284000.834,us,1.000,paper/data/pagp_m5_20261209/summary.csv,held-out,15 samples
+M5-LARGE-NEON,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,neon,234524.084,us,1.211,paper/data/pagp_m5_20261209/summary.csv,held-out,
+M5-LARGE-OMP10G,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,omp10-guided,44802.667,us,6.339,paper/data/pagp_m5_20261209/summary.csv,held-out,
+M5-LARGE-METAL,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,metal,18936.041,us,14.998,paper/data/pagp_m5_20261209/summary.csv,held-out,
+M5-LARGE-H75,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,hybrid-75,14978.75,us,18.960,paper/data/pagp_m5_20261209/summary.csv,held-out,fixed 75% fraction
+M5-LARGE-HPOL,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",night_all,3828370,hybrid-policy,24618.625,us,11.536,paper/data/pagp_m5_20261209/summary.csv,held-out,selected hybrid-50 policy
+M5-SMALL-SEQ,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,seq,50.1455,us,1.000,paper/data/pagp_m5_20261209/summary.csv,tuning,300 samples
+M5-SMALL-NEON,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,neon,38.291,us,1.310,paper/data/pagp_m5_20261209/summary.csv,tuning,
+M5-SMALL-OMP10G,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,omp10-guided,48.0,us,1.045,paper/data/pagp_m5_20261209/summary.csv,tuning,
+M5-SMALL-METAL,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,metal,242.7085,us,0.207,paper/data/pagp_m5_20261209/summary.csv,tuning,
+M5-SMALL-H75,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,hybrid-75,256.458,us,0.196,paper/data/pagp_m5_20261209/summary.csv,tuning,one candidate; rounds to GPU-only
+M5-SMALL-LAUNCH,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",day150_b1,642,metal,197,us,,paper/data/pagp_m5_20261209/report.txt,tuning,report text: about 0.197 ms launch plus synchronisation
+M5-SYN-LARGE-SEQ,M5 tuning,2026-12-09,"Apple M5 MacBook Air, 16 GB",syn_large,4128768,seq,349971.542,us,1.000,paper/data/pagp_m5_20261209/summary.csv,tuning,not held out
+M5-SYN-LARGE-H75,M5 tuning,2026-12-09,"Apple M5 MacBook Air, 16 GB",syn_large,4128768,hybrid-75,18246.5,us,19.180,paper/data/pagp_m5_20261209/summary.csv,tuning,not held out
+M5-POLICY,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",policy,,hybrid,11556;0.50,threshold_distances;gpu_fraction,,paper/data/pagp_m5_20261209/policy.json,policy,"eta=11556, g=0.50"
+M5-GATE,M5,2026-12-09,"Apple M5 MacBook Air, 16 GB",correctness gate,,multiple,207,workload/config pairs,,paper/data/pagp_m5_20261209/report.txt,correctness,99 tuning + 108 held out passed

@@ -23,6 +23,7 @@ One line per file. Descriptions come from each file's title or first lines; see 
 - [EVALUATION_V2_PREREG.md](EVALUATION_V2_PREREG.md): Track B pre-registration (T1-T10).
 - [STUDY_PROTOCOL.md](STUDY_PROTOCOL.md): human evaluation protocol, draft; no participant has been run.
 - [CGVR.md](CGVR.md): scene library validation report.
+- [CGVR_RESEARCH.md](CGVR_RESEARCH.md): evidence-backed CGVR research chapter, experiment inventory, results, gap and contribution analysis; literature tables and BibTeX are in [paper/CGVR](../paper/CGVR/README.md).
 - [FINAL_PROJECT_AUDIT.md](FINAL_PROJECT_AUDIT.md): final audit and release validation.
 
 ## Results
@@ -31,7 +32,7 @@ One line per file. Descriptions come from each file's title or first lines; see 
 - [TEST_RESULTS.md](TEST_RESULTS.md): test results 2026-12-02.
 
 ## Performance and PAGP
-- [PAGP.md](PAGP.md): standalone PAGP benchmark (not connected to the live solver).
+- [PAGP.md](PAGP.md): PAGP architecture, IEEE Access review, research gaps, verified results, and comparisons (standalone; not connected to the live solver).
 - [PAGP_DEMO.md](PAGP_DEMO.md): PAGP demonstration guide.
 
 ## Other

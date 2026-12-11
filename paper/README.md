@@ -15,6 +15,10 @@ Documentation only. Nothing here was re-run, re-scored or re-analysed. Every num
 8. `15_appendices/` (master numbers table in parts, deviations, hashes, reproduction, consistency items, open questions, glossary, corrections log)
 9. `COMPLETENESS_CHECK.md` (what could not be sourced). `MASTER_REPORT.md` = all text parts concatenated.
 
+Focused CGVR research chapter and literature artifacts: [`docs/CGVR_RESEARCH.md`](../docs/CGVR_RESEARCH.md), [`CGVR/README.md`](CGVR/README.md), and [`CGVR/experiment_inventory.csv`](CGVR/experiment_inventory.csv). The original `CGVR.md` under `docs/` remains a separate scene-library validation report. PAGP and CGVR retain separate methods and metrics.
+
+Focused PAGP artifacts: [`docs/PAGP.md`](../docs/PAGP.md) and [`PAGP/README.md`](PAGP/README.md). Publication shortlist: [`MAIN_IEEE_ACCESS_PAPERS.md`](MAIN_IEEE_ACCESS_PAPERS.md). Cross-track map and combined traceability: [`RESEARCH_MAP.md`](RESEARCH_MAP.md), [`RESULTS_TRACEABILITY.csv`](RESULTS_TRACEABILITY.csv).
+
 ## Status-label legend (exactly as in FINAL_MASTER.md)
 | label | meaning |
 |---|---|
@@ -55,6 +59,11 @@ FM = final_eval_v4/FINAL_MASTER.md; CN = final_eval_v4/CORRECTION_NOTICE.md; RR 
 | data/ | small CSV/JSON copied unchanged (plus `server_latency.csv`) (flattened path names; `_raw.csv` files and per-cell `rows/` excluded); `_manifest.json` |
 | MASTER_REPORT.md | concatenation |
 | COMPLETENESS_CHECK.md | gaps, disagreements, withheld figures, size, licence note |
+| CGVR/ | focused literature review, publication comparison, gap matrix, and BibTeX; no papers are duplicated into the manuscript's existing data/results archive |
+| PAGP/ | PAGP literature review, study comparison, gap matrix, tables A-D, benchmark evidence index, BibTeX, and three CC BY IEEE Access PDFs |
+| MAIN_IEEE_ACCESS_PAPERS.md | strongest IEEE Access papers for PAGP and CGVR, with verified metadata, methods, hardware, findings, limits, and links |
+| RESEARCH_MAP.md | combined CGVR/PAGP map, complementarity without metric merging, joint research questions, combined gap matrix |
+| RESULTS_TRACEABILITY.csv | result-by-result index for the key CGVR and PAGP values, including the 4-seed vs 12-seed calibration split |
 
 ## Excluded by rule
 VirtualCity: named only. No render, capture or screenshot of it, and no figure containing it, is in paper/. glTF-Sample-Assets: nothing copied. `captures/` folders and other large raw data: not copied.

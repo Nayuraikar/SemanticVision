@@ -100,6 +100,8 @@ posterior-robust correction did not beat point-estimate correction), and known g
 
 ## Evaluation
 
+CGVR research chapter and experiment-by-experiment evidence: [docs/CGVR_RESEARCH.md](docs/CGVR_RESEARCH.md). The focused publication comparison and references are indexed in [paper/CGVR](paper/CGVR/README.md); the existing [docs/CGVR.md](docs/CGVR.md) remains the scene-library validation report.
+
 The Enhanced two-tier colour corrector was evaluated in simulation only: image metrics, CVD simulation under three observer models, and model-observer tasks on real and synthetic scenes. **There was no human study**, and nothing here shows a benefit to people with colour-vision deficiency. Track A (frozen hypotheses H1-H8) and Track B (new development methods, hypotheses T1-T10) are reported separately. Start with [eval_v2/README.md](eval_v2/README.md); all numbers, with the CSV each comes from, are in [docs/RESULTS_FULL.md](docs/RESULTS_FULL.md). The original evaluation is described in [eval/README.md](eval/README.md); a docs index is in [docs/INDEX.md](docs/INDEX.md).
 
 ## Repository map

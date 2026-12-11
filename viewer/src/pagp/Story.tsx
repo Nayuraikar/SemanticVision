@@ -61,6 +61,18 @@ export function Overview() {
           <li><button className="pg-link" onClick={() => sel.goTab("architecture")}>Architecture</button>: see how results reach this page.</li>
         </ol>
       </section>
+
+      <section className="pg-card" aria-labelledby="pagp-related-work">
+        <h3 id="pagp-related-work">Related IEEE Access research</h3>
+        <p>These publications inform the parallel architecture and evaluation questions. Their results use different algorithms, hardware, and baselines, so they are not direct speedup comparisons for this kernel.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1109/ACCESS.2025.3548563" target="_blank" rel="noreferrer">Black et al. (2025), Euclidean distance transforms</a>: multithreaded CPU and multi-vendor GPU implementations. The paper reports large 2D/3D EDT speedups and separate application gains. EDT is not CIEDE2000; PAGP currently targets Apple Metal rather than multi-vendor GPUs.</li>
+          <li><a href="https://doi.org/10.1109/ACCESS.2024.3525025" target="_blank" rel="noreferrer">Hor et al. (2025), triangle collision detection</a>: octree/AABB culling with Unity compute shaders. The paper reports 1.01–45.62× results but notes that it does not provide an effective direct CPU-versus-GPU comparison. Its geometric pruning differs from PAGP's indexed colour-pair work.</li>
+          <li><a href="https://doi.org/10.1109/ACCESS.2021.3072338" target="_blank" rel="noreferrer">D’Orto et al. (2021), Newton–Raphson power flow</a>: CPU, GPU, and staged hybrid LU/QR solver approaches. Its best hybrid places different solver stages on CPU and GPU, illustrating that heterogeneous placement is workload-dependent.</li>
+        </ul>
+        <p><b>Project-specific scope:</b> these three papers do not establish CIEDE2000 acceleration or CVD-aware palette correction. PAGP's demonstrated work is the standalone observer-conditioned CIEDE2000 kernel, its correctness checks, and measured size-dependent backend comparisons. The live colour-correction solver does not call it.</p>
+        <p className="pg-small">Full literature review, hardware/result caveats, research-gap analysis, and the contribution matrix: <code>docs/PAGP.md</code>.</p>
+      </section>
     </>
   );
 }
